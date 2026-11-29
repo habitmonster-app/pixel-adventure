@@ -32,7 +32,7 @@ async function seg(name,cls,fn,extra){if(ONLY.length&&!ONLY.includes(name))retur
  fs.writeFileSync(`${OUT}/seg_${name}.json`,JSON.stringify({start:mark,end:dur}));await b.close();}
 (async()=>{
 // 1 타이틀 (게임 이름이 그 언어로)
-await seg('1title','warrior',async c=>{await c.W(500);c.mark();await c.W(3200);});
+await seg('1title','warrior',async c=>{await c.p.addStyleTag({content:'#ttx .tt-lang{visibility:hidden!important}'});await c.W(500);c.mark();await c.W(3200);});
 // 2 마법
 await seg('2mage','mage',async c=>{await c.setup();await c.tp('D102');await c.p.evaluate(()=>{setZoom(1);setHunt(true);});await c.capOn(CAP.C1a,CAP.C1b);c.mark();await c.W(6500);});
 // 3 강화 빛 (+10)
@@ -41,7 +41,7 @@ await seg('3glow','warrior',async c=>{await c.setup();await c.p.evaluate(()=>{P.
 await seg('4boss','warrior',async c=>{await c.setup();await c.p.evaluate(()=>{P.enh=P.enh||{};P.enh[P.eq.weapon]=9;buildHero();const f=f10();Object.assign(f,{s1:1,s2:1,s3:1,seal:1,boss:1,post:1,ack:1,rw1:1});P.ch10=1;P.s1={lv:P.lv,cls:P.cls};save();});
  await c.p.evaluate(id=>{const A=R5(id);const e=A.entry||A.west;const ex=Array.isArray(e)?e[0]:e.x,ey=Array.isArray(e)?e[1]:e.y;hero.x=(ex+6)*32;hero.y=ey*32;},'D103');await c.W(2500);await c.clr();
  await c.p.evaluate(()=>{try{fix10N()}catch(e){}const n=SP5.find(n=>n.si==='mem10');if(n){hero.x=n.x+40;hero.y=n.y+10;}});await c.W(1200);
- await c.p.evaluate(()=>memory10());await c.W(1200);await c.clr();await c.W(2500);await c.clr();await c.p.evaluate(()=>{setHunt(true);setInterval(()=>{try{if(BS10.e&&BS10.e.hp<BS10.e.m.hp*.6)BS10.e.hp=BS10.e.m.hp*.75;}catch(e){}},300);});
+ await c.p.evaluate(()=>{memory10();setInterval(()=>{const e=document.getElementById('e10c');if(e)e.style.display='none';},100);});await c.W(1200);await c.clr();await c.W(2500);await c.clr();await c.p.evaluate(()=>{setHunt(true);setInterval(()=>{try{if(BS10.e&&BS10.e.hp<BS10.e.m.hp*.6)BS10.e.hp=BS10.e.m.hp*.75;}catch(e){}},300);});
  await c.capOn(CAP.C3a,CAP.C3b);c.mark();for(let i=0;i<10;i++){await c.W(550);await c.clr();}});
 // 5 얼음 지역
 await seg('5frost','mage',async c=>{await c.setup();await c.p.evaluate(()=>{P.lv=55;});await c.tp('D131');await c.p.evaluate(()=>{setZoom(2);setHunt(true);});await c.capOn(CAP.C7a,CAP.C7b);c.mark();await c.W(4500);});

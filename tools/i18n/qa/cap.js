@@ -41,7 +41,7 @@ await run('2glow','warrior',async c=>{await c.enter();await c.p.evaluate(()=>{P.
 // 3 보스
 await run('3boss','warrior',async c=>{await c.enter();await c.p.evaluate(()=>{P.enh=P.enh||{};P.enh[P.eq.weapon]=9;buildHero();const f=f10();Object.assign(f,{s1:1,s2:1,s3:1,seal:1,boss:1,post:1,ack:1,rw1:1});P.ch10=1;P.s1={lv:P.lv,cls:P.cls};save();});
  await c.tp('D103');await c.p.evaluate(()=>{try{fix10N()}catch(e){}const n=SP5.find(n=>n.si==='mem10');if(n){hero.x=n.x+40;hero.y=n.y+10;}});await c.W(1500);
- await c.p.evaluate(()=>memory10());await c.W(1200);await c.clr();await c.W(2500);await c.clr();await c.p.evaluate(()=>setHunt(true));
+ await c.p.evaluate(()=>{memory10();setInterval(()=>{const e=document.getElementById('e10c');if(e)e.style.display='none';},100);});await c.W(1200);await c.clr();await c.W(2500);await c.clr();await c.p.evaluate(()=>setHunt(true));
  for(let i=0;i<6;i++){await c.W(700);await c.clr();await c.p.evaluate(()=>{if(BS10.e&&BS10.e.hp<BS10.e.m.hp*.6)BS10.e.hp=BS10.e.m.hp*.75;});await c.shot('3boss'+i);}});
 // 4 마을
 await run('4town','warrior',async c=>{await c.enter();await c.p.evaluate(()=>{setZoom(1);});await c.W(1500);for(let k=0;k<3;k++){await c.shot('4town'+k);await c.p.evaluate(k=>{hero.x+=k%2?-120:160;},k);await c.W(1600);await c.clr();}},'c.x=784;c.y=616;');
