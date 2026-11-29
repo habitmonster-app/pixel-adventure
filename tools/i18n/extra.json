@@ -1,0 +1,20 @@
+{
+ "우편함이 생겼어요": {
+  "en": "New: Mailbox",
+  "ja": "メールボックスが追加されました",
+  "zh-TW": "新增了信箱",
+  "es": "¡Nuevo buzón!",
+  "pt": "Nova caixa de correio!",
+  "de": "Neu: Postfach",
+  "fr": "Nouvelle boîte aux lettres !",
+  "it": "Nuova casella di posta!",
+  "ru": "Появился почтовый ящик",
+  "tr": "Posta kutusu eklendi",
+  "id": "Kotak surat baru!",
+  "th": "มีกล่องจดหมายแล้ว",
+  "vi": "Đã có hộp thư",
+  "pl": "Nowa skrzynka pocztowa!",
+  "nl": "Nieuw: postvak",
+  "zh-HK": "新增了信箱"
+ }
+}

@@ -1,0 +1,2917 @@
+[
+{
+"id": "D1081",
+"ko": "침입한 척후",
+"en": "Invading Scouts"
+},
+{
+"id": "D1082",
+"ko": "회색 쥐마물들이 울타리 틈으로 들어오려 해.",
+"en": "Gray Rat Fiends are trying to slip through gaps in the fence."
+},
+{
+"id": "D1083",
+"ko": "마을 앞 들판에서 4마리만 처치해 줘.",
+"en": "Defeat just 4 of them in the field near the village."
+},
+{
+"id": "D1084",
+"ko": "좋아! 그런데 녀석들 발에 이상한 표식이 있어…",
+"en": "Good! But there's a strange mark on their feet…"
+},
+{
+"id": "D1085",
+"ko": "척후대장이 온다는 뜻이야.",
+"en": "It means the scout captain is coming."
+},
+{
+"id": "D1086",
+"ko": "무너진 바리케이드",
+"en": "The Broken Barricade"
+},
+{
+"id": "D1087",
+"ko": "동쪽 문 울타리가 무너졌어. 마른목재 2개와 마을 철조각 1개면 고칠 수 있어.",
+"en": "The east gate fence collapsed. 2 Dry Timber and 1 Village Iron Scrap can fix it."
+},
+{
+"id": "D1088",
+"ko": "울타리를 고치면 척후대장이 돌진해도 멀리 못 달려와. 안 고쳐도 싸울 순 있지만… 조심해!",
+"en": "If you fix the fence, the scout captain can't charge far. You can fight without fixing it, but… be careful!"
+},
+{
+"id": "D1089",
+"ko": "척후대장 붉은발은 크게 울부짖고 나서 돌진해. 바닥에 빨간 표시가 보이면 피하고, 돌진이 끝나 멍할 때 공격해!",
+"en": "Scout Captain Redfoot howls loudly and then charges. Dodge when you see red marks on the ground, and attack while he's dazed after the charge!"
+},
+{
+"id": "D1090",
+"ko": "해냈구나! 이건… 금이 간 마계표식이야.",
+"en": "You did it! This is… a cracked demon mark."
+},
+{
+"id": "D1091",
+"ko": "마을을 처음 습격한 녀석들의 표식이지. 기록관 리아가 알아볼 수 있을 거야.",
+"en": "It's the mark of those who first raided the village. Archivist Ria might recognize it."
+},
+{
+"id": "D1092",
+"ko": "— 1장 '붉은 새벽' 끝. 2장 '여명초원'은 준비 중이에요 —",
+"en": "— End of Ch.1 'Red Dawn'. Ch.2 'Dawn Meadow' is coming soon —"
+},
+{
+"id": "D1093",
+"ko": "주민 마을로 데려오기",
+"en": "Bring villagers to the village"
+},
+{
+"id": "D1094",
+"ko": "(울타리 수리는 선택)",
+"en": "(fence repair optional)"
+},
+{
+"id": "D1095",
+"ko": "길 잃은 강아지",
+"en": "The Lost Puppy"
+},
+{
+"id": "D1096",
+"ko": "형아… 우리 강아지 몽이가 종소리에 놀라서 마을 밖으로 도망갔어.",
+"en": "My puppy Mongi got scared by the bell and ran out of the village."
+},
+{
+"id": "D1097",
+"ko": "남문 밖 남쪽 들판 어딘가에 있을 거야. 찾아서 데려와 줘!",
+"en": "He must be somewhere in the south field outside the south gate. Please find him and bring him back!"
+},
+{
+"id": "D1098",
+"ko": "몽이야! 고마워 형아! 이거 내가 모은 새벽풀이야.",
+"en": "Mongi! Thank you! Here's some Dawngrass I collected."
+},
+{
+"id": "D1099",
+"ko": "약초사의 부탁",
+"en": "The Herbalist's Request"
+},
+{
+"id": "D1100",
+"ko": "피난민이 많아서 약이 모자라. 새벽풀을 5개만 더 캐다 줄래?",
+"en": "There are so many evacuees we're short on medicine. Could you gather 5 more Dawngrass?"
+},
+{
+"id": "D1101",
+"ko": "고마워! 샘물을 조금 나눠 줄게.",
+"en": "Thank you! I'll share some spring water."
+},
+{
+"id": "D1102",
+"ko": "마을의 방패",
+"en": "Shield of the Village"
+},
+{
+"id": "D1103",
+"ko": "마물과 싸우려면 피하는 법부터 알아야지.",
+"en": "To fight fiends, you first need to learn to dodge."
+},
+{
+"id": "D1104",
+"ko": "구르기를 3번 해 봐! (아래 '구르기' 버튼)",
+"en": "Roll 3 times! (the 'Roll' button below)"
+},
+{
+"id": "D1105",
+"ko": "좋아, 몸놀림이 제법인데? 이건 수리할 때 쓰는 철조각이야.",
+"en": "Good, you move well! Here's some iron scrap for repairs."
+},
+{
+"id": "D1106",
+"ko": "서브 퀘스트 완료!",
+"en": "Side Quest Complete!"
+},
+{
+"id": "D1107",
+"ko": "에게 가요",
+"en": "— go see"
+},
+{
+"id": "D1108",
+"ko": "강아지 몽이",
+"en": "Mongi the Puppy"
+},
+{
+"id": "D1109",
+"ko": "멍멍! (몽이가 꼬리를 흔들며 따라와요. 마을로 데려가요)",
+"en": "Woof! (Mongi wags his tail and follows you. Take him to the village)"
+},
+{
+"id": "D1110",
+"ko": "살려 줘서 고마워요! 마을까지 따라갈게요.",
+"en": "Thank you for saving me! I'll follow you to the village."
+},
+{
+"id": "D1111",
+"ko": "아이고, 원정대원 양반! 같이 가요.",
+"en": "Oh my, adventurer! Let's go together."
+},
+{
+"id": "D1112",
+"ko": "고마워요… 마을로 데려가 주세요.",
+"en": "Thank you… please take me to the village."
+},
+{
+"id": "D1113",
+"ko": "마을까지 따라갈게요!",
+"en": "I'll follow you to the village!"
+},
+{
+"id": "D1114",
+"ko": "새 서브 퀘스트:",
+"en": "New Side Quest:"
+},
+{
+"id": "D1115",
+"ko": "📜 시즌 1 완료",
+"en": "📜 Season 1 Complete"
+},
+{
+"id": "D1116",
+"ko": "왕성으로 돌아가 제작과 탐험을 이어갈 수 있어요",
+"en": "You can return to the castle to keep crafting and exploring"
+},
+{
+"id": "D1117",
+"ko": "메인",
+"en": "Main"
+},
+{
+"id": "D1118",
+"ko": "강아지 찾기",
+"en": "Find the puppy"
+},
+{
+"id": "D1119",
+"ko": "마을 광장",
+"en": "Village Square"
+},
+{
+"id": "D1120",
+"ko": "동쪽 문 울타리",
+"en": "East Gate Fence"
+},
+{
+"id": "D1121",
+"ko": "피난민 할아버지",
+"en": "Old Evacuee"
+},
+{
+"id": "D1122",
+"ko": "피난민 아주머니",
+"en": "Evacuee Woman"
+},
+{
+"id": "D1123",
+"ko": "피난민 청년",
+"en": "Young Evacuee"
+},
+{
+"id": "D1124",
+"ko": "구출!",
+"en": "Rescued!"
+},
+{
+"id": "D1125",
+"ko": "이(가) 무사히 마을에 왔어요 (",
+"en": "made it safely to the village ("
+},
+{
+"id": "D1126",
+"ko": "동쪽 문 밖에서 척후대장 붉은발의 울음소리가 들려요…",
+"en": "You hear Scout Captain Redfoot's howl outside the east gate…"
+},
+{
+"id": "D1127",
+"ko": "크아아!",
+"en": "Kraaah!"
+},
+{
+"id": "D1128",
+"ko": "멍…",
+"en": "Daze…"
+},
+{
+"id": "D1129",
+"ko": "새벽 장검",
+"en": "Dawn Longsword"
+},
+{
+"id": "D1130",
+"ko": "새벽 쌍단검",
+"en": "Dawn Twin Daggers"
+},
+{
+"id": "D1131",
+"ko": "새벽 장궁",
+"en": "Dawn Longbow"
+},
+{
+"id": "D1132",
+"ko": "새벽 지팡이",
+"en": "Dawn Staff"
+},
+{
+"id": "D1133",
+"ko": "새벽 방호갑",
+"en": "Dawn Guard Armor"
+},
+{
+"id": "D1134",
+"ko": "새벽 경량 장화",
+"en": "Dawn Light Boots"
+},
+{
+"id": "D1135",
+"ko": "새벽 투구",
+"en": "Dawn Helm"
+},
+{
+"id": "D1136",
+"ko": "새벽 장갑",
+"en": "Dawn Gloves"
+},
+{
+"id": "D1137",
+"ko": "새벽 망토",
+"en": "Dawn Cape"
+},
+{
+"id": "D1138",
+"ko": "새벽 목걸이",
+"en": "Dawn Necklace"
+},
+{
+"id": "D1139",
+"ko": "새벽 반지",
+"en": "Dawn Ring"
+},
+{
+"id": "D1140",
+"ko": "새벽 벨트",
+"en": "Dawn Belt"
+},
+{
+"id": "D1141",
+"ko": "새벽 방패",
+"en": "Dawn Shield"
+},
+{
+"id": "D1142",
+"ko": "초급 회복약",
+"en": "Basic Healing Potion"
+},
+{
+"id": "D1143",
+"ko": "새벽 원정 식량",
+"en": "Dawn Expedition Rations"
+},
+{
+"id": "D1144",
+"ko": "새벽 탐사 도구",
+"en": "Dawn Survey Tools"
+},
+{
+"id": "D1145",
+"ko": "새벽 특수 각인",
+"en": "Dawn Special Rune"
+},
+{
+"id": "D1146",
+"ko": "이제 채집이 빨라져요.",
+"en": "Gathering is faster now."
+},
+{
+"id": "D1147",
+"ko": "공격력이 5% 올라요 (스킬도 같이 세져요).",
+"en": "ATK +5% (skills get stronger too)."
+},
+{
+"id": "D1148",
+"ko": "든든!",
+"en": "Full!"
+},
+{
+"id": "D1149",
+"ko": "을(를) 먹었어요 (10분 동안 최대 체력 +5%)",
+"en": "eaten (Max HP +5% for 10 min)"
+},
+{
+"id": "D1150",
+"ko": "투구",
+"en": "Helm"
+},
+{
+"id": "D1151",
+"ko": "반지 1",
+"en": "Ring 1"
+},
+{
+"id": "D1152",
+"ko": "보조·방패",
+"en": "Off-hand · Shield"
+},
+{
+"id": "D1153",
+"ko": "벨트",
+"en": "Belt"
+},
+{
+"id": "D1154",
+"ko": "반지 2",
+"en": "Ring 2"
+},
+{
+"id": "D1155",
+"ko": "마을 밖 풀숲 (마을 앞 들판)",
+"en": "Grass outside the village (Field Near Village)"
+},
+{
+"id": "D1156",
+"ko": "풀숲 (마을 앞 들판 ~ 너른 들판)",
+"en": "Grass (Field Near Village ~ Wide Field)"
+},
+{
+"id": "D1157",
+"ko": "마을 근처·깊은 숲 쪽 나무, 회색 쥐마물·꿀꿀 도둑",
+"en": "Trees near the village and deep forest, Gray Rat Fiends, Oink Bandits"
+},
+{
+"id": "D1158",
+"ko": "위험한 땅 근처 바위",
+"en": "Rocks near the Dangerous Land"
+},
+{
+"id": "D1159",
+"ko": "꿀꿀 도둑·멧돼지 투사·토끼 사냥꾼·도마뱀 전사",
+"en": "Oink Bandits, Boar Brawlers, Rabbit Hunters, Lizard Warriors"
+},
+{
+"id": "D1160",
+"ko": "마을 근처 샘가",
+"en": "Spring near the village"
+},
+{
+"id": "D1161",
+"ko": "마을 근처 철조각 더미",
+"en": "Iron scrap pile near the village"
+},
+{
+"id": "D1162",
+"ko": "토끼 사냥꾼·고블린·척후 마수(정예)",
+"en": "Rabbit Hunters, Goblins, Scout Beasts (elite)"
+},
+{
+"id": "D1163",
+"ko": "척후대장 붉은발 (1장 보스)",
+"en": "Scout Captain Redfoot (Ch.1 boss)"
+},
+{
+"id": "D1164",
+"ko": "치명",
+"en": "Crit"
+},
+{
+"id": "D1165",
+"ko": "◀ 주 장비 칸",
+"en": "◀ Main slots"
+},
+{
+"id": "D1166",
+"ko": "옷·다리·어깨 ▶",
+"en": "Clothes · Legs · Shoulders ▶"
+},
+{
+"id": "D1167",
+"ko": "\">장비",
+"en": "\">Gear"
+},
+{
+"id": "D1168",
+"ko": "시험용: 모든 장비",
+"en": "Test: all gear"
+},
+{
+"id": "D1169",
+"ko": "재료",
+"en": "Materials"
+},
+{
+"id": "D1170",
+"ko": "소비",
+"en": "Consumables"
+},
+{
+"id": "D1171",
+"ko": "퀘스트",
+"en": "Quest"
+},
+{
+"id": "D1172",
+"ko": "\">✓ 낄 수 있는 것만",
+"en": "\">✓ Wearable only"
+},
+{
+"id": "D1173",
+"ko": "✓ 낄 수 있는 것만",
+"en": "✓ Equippable only"
+},
+{
+"id": "D1174",
+"ko": "방어구",
+"en": "Armor"
+},
+{
+"id": "D1175",
+"ko": "장신구",
+"en": "Accessories"
+},
+{
+"id": "D1176",
+"ko": "등급 전체",
+"en": "All grades"
+},
+{
+"id": "D1177",
+"ko": "강화 전체",
+"en": "All enhance"
+},
+{
+"id": "D1178",
+"ko": "+1 이상",
+"en": "+1 or more"
+},
+{
+"id": "D1179",
+"ko": "+5 이상",
+"en": "+5 or more"
+},
+{
+"id": "D1180",
+"ko": "+8 이상",
+"en": "+8 or more"
+},
+{
+"id": "D1181",
+"ko": "부위 순",
+"en": "By slot"
+},
+{
+"id": "D1182",
+"ko": "등급 높은 순",
+"en": "By grade"
+},
+{
+"id": "D1183",
+"ko": "강화 높은 순",
+"en": "By enhance"
+},
+{
+"id": "D1184",
+"ko": "얻은 순서",
+"en": "By order obtained"
+},
+{
+"id": "D1185",
+"ko": "최신 아이템",
+"en": "Newest items"
+},
+{
+"id": "D1186",
+"ko": "칸만 ✕",
+"en": "slot only ✕"
+},
+{
+"id": "D1187",
+"ko": "＋ 칸 늘리기",
+"en": "＋ Expand slots"
+},
+{
+"id": "D1188",
+"ko": "퀘스트 아이템이 없어요.",
+"en": "No quest items."
+},
+{
+"id": "D1189",
+"ko": "여기에 맞는 아이템이 없어요.",
+"en": "No matching items."
+},
+{
+"id": "D1190",
+"ko": "제작 창 · 새벽 장비",
+"en": "Crafting · Dawn Gear"
+},
+{
+"id": "D1191",
+"ko": "1장 '첫 회복약'을 끝내면 열려요",
+"en": "Unlocks after finishing Ch.1 'First Healing Potion'"
+},
+{
+"id": "D1192",
+"ko": "1장 '마지막 약초밭'을 끝내면 열려요",
+"en": "Unlocks after finishing Ch.1 'The Last Herb Patch'"
+},
+{
+"id": "D1193",
+"ko": "1장을 끝내면 열려요",
+"en": "Unlocks after finishing Ch.1"
+},
+{
+"id": "D1194",
+"ko": "제작 창 · 물약 (약초사 유나)",
+"en": "Crafting · Potions (Herbalist Yuna)"
+},
+{
+"id": "D1195",
+"ko": "제작 창 · 장비 (대장장이 도란)",
+"en": "Crafting · Gear (Blacksmith Doran)"
+},
+{
+"id": "D1196",
+"ko": "없음",
+"en": "None"
+},
+{
+"id": "D1197",
+"ko": "얻는 곳:",
+"en": "Found at:"
+},
+{
+"id": "D1198",
+"ko": "아이템이나 장비 칸을 누르면 자세한 정보가 나와요.",
+"en": "Tap an item or gear slot for details."
+},
+{
+"id": "D1199",
+"ko": "치명타",
+"en": "Crit"
+},
+{
+"id": "D1200",
+"ko": "강화주문서",
+"en": "Enhance Scrolls"
+},
+{
+"id": "D1201",
+"ko": "주문서",
+"en": "Scroll"
+},
+{
+"id": "D1202",
+"ko": "시험용 20장",
+"en": "Test: 20"
+},
+{
+"id": "D1203",
+"ko": "◀ 정보",
+"en": "◀ Info"
+},
+{
+"id": "D1204",
+"ko": "(최고 단계)",
+"en": "(max level)"
+},
+{
+"id": "D1205",
+"ko": "+10이 최고예요.",
+"en": "+10 is the max."
+},
+{
+"id": "D1206",
+"ko": "🔁 같은 단계에서 실패할 때마다 다음 확률이 5%씩 올라요",
+"en": "🔁 Each fail at the same level raises the next chance by 5%"
+},
+{
+"id": "D1207",
+"ko": "필요 골드",
+"en": "Gold needed"
+},
+{
+"id": "D1208",
+"ko": "0 골드",
+"en": "0 gold"
+},
+{
+"id": "D1209",
+"ko": "장 필요 ·",
+"en": "needed ·"
+},
+{
+"id": "D1210",
+"ko": "장 있음",
+"en": "owned"
+},
+{
+"id": "D1211",
+"ko": "성공하면",
+"en": "On success"
+},
+{
+"id": "D1212",
+"ko": "로 내려감",
+"en": "(after drop)"
+},
+{
+"id": "D1213",
+"ko": "🛡 실패해도 장비는 절대 사라지지 않아요",
+"en": "🛡 Gear never disappears even on failure"
+},
+{
+"id": "D1214",
+"ko": "제작법",
+"en": "Recipe"
+},
+{
+"id": "D1215",
+"ko": ">제작하기",
+"en": ">Craft"
+},
+{
+"id": "D1216",
+"ko": "제작하기",
+"en": "Craft"
+},
+{
+"id": "D1217",
+"ko": "기본 능력치",
+"en": "Base Stats"
+},
+{
+"id": "D1218",
+"ko": "요구 레벨",
+"en": "Req. Level"
+},
+{
+"id": "D1219",
+"ko": "세트 효과",
+"en": "Set Bonus"
+},
+{
+"id": "D1220",
+"ko": "판매 가격",
+"en": "Sell Price"
+},
+{
+"id": "D1221",
+"ko": "가진 개수",
+"en": "Owned"
+},
+{
+"id": "D1222",
+"ko": "강화 보너스",
+"en": "Enhance Bonus"
+},
+{
+"id": "D1223",
+"ko": "(착용 중)",
+"en": "(equipped)"
+},
+{
+"id": "D1224",
+"ko": "끼면 바뀌는 능력치",
+"en": "Stat change if equipped"
+},
+{
+"id": "D1225",
+"ko": "빈 칸",
+"en": "Empty slot"
+},
+{
+"id": "D1226",
+"ko": "한 개 더 장착",
+"en": "Equip one more"
+},
+{
+"id": "D1227",
+"ko": "장착",
+"en": "Equip"
+},
+{
+"id": "D1228",
+"ko": "해제",
+"en": "Unequip"
+},
+{
+"id": "D1229",
+"ko": "\" id=\"ivCmp\">비교",
+"en": "\" id=\"ivCmp\">Compare"
+},
+{
+"id": "D1230",
+"ko": "id=\"ivCmp\">비교",
+"en": "id=\"ivCmp\">Compare"
+},
+{
+"id": "D1231",
+"ko": "제작 정보",
+"en": "Craft Info"
+},
+{
+"id": "D1232",
+"ko": "효과",
+"en": "Effect"
+},
+{
+"id": "D1233",
+"ko": "특수 도구 (계속 효과)",
+"en": "Special Tool (permanent)"
+},
+{
+"id": "D1234",
+"ko": "소비 아이템",
+"en": "Consumable"
+},
+{
+"id": "D1235",
+"ko": ">사용",
+"en": ">Use"
+},
+{
+"id": "D1236",
+"ko": "모든 장비에 쓰는 한 종류",
+"en": "One type used for all gear"
+},
+{
+"id": "D1237",
+"ko": "쓰는 곳",
+"en": "Used for"
+},
+{
+"id": "D1238",
+"ko": "장비 정보 → 강화",
+"en": "Gear info → Enhance"
+},
+{
+"id": "D1239",
+"ko": "얻는 곳",
+"en": "Found at"
+},
+{
+"id": "D1240",
+"ko": "잡화점·방어구점·대장간에서",
+"en": "General Store, Armor Shop, Smithy:"
+},
+{
+"id": "D1241",
+"ko": "G · 몬스터(가끔)",
+"en": "G · monsters (sometimes)"
+},
+{
+"id": "D1242",
+"ko": "+1 100% · +2 90% · … · +10 10%. 실패하면 한 단계 내려가지만 장비는 사라지지 않아요.",
+"en": "+1 100% · +2 90% · … · +10 10%. Failing drops one level, but gear never disappears."
+},
+{
+"id": "D1243",
+"ko": "퀘스트·제작 재료",
+"en": "Quest · crafting material"
+},
+{
+"id": "D1244",
+"ko": "제작 재료",
+"en": "Crafting material"
+},
+{
+"id": "D1245",
+"ko": "제작 완료! 가방에 들어갔어요.",
+"en": "Crafted! Added to your bag."
+},
+{
+"id": "D1246",
+"ko": "재료가 모자라요.",
+"en": "Not enough materials."
+},
+{
+"id": "D1247",
+"ko": "이동 속도 +",
+"en": "Move Speed +"
+},
+{
+"id": "D1248",
+"ko": "최대 체력 +5%",
+"en": "Max HP +5%"
+},
+{
+"id": "D1249",
+"ko": "식량",
+"en": "Food"
+},
+{
+"id": "D1250",
+"ko": "독 면역",
+"en": "Poison Immunity"
+},
+{
+"id": "D1251",
+"ko": "패시브 스킬",
+"en": "Passive Skills"
+},
+{
+"id": "D1252",
+"ko": "스킬 버프",
+"en": "Skill Buffs"
+},
+{
+"id": "D1253",
+"ko": "음식·물약·각인",
+"en": "Food · Potions · Runes"
+},
+{
+"id": "D1254",
+"ko": "기타",
+"en": "Other"
+},
+{
+"id": "D1255",
+"ko": "새벽풀·푸른 꽃·맑은샘물 채집",
+"en": "Gather Dawngrass, Blue Flowers, Clear Spring Water"
+},
+{
+"id": "D1256",
+"ko": "채광",
+"en": "Mining"
+},
+{
+"id": "D1257",
+"ko": "철광석·마을 철조각 채집",
+"en": "Mine Iron Ore, Village Iron Scrap"
+},
+{
+"id": "D1258",
+"ko": "벌목",
+"en": "Logging"
+},
+{
+"id": "D1259",
+"ko": "마른목재 채집",
+"en": "Gather Dry Timber"
+},
+{
+"id": "D1260",
+"ko": "낚시",
+"en": "Fishing"
+},
+{
+"id": "D1261",
+"ko": "대장기술",
+"en": "Smithing"
+},
+{
+"id": "D1262",
+"ko": "장비 만들기",
+"en": "Make gear"
+},
+{
+"id": "D1263",
+"ko": "연금술",
+"en": "Alchemy"
+},
+{
+"id": "D1264",
+"ko": "물약·각인 만들기",
+"en": "Make potions and runes"
+},
+{
+"id": "D1265",
+"ko": "식량 만들기",
+"en": "Make food"
+},
+{
+"id": "D1266",
+"ko": "숙련도",
+"en": "Proficiency"
+},
+{
+"id": "D1267",
+"ko": "숙련도가",
+"en": "proficiency"
+},
+{
+"id": "D1268",
+"ko": "이 되었어요",
+"en": "reached"
+},
+{
+"id": "D1269",
+"ko": "이동",
+"en": "Move"
+},
+{
+"id": "D1270",
+"ko": "\">전투력",
+"en": "\">Power"
+},
+{
+"id": "D1271",
+"ko": "전투력",
+"en": "Power"
+},
+{
+"id": "D1272",
+"ko": "마나",
+"en": "Mana"
+},
+{
+"id": "D1273",
+"ko": "높은 생존력",
+"en": "High survivability"
+},
+{
+"id": "D1274",
+"ko": "높은 방어력",
+"en": "High defense"
+},
+{
+"id": "D1275",
+"ko": "검과 방패",
+"en": "Sword and shield"
+},
+{
+"id": "D1276",
+"ko": "빠른 기동성",
+"en": "Fast mobility"
+},
+{
+"id": "D1277",
+"ko": "단검·활(궁술)",
+"en": "Dagger · Bow (Archery)"
+},
+{
+"id": "D1278",
+"ko": "마법 공격",
+"en": "Magic attack"
+},
+{
+"id": "D1279",
+"ko": "화염·냉기·비전",
+"en": "Fire · Frost · Arcane"
+},
+{
+"id": "D1280",
+"ko": "지팡이",
+"en": "Staff"
+},
+{
+"id": "D1281",
+"ko": "미구현",
+"en": "Not yet"
+},
+{
+"id": "D1282",
+"ko": "체력 (HP)",
+"en": "HP"
+},
+{
+"id": "D1283",
+"ko": "마나 (MP)",
+"en": "MP"
+},
+{
+"id": "D1284",
+"ko": "남음",
+"en": "left"
+},
+{
+"id": "D1285",
+"ko": "치명타 피해",
+"en": "Crit Damage"
+},
+{
+"id": "D1286",
+"ko": "치명타는 기본 1.8배",
+"en": "Crits deal 1.8x by default"
+},
+{
+"id": "D1287",
+"ko": "· 장비 옵션 +",
+"en": "· gear options +"
+},
+{
+"id": "D1288",
+"ko": "공격 속도",
+"en": "Attack Speed"
+},
+{
+"id": "D1289",
+"ko": "초당",
+"en": "per second"
+},
+{
+"id": "D1290",
+"ko": "회",
+"en": "times"
+},
+{
+"id": "D1291",
+"ko": "무기 휘두르는 동작 길이로 정해져요",
+"en": "Set by the length of the weapon swing animation"
+},
+{
+"id": "D1292",
+"ko": "흡혈",
+"en": "Lifesteal"
+},
+{
+"id": "D1293",
+"ko": "숙련도는 경험치만 쌓여요. 숙련도에 따른 효과는 아직 없어요.",
+"en": "Proficiency only builds EXP. It has no effects yet."
+},
+{
+"id": "D1294",
+"ko": "기본 (",
+"en": "Base ("
+},
+{
+"id": "D1295",
+"ko": "무기·장비",
+"en": "Weapon · Gear"
+},
+{
+"id": "D1296",
+"ko": "장비 강화",
+"en": "Gear Enhance"
+},
+{
+"id": "D1297",
+"ko": "랜덤 옵션",
+"en": "Random Options"
+},
+{
+"id": "D1298",
+"ko": "최종",
+"en": "Final"
+},
+{
+"id": "D1299",
+"ko": "장비 옵션",
+"en": "Gear Options"
+},
+{
+"id": "D1300",
+"ko": "더해지는 것 없음",
+"en": "Nothing added"
+},
+{
+"id": "D1301",
+"ko": "최대 60%까지",
+"en": "Up to 60%"
+},
+{
+"id": "D1302",
+"ko": "버프 · 음식 · 물약",
+"en": "Buffs · Food · Potions"
+},
+{
+"id": "D1303",
+"ko": "지금 걸린 버프가 없어요.",
+"en": "No active buffs."
+},
+{
+"id": "D1304",
+"ko": "공격력 +5%",
+"en": "ATK +5%"
+},
+{
+"id": "D1305",
+"ko": "계속",
+"en": "Permanent"
+},
+{
+"id": "D1306",
+"ko": "전투",
+"en": "Combat"
+},
+{
+"id": "D1307",
+"ko": "생활",
+"en": "Life"
+},
+{
+"id": "D1308",
+"ko": "상세",
+"en": "Details"
+},
+{
+"id": "D1309",
+"ko": "붉은 새벽",
+"en": "Red Dawn"
+},
+{
+"id": "D1310",
+"ko": "밝고 평화로운 마을이에요. 붉은 새벽 뒤로 마을 외곽에 마물이 나타나기 시작했어요.",
+"en": "A bright, peaceful village. Since the Red Dawn, fiends have begun appearing on its outskirts."
+},
+{
+"id": "D1311",
+"ko": "마을 동쪽 들판 · 1장 마지막 퀘스트에서 나타나요",
+"en": "East field of the village · appears in Ch.1's last quest"
+},
+{
+"id": "D1312",
+"ko": "중앙 광장",
+"en": "Central Square"
+},
+{
+"id": "D1313",
+"ko": "여관",
+"en": "Inn"
+},
+{
+"id": "D1314",
+"ko": "방어구점",
+"en": "Armor Shop"
+},
+{
+"id": "D1315",
+"ko": "연금술 작업대",
+"en": "Alchemy Bench"
+},
+{
+"id": "D1316",
+"ko": "요리대",
+"en": "Cooking Station"
+},
+{
+"id": "D1317",
+"ko": "창고",
+"en": "Storage"
+},
+{
+"id": "D1318",
+"ko": "길드·퀘스트 게시판",
+"en": "Guild · Quest Board"
+},
+{
+"id": "D1319",
+"ko": "훈련장",
+"en": "Training Ground"
+},
+{
+"id": "D1320",
+"ko": "마계문 감시탑",
+"en": "Demon Gate Watchtower"
+},
+{
+"id": "D1321",
+"ko": "변해버린 초원",
+"en": "The Changed Meadow"
+},
+{
+"id": "D1322",
+"ko": "초록빛 들판과 개울이 펼쳐져 있어요. 동쪽으로 갈수록 마기에 물든 검은 땅이 보여요.",
+"en": "Green fields and streams stretch out. Farther east, the land is stained black with demon energy."
+},
+{
+"id": "D1323",
+"ko": "탁류 정령",
+"en": "Muddy Spirit"
+},
+{
+"id": "D1324",
+"ko": "오염된 샘 · 2장 이야기와 함께 만들 예정",
+"en": "Tainted Spring · to be made with the Ch.2 story"
+},
+{
+"id": "D1325",
+"ko": "안개의 속삭임",
+"en": "Whispers of the Mist"
+},
+{
+"id": "D1326",
+"ko": "짙은 안개와 어두운 나무, 희미한 빛이 떠도는 숲이에요.",
+"en": "A forest of thick mist, dark trees, and drifting faint lights."
+},
+{
+"id": "D1327",
+"ko": "밤이슬버섯",
+"en": "Nightdew Mushroom"
+},
+{
+"id": "D1328",
+"ko": "숲의 수액",
+"en": "Forest Sap"
+},
+{
+"id": "D1329",
+"ko": "독초",
+"en": "Poison Weed"
+},
+{
+"id": "D1330",
+"ko": "단단한 목재",
+"en": "Hard Timber"
+},
+{
+"id": "D1331",
+"ko": "안개버섯 괴물",
+"en": "Mist Mushroom Monster"
+},
+{
+"id": "D1332",
+"ko": "그림자 늑대",
+"en": "Shadow Wolf"
+},
+{
+"id": "D1333",
+"ko": "숲 거미",
+"en": "Forest Spider"
+},
+{
+"id": "D1334",
+"ko": "어둠나방",
+"en": "Dark Moth"
+},
+{
+"id": "D1335",
+"ko": "꿈뿌리 고목",
+"en": "Dreamroot Elder"
+},
+{
+"id": "D1336",
+"ko": "숲 깊은 곳 (선택 보스: 안개숲 나방여왕)",
+"en": "Deep in the forest (optional boss: Mistwood Moth Queen)"
+},
+{
+"id": "D1337",
+"ko": "가시왕의 둥지",
+"en": "Thorn King's Nest"
+},
+{
+"id": "D1338",
+"ko": "가시왕의 포효",
+"en": "Roar of the Thorn King"
+},
+{
+"id": "D1339",
+"ko": "가시덤불과 변이된 짐승의 굴이 이어진 거친 숲이에요.",
+"en": "A rough forest of bramble thickets and dens of mutated beasts."
+},
+{
+"id": "D1340",
+"ko": "가시멧돼지 가죽",
+"en": "Thorn Boar Hide"
+},
+{
+"id": "D1341",
+"ko": "가시왕 송곳니",
+"en": "Thorn King Fang"
+},
+{
+"id": "D1342",
+"ko": "가시독초",
+"en": "Thorn Poison Weed"
+},
+{
+"id": "D1343",
+"ko": "가시멧돼지",
+"en": "Thorn Boar"
+},
+{
+"id": "D1344",
+"ko": "가시뿔 수퇘지",
+"en": "Thornhorn Hog"
+},
+{
+"id": "D1345",
+"ko": "붉은 가시벌레",
+"en": "Red Thorn Bug"
+},
+{
+"id": "D1346",
+"ko": "숲 독거미",
+"en": "Forest Venom Spider"
+},
+{
+"id": "D1347",
+"ko": "가시왕 멧돼지",
+"en": "Thorn King Boar"
+},
+{
+"id": "D1348",
+"ko": "둥지 한가운데",
+"en": "Heart of the Nest"
+},
+{
+"id": "D1349",
+"ko": "지하의 거래",
+"en": "Underground Deals"
+},
+{
+"id": "D1350",
+"ko": "고블린 던전 (지하 3층 예정)",
+"en": "Goblin Dungeon (B3 planned)"
+},
+{
+"id": "D1351",
+"ko": "횃불이 깜빡이는 고블린의 지하 소굴이에요.",
+"en": "A goblin lair underground lit by flickering torches."
+},
+{
+"id": "D1352",
+"ko": "낡은 톱니",
+"en": "Old Gear"
+},
+{
+"id": "D1353",
+"ko": "동굴 철광석",
+"en": "Cave Iron Ore"
+},
+{
+"id": "D1354",
+"ko": "고블린 화약",
+"en": "Goblin Gunpowder"
+},
+{
+"id": "D1355",
+"ko": "고블린 광부",
+"en": "Goblin Miner"
+},
+{
+"id": "D1356",
+"ko": "고블린 투창병",
+"en": "Goblin Spearman"
+},
+{
+"id": "D1357",
+"ko": "고블린 폭탄병",
+"en": "Goblin Bomber"
+},
+{
+"id": "D1358",
+"ko": "동굴 박쥐",
+"en": "Cave Bat"
+},
+{
+"id": "D1359",
+"ko": "굴지기 두룬",
+"en": "Durun the Delver"
+},
+{
+"id": "D1360",
+"ko": "던전 가장 아래층",
+"en": "Lowest floor of the dungeon"
+},
+{
+"id": "D1361",
+"ko": "버려진 광산",
+"en": "Abandoned Mine"
+},
+{
+"id": "D1362",
+"ko": "검은 광맥",
+"en": "The Black Vein"
+},
+{
+"id": "D1363",
+"ko": "광산 갱도",
+"en": "Mine Shafts"
+},
+{
+"id": "D1364",
+"ko": "횃불과 광석, 어두운 동굴이 이어진 버려진 광산이에요.",
+"en": "An abandoned mine of torches, ore, and dark caves."
+},
+{
+"id": "D1365",
+"ko": "은광석",
+"en": "Silver Ore"
+},
+{
+"id": "D1366",
+"ko": "공명수정",
+"en": "Resonance Crystal"
+},
+{
+"id": "D1367",
+"ko": "희귀 광맥",
+"en": "Rare Vein"
+},
+{
+"id": "D1368",
+"ko": "광산 바위벌레",
+"en": "Mine Rockworm"
+},
+{
+"id": "D1369",
+"ko": "수정 박쥐",
+"en": "Crystal Bat"
+},
+{
+"id": "D1370",
+"ko": "공명 골렘",
+"en": "Resonance Golem"
+},
+{
+"id": "D1371",
+"ko": "분진 망령",
+"en": "Dust Wraith"
+},
+{
+"id": "D1372",
+"ko": "진동핵 거상",
+"en": "Quake Core Colossus"
+},
+{
+"id": "D1373",
+"ko": "가장 깊은 갱도 (선택 보스: 광맥 포식자)",
+"en": "Deepest shaft (optional boss: Vein Devourer)"
+},
+{
+"id": "D1374",
+"ko": "왕성의 비밀",
+"en": "Secrets of the Castle"
+},
+{
+"id": "D1375",
+"ko": "석조 성벽과 깃발이 펄럭이는 중세 왕국의 수도예요.",
+"en": "A medieval royal capital of stone walls and fluttering banners."
+},
+{
+"id": "D1376",
+"ko": "고급 제작 시설",
+"en": "Advanced crafting facilities"
+},
+{
+"id": "D1377",
+"ko": "특별 장비 설계도",
+"en": "Special gear blueprints"
+},
+{
+"id": "D1378",
+"ko": "성벽 석재",
+"en": "Wall Stone"
+},
+{
+"id": "D1379",
+"ko": "왕실 약초",
+"en": "Royal Herb"
+},
+{
+"id": "D1380",
+"ko": "배신한 근위병",
+"en": "Traitor Royal Guard"
+},
+{
+"id": "D1381",
+"ko": "왕성 감시구",
+"en": "Castle Watch-orb"
+},
+{
+"id": "D1382",
+"ko": "마기 주입 늑대",
+"en": "Demon-infused Wolf"
+},
+{
+"id": "D1383",
+"ko": "갑옷 망령",
+"en": "Armor Wraith"
+},
+{
+"id": "D1384",
+"ko": "기사단장 카이렌",
+"en": "Knight Commander Kairen"
+},
+{
+"id": "D1385",
+"ko": "왕성 안뜰",
+"en": "Castle Courtyard"
+},
+{
+"id": "D1386",
+"ko": "왕성 지하 던전",
+"en": "Castle Undercroft Dungeon"
+},
+{
+"id": "D1387",
+"ko": "봉인된 기록",
+"en": "The Sealed Records"
+},
+{
+"id": "D1388",
+"ko": "왕성 지하 봉인 시설",
+"en": "Castle Undercroft Seal Facility"
+},
+{
+"id": "D1389",
+"ko": "왕성 아래 숨겨진 오래된 봉인 시설이에요.",
+"en": "An old seal facility hidden beneath the castle."
+},
+{
+"id": "D1390",
+"ko": "고대 봉인석",
+"en": "Ancient Seal Stone"
+},
+{
+"id": "D1391",
+"ko": "정화 정수",
+"en": "Purifying Essence"
+},
+{
+"id": "D1392",
+"ko": "지하 수정",
+"en": "Underground Crystal"
+},
+{
+"id": "D1393",
+"ko": "기억 망령",
+"en": "Memory Wraith"
+},
+{
+"id": "D1394",
+"ko": "봉인 모방체",
+"en": "Seal Mimic"
+},
+{
+"id": "D1395",
+"ko": "철문 파수꾼",
+"en": "Iron Gate Sentinel"
+},
+{
+"id": "D1396",
+"ko": "지하 수정체",
+"en": "Underground Crystalline"
+},
+{
+"id": "D1397",
+"ko": "봉인실 수호병기",
+"en": "Seal Chamber Guardian"
+},
+{
+"id": "D1398",
+"ko": "가장 안쪽 봉인실",
+"en": "Innermost Seal Chamber"
+},
+{
+"id": "D1399",
+"ko": "균열의 경계",
+"en": "Rift Border"
+},
+{
+"id": "D1400",
+"ko": "붉은 황무지에 마기가 새어 나오는 균열이 갈라져 있어요.",
+"en": "Rifts leaking demon energy split the red wasteland."
+},
+{
+"id": "D1401",
+"ko": "마계 철편",
+"en": "Demonic Iron Shard"
+},
+{
+"id": "D1402",
+"ko": "균열 결정",
+"en": "Rift Crystal"
+},
+{
+"id": "D1403",
+"ko": "마기 유출액",
+"en": "Demon Ooze"
+},
+{
+"id": "D1404",
+"ko": "마족 척후병",
+"en": "Demon Scout"
+},
+{
+"id": "D1405",
+"ko": "혼돈 사냥개",
+"en": "Chaos Hound"
+},
+{
+"id": "D1406",
+"ko": "마기 사수",
+"en": "Demon Archer"
+},
+{
+"id": "D1407",
+"ko": "균열 박쥐",
+"en": "Rift Bat"
+},
+{
+"id": "D1408",
+"ko": "균열 수문장",
+"en": "Rift Gatekeeper"
+},
+{
+"id": "D1409",
+"ko": "마족 전초기지",
+"en": "Demon Outpost"
+},
+{
+"id": "D1410",
+"ko": "첫 번째 마계문",
+"en": "First Demon Gate"
+},
+{
+"id": "D1411",
+"ko": "첫 번째 문",
+"en": "The First Gate"
+},
+{
+"id": "D1412",
+"ko": "검붉은 균열과 마기, 빛나는 봉인 문양이 소용돌이치는 곳이에요.",
+"en": "A place where crimson rifts, demon energy, and glowing seal glyphs swirl."
+},
+{
+"id": "D1413",
+"ko": "마계 정수",
+"en": "Demon Essence"
+},
+{
+"id": "D1414",
+"ko": "희귀 재료",
+"en": "Rare Materials"
+},
+{
+"id": "D1415",
+"ko": "마계 가시수",
+"en": "Demon Thornbeast"
+},
+{
+"id": "D1416",
+"ko": "사도 수하",
+"en": "Apostle's Minion"
+},
+{
+"id": "D1417",
+"ko": "피막마수",
+"en": "Membrane Beast"
+},
+{
+"id": "D1418",
+"ko": "봉인 파괴자",
+"en": "Seal Breaker"
+},
+{
+"id": "D1419",
+"ko": "마계 사도 베르샤르",
+"en": "Demon Apostle Bershar"
+},
+{
+"id": "D1420",
+"ko": "열린 마계문 앞",
+"en": "Before the Open Demon Gate"
+},
+{
+"id": "D1421",
+"ko": "촌장 해송 · 메인 퀘스트",
+"en": "Elder Haesong · Main Quest"
+},
+{
+"id": "D1422",
+"ko": "쉬어 가기 (체력·마나 회복, 저장)",
+"en": "Rest (restore HP & MP, save)"
+},
+{
+"id": "D1423",
+"ko": "물건 맡기기·찾기",
+"en": "Store · retrieve items"
+},
+{
+"id": "D1424",
+"ko": "무기 사고팔기",
+"en": "Buy & sell weapons"
+},
+{
+"id": "D1425",
+"ko": "방어구 사고팔기",
+"en": "Buy & sell armor"
+},
+{
+"id": "D1426",
+"ko": "물약·장신구",
+"en": "Potions · accessories"
+},
+{
+"id": "D1427",
+"ko": "장비 만들기 · 강화 · 강화주문서 사기",
+"en": "Make gear · Enhance · Buy Enhance Scrolls"
+},
+{
+"id": "D1428",
+"ko": "물약 만들기",
+"en": "Make potions"
+},
+{
+"id": "D1429",
+"ko": "요리 만들기",
+"en": "Cook food"
+},
+{
+"id": "D1430",
+"ko": "퀘스트·이야기 진행",
+"en": "Quests · story"
+},
+{
+"id": "D1431",
+"ko": "허수아비로 피해량 시험",
+"en": "Test damage on a scarecrow"
+},
+{
+"id": "D1432",
+"ko": "세계 지도 보기",
+"en": "View world map"
+},
+{
+"id": "D1433",
+"ko": "샘빛 마을 광장",
+"en": "Springlight Village Square"
+},
+{
+"id": "D1434",
+"ko": "북쪽 들판 Lv1~5",
+"en": "North Field Lv1~5"
+},
+{
+"id": "D1435",
+"ko": "북쪽 들판",
+"en": "North Field"
+},
+{
+"id": "D1436",
+"ko": "서쪽 들판 Lv1~5",
+"en": "West Field Lv1~5"
+},
+{
+"id": "D1437",
+"ko": "서쪽 들판",
+"en": "West Field"
+},
+{
+"id": "D1438",
+"ko": "남쪽 언덕 Lv1~5",
+"en": "South Hill Lv1~5"
+},
+{
+"id": "D1439",
+"ko": "남쪽 언덕",
+"en": "South Hill"
+},
+{
+"id": "D1440",
+"ko": "동쪽 들판 Lv1~5",
+"en": "East Field Lv1~5"
+},
+{
+"id": "D1441",
+"ko": "동쪽 들판",
+"en": "East Field"
+},
+{
+"id": "D1442",
+"ko": "여명 개울 여울",
+"en": "Dawn Creek Ford"
+},
+{
+"id": "D1443",
+"ko": "여울",
+"en": "Ford"
+},
+{
+"id": "D1444",
+"ko": "여명초원 입구 Lv6~7",
+"en": "Dawn Meadow Entrance Lv6~7"
+},
+{
+"id": "D1445",
+"ko": "여명초원 입구",
+"en": "Dawn Meadow Entrance"
+},
+{
+"id": "D1446",
+"ko": "여명초원 Lv8~9",
+"en": "Dawn Meadow Lv8~9"
+},
+{
+"id": "D1447",
+"ko": "오염된 들판 Lv9~10",
+"en": "Tainted Field Lv9~10"
+},
+{
+"id": "D1448",
+"ko": "오염된 들판",
+"en": "Tainted Field"
+},
+{
+"id": "D1449",
+"ko": "안개숲 어귀 (3장 · 개발 중)",
+"en": "Mistwood Edge (Ch.3 · in development)"
+},
+{
+"id": "D1450",
+"ko": "안개숲 어귀",
+"en": "Mistwood Edge"
+},
+{
+"id": "D1451",
+"ko": "여명 개울",
+"en": "Dawn Creek"
+},
+{
+"id": "D1452",
+"ko": "초원 고블린",
+"en": "Meadow Goblin"
+},
+{
+"id": "D1453",
+"ko": "오염된 들짐승",
+"en": "Tainted Beast"
+},
+{
+"id": "D1454",
+"ko": "마기 도마뱀",
+"en": "Demon Lizard"
+},
+{
+"id": "D1455",
+"ko": "허수아비",
+"en": "Scarecrow"
+},
+{
+"id": "D1456",
+"ko": "연금술 작업대: 물약을 만들어요",
+"en": "Alchemy Bench: make potions"
+},
+{
+"id": "D1457",
+"ko": "요리대: 요리를 만들어요",
+"en": "Cooking Station: cook food"
+},
+{
+"id": "D1458",
+"ko": "연금술 공방",
+"en": "Alchemy Workshop"
+},
+{
+"id": "D1459",
+"ko": "길드 회관",
+"en": "Guild Hall"
+},
+{
+"id": "D1460",
+"ko": "창고지기 모아",
+"en": "Storekeeper Moa"
+},
+{
+"id": "D1461",
+"ko": "물건이 가방에 넘치면 여기 맡겨 둬. 잃어버릴 일은 없어.",
+"en": "If your bag overflows, leave things here. Nothing gets lost."
+},
+{
+"id": "D1462",
+"ko": "방어구 상인 단단",
+"en": "Armor Merchant Dandan"
+},
+{
+"id": "D1463",
+"ko": "몸을 지켜야 오래 싸우지. 튼튼한 걸로 골라 봐.",
+"en": "Protect your body to fight longer. Pick something sturdy."
+},
+{
+"id": "D1464",
+"ko": "감시병 별하",
+"en": "Watchman Byeolha"
+},
+{
+"id": "D1465",
+"ko": "감시탑에서 보면 동쪽 하늘이 붉게 물들어 있어. 첫 번째 마계문 쪽이야.",
+"en": "From the watchtower, the eastern sky looks red. That's toward the First Demon Gate."
+},
+{
+"id": "D1466",
+"ko": "교관 우람",
+"en": "Instructor Uram"
+},
+{
+"id": "D1467",
+"ko": "허수아비를 때려 봐! 기본 공격도 스킬도 피해 숫자가 떠.",
+"en": "Hit the scarecrow! Damage numbers show for basic attacks and skills."
+},
+{
+"id": "D1468",
+"ko": "머리 위에 10초 동안 넣은 피해를 보여 줄게. 장비를 바꿔 가며 시험해 봐.",
+"en": "I'll show the damage you dealt over 10 seconds above its head. Try swapping gear."
+},
+{
+"id": "D1469",
+"ko": "개울 경비병 소진",
+"en": "Creek Guard Sojin"
+},
+{
+"id": "D1470",
+"ko": "여울 건너는 여명초원이야.",
+"en": "Across the ford is the Dawn Meadow."
+},
+{
+"id": "D1471",
+"ko": "방어구 상인 단단: 몸을 지켜야 오래 싸우지. 튼튼한 걸로 골라 봐.",
+"en": "Armor Merchant Dandan: Protect your body to fight longer. Pick something sturdy."
+},
+{
+"id": "D1472",
+"ko": "마을 주변 재료로도 쓸 만한 장비를 만들 수 있어. 강화도 여기서 해.",
+"en": "You can make decent gear even from local materials. Enhancing is done here too."
+},
+{
+"id": "D1473",
+"ko": "새벽 장비 만들기",
+"en": "Make Dawn Gear"
+},
+{
+"id": "D1474",
+"ko": "어서 와요. 따뜻한 방에서 푹 쉬고 가요.",
+"en": "Welcome. Rest well in a warm room."
+},
+{
+"id": "D1475",
+"ko": "쉬어 가기 (무료)",
+"en": "Rest (free)"
+},
+{
+"id": "D1476",
+"ko": "푹 쉬었어요",
+"en": "Well rested"
+},
+{
+"id": "D1477",
+"ko": "체력과 마나가 모두 찼어요. 저장했어요.",
+"en": "HP and MP fully restored. Saved."
+},
+{
+"id": "D1478",
+"ko": "물건이 가방에 넘치면 여기 맡겨 둬.",
+"en": "If your bag overflows, leave things here."
+},
+{
+"id": "D1479",
+"ko": "창고 열기",
+"en": "Open Storage"
+},
+{
+"id": "D1480",
+"ko": "길드 회관에 온 걸 환영해. 게시판에서 할 일을 확인해 봐.",
+"en": "Welcome to the Guild Hall. Check the board for tasks."
+},
+{
+"id": "D1481",
+"ko": "게시판 보기",
+"en": "View Board"
+},
+{
+"id": "D1482",
+"ko": "옛 기록 듣기",
+"en": "Hear the old records"
+},
+{
+"id": "D1483",
+"ko": "그중 첫 번째 문이 열렸어. 누가 열었는지 알아내야 해.",
+"en": "The first of those gates has opened. We must find out who opened it."
+},
+{
+"id": "D1484",
+"ko": "동쪽 하늘이 붉게 물들어 있어. 첫 번째 마계문 쪽이야.",
+"en": "The eastern sky is red. That's toward the First Demon Gate."
+},
+{
+"id": "D1485",
+"ko": "조심해서 다녀와. 동쪽으로 갈수록 땅이 검게 물들어 있어.",
+"en": "Be careful out there. The farther east, the blacker the land."
+},
+{
+"id": "D1486",
+"ko": "더 동쪽은 안개숲이야. Lv.10이 넘으면 수색대장 베른을 찾아가 봐.",
+"en": "Farther east is Mistwood. Once you're past Lv.10, go see Search Captain Bern."
+},
+{
+"id": "D1487",
+"ko": "여울 건너 여명초원은 아직 위험해.",
+"en": "The Dawn Meadow across the ford is still dangerous."
+},
+{
+"id": "D1488",
+"ko": "1장 '붉은 새벽'을 끝내거나 Lv.6이 되면 지나가게 해 줄게. (지금 Lv.",
+"en": "I'll let you through once you finish Ch.1 'Red Dawn' or reach Lv.6. (Now Lv."
+},
+{
+"id": "D1489",
+"ko": "강화할 장비를 고르세요. 가방에 있는 장비도 강화할 수 있어요.",
+"en": "Pick gear to enhance. You can enhance gear in your bag too."
+},
+{
+"id": "D1490",
+"ko": "창고 · 창고지기 모아",
+"en": "Storage · Storekeeper Moa"
+},
+{
+"id": "D1491",
+"ko": "맡기기",
+"en": "Store"
+},
+{
+"id": "D1492",
+"ko": "찾기",
+"en": "Take"
+},
+{
+"id": "D1493",
+"ko": "(모두)",
+"en": "(all)"
+},
+{
+"id": "D1494",
+"ko": "\">가방 (",
+"en": "\">Bag ("
+},
+{
+"id": "D1495",
+"ko": "가방 (",
+"en": "Bag ("
+},
+{
+"id": "D1496",
+"ko": "\">창고 (",
+"en": "\">Storage ("
+},
+{
+"id": "D1497",
+"ko": "창고 (",
+"en": "Storage ("
+},
+{
+"id": "D1498",
+"ko": "내 가방 → 창고",
+"en": "My Bag → Storage"
+},
+{
+"id": "D1499",
+"ko": "창고 → 내 가방",
+"en": "Storage → My Bag"
+},
+{
+"id": "D1500",
+"ko": "장비는 1개씩, 재료·물약은 한꺼번에 옮겨요. 창고 물건은 사라지지 않고 저장돼요.",
+"en": "Gear moves one at a time; materials and potions move all at once. Stored items are saved and never disappear."
+},
+{
+"id": "D1501",
+"ko": "맡길 물건이 없어요. (끼고 있는 장비는 못 맡겨요)",
+"en": "Nothing to store. (Equipped gear can't be stored)"
+},
+{
+"id": "D1502",
+"ko": "창고가 비어 있어요.",
+"en": "Storage is empty."
+},
+{
+"id": "D1503",
+"ko": "· 메인 퀘스트",
+"en": "· Main Quest"
+},
+{
+"id": "D1504",
+"ko": "목적지로 걸어가기",
+"en": "Walk to destination"
+},
+{
+"id": "D1505",
+"ko": "10장 · 첫 번째 마계문",
+"en": "Ch.10 · The First Demon Gate"
+},
+{
+"id": "D1506",
+"ko": "9장 · 균열의 경계",
+"en": "Ch.9 · Rift Border"
+},
+{
+"id": "D1507",
+"ko": "8장 · 봉인된 기록",
+"en": "Ch.8 · The Sealed Records"
+},
+{
+"id": "D1508",
+"ko": "7장 · 왕성의 비밀",
+"en": "Ch.7 · Secrets of the Castle"
+},
+{
+"id": "D1509",
+"ko": "6장 · 검은 광맥",
+"en": "Ch.6 · The Black Vein"
+},
+{
+"id": "D1510",
+"ko": "5장 · 지하의 거래",
+"en": "Ch.5 · Underground Deals"
+},
+{
+"id": "D1511",
+"ko": "4장 · 가시왕의 포효",
+"en": "Ch.4 · Roar of the Thorn King"
+},
+{
+"id": "D1512",
+"ko": "3장 · 안개의 속삭임",
+"en": "Ch.3 · Whispers of the Mist"
+},
+{
+"id": "D1513",
+"ko": "1장 · 붉은 새벽",
+"en": "Ch.1 · Red Dawn"
+},
+{
+"id": "D1514",
+"ko": "시즌 1 완료 · 왕성으로 돌아가 제작과 탐험을 이어갈 수 있어요",
+"en": "Season 1 complete · Return to the castle to keep crafting and exploring"
+},
+{
+"id": "D1515",
+"ko": "첫 번째 마계문은 닫힌 그대로예요. 봉인된 마계문 쉼터 모닥불 옆 '왕성으로 귀환'으로 왕성 광장에 갈 수 있어요. 이전 지역 사냥·채집·제작·강화·남은 서브 퀘스트도 그대로 이어져요. 봉인의 기억(회고전)은 사도의 전당 제단에서, 엔딩 다시 보기·시즌 1 기록은 준비 거점의 리아에게서. 왕성에서 카이렌과 다시 겨루기·기사단 훈련·왕성 장비 제작·평판 부탁은 계속할 수 있어요.",
+"en": "The First Demon Gate stays closed. Use 'Return to Castle' by the campfire at the Sealed Demon Gate refuge to reach the castle square. Hunting, gathering, crafting, enhancing, and remaining side quests in earlier areas all continue. Memories of the Seal (rematch) are at the altar in the Hall of the Apostle; ending replay and Season 1 records are with Ria at the staging camp. At the castle you can still duel Kairen again, do knight training, craft castle gear, and take reputation requests."
+},
+{
+"id": "D1516",
+"ko": "받을 수 있음",
+"en": "Available"
+},
+{
+"id": "D1517",
+"ko": "진행 중",
+"en": "In progress"
+},
+{
+"id": "D1518",
+"ko": "보고하기",
+"en": "Report"
+},
+{
+"id": "D1519",
+"ko": "완료",
+"en": "Done"
+},
+{
+"id": "D1520",
+"ko": "곁다리 퀘스트는 1장 두 번째 퀘스트를 끝내면 열려요.",
+"en": "Side quests unlock after finishing Ch.1's second quest."
+},
+{
+"id": "D1521",
+"ko": "이야기 진행 가능",
+"en": "Story available"
+},
+{
+"id": "D1522",
+"ko": "잠김 · Lv.10부터",
+"en": "Locked · from Lv.10"
+},
+{
+"id": "D1523",
+"ko": "사냥·채집 가능 · 이야기 준비 중",
+"en": "Hunting & gathering available · story in preparation"
+},
+{
+"id": "D1524",
+"ko": "잠김",
+"en": "Locked"
+},
+{
+"id": "D1525",
+"ko": "개발 중",
+"en": "In development"
+},
+{
+"id": "D1526",
+"ko": "서브 퀘스트",
+"en": "Side Quests"
+},
+{
+"id": "D1527",
+"ko": "시즌 1 · 깨어난 첫 번째 마계문",
+"en": "Season 1 · The First Demon Gate Awakens"
+},
+{
+"id": "D1528",
+"ko": "10초 피해",
+"en": "10s damage"
+},
+{
+"id": "D1529",
+"ko": "· 초당",
+"en": "· per second"
+},
+{
+"id": "D1530",
+"ko": "여명초원 · 1장 완료 또는 Lv.6부터",
+"en": "Dawn Meadow · after Ch.1 or from Lv.6"
+},
+{
+"id": "D1531",
+"ko": "안개숲 · Lv.10부터",
+"en": "Mistwood · from Lv.10"
+},
+{
+"id": "D1532",
+"ko": "여명초원은 1장 '붉은 새벽'을 끝내거나 Lv.6이 되면 열려요",
+"en": "Dawn Meadow opens after finishing Ch.1 'Red Dawn' or at Lv.6"
+},
+{
+"id": "D1533",
+"ko": "여명초원 (2장 준비 중)",
+"en": "Dawn Meadow (Ch.2 in preparation)"
+},
+{
+"id": "D1534",
+"ko": "다음 목적지",
+"en": "Next destination"
+},
+{
+"id": "D1535",
+"ko": "· 개발 중",
+"en": "· in development"
+},
+{
+"id": "D1536",
+"ko": "보스",
+"en": "Boss"
+},
+{
+"id": "D1537",
+"ko": "던전",
+"en": "Dungeon"
+},
+{
+"id": "D1538",
+"ko": "열림",
+"en": "Open"
+},
+{
+"id": "D1539",
+"ko": "잠김 · 9장(균열 수문장)을 끝내면 열려요",
+"en": "Locked · opens after Ch.9 (Rift Gatekeeper)"
+},
+{
+"id": "D1540",
+"ko": "잠김 · 8장(봉인실 수호병기)을 끝내면 열려요",
+"en": "Locked · opens after Ch.8 (Seal Chamber Guardian)"
+},
+{
+"id": "D1541",
+"ko": "잠김 · 7장(기사단장 카이렌)을 끝내면 열려요",
+"en": "Locked · opens after Ch.7 (Knight Commander Kairen)"
+},
+{
+"id": "D1542",
+"ko": "잠김 · 6장(진동핵 거상)을 끝내면 열려요",
+"en": "Locked · opens after Ch.6 (Quake Core Colossus)"
+},
+{
+"id": "D1543",
+"ko": "잠김 · 5장(굴지기 두룬)을 끝내면 열려요",
+"en": "Locked · opens after Ch.5 (Durun the Delver)"
+},
+{
+"id": "D1544",
+"ko": "잠김 · 4장(가시왕 멧돼지)을 끝내면 열려요",
+"en": "Locked · opens after Ch.4 (Thorn King Boar)"
+},
+{
+"id": "D1545",
+"ko": "잠김 · 3장(꿈뿌리 고목)을 끝내면 열려요",
+"en": "Locked · opens after Ch.3 (Dreamroot Elder)"
+},
+{
+"id": "D1546",
+"ko": "잠김 · 1장을 끝내거나 Lv.6부터",
+"en": "Locked · finish Ch.1 or reach Lv.6"
+},
+{
+"id": "D1547",
+"ko": "개발 중 · 아직 갈 수 없어요",
+"en": "In development · can't go yet"
+},
+{
+"id": "D1548",
+"ko": "· 추천 Lv.",
+"en": "· Recommended Lv."
+},
+{
+"id": "D1549",
+"ko": "채집 자원",
+"en": "Resources"
+},
+{
+"id": "D1550",
+"ko": "몬스터",
+"en": "Monsters"
+},
+{
+"id": "D1551",
+"ko": "⭐ 다음 목적지:",
+"en": "⭐ Next destination:"
+},
+{
+"id": "D1552",
+"ko": "(아직 없음)",
+"en": "(none yet)"
+},
+{
+"id": "D1553",
+"ko": "마을 시설",
+"en": "Village Facilities"
+},
+{
+"id": "D1554",
+"ko": "이 지역 지도",
+"en": "Area Map"
+},
+{
+"id": "D1555",
+"ko": "걸어가기",
+"en": "Walk there"
+},
+{
+"id": "D1556",
+"ko": "마을 광장으로",
+"en": "To the village square"
+},
+{
+"id": "D1557",
+"ko": "첫 번째 마계문 준비 거점으로",
+"en": "To the First Demon Gate staging camp"
+},
+{
+"id": "D1558",
+"ko": "균열의 경계 전초기지로",
+"en": "To the Rift Border outpost"
+},
+{
+"id": "D1559",
+"ko": "왕성 지하 입구로",
+"en": "To the Castle Undercroft entrance"
+},
+{
+"id": "D1560",
+"ko": "왕성 성문 앞으로",
+"en": "To the castle gate"
+},
+{
+"id": "D1561",
+"ko": "폐광 입구로",
+"en": "To the old mine entrance"
+},
+{
+"id": "D1562",
+"ko": "버려진 전초기지로",
+"en": "To the abandoned outpost"
+},
+{
+"id": "D1563",
+"ko": "가시왕숲 입구로",
+"en": "To the Thorn King Forest entrance"
+},
+{
+"id": "D1564",
+"ko": "안개숲 입구로",
+"en": "To the Mistwood entrance"
+},
+{
+"id": "D1565",
+"ko": "여명초원 입구로",
+"en": "To the Dawn Meadow entrance"
+},
+{
+"id": "D1566",
+"ko": "균열 수문장의 대좌에서 수문장을 쓰러뜨리고 9장을 끝내면, 대좌 동쪽 철문으로 첫 번째 마계문에 갈 수 있어요.",
+"en": "Defeat the Gatekeeper at the Rift Gatekeeper's Pedestal and finish Ch.9 to reach the First Demon Gate through the iron door east of the pedestal."
+},
+{
+"id": "D1567",
+"ko": "왕성 지하 중앙 봉인실의 수호병기를 멈추고 8장을 끝내면, 왕성 지하 1층 준비 공간의 돌계단으로 균열의 경계에 갈 수 있어요.",
+"en": "Stop the guardian in the Central Seal Chamber of the Undercroft and finish Ch.8 to reach the Rift Border via the stone stairs in the B1 prep area."
+},
+{
+"id": "D1568",
+"ko": "기사단장 카이렌과 겨뤄 7장을 끝내면 왕궁 비밀 회랑 아래 계단이 열려요.",
+"en": "Duel Knight Commander Kairen and finish Ch.7 to open the stairs below the palace's secret corridor."
+},
+{
+"id": "D1569",
+"ko": "진동핵 거상을 쓰러뜨리고 6장을 끝내면 광산 동쪽 왕성 길이 열려요.",
+"en": "Defeat the Quake Core Colossus and finish Ch.6 to open the castle road east of the mine."
+},
+{
+"id": "D1570",
+"ko": "굴지기 두룬을 쓰러뜨리고 5장을 끝내면 광산 가는 산길이 열려요.",
+"en": "Defeat Durun the Delver and finish Ch.5 to open the mountain path to the mine."
+},
+{
+"id": "D1571",
+"ko": "가시왕 멧돼지를 쓰러뜨리면 고블린 던전 길이 열려요.",
+"en": "Defeat the Thorn King Boar to open the road to the Goblin Dungeon."
+},
+{
+"id": "D1572",
+"ko": "안개숲 꿈뿌리 고목을 쓰러뜨리면 가시덤불 길이 열려요.",
+"en": "Defeat the Dreamroot Elder in Mistwood to open the bramble path."
+},
+{
+"id": "D1573",
+"ko": "여울의 경비병이 길을 막고 있어요.",
+"en": "A guard at the ford is blocking the way."
+},
+{
+"id": "D1574",
+"ko": "아직 만들지 않은 지역이라 이동할 수 없어요.",
+"en": "This area isn't built yet, so you can't go there."
+},
+{
+"id": "D1575",
+"ko": "준비 거점",
+"en": "Staging Camp"
+},
+{
+"id": "D1576",
+"ko": "전초기지",
+"en": "Outpost"
+},
+{
+"id": "D1577",
+"ko": "왕성 지하 1층 · 준비 공간",
+"en": "Undercroft B1 · Prep Area"
+},
+{
+"id": "D1578",
+"ko": "지하 입구",
+"en": "Undercroft Entrance"
+},
+{
+"id": "D1579",
+"ko": "왕성 외곽 · 성문 앞 광장",
+"en": "Castle Outskirts · Gate Square"
+},
+{
+"id": "D1580",
+"ko": "성문 광장",
+"en": "Gate Square"
+},
+{
+"id": "D1581",
+"ko": "버려진 광산 · 폐광 입구",
+"en": "Abandoned Mine · Old Mine Entrance"
+},
+{
+"id": "D1582",
+"ko": "가시왕숲 입구",
+"en": "Thorn King Forest Entrance"
+},
+{
+"id": "D1583",
+"ko": "안개숲 입구",
+"en": "Mistwood Entrance"
+},
+{
+"id": "D1584",
+"ko": "쪽)",
+"en": ")"
+},
+{
+"id": "D1585",
+"ko": "샘빛 마을 시설",
+"en": "Springlight Village Facilities"
+},
+{
+"id": "D1586",
+"ko": "작은 슬라임",
+"en": "Small Slime"
+},
+{
+"id": "D1587",
+"ko": "오염된 슬라임",
+"en": "Tainted Slime"
+},
+{
+"id": "D1588",
+"ko": "마기 고블린",
+"en": "Demon Goblin"
+},
+{
+"id": "D1589",
+"ko": "서쪽 바닷가",
+"en": "West Shore"
+},
+{
+"id": "D1590",
+"ko": "동남쪽 숲길",
+"en": "Southeast Forest Path"
+},
+{
+"id": "D1591",
+"ko": "남쪽 들판",
+"en": "South Field"
+},
+{
+"id": "D1592",
+"ko": "오염된 들판 가장자리",
+"en": "Edge of the Tainted Field"
+},
+{
+"id": "D1593",
+"ko": "동쪽 들판 Lv1~3",
+"en": "East Field Lv1~3"
+},
+{
+"id": "D1594",
+"ko": "남쪽 들판 Lv1~3",
+"en": "South Field Lv1~3"
+},
+{
+"id": "D1595",
+"ko": "남쪽 언덕 Lv3~5",
+"en": "South Hill Lv3~5"
+},
+{
+"id": "D1596",
+"ko": "동남쪽 숲길 Lv3~5",
+"en": "Southeast Forest Path Lv3~5"
+},
+{
+"id": "D1597",
+"ko": "여명초원 입구 Lv6",
+"en": "Dawn Meadow Entrance Lv6"
+},
+{
+"id": "D1598",
+"ko": "여명초원 Lv6~7",
+"en": "Dawn Meadow Lv6~7"
+},
+{
+"id": "D1599",
+"ko": "오염된 들판 Lv7~10",
+"en": "Tainted Field Lv7~10"
+},
+{
+"id": "D1600",
+"ko": "남문 · 남쪽 들판",
+"en": "South Gate · South Field"
+},
+{
+"id": "D1601",
+"ko": "동문 · 동쪽 들판",
+"en": "East Gate · East Field"
+},
+{
+"id": "D1602",
+"ko": "들쥐",
+"en": "Field Rat"
+},
+{
+"id": "D1603",
+"ko": "꼬마 지렁이",
+"en": "Little Worm"
+},
+{
+"id": "D1604",
+"ko": "들벌",
+"en": "Wild Bee"
+},
+{
+"id": "D1605",
+"ko": "박쥐",
+"en": "Bat"
+},
+{
+"id": "D1606",
+"ko": "꼬마 고블린",
+"en": "Little Goblin"
+},
+{
+"id": "D1607",
+"ko": "풀뱀",
+"en": "Grass Snake"
+},
+{
+"id": "D1608",
+"ko": "고블린 투석꾼",
+"en": "Goblin Slinger"
+},
+{
+"id": "D1609",
+"ko": "안개 유령",
+"en": "Mist Ghost"
+},
+{
+"id": "D1610",
+"ko": "떠도는 눈",
+"en": "Floating Eye"
+},
+{
+"id": "D1611",
+"ko": "큰 굴지렁이",
+"en": "Big Cave Worm"
+},
+{
+"id": "D1612",
+"ko": "식인꽃",
+"en": "Man-eating Flower"
+},
+{
+"id": "D1613",
+"ko": "호박 도깨비",
+"en": "Pumpkin Goblin"
+},
+{
+"id": "D1614",
+"ko": "숲 트롤",
+"en": "Forest Troll"
+},
+{
+"id": "D1615",
+"ko": "흡혈 박쥐인간",
+"en": "Vampire Bat-man"
+},
+{
+"id": "D1616",
+"ko": "몽이를 마을로 데려가기",
+"en": "Bring Mongi to the village"
+},
+{
+"id": "D1617",
+"ko": "남쪽 들판에서 강아지 찾기",
+"en": "Find the puppy in the South Field"
+},
+{
+"id": "D1618",
+"ko": "캐기",
+"en": "mined"
+},
+{
+"id": "D1619",
+"ko": "'한밤의 피난'을 끝내면 서브 퀘스트가 열려요",
+"en": "Side quests unlock after finishing 'Midnight Evacuation'"
+},
+{
+"id": "D1620",
+"ko": "한밤의 피난'을 끝내면 서브 퀘스트가 열려요",
+"en": "Side quests unlock after finishing 'Midnight Evacuation'"
+},
+{
+"id": "D1621",
+"ko": "서브 퀘스트 자동을 멈췄어요",
+"en": "Stopped auto side quest"
+},
+{
+"id": "D1622",
+"ko": "10장 '첫 번째 마계문' 끝",
+"en": "End of Ch.10 'The First Demon Gate'"
+},
+{
+"id": "D1623",
+"ko": "시즌 1 완료 · 왕성으로 돌아가 제작과 탐험을 이어갈 수 있어요. 남은 서브 퀘스트·채집·제작·강화도 그대로예요.",
+"en": "Season 1 complete · Return to the castle to keep crafting and exploring. Remaining side quests, gathering, crafting, and enhancing all continue."
+},
+{
+"id": "D1624",
+"ko": "자동으로 하기",
+"en": "Auto"
+},
+{
+"id": "D1625",
+"ko": "완료 ✓",
+"en": "Done ✓"
+},
+{
+"id": "D1626",
+"ko": "메인 퀘스트 '한밤의 피난'을 끝내면 서브 퀘스트가 열려요.",
+"en": "Side quests unlock after finishing the main quest 'Midnight Evacuation'."
+},
+{
+"id": "D1627",
+"ko": "\">자동으로 하기",
+"en": "\">Auto"
+},
+{
+"id": "D1628",
+"ko": "숲 약초",
+"en": "Forest Herb"
+},
+{
+"id": "D1629",
+"ko": "안개버섯",
+"en": "Mist Mushroom"
+},
+{
+"id": "D1630",
+"ko": "오래된 목재",
+"en": "Old Timber"
+},
+{
+"id": "D1631",
+"ko": "고목 수액",
+"en": "Old Tree Sap"
+},
+{
+"id": "D1632",
+"ko": "이끼",
+"en": "Moss"
+},
+{
+"id": "D1633",
+"ko": "희귀 버섯",
+"en": "Rare Mushroom"
+},
+{
+"id": "D1634",
+"ko": "포자 가루",
+"en": "Spore Dust"
+},
+{
+"id": "D1635",
+"ko": "거미줄",
+"en": "Spider Silk"
+},
+{
+"id": "D1636",
+"ko": "독낭",
+"en": "Venom Sac"
+},
+{
+"id": "D1637",
+"ko": "늑대 송곳니",
+"en": "Wolf Fang"
+},
+{
+"id": "D1638",
+"ko": "나방 가루",
+"en": "Moth Dust"
+},
+{
+"id": "D1639",
+"ko": "마기 가루",
+"en": "Demon Dust"
+},
+{
+"id": "D1640",
+"ko": "고목의 정수",
+"en": "Elder Tree Essence"
+},
+{
+"id": "D1641",
+"ko": "봉인석 파편",
+"en": "Seal Stone Shard"
+},
+{
+"id": "D1642",
+"ko": "잃어버린 일기",
+"en": "Lost Diary"
+},
+{
+"id": "D1643",
+"ko": "빛나는 표식",
+"en": "Glowing Mark"
+},
+{
+"id": "D1644",
+"ko": "보물 상자!",
+"en": "Treasure chest!"
+},
+{
+"id": "D1645",
+"ko": "상자를 열었어요:",
+"en": "Opened the chest:"
+},
+{
+"id": "D1646",
+"ko": "조사를 멈췄어요",
+"en": "Stopped inspecting"
+},
+{
+"id": "D1647",
+"ko": "뿌리 밑에서 봉인석 파편을 찾았어요",
+"en": "Found a Seal Stone Shard under the roots"
+},
+{
+"id": "D1648",
+"ko": "이끼에 덮인 수색대원의 일기를 찾았어요",
+"en": "Found a moss-covered searcher's diary"
+},
+{
+"id": "D1649",
+"ko": "숨겨진 공터에서 빛나는 표식을 찾았어요",
+"en": "Found a glowing mark in a hidden clearing"
+},
+{
+"id": "D1650",
+"ko": "조사 중",
+"en": "Inspecting"
+},
+{
+"id": "D1651",
+"ko": "안개등",
+"en": "Mist Lamp"
+},
+{
+"id": "D1652",
+"ko": "독저항 물약",
+"en": "Poison Resist Potion"
+},
+{
+"id": "D1653",
+"ko": "숲의 회복약",
+"en": "Forest Healing Potion"
+},
+{
+"id": "D1654",
+"ko": "이 없어요. 안개숲 제작에서 만들 수 있어요.",
+"en": "— none left. Craft it in Mistwood crafting."
+},
+{
+"id": "D1655",
+"ko": "독저항!",
+"en": "Poison Resist!"
+},
+{
+"id": "D1656",
+"ko": "독저항 물약을 마셨어요 (60초 동안 독에 덜 걸리고 독 피해 절반)",
+"en": "Drank a Poison Resist Potion (less poison and half poison damage for 60s)"
+},
+{
+"id": "D1657",
+"ko": "고목 장검",
+"en": "Elderwood Longsword"
+},
+{
+"id": "D1658",
+"ko": "고목 쌍단검",
+"en": "Elderwood Twin Daggers"
+},
+{
+"id": "D1659",
+"ko": "고목 장궁",
+"en": "Elderwood Longbow"
+},
+{
+"id": "D1660",
+"ko": "꿈뿌리 지팡이",
+"en": "Dreamroot Staff"
+},
+{
+"id": "D1661",
+"ko": "고목 껍질 갑옷",
+"en": "Elder Bark Armor"
+},
+{
+"id": "D1662",
+"ko": "안개등을 만들었어요! 안개가 옅어지고, 숨겨진 길의 발자국 빛이 보여요.",
+"en": "Made a Mist Lamp! The mist thins and footprint lights on hidden paths appear."
+},
+{
+"id": "D1663",
+"ko": "오염된 숲의 수호자",
+"en": "Tainted Forest Guardian"
+}
+]

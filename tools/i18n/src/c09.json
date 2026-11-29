@@ -1,0 +1,1307 @@
+[
+{
+"id": "D3402",
+"ko": "중앙 봉인실 · 봉인실 수호병기 Lv40",
+"en": "Central Seal Chamber · Seal Chamber Guardian Lv40"
+},
+{
+"id": "D3403",
+"ko": "수호병기",
+"en": "Guardian"
+},
+{
+"id": "D3404",
+"ko": "기록 보관대",
+"en": "Record Stand"
+},
+{
+"id": "D3405",
+"ko": "바깥 통로",
+"en": "Outer Passage"
+},
+{
+"id": "D3406",
+"ko": "지하 1층 잊힌 회랑 + 지하 2층 봉인 수로 + 지하 3층 금지된 기록실 + 중앙 봉인실",
+"en": "B1 Forgotten Corridor + B2 Seal Channel + B3 Forbidden Archive + Central Seal Chamber"
+},
+{
+"id": "D3407",
+"ko": "왕궁 비밀 회랑 아래, 마계문을 처음 봉인할 때 쓴 오래된 시설이에요. 푸른 돌벽과 흐르는 수로, 잊힌 기록들… 그리고 뒤틀린 명령을 받은 수호병기.",
+"en": "Beneath the palace's secret corridor lies the old facility used when the Demon Gates were first sealed. Blue stone walls, flowing channels, forgotten records… and a guardian given twisted orders."
+},
+{
+"id": "D3408",
+"ko": "중앙 봉인실 (8장 마지막 전투 · 쓰러뜨리지 않고 멈춰요)",
+"en": "Central Seal Chamber (Ch.8 final battle · stop it, don't destroy it)"
+},
+{
+"id": "D3409",
+"ko": "봉인 쉼터에서 다시 일어났어요. 수호병기와의 싸움은 처음부터 · 풀어 둔 장치는 그대로예요",
+"en": "You got up at the Seal Refuge. The guardian fight restarts · devices you solved stay solved"
+},
+{
+"id": "D3410",
+"ko": "쉼터에서 다시 일어났어요",
+"en": "You got up at the refuge"
+},
+{
+"id": "D3411",
+"ko": "여기가 왕성 지하 봉인 시설이다. 나도 처음 내려와 보는군.",
+"en": "This is the seal facility beneath the castle. It's my first time down here too."
+},
+{
+"id": "D3412",
+"ko": "저 사람은 왕궁 기술관 소속 봉인 기술자 오윈이다. 장치는 그에게 물어라.",
+"en": "That's Owin, a seal engineer of the palace engineers. Ask him about the devices."
+},
+{
+"id": "D3413",
+"ko": "나는 이 입구를 지키겠다. 조심해서 내려가게.",
+"en": "I'll guard this entrance. Go down carefully."
+},
+{
+"id": "D3414",
+"ko": "안전",
+"en": "Safe"
+},
+{
+"id": "D3415",
+"ko": "⬇ 왕성 지하 · 8장 Lv.36~40",
+"en": "⬇ Castle Undercroft · Ch.8 Lv.36~40"
+},
+{
+"id": "D3416",
+"ko": "↑ 왕궁 · 결투의 방",
+"en": "↑ Palace · Dueling Chamber"
+},
+{
+"id": "D3417",
+"ko": "↓ 지하 2층 · 봉인 수로",
+"en": "↓ B2 · Seal Channel"
+},
+{
+"id": "D3418",
+"ko": "🔒 철문 · 첫 번째 중계석",
+"en": "🔒 Iron Gate · First Relay Stone"
+},
+{
+"id": "D3419",
+"ko": "☀ 해",
+"en": "☀ Sun"
+},
+{
+"id": "D3420",
+"ko": "✦ 별",
+"en": "✦ Star"
+},
+{
+"id": "D3421",
+"ko": "☾ 달",
+"en": "☾ Moon"
+},
+{
+"id": "D3422",
+"ko": "지름길 → 2층",
+"en": "Shortcut → B2"
+},
+{
+"id": "D3423",
+"ko": "↑ 지하 1층",
+"en": "↑ B1"
+},
+{
+"id": "D3424",
+"ko": "🔒 철문",
+"en": "🔒 Iron Gate"
+},
+{
+"id": "D3425",
+"ko": "(열림)",
+"en": "(open)"
+},
+{
+"id": "D3426",
+"ko": "수위:",
+"en": "Water level:"
+},
+{
+"id": "D3427",
+"ko": "쇠창살 (지름길)",
+"en": "Iron Bars (shortcut)"
+},
+{
+"id": "D3428",
+"ko": "지름길 → 1층",
+"en": "Shortcut → B1"
+},
+{
+"id": "D3429",
+"ko": "↑ 지하 2층",
+"en": "↑ B2"
+},
+{
+"id": "D3430",
+"ko": "🔒 철문 · 세 번째 중계석",
+"en": "🔒 Iron Gate · Third Relay Stone"
+},
+{
+"id": "D3431",
+"ko": "봉인 쉼터 · 체크포인트",
+"en": "Seal Refuge · Checkpoint"
+},
+{
+"id": "D3432",
+"ko": "🔒 싸움 중",
+"en": "🔒 In battle"
+},
+{
+"id": "D3433",
+"ko": "📜 봉인 기록 보관대",
+"en": "📜 Seal Record Stand"
+},
+{
+"id": "D3434",
+"ko": "바깥 통로 → 지하 입구",
+"en": "Outer Passage → Undercroft Entrance"
+},
+{
+"id": "D3435",
+"ko": "수호병기 (쉬는 중",
+"en": "Guardian (resting"
+},
+{
+"id": "D3436",
+"ko": "수호병기 · 다시 깨우기",
+"en": "Guardian · wake again"
+},
+{
+"id": "D3437",
+"ko": "✖ 오염된 장치 · 고치기",
+"en": "✖ Corrupted Device · Repair"
+},
+{
+"id": "D3438",
+"ko": "✖ 장치",
+"en": "✖ Device"
+},
+{
+"id": "D3439",
+"ko": "오염",
+"en": "Corruption"
+},
+{
+"id": "D3440",
+"ko": "봉인실 수호병기 Lv.40 ·",
+"en": "Seal Chamber Guardian Lv.40 ·"
+},
+{
+"id": "D3441",
+"ko": "· 보호막 (장치를 고쳐요)",
+"en": "· Shield (repair the devices)"
+},
+{
+"id": "D3442",
+"ko": "서브 퀘스트 '",
+"en": "Side quest '"
+},
+{
+"id": "D3443",
+"ko": "'를 포기했어요.",
+"en": "' abandoned."
+},
+{
+"id": "D3444",
+"ko": "를 포기했어요.",
+"en": "abandoned."
+},
+{
+"id": "D3445",
+"ko": "에게 다시 받을 수 있어요",
+"en": "— you can take it again"
+},
+{
+"id": "D3446",
+"ko": "포기하기",
+"en": "Abandon"
+},
+{
+"id": "D3447",
+"ko": "정말 포기할까요? 한 번 더 누르기",
+"en": "Really abandon? Tap again"
+},
+{
+"id": "D3448",
+"ko": "▸ 대화 기록 펴기",
+"en": "▸ Show dialogue log"
+},
+{
+"id": "D3449",
+"ko": "▾ 대화 기록 접기",
+"en": "▾ Hide dialogue log"
+},
+{
+"id": "D3450",
+"ko": "균열 파편",
+"en": "Rift Shard"
+},
+{
+"id": "D3451",
+"ko": "마철 광석",
+"en": "Demon Iron Ore"
+},
+{
+"id": "D3452",
+"ko": "마기 잔재",
+"en": "Demon Residue"
+},
+{
+"id": "D3453",
+"ko": "수문장 흑철",
+"en": "Gatekeeper Black Iron"
+},
+{
+"id": "D3454",
+"ko": "경계 장비 도면 조각",
+"en": "Border Gear Blueprint Fragment"
+},
+{
+"id": "D3455",
+"ko": "전초기지 보급품",
+"en": "Outpost Supplies"
+},
+{
+"id": "D3456",
+"ko": "전초 결계 수리 부품",
+"en": "Outpost Barrier Repair Part"
+},
+{
+"id": "D3457",
+"ko": "수문장의 봉인쇄",
+"en": "Gatekeeper's Seal"
+},
+{
+"id": "D3458",
+"ko": "마계문 접근 기록",
+"en": "Demon Gate Access Record"
+},
+{
+"id": "D3459",
+"ko": "균열 장검",
+"en": "Rift Longsword"
+},
+{
+"id": "D3460",
+"ko": "균열 단검",
+"en": "Rift Dagger"
+},
+{
+"id": "D3461",
+"ko": "균열 장궁",
+"en": "Rift Longbow"
+},
+{
+"id": "D3462",
+"ko": "균열 지팡이",
+"en": "Rift Staff"
+},
+{
+"id": "D3463",
+"ko": "경계 수호 갑옷",
+"en": "Border Guard Armor"
+},
+{
+"id": "D3464",
+"ko": "경계 수호 목걸이",
+"en": "Border Guard Necklace"
+},
+{
+"id": "D3465",
+"ko": "경계 수호 투구",
+"en": "Border Guard Helm"
+},
+{
+"id": "D3466",
+"ko": "경계 수호 반지",
+"en": "Border Guard Ring"
+},
+{
+"id": "D3467",
+"ko": "전초 결계 수리 부품을 만들었어요! (가진 것",
+"en": "Made an Outpost Barrier Repair Part! (have"
+},
+{
+"id": "D3468",
+"ko": "이야기 물건 · 전초기지 결계 장치와 결계선 제어석을 고칠 때 써요",
+"en": "Story item · used to repair the outpost barrier device and the barrier line control stone"
+},
+{
+"id": "D3469",
+"ko": "균열 주술사",
+"en": "Rift Shaman"
+},
+{
+"id": "D3470",
+"ko": "균열 포식자",
+"en": "Rift Devourer"
+},
+{
+"id": "D3471",
+"ko": "정예 결계 파괴자",
+"en": "Elite Barrier Breaker"
+},
+{
+"id": "D3472",
+"ko": "땅 가르기!",
+"en": "Ground Split!"
+},
+{
+"id": "D3473",
+"ko": "정예 결계 파괴자를 쓰러뜨렸어요! 결계선의 현장 작업대를 쓸 수 있어요",
+"en": "Defeated the Elite Barrier Breaker! You can use the barrier line's field workbench"
+},
+{
+"id": "D3474",
+"ko": "균열의 경계는 8장 '봉인된 기록'을 끝내면 갈 수 있어요",
+"en": "The Rift Border is reachable after finishing Ch.8 'The Sealed Records'"
+},
+{
+"id": "D3475",
+"ko": "갈라진 황무지 · 동쪽 길",
+"en": "Cracked Wasteland · East Road"
+},
+{
+"id": "D3476",
+"ko": "균열 수문장의 대좌 · 쉼터",
+"en": "Rift Gatekeeper's Pedestal · Rest Area"
+},
+{
+"id": "D3477",
+"ko": "마지막 결계선 · 동쪽 길",
+"en": "Last Barrier Line · East Road"
+},
+{
+"id": "D3478",
+"ko": "작은 균열 1",
+"en": "Small Rift 1"
+},
+{
+"id": "D3479",
+"ko": "마기 결정 벽이 길을 막고 있어요. 근처의 작은 균열을 먼저 봉쇄해요",
+"en": "A wall of demon crystal blocks the way. Seal the nearby small rift first"
+},
+{
+"id": "D3480",
+"ko": "마지막 결계선 · 제어석",
+"en": "Last Barrier Line · Control Stone"
+},
+{
+"id": "D3481",
+"ko": "결계선 동쪽 마기 결정 벽 — 결계를 되살리면 사라져요",
+"en": "Demon crystal wall east of the barrier line — it disappears when the barrier is restored"
+},
+{
+"id": "D3482",
+"ko": "싸움 중에는 대좌 밖으로 나갈 수 없어요",
+"en": "You can't leave the pedestal during a fight"
+},
+{
+"id": "D3483",
+"ko": "첫 번째 마계문 가는 길은 수문장을 쓰러뜨려야 열려요",
+"en": "The road to the First Demon Gate opens after defeating the Gatekeeper"
+},
+{
+"id": "D3484",
+"ko": "균열의 경계는 8장 '봉인된 기록'을 끝내면 열려요",
+"en": "The Rift Border opens after finishing Ch.8 'The Sealed Records'"
+},
+{
+"id": "D3485",
+"ko": "균열의 경계 가는 돌계단 (",
+"en": "Stone stairs to the Rift Border ("
+},
+{
+"id": "D3486",
+"ko": "왕성 지하로 가는 돌계단",
+"en": "Stone stairs to the Castle Undercroft"
+},
+{
+"id": "D3487",
+"ko": "결계 장치 살펴보기",
+"en": "Examine the barrier device"
+},
+{
+"id": "D3488",
+"ko": "작업대",
+"en": "Workbench"
+},
+{
+"id": "D3489",
+"ko": "보급 상자 열기",
+"en": "Open supply crate"
+},
+{
+"id": "D3490",
+"ko": "균열 봉쇄 시작",
+"en": "Start rift sealing"
+},
+{
+"id": "D3491",
+"ko": "균열 봉쇄 (반복)",
+"en": "Rift sealing (repeatable)"
+},
+{
+"id": "D3492",
+"ko": "결계 제어석",
+"en": "Barrier Control Stone"
+},
+{
+"id": "D3493",
+"ko": "현장 작업대 쓰기",
+"en": "Use field workbench"
+},
+{
+"id": "D3494",
+"ko": "정예 결계 파괴자가 작업대를 부숴 놓았어요. 먼저 쓰러뜨려요",
+"en": "The Elite Barrier Breaker smashed the workbench. Defeat it first"
+},
+{
+"id": "D3495",
+"ko": "대좌 앞 쉼터: 쓰러지면 여기서 다시 일어나요",
+"en": "Pedestal rest area: if you fall, you get back up here"
+},
+{
+"id": "D3496",
+"ko": "다시 도전",
+"en": "Try again"
+},
+{
+"id": "D3497",
+"ko": "꺼진 결계 살펴보기",
+"en": "Examine the dead barrier"
+},
+{
+"id": "D3498",
+"ko": "결계 장치 고치기",
+"en": "Repair barrier device"
+},
+{
+"id": "D3499",
+"ko": "작업대 쓰기 (균열 제작)",
+"en": "Use workbench (rift crafting)"
+},
+{
+"id": "D3500",
+"ko": "작업대 고치기",
+"en": "Repair workbench"
+},
+{
+"id": "D3501",
+"ko": "안정화 장치 꽂기",
+"en": "Plant stabilizer"
+},
+{
+"id": "D3502",
+"ko": "봉쇄 중…",
+"en": "Sealing…"
+},
+{
+"id": "D3503",
+"ko": "균열 봉쇄 (반복 · 재료)",
+"en": "Rift sealing (repeatable · materials)"
+},
+{
+"id": "D3504",
+"ko": "결계 제어석 고치기",
+"en": "Repair barrier control stone"
+},
+{
+"id": "D3505",
+"ko": "결계 안정화",
+"en": "Stabilize barrier"
+},
+{
+"id": "D3506",
+"ko": "방어 중…",
+"en": "Defending…"
+},
+{
+"id": "D3507",
+"ko": "결계 방어 시작",
+"en": "Start barrier defense"
+},
+{
+"id": "D3508",
+"ko": "보급품",
+"en": "Supplies"
+},
+{
+"id": "D3509",
+"ko": "보급 상자: 전초기지 보급품 1 · 마철 광석 1 · 균열 파편 1 (",
+"en": "Supply crate: Outpost Supplies 1 · Demon Iron Ore 1 · Rift Shard 1 ("
+},
+{
+"id": "D3510",
+"ko": "부서진 작업대예요. 전초기지 곳곳의 보급 상자에서 보급품 3개를 모아 와요 (",
+"en": "A broken workbench. Collect 3 supplies from supply crates around the outpost ("
+},
+{
+"id": "D3511",
+"ko": "(보급품 속 공구와 판자로 작업대를 고쳤어요)",
+"en": "(Repaired the workbench with the tools and planks from the supplies)"
+},
+{
+"id": "D3512",
+"ko": "(이제 여기서 균열 파편 2 · 마철 광석 2로 '전초 결계 수리 부품'을 만들 수 있어요)",
+"en": "(Now you can make 'Outpost Barrier Repair Parts' here from 2 Rift Shards · 2 Demon Iron Ore)"
+},
+{
+"id": "D3513",
+"ko": "작업대를 고쳤어요! 작업대에서 '전초 결계 수리 부품'을 만들어요",
+"en": "Workbench repaired! Make 'Outpost Barrier Repair Parts' at the workbench"
+},
+{
+"id": "D3514",
+"ko": "결계 장치를 고치려면 수리 부품이 있어야 해요. 먼저 부서진 작업대를 고쳐요 (보급품 3)",
+"en": "You need a repair part to fix the barrier device. Repair the broken workbench first (3 supplies)"
+},
+{
+"id": "D3515",
+"ko": "결계 장치를 고치려면 '전초 결계 수리 부품'이 1개 있어야 해요. 작업대에서 만들어요",
+"en": "You need 1 'Outpost Barrier Repair Part' to fix the barrier device. Make it at the workbench"
+},
+{
+"id": "D3516",
+"ko": "(전초기지 한가운데의 결계 장치예요. 불빛이 완전히 꺼졌어요)",
+"en": "(The barrier device in the middle of the outpost. Its light has gone completely out)"
+},
+{
+"id": "D3517",
+"ko": "(기둥 속 결정에 검은 얼룩이 번져 있어요. 누군가 일부러 끼워 넣은 것 같아요)",
+"en": "(Black stains are spreading in the crystal inside the pillar. Someone seems to have inserted it on purpose)"
+},
+{
+"id": "D3518",
+"ko": "(수리 부품만 있으면 다시 켤 수 있을 것 같아요)",
+"en": "(With a repair part, it looks like it could be turned back on)"
+},
+{
+"id": "D3519",
+"ko": "꺼진 결계를 살펴봤어요",
+"en": "Examined the dead barrier"
+},
+{
+"id": "D3520",
+"ko": "(수리 부품을 끼우자 결계 장치에 푸른빛이 다시 차올라요)",
+"en": "(As you fit the repair part, blue light fills the barrier device again)"
+},
+{
+"id": "D3521",
+"ko": "(등불이 하나씩 켜지고, 북문 바리케이드가 치워졌어요. 결계 안쪽이 넓어졌어요)",
+"en": "(The lanterns light one by one, and the north gate barricade is cleared. The barrier's inner area has widened)"
+},
+{
+"id": "D3522",
+"ko": "전초기지를 복구했어요! 안전 구역이 넓어지고 부대장의 상점·제작이 열렸어요",
+"en": "Outpost restored! The safe zone widened and the captain's shop and crafting opened"
+},
+{
+"id": "D3523",
+"ko": "(울타리 뒤 숨은 보급고예요. 왕국군 표식 위에 마족 문양이 덧그려져 있어요)",
+"en": "(A hidden supply cache behind the fence. Demon glyphs are painted over the royal army marks)"
+},
+{
+"id": "D3524",
+"ko": "(보급품 일부를 마족이 빼돌리고 있었나 봐요)",
+"en": "(It seems demons were siphoning off some of the supplies)"
+},
+{
+"id": "D3525",
+"ko": "(기울어진 결계선 감시탑 안, 찢어진 근무 일지예요)",
+"en": "(A torn duty log inside the leaning barrier watchtower)"
+},
+{
+"id": "D3526",
+"ko": "'왕궁에서 보낸 보강 수정을 결계 기둥마다 끼웠다. 검고 무거운 수정이다.'",
+"en": "'Fitted the reinforcing crystals sent from the palace into each barrier pillar. Black, heavy crystals.'"
+},
+{
+"id": "D3527",
+"ko": "왕궁에서 보낸 보강 수정을 결계 기둥마다 끼웠다. 검고 무거운 수정이다.'",
+"en": "Fitted the reinforcing crystals sent from the palace into each barrier pillar. Black, heavy crystals.'"
+},
+{
+"id": "D3528",
+"ko": "'그 뒤로 밤마다 결계가 깜빡인다. 수정이 결계 힘을 먹는 것 같다고 보고했지만 답이 없다.'",
+"en": "'Since then the barrier flickers every night. I reported that the crystals seem to eat the barrier's power, but no answer.'"
+},
+{
+"id": "D3529",
+"ko": "그 뒤로 밤마다 결계가 깜빡인다. 수정이 결계 힘을 먹는 것 같다고 보고했지만 답이 없다.'",
+"en": "Since then the barrier flickers every night. I reported that the crystals seem to eat the barrier's power, but no answer.'"
+},
+{
+"id": "D3530",
+"ko": "(부서진 성문 옆, 왕실 기술관 인장이 찍힌 장치예요)",
+"en": "(A device bearing the royal engineers' seal beside the broken gate)"
+},
+{
+"id": "D3531",
+"ko": "(장치에서 뻗은 관이 결계선의 힘을 빨아들여 동쪽 — 마계문 쪽으로 보내고 있었어요)",
+"en": "(Pipes from the device were sucking the barrier line's power and sending it east — toward the Demon Gate)"
+},
+{
+"id": "D3532",
+"ko": "(8장 지하 봉인실의 중계 장치와 같은 모양이에요. 왕국 장치가 문을 돕고 있었어요)",
+"en": "(It's the same shape as the relay devices in the Ch.8 undercroft seal chamber. Kingdom devices were helping the gate)"
+},
+{
+"id": "D3533",
+"ko": "(검은 수정이 벽처럼 쌓여 있어요. 상자마다 고블린 던전과 버려진 광산의 표식이 찍혀 있어요)",
+"en": "(Black crystals are stacked like a wall. Each crate is stamped with marks from the Goblin Dungeon and the Abandoned Mine)"
+},
+{
+"id": "D3534",
+"ko": "(상자 속 운송장: '의정관 카르벤 집무실 → 결계선 보강용 수정 40상자. 받는 이: 사자의 부하')",
+"en": "(Shipping note in a crate: 'Councilor Karben's office → 40 crates of crystal for barrier reinforcement. Recipient: the envoy's subordinate')"
+},
+{
+"id": "D3535",
+"ko": "(고블린 던전·광산에서 캔 검은 수정이 결계선에 쓰였어요. 카르벤이 마족 침공과 이어져 있어요…)",
+"en": "(The black crystal mined in the Goblin Dungeon and the mine was used on the barrier line. Karben is tied to the demon invasion…)"
+},
+{
+"id": "D3536",
+"ko": "퀘스트 일지에 단서를 적었어요 (",
+"en": "Clue noted in the quest log ("
+},
+{
+"id": "D3537",
+"ko": "(카이렌이 운송장을 받아 들고 이를 악물어요)",
+"en": "(Kairen takes the shipping note and grits his teeth)"
+},
+{
+"id": "D3538",
+"ko": "…카르벤. 결계선을 안에서부터 무너뜨렸군. 왕궁에 돌아가면 반드시 따지겠다.",
+"en": "…Karben. He broke the barrier line from within. When I return to the palace, I'll call him to account."
+},
+{
+"id": "D3539",
+"ko": "지금은 결계선부터 되살리세. 제어석이 아직 살아 있을 걸세.",
+"en": "For now, let's restore the barrier line. The control stone should still be alive."
+},
+{
+"id": "D3540",
+"ko": "결계 방어 중이에요",
+"en": "Defending the barrier"
+},
+{
+"id": "D3541",
+"ko": "균열이 요동쳐요! 마족이 두 차례 쏟아져 나와요 · 모두 물리치면 안정화 장치를 꽂아요",
+"en": "The rift is surging! Demons pour out in two waves · defeat them all and plant the stabilizer"
+},
+{
+"id": "D3542",
+"ko": "차 습격!",
+"en": "wave attack!"
+},
+{
+"id": "D3543",
+"ko": "· 균열 봉쇄는 언제든 다시 시작할 수 있어요 (잃은 것 없음)",
+"en": "· You can restart rift sealing anytime (nothing lost)"
+},
+{
+"id": "D3544",
+"ko": "균열에서 멀어졌어요",
+"en": "You moved away from the rift"
+},
+{
+"id": "D3545",
+"ko": "균열에서 너무 멀어졌어요",
+"en": "You moved too far from the rift"
+},
+{
+"id": "D3546",
+"ko": "1차 습격을 막았어요! 곧 2차가 와요",
+"en": "Held off the first wave! The second is coming soon"
+},
+{
+"id": "D3547",
+"ko": "습격을 모두 막았어요! 균열에 안정화 장치를 꽂아요",
+"en": "Held off all the attacks! Plant the stabilizer in the rift"
+},
+{
+"id": "D3548",
+"ko": "균열 웅덩이를 잠시 봉쇄했어요: 균열 파편 2 · 마기 잔재 1 · 300골드 (3분 뒤 다시 열려요)",
+"en": "Temporarily sealed the rift pool: Rift Shard 2 · Demon Residue 1 · 300 gold (reopens in 3 min)"
+},
+{
+"id": "D3549",
+"ko": "작은 균열을 봉쇄했어요! 동쪽 길의 마기 결정 벽이 사라졌어요",
+"en": "Sealed the small rift! The demon crystal wall on the east road disappeared"
+},
+{
+"id": "D3550",
+"ko": "작은 균열을 봉쇄했어요! 주변 균열 분출이 잠잠해졌어요",
+"en": "Sealed the small rift! The nearby rift eruptions calmed down"
+},
+{
+"id": "D3551",
+"ko": "(푸른 안정화 말뚝을 꽂자 갈라진 틈이 고르게 닫혀요)",
+"en": "(As you plant the blue stabilizer stake, the crack closes evenly)"
+},
+{
+"id": "D3552",
+"ko": "(동쪽 길을 막던 마기 결정이 부서져 흩어졌어요)",
+"en": "(The demon crystal blocking the east road shattered and scattered)"
+},
+{
+"id": "D3553",
+"ko": "(두 번째 균열이 닫히자 땅속에서 울리던 소리가 멎었어요)",
+"en": "(When the second rift closed, the rumbling underground stopped)"
+},
+{
+"id": "D3554",
+"ko": "(잔해 지대의 분출구들이 식어 가요)",
+"en": "(The vents in the debris zone are cooling down)"
+},
+{
+"id": "D3555",
+"ko": "정예 결계 파괴자가 제어석을 지키고 있어요. 먼저 쓰러뜨려요",
+"en": "The Elite Barrier Breaker is guarding the control stone. Defeat it first"
+},
+{
+"id": "D3556",
+"ko": "제어석을 고치려면 '전초 결계 수리 부품' 2개가 있어야 해요 (",
+"en": "You need 2 'Outpost Barrier Repair Parts' to repair the control stone ("
+},
+{
+"id": "D3557",
+"ko": "/2) · 현장 작업대에서 만들어요",
+"en": "/2) · make them at the field workbench"
+},
+{
+"id": "D3558",
+"ko": "결계 제어석을 고쳤어요! 준비되면 '결계 방어 시작'을 눌러요",
+"en": "Repaired the barrier control stone! Press 'Start barrier defense' when ready"
+},
+{
+"id": "D3559",
+"ko": "(제어석에 손을 얹자 세 방어 장치가 차례로 푸르게 빛나요)",
+"en": "(As you place your hand on the control stone, the three defense devices glow blue one by one)"
+},
+{
+"id": "D3560",
+"ko": "(마지막 결계선이 다시 숨을 쉬어요. 동쪽 길을 막던 마기 결정 벽이 무너졌어요)",
+"en": "(The last barrier line breathes again. The demon crystal wall blocking the east road collapsed)"
+},
+{
+"id": "D3561",
+"ko": "결계선을 되살렸어요! 동쪽 — 균열 수문장의 대좌로 갈 수 있어요",
+"en": "Restored the barrier line! You can go east — to the Rift Gatekeeper's Pedestal"
+},
+{
+"id": "D3562",
+"ko": "균열 봉쇄를 먼저 끝내요",
+"en": "Finish rift sealing first"
+},
+{
+"id": "D3563",
+"ko": "결계 방어 시작! 제어석에 마족이 다가오지 못하게 막아요 (제어석 체력이 0이 되면 처음부터)",
+"en": "Barrier defense start! Keep demons away from the control stone (if its HP hits 0, start over)"
+},
+{
+"id": "D3564",
+"ko": "· 제어석은 고친 그대로예요. 다시 시작할 수 있어요 (잃은 것 없음)",
+"en": "· The control stone stays repaired. You can start again (nothing lost)"
+},
+{
+"id": "D3565",
+"ko": "결계선을 떠나 방어가 멈췄어요",
+"en": "You left the barrier line and the defense stopped"
+},
+{
+"id": "D3566",
+"ko": "결계선을 벗어나 방어가 멈췄어요",
+"en": "You moved off the barrier line and the defense stopped"
+},
+{
+"id": "D3567",
+"ko": "제어석이 부서질 뻔했어요",
+"en": "The control stone almost broke"
+},
+{
+"id": "D3568",
+"ko": "1차 습격을 막았어요! 첫 번째 방어 장치가 켜졌어요",
+"en": "Held off the first wave! The first defense device lit up"
+},
+{
+"id": "D3569",
+"ko": "습격을 모두 막았어요! 제어석에서 '결계 안정화'를 해요",
+"en": "Held off all the attacks! Do 'Stabilize barrier' at the control stone"
+},
+{
+"id": "D3570",
+"ko": "전초기지 부대장 로웬",
+"en": "Outpost Captain Rowen"
+},
+{
+"id": "D3571",
+"ko": "다친 병사 테오",
+"en": "Wounded Soldier Teo"
+},
+{
+"id": "D3572",
+"ko": "부대장 로웬:",
+"en": "Captain Rowen:"
+},
+{
+"id": "D3573",
+"ko": "결계가 다시 켜졌소! 이제 한숨 돌리겠군. 필요한 게 있으면 말하시오.",
+"en": "The barrier is back on! Now we can breathe. Tell me if you need anything."
+},
+{
+"id": "D3574",
+"ko": "왕국의 마지막 전초기지요… 보다시피 결계가 꺼져 버렸소.",
+"en": "This is the kingdom's last outpost… as you can see, the barrier is out."
+},
+{
+"id": "D3575",
+"ko": "상황 듣기",
+"en": "Hear the situation"
+},
+{
+"id": "D3576",
+"ko": "기사단장님이 직접 오시다니… 왕국 동쪽 끝, 균열의 경계에 온 걸 환영하오.",
+"en": "The Knight Commander himself… Welcome to the Rift Border, the kingdom's eastern edge."
+},
+{
+"id": "D3577",
+"ko": "며칠 전부터 결계가 깜빡이더니 그젯밤 완전히 꺼졌소. 그 뒤로 마족 척후병이 울타리 안까지 들어오고 있소.",
+"en": "The barrier started flickering days ago and went out completely the night before last. Since then demon scouts have been getting inside the fence."
+},
+{
+"id": "D3578",
+"ko": "기지 한가운데 결계 장치를 먼저 살펴봐 주시오. 부품이 필요하면 무너진 보급 상자들을 뒤져 보시오.",
+"en": "Please examine the barrier device in the middle of the base first. If you need parts, search the broken supply crates."
+},
+{
+"id": "D3579",
+"ko": "균열 제작 (수리 부품·정화 물약·균열 장비)",
+"en": "Rift Crafting (repair parts, purifying potions, rift gear)"
+},
+{
+"id": "D3580",
+"ko": "물자 사기",
+"en": "Buy supplies"
+},
+{
+"id": "D3581",
+"ko": "북문 너머 보급로가 다시 열렸소. 그 길이 동쪽 결계선까지 가장 안전하오.",
+"en": "The supply road past the north gate is open again. It's the safest route to the eastern barrier line."
+},
+{
+"id": "D3582",
+"ko": "남쪽 폐허길은 마족이 많고 땅이 자꾸 터지니 조심하시오. 갈라진 틈이 밝아지면 비켜서야 하오.",
+"en": "The south ruin road has many demons and the ground keeps erupting, so be careful. When a crack brightens, step aside."
+},
+{
+"id": "D3583",
+"ko": "땅이 갈라진 곳마다 마기가 새어 나오오. 틈이 밝게 빛나면 곧 터진다는 뜻이오.",
+"en": "Demon energy leaks from every crack in the ground. If a crack glows bright, it's about to burst."
+},
+{
+"id": "D3584",
+"ko": "동쪽 결계선이 무너지면 이 기지도 끝이오.",
+"en": "If the eastern barrier line falls, this base is finished."
+},
+{
+"id": "D3585",
+"ko": "다친 병사 테오:",
+"en": "Wounded Soldier Teo:"
+},
+{
+"id": "D3586",
+"ko": "불이 켜지니 살 것 같네요. 고맙습니다!",
+"en": "With the lights on I feel alive again. Thank you!"
+},
+{
+"id": "D3587",
+"ko": "으윽… 척후병한테 당했어요. 어두워서 아무것도 안 보였어요.",
+"en": "Ugh… a scout got me. It was so dark I couldn't see anything."
+},
+{
+"id": "D3588",
+"ko": "결계 안쪽이 넓어져서 이제 밤에도 잠을 잘 수 있겠어요.",
+"en": "The barrier area widened, so now we can sleep at night."
+},
+{
+"id": "D3589",
+"ko": "부대장님이 물자를 풀어 주신대요. 필요한 게 있으면 말씀해 보세요.",
+"en": "The captain says he'll release supplies. Tell him if you need anything."
+},
+{
+"id": "D3590",
+"ko": "결계가 꺼지던 밤, 왕궁 기술관 옷을 입은 사람이 결계 기둥에 뭔가를 끼우는 걸 봤어요.",
+"en": "The night the barrier went out, I saw someone in palace engineer's clothes fitting something into the barrier pillars."
+},
+{
+"id": "D3591",
+"ko": "검은 돌 같았는데… 그 사람은 동쪽으로 사라졌어요.",
+"en": "It looked like a black stone… and that person disappeared to the east."
+},
+{
+"id": "D3592",
+"ko": "수문장을 쓰러뜨렸군. 문은 바로 저 너머다.",
+"en": "You defeated the Gatekeeper. The gate is just beyond."
+},
+{
+"id": "D3593",
+"ko": "결계선이 살아났다. 이제 수문장만 남았군.",
+"en": "The barrier line is alive. Now only the Gatekeeper remains."
+},
+{
+"id": "D3594",
+"ko": "나는 이 기지를 지키며 부대를 정비하겠다. 길이 열리면 따라가지.",
+"en": "I'll guard this base and reorganize the troops. I'll follow when the road opens."
+},
+{
+"id": "D3595",
+"ko": "📜 수문장의 봉인쇄 보여 주기",
+"en": "📜 Show the Gatekeeper's Seal"
+},
+{
+"id": "D3596",
+"ko": "저 대좌 위의 자가 균열 수문장이다. 첫 번째 마계문으로 가는 길을 지키고 있지.",
+"en": "The one on that pedestal is the Rift Gatekeeper. He guards the road to the First Demon Gate."
+},
+{
+"id": "D3597",
+"ko": "긴 미늘창을 크게 휘두른다. 휘두른 뒤에 빈틈이 생길 테니 그때를 노리게.",
+"en": "He swings a long halberd in wide arcs. There'll be an opening after each swing — aim for that."
+},
+{
+"id": "D3598",
+"ko": "쓰러지면 이 쉼터에서 다시 시작하면 된다. 서두르지 말게.",
+"en": "If you fall, just start again from this rest area. Don't rush."
+},
+{
+"id": "D3599",
+"ko": "카르벤이 왕국 장치를 이곳에도 손댔을지 모른다. 결계 기둥과 장치를 잘 살펴보게.",
+"en": "Karben may have tampered with kingdom devices here too. Look carefully at the barrier pillars and devices."
+},
+{
+"id": "D3600",
+"ko": "사도 베르샤르… 지하 기록에 남은 그 이름이 마음에 걸리는군.",
+"en": "Apostle Bershar… that name in the underground records worries me."
+},
+{
+"id": "D3601",
+"ko": "균열의 경계로 (9장)",
+"en": "To the Rift Border (Ch.9)"
+},
+{
+"id": "D3602",
+"ko": "…수문장의 봉인쇄로군. 그리고 이 기록은 — 마계문 접근 기록?",
+"en": "…The Gatekeeper's Seal. And this record — a Demon Gate access record?"
+},
+{
+"id": "D3603",
+"ko": "'첫 번째 마계문은 이미 반쯤 열려 있다. 사도 베르샤르가 안쪽에서 문을 지킨다.'",
+"en": "'The First Demon Gate is already half open. Apostle Bershar guards the gate from within.'"
+},
+{
+"id": "D3604",
+"ko": "첫 번째 마계문은 이미 반쯤 열려 있다. 사도 베르샤르가 안쪽에서 문을 지킨다.'",
+"en": "The First Demon Gate is already half open. Apostle Bershar guards the gate from within.'"
+},
+{
+"id": "D3605",
+"ko": "카르벤이 보낸 검은 수정이 결계를 먹고, 왕국 장치가 그 힘을 문으로 보냈다. 이제 확실하다.",
+"en": "The black crystal Karben sent ate the barrier, and kingdom devices sent that power to the gate. Now it's certain."
+},
+{
+"id": "D3606",
+"ko": "왕국에 전령을 보내겠다. 그리고 우리는 — 문 앞까지 간다. 함께 가세.",
+"en": "I'll send a messenger to the kingdom. And we — go to the gate. Let's go together."
+},
+{
+"id": "D3607",
+"ko": "균열 수문장이 미늘창을 들어 올려요! 대좌 입구가 닫혔어요",
+"en": "The Rift Gatekeeper raises his halberd! The pedestal entrance closed"
+},
+{
+"id": "D3608",
+"ko": "(붉은 망토를 두른 거대한 마족 기사가 대좌 위에서 몸을 일으켜요)",
+"en": "(A giant demon knight in a red cloak rises on the pedestal)"
+},
+{
+"id": "D3609",
+"ko": "…인간의 문지기인가. 사도 베르샤르 님께서 명하셨다. 문이 다 열릴 때까지 아무도 들이지 말라고.",
+"en": "…A human gatekeeper? Apostle Bershar has commanded that no one enter until the gate is fully open."
+},
+{
+"id": "D3610",
+"ko": "돌아가라. 아니면 이 창에 꿰여라.",
+"en": "Turn back. Or be skewered on this spear."
+},
+{
+"id": "D3611",
+"ko": "2단계! 균열 걸음 — 바닥의 도착 표시를 봐요",
+"en": "Phase 2! Rift Step — watch for arrival marks on the ground"
+},
+{
+"id": "D3612",
+"ko": "수문장이 균열 속을 걷기 시작했어요! 먼저 나타나는 도착 표시와 바닥 줄을 피해요",
+"en": "The Gatekeeper is walking through the rift! Dodge the arrival marks and ground lines that appear first"
+},
+{
+"id": "D3613",
+"ko": "3단계! 큰 일격 뒤엔 긴 빈틈",
+"en": "Phase 3! A long opening after big blows"
+},
+{
+"id": "D3614",
+"ko": "미늘창 내려치기! 정면에서 비켜요",
+"en": "Halberd Slam! Get out of the front"
+},
+{
+"id": "D3615",
+"ko": "넓게 휘두르기! 뒤로 물러나요",
+"en": "Wide Swing! Back off"
+},
+{
+"id": "D3616",
+"ko": "돌진! 줄 밖으로 — 벽에 막히면 빈틈",
+"en": "Charge! Get out of the line — opening if he hits a wall"
+},
+{
+"id": "D3617",
+"ko": "균열 걸음! 도착 표시에서 비켜요",
+"en": "Rift Step! Move off the arrival mark"
+},
+{
+"id": "D3618",
+"ko": "마족 소환! (최대 2마리)",
+"en": "Demon summon! (up to 2)"
+},
+{
+"id": "D3619",
+"ko": "균열 베기! 바닥 줄 사이 틈으로",
+"en": "Rift Slash! Into the gaps between ground lines"
+},
+{
+"id": "D3620",
+"ko": "두 번 휘두르기!",
+"en": "Double Swing!"
+},
+{
+"id": "D3621",
+"ko": "균열 파동! 빛나는 안전 원 안으로",
+"en": "Rift Pulse! Get inside the glowing safe circle"
+},
+{
+"id": "D3622",
+"ko": "균열 수문장을 쓰러뜨렸어요!",
+"en": "Defeated the Rift Gatekeeper!"
+},
+{
+"id": "D3623",
+"ko": "첫 승리 보상: 수문장의 봉인쇄 · 마계문 접근 기록 · 수문장 흑철 3 · 도면 조각 2 · 5000골드 · 10장 길 해금! 동쪽 통로가 열렸어요",
+"en": "First victory reward: Gatekeeper's Seal · Demon Gate Access Record · Gatekeeper Black Iron 3 · Blueprint Fragment 2 · 5000 gold · Ch.10 road unlocked! The east passage is open"
+},
+{
+"id": "D3624",
+"ko": "· 강화 주문서 1",
+"en": "· Enhance Scroll 1"
+},
+{
+"id": "D3625",
+"ko": "수문장을 다시 쓰러뜨렸어요: 수문장 흑철 2 · 마철 광석 3 · 균열 파편 2 · 마기 잔재 2 · 1200골드",
+"en": "Defeated the Gatekeeper again: Gatekeeper Black Iron 2 · Demon Iron Ore 3 · Rift Shard 2 · Demon Residue 2 · 1200 gold"
+},
+{
+"id": "D3626",
+"ko": "(미늘창이 땅에 박히고, 수문장이 한쪽 무릎을 꿇어요)",
+"en": "(The halberd sinks into the ground and the Gatekeeper kneels on one knee)"
+},
+{
+"id": "D3627",
+"ko": "…사람의 문지기가 아직 남아 있었나.",
+"en": "…Human gatekeepers still remain."
+},
+{
+"id": "D3628",
+"ko": "하지만 늦었다. 첫째 문은 이미 숨을 쉬고 있다. 사도께서… 안에서 기다리신다.",
+"en": "But it's too late. The first gate already breathes. The Apostle… waits within."
+},
+{
+"id": "D3629",
+"ko": "(수문장의 몸이 붉은 균열 속으로 부서져 흩어져요. 동쪽 통로의 철문이 열렸어요)",
+"en": "(The Gatekeeper's body shatters and scatters into the red rift. The iron gate of the east passage opened)"
+},
+{
+"id": "D3630",
+"ko": "…다시… 문을… 지킨다…",
+"en": "…Again… the gate… I guard…"
+},
+{
+"id": "D3631",
+"ko": "(수문장이 균열 속으로 흩어져요)",
+"en": "(The Gatekeeper scatters into the rift)"
+},
+{
+"id": "D3632",
+"ko": "균열에서 수문장이 다시 나타났어요! 대좌 안으로 들어가면 싸움이 시작돼요 (흑철·마철·도면·강화 주문서)",
+"en": "The Gatekeeper reappeared from the rift! Entering the pedestal starts the fight (black iron, demon iron, blueprints, enhance scrolls)"
+},
+{
+"id": "D3633",
+"ko": "(동쪽 길 끝, 하늘까지 닿은 붉은 균열 너머로 거대한 문의 그림자가 보여요)",
+"en": "(At the end of the east road, beyond a red rift reaching the sky, you see the shadow of a giant gate)"
+},
+{
+"id": "D3634",
+"ko": "(동쪽 길 끝으로 가면 첫 번째 마계문 — 10장으로 넘어가요)",
+"en": "(Go to the end of the east road to reach the First Demon Gate — Ch.10)"
+},
+{
+"id": "D3635",
+"ko": "(동쪽 길 끝에 붉은 균열이 하늘까지 솟아 있어요. 철문이 닫혀 있어요)",
+"en": "(A red rift soars to the sky at the end of the east road. The iron gate is closed)"
+},
+{
+"id": "D3636",
+"ko": "마지막 전초기지",
+"en": "The Last Outpost"
+},
+{
+"id": "D3637",
+"ko": "(카이렌: \"'첫째 문은 균열의 경계 너머'… 왕성 지하 준비 공간 남쪽 돌계단이 동쪽 황무지로 이어진다. 가 보세.\")",
+"en": "(Kairen: \"'The first gate lies beyond the Rift Border'… the stone stairs south of the undercroft prep area lead to the eastern wasteland. Let's go.\")"
+},
+{
+"id": "D3638",
+"ko": "(왕성 지하 1층 준비 공간의 남쪽 돌계단으로 나가, 왕국의 마지막 전초기지에서 부대장을 만나요)",
+"en": "(Exit via the south stone stairs of the Undercroft B1 prep area and meet the captain at the kingdom's last outpost)"
+},
+{
+"id": "D3639",
+"ko": "(부대장: \"결계가 꺼지기 전날, 왕궁 기술관 옷을 입은 자가 다녀갔소.\")",
+"en": "(Captain: \"The day before the barrier went out, someone in palace engineer's clothes came by.\")"
+},
+{
+"id": "D3640",
+"ko": "(보급 상자에서 부품을 모아 꺼진 결계를 되살려요)",
+"en": "(Collect parts from supply crates and restore the dead barrier)"
+},
+{
+"id": "D3641",
+"ko": "꺼진 등불",
+"en": "The Dead Lanterns"
+},
+{
+"id": "D3642",
+"ko": "(무너진 보급 상자 3개를 열어 보급품을 모으고, 부서진 작업대를 고쳐요)",
+"en": "(Open 3 broken supply crates to collect supplies, and repair the broken workbench)"
+},
+{
+"id": "D3643",
+"ko": "(작업대에서 '전초 결계 수리 부품'을 만들어 결계 장치를 고쳐요)",
+"en": "(Make an 'Outpost Barrier Repair Part' at the workbench and repair the barrier device)"
+},
+{
+"id": "D3644",
+"ko": "결계가… 다시 켜졌소! 등불도, 북문도!",
+"en": "The barrier… is back on! The lanterns too, and the north gate!"
+},
+{
+"id": "D3645",
+"ko": "이제 이 기지는 버틸 수 있소. 상점과 작업대도 마음껏 쓰시오.",
+"en": "Now this base can hold. Use the shop and workbench as you like."
+},
+{
+"id": "D3646",
+"ko": "동쪽 결계선도 이렇게 되살릴 수 있다면…",
+"en": "If only we could restore the eastern barrier line like this…"
+},
+{
+"id": "D3647",
+"ko": "갈라진 길",
+"en": "The Split Road"
+},
+{
+"id": "D3648",
+"ko": "(동문 밖 갈라진 황무지로 나가요. 큰 낭떠러지가 길을 끊어 북쪽 보급로와 남쪽 폐허길로 돌아가야 해요)",
+"en": "(Head out the east gate into the cracked wasteland. A great cliff cuts the road, so go around by the north supply road or the south ruin road)"
+},
+{
+"id": "D3649",
+"ko": "(동쪽 끝 작은 균열을 봉쇄해 길을 막은 마기 결정 벽을 없애고, 잔해 지대로 넘어가요)",
+"en": "(Seal the small rift at the east end to remove the demon crystal wall blocking the road, and cross into the debris zone)"
+},
+{
+"id": "D3650",
+"ko": "(뒤틀린 잔해 지대예요. 부서진 감시탑과 성문, 검은 수정 벽이 보여요)",
+"en": "(The twisted debris zone. You see a broken watchtower, a gate, and a black crystal wall)"
+},
+{
+"id": "D3651",
+"ko": "무너진 결계선",
+"en": "The Fallen Barrier Line"
+},
+{
+"id": "D3652",
+"ko": "(잔해 지대에서 결계선이 무너진 까닭을 찾아요: 기울어진 감시탑 · 부서진 성문 장치 · 검은 수정 벽)",
+"en": "(Find out why the barrier line fell in the debris zone: leaning watchtower · broken gate device · black crystal wall)"
+},
+{
+"id": "D3653",
+"ko": "(두 번째 균열을 봉쇄하고, 결계선을 지키는 정예 결계 파괴자를 쓰러뜨린 뒤 수리 부품 2개로 제어석을 고쳐요)",
+"en": "(Seal the second rift, defeat the Elite Barrier Breaker guarding the barrier line, then repair the control stone with 2 repair parts)"
+},
+{
+"id": "D3654",
+"ko": "(검은 수정은 고블린 던전과 광산에서 왔고, 왕국 장치가 결계 힘을 문으로 보내고 있었어요)",
+"en": "(The black crystal came from the Goblin Dungeon and the mine, and kingdom devices were sending barrier power to the gate)"
+},
+{
+"id": "D3655",
+"ko": "(카르벤과 마족 침공의 연결이 분명해졌어요…)",
+"en": "(The link between Karben and the demon invasion is now clear…)"
+},
+{
+"id": "D3656",
+"ko": "경계를 지켜라",
+"en": "Hold the Border"
+},
+{
+"id": "D3657",
+"ko": "(결계 제어석에서 방어를 시작해요. 마족 두 차례 습격을 막고 결계를 안정화해요)",
+"en": "(Start the defense at the barrier control stone. Hold off two waves of demons and stabilize the barrier)"
+},
+{
+"id": "D3658",
+"ko": "(제어석 체력이 0이 되면 처음부터예요. 잃는 것은 없어요)",
+"en": "(If the control stone's HP hits 0, you start over. You lose nothing)"
+},
+{
+"id": "D3659",
+"ko": "(결계선이 살아났어요. 동쪽 대좌 앞 쉼터에 카이렌이 와 있어요)",
+"en": "(The barrier line lives. Kairen is waiting at the rest area before the eastern pedestal)"
+},
+{
+"id": "D3660",
+"ko": "문 앞의 수호자",
+"en": "Guardian Before the Gate"
+},
+{
+"id": "D3661",
+"ko": "(대좌 앞 쉼터에서 쉬고, 균열 수문장과 싸워요. 쓰러지면 쉼터에서 다시 시작해요)",
+"en": "(Rest at the pedestal rest area and fight the Rift Gatekeeper. If you fall, start again at the rest area)"
+},
+{
+"id": "D3662",
+"ko": "(내려치기·휘두르기는 옆이나 뒤로, 돌진은 줄 밖으로. 큰 일격 뒤엔 긴 빈틈이 생겨요)",
+"en": "(Dodge slams and swings sideways or backward, charges by leaving the line. Big blows leave a long opening)"
+}
+]

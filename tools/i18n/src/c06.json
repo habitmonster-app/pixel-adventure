@@ -1,0 +1,1867 @@
+[
+{
+"id": "D2397",
+"ko": "땅 울림! 바깥으로 → 안쪽으로",
+"en": "Ground tremor! Outward → inward"
+},
+{
+"id": "D2398",
+"ko": "수정 폭발! 빛나는 수정에서 떨어져요",
+"en": "Crystal explosion! Get away from glowing crystals"
+},
+{
+"id": "D2399",
+"ko": "진동핵 과부하! 멀리 피해요",
+"en": "Quake core overload! Get far away"
+},
+{
+"id": "D2400",
+"ko": "핵이 식었다! 빈틈!",
+"en": "The core cooled! Opening!"
+},
+{
+"id": "D2401",
+"ko": "공명 골렘을 쓰러뜨렸어요",
+"en": "Defeated the Resonance Golem"
+},
+{
+"id": "D2402",
+"ko": "진동핵 거상 첫 처치! 진동핵 결정·고대 광산 열쇠·2000골드. 승강기가 다시 움직여요 (입구 ↔ 심부 지름길)",
+"en": "Quake Core Colossus first kill! Quake Core Crystal, Ancient Mine Key, 2000 gold. The lift works again (entrance ↔ deep shortcut)"
+},
+{
+"id": "D2403",
+"ko": "진동핵 거상을 또 쓰러뜨렸어요 (+600골드)",
+"en": "Defeated the Quake Core Colossus again (+600 gold)"
+},
+{
+"id": "D2404",
+"ko": "6장 '검은 광맥'을 끝냈어요! 7장 '왕성'으로 가는 길이 열렸어요 (광산 입구 동쪽 끝 길)",
+"en": "You finished Ch.6 'The Black Vein'! The road to Ch.7 'Castle' is open (east end of the mine entrance)"
+},
+{
+"id": "D2405",
+"ko": "⛏ 버려진 광산 · 6장 Lv.26~30 →",
+"en": "⛏ Abandoned Mine · Ch.6 Lv.26~30 →"
+},
+{
+"id": "D2406",
+"ko": "버려진 광산 · 폐광 입구 Lv.26",
+"en": "Abandoned Mine · Old Mine Entrance Lv.26"
+},
+{
+"id": "D2407",
+"ko": "⛏ 광산 입구 · 중앙 갱도",
+"en": "⛏ Mine Entrance · Central Shaft"
+},
+{
+"id": "D2408",
+"ko": "🔒 쇠사슬로 잠긴 광산 입구",
+"en": "🔒 Chained Mine Entrance"
+},
+{
+"id": "D2409",
+"ko": "⬇ 승강기 · 심부 수정 광맥",
+"en": "⬇ Lift · Deep Crystal Vein"
+},
+{
+"id": "D2410",
+"ko": "← 전초기지 산길",
+"en": "← Outpost Mountain Path"
+},
+{
+"id": "D2411",
+"ko": "⬆ 폐광 입구",
+"en": "⬆ Old Mine Entrance"
+},
+{
+"id": "D2412",
+"ko": "⬇ 수정 채굴장",
+"en": "⬇ Crystal Dig"
+},
+{
+"id": "D2413",
+"ko": "🚃 정거장 A · 광차 타기",
+"en": "🚃 Station A · Ride Minecart"
+},
+{
+"id": "D2414",
+"ko": "🚃 정거장 B",
+"en": "🚃 Station B"
+},
+{
+"id": "D2415",
+"ko": "→ 동쪽",
+"en": "→ East"
+},
+{
+"id": "D2416",
+"ko": "↓ 남쪽",
+"en": "↓ South"
+},
+{
+"id": "D2417",
+"ko": "↑ 북쪽",
+"en": "↑ North"
+},
+{
+"id": "D2418",
+"ko": "낭떠러지 레일 다리 · 걸어서 못 건너요",
+"en": "Cliff Rail Bridge · can't cross on foot"
+},
+{
+"id": "D2419",
+"ko": "금 간 벽 · 때려 보기",
+"en": "Cracked Wall · try hitting"
+},
+{
+"id": "D2420",
+"ko": "⬆ 중앙 갱도",
+"en": "⬆ Central Shaft"
+},
+{
+"id": "D2421",
+"ko": "⬇ 붕괴 갱도",
+"en": "⬇ Collapsed Shaft"
+},
+{
+"id": "D2422",
+"ko": "공명 철문 (열림)",
+"en": "Resonance Gate (open)"
+},
+{
+"id": "D2423",
+"ko": "🔒 공명 철문 · 보라 수정",
+"en": "🔒 Resonance Gate · purple crystals"
+},
+{
+"id": "D2424",
+"ko": "수정 호수",
+"en": "Crystal Lake"
+},
+{
+"id": "D2425",
+"ko": "⬆ 수정 채굴장",
+"en": "⬆ Crystal Dig"
+},
+{
+"id": "D2426",
+"ko": "⬇ 심부 수정 광맥",
+"en": "⬇ Deep Crystal Vein"
+},
+{
+"id": "D2427",
+"ko": "무너진 돌 · 공격해서 치우기",
+"en": "Fallen rocks · attack to clear"
+},
+{
+"id": "D2428",
+"ko": "도르래 · 나무다리 내리기",
+"en": "Pulley · lower the plank bridge"
+},
+{
+"id": "D2429",
+"ko": "깊은 구덩이",
+"en": "Deep Pit"
+},
+{
+"id": "D2430",
+"ko": "공명 장치 (작은 것)",
+"en": "Resonance Device (small)"
+},
+{
+"id": "D2431",
+"ko": "⚠ 낙석 주의",
+"en": "⚠ Falling rocks"
+},
+{
+"id": "D2432",
+"ko": "⬆ 붕괴 갱도",
+"en": "⬆ Collapsed Shaft"
+},
+{
+"id": "D2433",
+"ko": "🔒 닫힌 봉인 철문",
+"en": "🔒 Closed Sealed Gate"
+},
+{
+"id": "D2434",
+"ko": "봉인 철문 (열림) ↑ 진동핵 거상",
+"en": "Sealed Gate (open) ↑ Quake Core Colossus"
+},
+{
+"id": "D2435",
+"ko": "🔒 봉인된 거대 철문 · 공명 기둥",
+"en": "🔒 Sealed Giant Gate · resonance pillars"
+},
+{
+"id": "D2436",
+"ko": "✔ 공명 기둥",
+"en": "✔ Resonance Pillar"
+},
+{
+"id": "D2437",
+"ko": "⬆ 승강기 · 폐광 입구",
+"en": "⬆ Lift · Old Mine Entrance"
+},
+{
+"id": "D2438",
+"ko": "멈춘 승강기",
+"en": "Stopped Lift"
+},
+{
+"id": "D2439",
+"ko": "거대 검은 수정",
+"en": "Giant Black Crystal"
+},
+{
+"id": "D2440",
+"ko": "고대 드릴",
+"en": "Ancient Drill"
+},
+{
+"id": "D2441",
+"ko": "진동핵 거상 Lv.30 ·",
+"en": "Quake Core Colossus Lv.30 ·"
+},
+{
+"id": "D2442",
+"ko": "· 과부하",
+"en": "· Overload"
+},
+{
+"id": "D2443",
+"ko": "폐광 입구 + 갱도 4구역 (중앙 갱도·수정 채굴장·붕괴 갱도·심부 수정 광맥)",
+"en": "Old mine entrance + 4 shaft areas (Central Shaft, Crystal Dig, Collapsed Shaft, Deep Crystal Vein)"
+},
+{
+"id": "D2444",
+"ko": "고블린 던전 동쪽 산길 끝, 문을 닫았다던 왕국의 옛 광산이에요. 레일과 광차, 푸른·보라 수정, 무너진 갱도… 그리고 가장 깊은 곳의 거대한 검은 수정.",
+"en": "At the end of the mountain path east of the Goblin Dungeon is the kingdom's old mine, said to be closed. Rails and minecarts, blue and purple crystals, collapsed shafts… and a giant black crystal in the deepest part."
+},
+{
+"id": "D2445",
+"ko": "심부 수정 광맥 · 봉인된 거대 철문 너머 (6장 마지막 퀘스트)",
+"en": "Deep Crystal Vein · beyond the sealed giant gate (Ch.6 final quest)"
+},
+{
+"id": "D2446",
+"ko": "폐광 입구 Lv26",
+"en": "Old Mine Entrance Lv26"
+},
+{
+"id": "D2447",
+"ko": "노광부 하겐 (광부 막사)",
+"en": "Old Miner Hagen (Miners' Barracks)"
+},
+{
+"id": "D2448",
+"ko": "하겐",
+"en": "Hagen"
+},
+{
+"id": "D2449",
+"ko": "광산 입구 → 중앙 갱도",
+"en": "Mine Entrance → Central Shaft"
+},
+{
+"id": "D2450",
+"ko": "승강기 (입구)",
+"en": "Lift (entrance)"
+},
+{
+"id": "D2451",
+"ko": "산길",
+"en": "Mountain Path"
+},
+{
+"id": "D2452",
+"ko": "정거장 A (광차)",
+"en": "Station A (minecart)"
+},
+{
+"id": "D2453",
+"ko": "정거장 A",
+"en": "Station A"
+},
+{
+"id": "D2454",
+"ko": "정거장 B (광차)",
+"en": "Station B (minecart)"
+},
+{
+"id": "D2455",
+"ko": "정거장 B",
+"en": "Station B"
+},
+{
+"id": "D2456",
+"ko": "큰 레일 갱도 Lv26~27",
+"en": "Great Rail Shaft Lv26~27"
+},
+{
+"id": "D2457",
+"ko": "레일 갱도",
+"en": "Rail Shaft"
+},
+{
+"id": "D2458",
+"ko": "레버 1",
+"en": "Lever 1"
+},
+{
+"id": "D2459",
+"ko": "레버 2",
+"en": "Lever 2"
+},
+{
+"id": "D2460",
+"ko": "북동 막장",
+"en": "NE Dig Face"
+},
+{
+"id": "D2461",
+"ko": "⬇ 수정 채굴장 계단",
+"en": "⬇ Stairs to Crystal Dig"
+},
+{
+"id": "D2462",
+"ko": "큰 수정 동굴 Lv27~28",
+"en": "Great Crystal Cave Lv27~28"
+},
+{
+"id": "D2463",
+"ko": "공명 장치·철문",
+"en": "Resonance Device · Gate"
+},
+{
+"id": "D2464",
+"ko": "공명 철문",
+"en": "Resonance Gate"
+},
+{
+"id": "D2465",
+"ko": "⬇ 붕괴 갱도 계단",
+"en": "⬇ Stairs to Collapsed Shaft"
+},
+{
+"id": "D2466",
+"ko": "무너진 방 Lv28~29 (낙석)",
+"en": "Collapsed Room Lv28~29 (rockfall)"
+},
+{
+"id": "D2467",
+"ko": "도르래·구덩이",
+"en": "Pulley · Pit"
+},
+{
+"id": "D2468",
+"ko": "구덩이",
+"en": "Pit"
+},
+{
+"id": "D2469",
+"ko": "건너편",
+"en": "Far Side"
+},
+{
+"id": "D2470",
+"ko": "무너진 광차 터 (낙석)",
+"en": "Wrecked Cart Site (rockfall)"
+},
+{
+"id": "D2471",
+"ko": "광차 터",
+"en": "Cart Site"
+},
+{
+"id": "D2472",
+"ko": "⬇ 심부",
+"en": "⬇ Deep Vein"
+},
+{
+"id": "D2473",
+"ko": "큰 심부 동굴 Lv29 (공명 골렘)",
+"en": "Great Deep Cave Lv29 (Resonance Golem)"
+},
+{
+"id": "D2474",
+"ko": "심부 동굴",
+"en": "Deep Cave"
+},
+{
+"id": "D2475",
+"ko": "버려진 감독 막사 (쉬기)",
+"en": "Abandoned Overseer's Hut (rest)"
+},
+{
+"id": "D2476",
+"ko": "감독 막사",
+"en": "Overseer's Hut"
+},
+{
+"id": "D2477",
+"ko": "봉인 철문",
+"en": "Sealed Gate"
+},
+{
+"id": "D2478",
+"ko": "진동핵 거상 Lv30",
+"en": "Quake Core Colossus Lv30"
+},
+{
+"id": "D2479",
+"ko": "거상",
+"en": "Colossus"
+},
+{
+"id": "D2480",
+"ko": "승강기 (심부)",
+"en": "Lift (deep)"
+},
+{
+"id": "D2481",
+"ko": "노광부 하겐",
+"en": "Old Miner Hagen"
+},
+{
+"id": "D2482",
+"ko": "광산은 닫혔다지만… 밤마다 갱도 안에서 광차 소리가 들려.",
+"en": "They say the mine is closed… but every night I hear minecarts in the shafts."
+},
+{
+"id": "D2483",
+"ko": "캐는 건 숙련이야. 오래 캘수록 좋은 돌이 손에 잡히지. 진동 수정은 좋은 곡괭이가 있어야 해.",
+"en": "Mining is skill. The longer you dig, the better the stones that find your hand. Quake crystal needs a good pick."
+},
+{
+"id": "D2484",
+"ko": "광산 일은 내가 제일 잘 알지. 곡괭이든 장비든 재료만 가져와.",
+"en": "I know mine work better than anyone. Picks or gear, just bring the materials."
+},
+{
+"id": "D2485",
+"ko": "버려진 광산 제작 (장비·곡괭이·장신구)",
+"en": "Abandoned Mine Crafting (gear, picks, accessories)"
+},
+{
+"id": "D2486",
+"ko": "광부 막사에서 쉬기",
+"en": "Rest in the miners' barracks"
+},
+{
+"id": "D2487",
+"ko": "버려진 광산으로",
+"en": "To the Abandoned Mine"
+},
+{
+"id": "D2488",
+"ko": "두룬의 방에서 이걸 찾았어. 낡은 광산 지도인데… 구석에 왕국 문장이 찍혀 있어.",
+"en": "I found this in Durun's chamber. An old mine map… with the royal crest in the corner."
+},
+{
+"id": "D2489",
+"ko": "지도가 가리키는 곳은 '버려진 광산'. 몇 해 전에 무너져서 문을 닫았다던 곳이지.",
+"en": "It points to the 'Abandoned Mine'. A place said to have collapsed and closed years ago."
+},
+{
+"id": "D2490",
+"ko": "전초기지 동쪽 끝 산길을 따라가면 폐광 입구가 나와. 거기 막사에 노광부 하겐이 아직 살고 있을 거야.",
+"en": "Follow the mountain path at the east end of the outpost to the old mine entrance. Old miner Hagen should still live in the barracks there."
+},
+{
+"id": "D2491",
+"ko": "도르가 보냈다고? …그 지도, 왕국 문장이 찍혀 있군.",
+"en": "Dor sent you? …That map has the royal crest on it."
+},
+{
+"id": "D2492",
+"ko": "버려졌다고? 천만에. 밤마다 갱도 안에서 곡괭이 소리와 광차 소리가 울려.",
+"en": "Abandoned? Not at all. Every night pickaxes and minecarts echo in the shafts."
+},
+{
+"id": "D2493",
+"ko": "누군가 광산을 다시 돌리고 있어. 검은 수정을 캐려고.",
+"en": "Someone is running the mine again. To dig black crystal."
+},
+{
+"id": "D2494",
+"ko": "이 열쇠로 입구 쇠사슬을 풀 수 있어. 안은 어둡고 레일이 엉켜 있으니 조심해. 곡괭이가 필요하면 나한테 와.",
+"en": "This key will undo the chain on the entrance. It's dark inside and the rails are tangled, so be careful. If you need a pick, come to me."
+},
+{
+"id": "D2495",
+"ko": "중앙 갱도 탐색",
+"en": "Explore the Central Shaft"
+},
+{
+"id": "D2496",
+"ko": "(중앙 갱도: 광산 박쥐 5마리를 쫓아내고, 갱도 곳곳의 수상한 흔적 3곳을 '조사'해요)",
+"en": "(Central Shaft: drive off 5 Mine Bats and 'Inspect' 3 suspicious traces around the shaft)"
+},
+{
+"id": "D2497",
+"ko": "(새로 기름칠한 레일, 왕관 인장이 찍힌 상자, 아직 따뜻한 모닥불… 누군가 최근까지 일했어요)",
+"en": "(Freshly oiled rails, a crate with a crown seal, a still-warm campfire… someone was working here recently)"
+},
+{
+"id": "D2498",
+"ko": "광차 레일 복구",
+"en": "Restore the Minecart Rails"
+},
+{
+"id": "D2499",
+"ko": "(동쪽 정거장으로 가는 레일 다리는 걸어서 못 건너요. 갈림길 레버 2개를 '→ 동쪽'으로 맞추고, 정거장 A에서 광차를 타요)",
+"en": "(The rail bridge to the east station can't be crossed on foot. Set both switch levers to '→ East' and ride the minecart at Station A)"
+},
+{
+"id": "D2500",
+"ko": "(광차가 낭떠러지 위 레일 다리를 건너 동쪽 정거장에 닿았어요. 위쪽에 수정 채굴장으로 내려가는 계단이 보여요)",
+"en": "(The minecart crossed the rail bridge over the cliff and reached the east station. Above you can see stairs down to the Crystal Dig)"
+},
+{
+"id": "D2501",
+"ko": "수정 채굴장 조사",
+"en": "Investigate the Crystal Dig"
+},
+{
+"id": "D2502",
+"ko": "(수정 채굴장: 보라 공명 수정 3개를 캐서 공명 장치에 넣으면 철문이 열려요. 수정 호숫가도 조사해요)",
+"en": "(Crystal Dig: mine 3 Purple Resonance Crystals and put them in the resonance device to open the gate. Inspect the crystal lakeshore too)"
+},
+{
+"id": "D2503",
+"ko": "(호수에 비친 수정빛이 더 깊은 곳을 가리켜요. 수정들이 어떤 떨림에 맞춰 울고 있어요)",
+"en": "(The crystal light reflected in the lake points deeper. The crystals are humming in time with some tremor)"
+},
+{
+"id": "D2504",
+"ko": "검은 수정의 비밀",
+"en": "Secret of the Black Crystal"
+},
+{
+"id": "D2505",
+"ko": "(붕괴 갱도를 지나 심부 수정 광맥으로: 거대한 검은 수정과 고대 드릴을 조사하고, 봉인 철문 앞 공명 기둥 3개를 맞춰요)",
+"en": "(Through the Collapsed Shaft to the Deep Crystal Vein: inspect the giant black crystal and the ancient drill, and tune the 3 resonance pillars before the sealed gate)"
+},
+{
+"id": "D2506",
+"ko": "(채굴 명령서에는 왕국 인장이 찍혀 있었어요)",
+"en": "(The mining order bore the royal seal)"
+},
+{
+"id": "D2507",
+"ko": "(검은 수정은 마계문과 같은 떨림으로 울려요. 고블린들은 이걸 캐서 누군가에게 넘기고 있었어요)",
+"en": "(The black crystal hums with the same tremor as the Demon Gate. The goblins were mining it and handing it to someone)"
+},
+{
+"id": "D2508",
+"ko": "(봉인 철문 너머에서 땅이 울려요… 진동핵 거상이에요)",
+"en": "(The ground shakes beyond the sealed gate… it's the Quake Core Colossus)"
+},
+{
+"id": "D2509",
+"ko": "(봉인 철문 너머 진동핵 거상의 방. 바닥 경고를 보면 바로 피하고, 큰 공격 뒤 빈틈에 때려요)",
+"en": "(The Quake Core Colossus's chamber beyond the sealed gate. Dodge as soon as you see ground warnings, and strike in the opening after big attacks)"
+},
+{
+"id": "D2510",
+"ko": "(체력 60% 아래: 수정 파편·낙석·땅 울림 / 30% 아래: 진동핵 과부하·넓은 충격파·수정 폭발)",
+"en": "(Below 60% HP: crystal shards, rockfall, tremors / below 30%: core overload, wide shockwaves, crystal explosions)"
+},
+{
+"id": "D2511",
+"ko": "진동핵 거상을 쓰러뜨렸다고? 광산이 조용해졌어…",
+"en": "You defeated the Quake Core Colossus? The mine has gone quiet…"
+},
+{
+"id": "D2512",
+"ko": "이 진동핵 결정 좀 봐. 안쪽에 글씨가 새겨져 있어. '왕성 지하 보관소로'.",
+"en": "Look at this quake core crystal. There's writing inside it. 'To the castle undercroft vault'."
+},
+{
+"id": "D2513",
+"ko": "명령서의 인장, 두룬의 장부, 그리고 이 결정. 왕성 안의 누군가가 검은 수정을 캐라고 시킨 거야.",
+"en": "The seal on the order, Durun's ledger, and this crystal. Someone inside the castle ordered the black crystal mined."
+},
+{
+"id": "D2514",
+"ko": "그 고대 광산 열쇠는 왕성 지하 수로 문에 맞는다더군. 잘 가지고 있어.",
+"en": "They say that ancient mine key fits the door to the castle's underground channels. Keep it safe."
+},
+{
+"id": "D2515",
+"ko": "— 6장 '검은 광맥' 끝. 7장 '왕성의 비밀'로 이어져요 —",
+"en": "— End of Ch.6 'The Black Vein'. Continues in Ch.7 'Secrets of the Castle' —"
+},
+{
+"id": "D2516",
+"ko": "레버 1 → 동쪽",
+"en": "Lever 1 → East"
+},
+{
+"id": "D2517",
+"ko": "레버 2 → 동쪽",
+"en": "Lever 2 → East"
+},
+{
+"id": "D2518",
+"ko": "광차로 정거장 B",
+"en": "Minecart to Station B"
+},
+{
+"id": "D2519",
+"ko": "흔적 1",
+"en": "Trace 1"
+},
+{
+"id": "D2520",
+"ko": "흔적 2",
+"en": "Trace 2"
+},
+{
+"id": "D2521",
+"ko": "흔적 3",
+"en": "Trace 3"
+},
+{
+"id": "D2522",
+"ko": "검은 수정",
+"en": "Black Crystal"
+},
+{
+"id": "D2523",
+"ko": "기둥 1",
+"en": "Pillar 1"
+},
+{
+"id": "D2524",
+"ko": "기둥 2",
+"en": "Pillar 2"
+},
+{
+"id": "D2525",
+"ko": "기둥 3",
+"en": "Pillar 3"
+},
+{
+"id": "D2526",
+"ko": "(진동핵 거상의 방)",
+"en": "(Quake Core Colossus's Chamber)"
+},
+{
+"id": "D2527",
+"ko": "6장 ·",
+"en": "Ch.6 ·"
+},
+{
+"id": "D2528",
+"ko": "6장",
+"en": "Ch.6"
+},
+{
+"id": "D2529",
+"ko": "수상한 흔적",
+"en": "Suspicious Traces"
+},
+{
+"id": "D2530",
+"ko": "큰 레일 갱도 (광산 박쥐)",
+"en": "Great Rail Shaft (Mine Bats)"
+},
+{
+"id": "D2531",
+"ko": "수정 호숫가",
+"en": "Crystal Lakeshore"
+},
+{
+"id": "D2532",
+"ko": "막사의 겨울 석탄",
+"en": "Winter Coal for the Barracks"
+},
+{
+"id": "D2533",
+"ko": "막사 난로에 쓸 석탄이 떨어졌어. 갱도 벽의 검은 석탄 바위에서 6개만 캐다 줘.",
+"en": "We're out of coal for the barracks stove. Mine 6 from the black coal rocks on the shaft walls."
+},
+{
+"id": "D2534",
+"ko": "고마워. 이제 밤에도 손이 안 얼겠군.",
+"en": "Thanks. Now my hands won't freeze at night."
+},
+{
+"id": "D2535",
+"ko": "공명 수정 표본",
+"en": "Resonance Crystal Samples"
+},
+{
+"id": "D2536",
+"ko": "수정 채굴장의 보라 공명 수정이 요즘 이상하게 울려. 표본 4개를 가져와 줘.",
+"en": "The purple resonance crystals in the dig have been humming strangely lately. Bring me 4 samples."
+},
+{
+"id": "D2537",
+"ko": "…손바닥이 저려. 이 떨림, 예전엔 없었어.",
+"en": "…My palm is tingling. This tremor wasn't there before."
+},
+{
+"id": "D2538",
+"ko": "붕괴 갱도에 옛 광산 기계가 묻혀 있어. 부품 4개면 좋은 곡괭이를 만들 수 있지.",
+"en": "Old mine machinery is buried in the Collapsed Shaft. 4 parts and I can make a good pick."
+},
+{
+"id": "D2539",
+"ko": "이 톱니, 왕국 기술자들이 쓰던 거야. 아직 쓸 만해.",
+"en": "This gear was used by the kingdom's engineers. Still usable."
+},
+{
+"id": "D2540",
+"ko": "고급 곡괭이가 있으면 진동 수정 원석을 캘 수 있어. 2개만 캐 와 봐.",
+"en": "With a fine pick you can mine Raw Quake Crystal. Bring me just 2."
+},
+{
+"id": "D2541",
+"ko": "좋아, 이 정도면 숙련 광부라고 불러도 되겠어!",
+"en": "Good, now I can call you a skilled miner!"
+},
+{
+"id": "D2542",
+"ko": "왕성 외곽",
+"en": "Castle Outskirts"
+},
+{
+"id": "D2543",
+"ko": "뒷골목",
+"en": "Back Alley"
+},
+{
+"id": "D2544",
+"ko": "왕궁",
+"en": "Palace"
+},
+{
+"id": "D2545",
+"ko": "외부인",
+"en": "Outsider"
+},
+{
+"id": "D2546",
+"ko": "방문 모험가",
+"en": "Visiting Adventurer"
+},
+{
+"id": "D2547",
+"ko": "왕성 협력자",
+"en": "Castle Ally"
+},
+{
+"id": "D2548",
+"ko": "왕국의 공로자",
+"en": "Kingdom Hero"
+},
+{
+"id": "D2549",
+"ko": "왕성 평판 +",
+"en": "Castle reputation +"
+},
+{
+"id": "D2550",
+"ko": "점",
+"en": "pts"
+},
+{
+"id": "D2551",
+"ko": "왕성 평판이 올랐어요: '",
+"en": "Castle reputation rose: '"
+},
+{
+"id": "D2552",
+"ko": "'! 새로운 대화와 부탁이 생겨요",
+"en": "'! New conversations and requests appear"
+},
+{
+"id": "D2553",
+"ko": "! 새로운 대화와 부탁이 생겨요",
+"en": "! New conversations and requests appear"
+},
+{
+"id": "D2554",
+"ko": "왕성강",
+"en": "Castle Steel"
+},
+{
+"id": "D2555",
+"ko": "고급 가죽",
+"en": "Fine Leather"
+},
+{
+"id": "D2556",
+"ko": "정제 마력석",
+"en": "Refined Mana Stone"
+},
+{
+"id": "D2557",
+"ko": "고급 천",
+"en": "Fine Cloth"
+},
+{
+"id": "D2558",
+"ko": "왕실 문장 조각",
+"en": "Royal Crest Fragment"
+},
+{
+"id": "D2559",
+"ko": "기사단 훈련 증표",
+"en": "Knight Training Token"
+},
+{
+"id": "D2560",
+"ko": "왕성 임시 통행증",
+"en": "Castle Temporary Pass"
+},
+{
+"id": "D2561",
+"ko": "밀수 장부",
+"en": "Smuggling Ledger"
+},
+{
+"id": "D2562",
+"ko": "의정관의 서신",
+"en": "Councilor's Letter"
+},
+{
+"id": "D2563",
+"ko": "귀족의 추천장",
+"en": "Noble's Recommendation"
+},
+{
+"id": "D2564",
+"ko": "기사단장의 인장",
+"en": "Knight Commander's Seal"
+},
+{
+"id": "D2565",
+"ko": "왕실 비밀 통로 열쇠",
+"en": "Royal Secret Passage Key"
+},
+{
+"id": "D2566",
+"ko": "상급 회복약",
+"en": "Superior Healing Potion"
+},
+{
+"id": "D2567",
+"ko": "왕성강 장검",
+"en": "Castle Steel Longsword"
+},
+{
+"id": "D2568",
+"ko": "왕실 방패",
+"en": "Royal Shield"
+},
+{
+"id": "D2569",
+"ko": "기사단 갑옷",
+"en": "Knight Order Armor"
+},
+{
+"id": "D2570",
+"ko": "왕성 단검",
+"en": "Castle Dagger"
+},
+{
+"id": "D2571",
+"ko": "왕성 장궁",
+"en": "Castle Longbow"
+},
+{
+"id": "D2572",
+"ko": "왕실 마법 지팡이",
+"en": "Royal Magic Staff"
+},
+{
+"id": "D2573",
+"ko": "왕국 수호 목걸이",
+"en": "Kingdom Guardian Necklace"
+},
+{
+"id": "D2574",
+"ko": "왕실 반지",
+"en": "Royal Ring"
+},
+{
+"id": "D2575",
+"ko": "왕실 기사 투구",
+"en": "Royal Knight Helm"
+},
+{
+"id": "D2576",
+"ko": "체력 900 회복 · 2병 나와요",
+"en": "Restores 900 HP · makes 2"
+},
+{
+"id": "D2577",
+"ko": "대장장이",
+"en": "Blacksmith"
+},
+{
+"id": "D2578",
+"ko": "연금술사",
+"en": "Alchemist"
+},
+{
+"id": "D2579",
+"ko": "개를 만들었어요",
+"en": "made"
+},
+{
+"id": "D2580",
+"ko": "재료나 골드가 모자라요 (",
+"en": "Not enough materials or gold ("
+},
+{
+"id": "D2581",
+"ko": "왕성 무기점",
+"en": "Castle Weapon Shop"
+},
+{
+"id": "D2582",
+"ko": "무기상 레오: 왕성 기사들도 여기서 칼을 사 가지. 직업에 맞는 걸 골라 봐!",
+"en": "Arms Dealer Leo: Even the castle knights buy their swords here. Pick one for your class!"
+},
+{
+"id": "D2583",
+"ko": "왕성 방어구점",
+"en": "Castle Armor Shop"
+},
+{
+"id": "D2584",
+"ko": "방어구 장인 미라: 판금이든 가죽이든 몸에 맞춰 줄게.",
+"en": "Armorsmith Mira: Plate or leather, I'll fit it to you."
+},
+{
+"id": "D2585",
+"ko": "왕성 잡화점",
+"en": "Castle General Store"
+},
+{
+"id": "D2586",
+"ko": "잡화상 펠릭스: 먼 길 가려면 물약은 넉넉히!",
+"en": "Merchant Felix: For a long road, bring plenty of potions!"
+},
+{
+"id": "D2587",
+"ko": "1개 사기 ·",
+"en": "Buy 1 ·"
+},
+{
+"id": "D2588",
+"ko": "G (가진 것",
+"en": "G (have"
+},
+{
+"id": "D2589",
+"ko": "1개를 샀어요 (-",
+"en": "Bought 1 (-"
+},
+{
+"id": "D2590",
+"ko": "남는 재료 팔기 →",
+"en": "Sell spare materials →"
+},
+{
+"id": "D2591",
+"ko": "1개 팔기 · +",
+"en": "Sell 1 · +"
+},
+{
+"id": "D2592",
+"ko": "1개를 팔았어요 (+",
+"en": "Sold 1 (+"
+},
+{
+"id": "D2593",
+"ko": "← 재료 사기",
+"en": "← Buy materials"
+},
+{
+"id": "D2594",
+"ko": "팔 재료를 골라요.",
+"en": "Choose materials to sell."
+},
+{
+"id": "D2595",
+"ko": "왕성 시장 재료예요.",
+"en": "Castle market materials."
+},
+{
+"id": "D2596",
+"ko": "(가진 골드",
+"en": "(gold"
+},
+{
+"id": "D2597",
+"ko": "밀수단 전투원",
+"en": "Smuggler Fighter"
+},
+{
+"id": "D2598",
+"ko": "밀수단 궁수",
+"en": "Smuggler Archer"
+},
+{
+"id": "D2599",
+"ko": "타락한 근위병",
+"en": "Corrupt Royal Guard"
+},
+{
+"id": "D2600",
+"ko": "왕실 비밀 경비병",
+"en": "Royal Secret Guard"
+},
+{
+"id": "D2601",
+"ko": "정예 왕실 친위대장",
+"en": "Elite Royal Guard Captain"
+},
+{
+"id": "D2602",
+"ko": "훈련 기사",
+"en": "Training Knight"
+},
+{
+"id": "D2603",
+"ko": "반격!",
+"en": "Counter!"
+},
+{
+"id": "D2604",
+"ko": "방패 막기",
+"en": "Shield Block"
+},
+{
+"id": "D2605",
+"ko": "방패 막기!",
+"en": "Shield Block!"
+},
+{
+"id": "D2606",
+"ko": "연속 베기!",
+"en": "Combo Slash!"
+},
+{
+"id": "D2607",
+"ko": "발각!",
+"en": "Spotted!"
+},
+{
+"id": "D2608",
+"ko": "망꾼에게 들켰어요! 밀수단이 몰려와요",
+"en": "A lookout spotted you! The smugglers are swarming in"
+},
+{
+"id": "D2609",
+"ko": "망꾼을 조용히 쓰러뜨림",
+"en": "Quietly took down the lookout"
+},
+{
+"id": "D2610",
+"ko": "정예 왕실 친위대장을 쓰러뜨렸어요",
+"en": "Defeated the Elite Royal Guard Captain"
+},
+{
+"id": "D2611",
+"ko": "왕성 가는 길 · 왕성 외곽",
+"en": "Road to the Castle · Castle Outskirts"
+},
+{
+"id": "D2612",
+"ko": "왕성으로 가는 동쪽 길이 무너진 갱목으로 막혀 있어요. 6장 '진동핵 거상'을 끝내면 열려요",
+"en": "The east road to the castle is blocked by collapsed timbers. It opens after finishing Ch.6 'Quake Core Colossus'"
+},
+{
+"id": "D2613",
+"ko": "폐광 입구 (버려진 광산)",
+"en": "Old Mine Entrance (Abandoned Mine)"
+},
+{
+"id": "D2614",
+"ko": "성문 경비병: \"멈춰라! 왕성에 들어가려면 성문 수비대장 브란 님께 검문을 받아야 한다.\"",
+"en": "Gate Guard: \"Halt! To enter the castle you must be inspected by Gate Captain Bran.\""
+},
+{
+"id": "D2615",
+"ko": "왕성 외곽 · 성문 밖",
+"en": "Castle Outskirts · Outside the Gate"
+},
+{
+"id": "D2616",
+"ko": "귀족 거리 · 왕궁 정원",
+"en": "Noble Street · Palace Garden"
+},
+{
+"id": "D2617",
+"ko": "골목 입구 순찰병: \"뒷골목은 위험하오. 볼일이 없다면 들어가지 마시오.\" (7장 '밀수 조직 조사'부터 들어갈 수 있어요)",
+"en": "Alley Patrol: \"The back alley is dangerous. Stay out if you have no business there.\" (Accessible from Ch.7 'Investigate the Smugglers')"
+},
+{
+"id": "D2618",
+"ko": "왕궁 근위병: \"왕궁은 허락받은 사람만 들어갈 수 있소.\" (귀족의 추천장이 있으면 들어갈 수 있어요)",
+"en": "Palace Guard: \"Only those with permission may enter the palace.\" (You can enter with a Noble's Recommendation)"
+},
+{
+"id": "D2619",
+"ko": "귀족 거리 · 왕궁 앞",
+"en": "Noble Street · Before the Palace"
+},
+{
+"id": "D2620",
+"ko": "단단히 잠긴 지하실 문이에요. 골목의 수상한 흔적을 더 찾아봐요 (흔적",
+"en": "A firmly locked cellar door. Look for more suspicious traces in the alley (traces"
+},
+{
+"id": "D2621",
+"ko": "낡은 창고 (지상)",
+"en": "Old Warehouse (ground floor)"
+},
+{
+"id": "D2622",
+"ko": "비밀 지하 통로 · 왕궁 비밀 회랑",
+"en": "Secret Underground Passage · Palace Secret Corridor"
+},
+{
+"id": "D2623",
+"ko": "녹슨 쇠창살 너머로 긴 지하 통로가 보여요. 지금은 열 수 없어요",
+"en": "Beyond the rusty iron bars you see a long underground passage. It can't be opened now"
+},
+{
+"id": "D2624",
+"ko": "쇠창살이 잠겨 있어요",
+"en": "The iron bars are locked"
+},
+{
+"id": "D2625",
+"ko": "왕성 지하",
+"en": "Castle Undercroft"
+},
+{
+"id": "D2626",
+"ko": "오래된 봉인 시설로 내려가는 계단이에요. 8장 '왕성 지하 던전'은 준비 중이에요",
+"en": "Stairs down to an old seal facility. Ch.8 'Castle Undercroft Dungeon' is in preparation"
+},
+{
+"id": "D2627",
+"ko": "기사단장이 지키는 계단이에요",
+"en": "Stairs guarded by the Knight Commander"
+},
+{
+"id": "D2628",
+"ko": "왕성 가는 길 (",
+"en": "Road to the Castle ("
+},
+{
+"id": "D2629",
+"ko": "지하 창고로 가려면 지하실 문을 열어야 해요. 수상한 흔적을 찾아요",
+"en": "To reach the underground storeroom, open the cellar door. Look for suspicious traces"
+},
+{
+"id": "D2630",
+"ko": "왕실 서고의 수상한 책장 뒤에 길이 있을 것 같아요",
+"en": "There seems to be a path behind the suspicious bookshelf in the Royal Library"
+},
+{
+"id": "D2631",
+"ko": "수상한 책장",
+"en": "Suspicious Bookshelf"
+},
+{
+"id": "D2632",
+"ko": "(부서진 상자 밑에 검은 가루가 흩어져 있어요. 손끝이 서늘해요 — 검은 수정 가루예요)",
+"en": "(Black powder is scattered under a broken crate. It chills your fingertips — black crystal dust)"
+},
+{
+"id": "D2633",
+"ko": "(상자 조각에 왕실 문장이 반쯤 긁혀 지워져 있어요)",
+"en": "(The royal crest on the crate fragment is half scratched off)"
+},
+{
+"id": "D2634",
+"ko": "(밀수 마차 바퀴 자국이 낡은 창고 쪽으로 이어져요. 바퀴가 아주 깊이 박혔어요 — 무거운 짐이에요)",
+"en": "(Smuggling wagon tracks lead to the old warehouse. The wheels sank deep — a heavy load)"
+},
+{
+"id": "D2635",
+"ko": "(검은 수정 보관함이 텅 비어 있어요. 뚜껑 안쪽에 '왕궁 서고로'라는 쪽지가 붙어 있어요)",
+"en": "(The black crystal case is empty. A note inside the lid says 'To the palace library')"
+},
+{
+"id": "D2636",
+"ko": "살펴보기",
+"en": "Examine"
+},
+{
+"id": "D2637",
+"ko": "책장 조사",
+"en": "Inspect bookshelf"
+},
+{
+"id": "D2638",
+"ko": "책장 틈으로 찬 바람이 새어 나와요. 하지만 여는 법을 모르겠어요 — 왕좌의 방 초상화와 기사단장 집무실을 먼저 살펴봐요",
+"en": "A cold draft leaks through a gap in the bookshelf. But you don't know how to open it — check the throne room portrait and the Knight Commander's office first"
+},
+{
+"id": "D2639",
+"ko": "수상한 흔적 조사",
+"en": "Inspect suspicious traces"
+},
+{
+"id": "D2640",
+"ko": "흔적",
+"en": "Trace"
+},
+{
+"id": "D2641",
+"ko": "흔적이 모두 낡은 창고 지하실 문을 가리켜요! 녹슨 자물쇠가 헐거워졌어요 — 들어갈 수 있어요",
+"en": "All the traces point to the old warehouse cellar door! The rusty lock has loosened — you can go in"
+},
+{
+"id": "D2642",
+"ko": "(지하 창고 책상 서랍 속 두꺼운 장부예요)",
+"en": "(A thick ledger in the desk drawer of the underground storeroom)"
+},
+{
+"id": "D2643",
+"ko": "'검은 수정 상자 열두 개 — 왕궁 서고로. 수령인: 의정관 카르벤.'",
+"en": "'Twelve crates of black crystal — to the palace library. Recipient: Councilor Karben.'"
+},
+{
+"id": "D2644",
+"ko": "검은 수정 상자 열두 개 — 왕궁 서고로. 수령인: 의정관 카르벤.'",
+"en": "Twelve crates of black crystal — to the palace library. Recipient: Councilor Karben.'"
+},
+{
+"id": "D2645",
+"ko": "'경비는 기사단이 서지 않게 할 것. 기사단장에게는 \"왕실 보관품\"이라고만 전할 것.'",
+"en": "'Keep the knights off guard duty. Tell the Knight Commander only \"royal holdings\".'"
+},
+{
+"id": "D2646",
+"ko": "경비는 기사단이 서지 않게 할 것. 기사단장에게는 \"왕실 보관품\"이라고만 전할 것.'",
+"en": "Keep the knights off guard duty. Tell the Knight Commander only \"royal holdings\".'"
+},
+{
+"id": "D2647",
+"ko": "(왕궁 안의 누군가가 검은 수정을 모으고 있어요)",
+"en": "(Someone inside the palace is collecting black crystal)"
+},
+{
+"id": "D2648",
+"ko": "이야기 물건: 밀수 장부",
+"en": "Story item: Smuggling Ledger"
+},
+{
+"id": "D2649",
+"ko": "밀수 장부 발견",
+"en": "Found the smuggling ledger"
+},
+{
+"id": "D2650",
+"ko": "(검은 수정 보관함 바닥에 왕실 문장 조각이 떨어져 있어요)",
+"en": "(A royal crest fragment lies at the bottom of the black crystal case)"
+},
+{
+"id": "D2651",
+"ko": "(이 상자들은 정말 왕궁에서 나온 거예요)",
+"en": "(These crates really did come from the palace)"
+},
+{
+"id": "D2652",
+"ko": "왕실 문장 조각 1개를 주웠어요",
+"en": "Picked up 1 Royal Crest Fragment"
+},
+{
+"id": "D2653",
+"ko": "국왕의 초상화",
+"en": "Portrait of the King"
+},
+{
+"id": "D2654",
+"ko": "(커다란 국왕의 초상화예요. 액자 아래 왕실 문장이 새겨져 있어요)",
+"en": "(A huge portrait of the king. The royal crest is carved below the frame)"
+},
+{
+"id": "D2655",
+"ko": "(문장의 한가운데 보석이 빠져 있어요. 같은 문장이 서고 쪽 벽에도 있었던 것 같아요)",
+"en": "(The gem in the center of the crest is missing. You think you saw the same crest on the library wall)"
+},
+{
+"id": "D2656",
+"ko": "(기사단장 집무실 책상 위에 봉인된 서신이 놓여 있어요)",
+"en": "(A sealed letter lies on the Knight Commander's desk)"
+},
+{
+"id": "D2657",
+"ko": "'기사단장 카이렌에게. 서고 비밀 회랑은 왕실 보관품을 지키는 곳이니 누구도 들이지 말 것. — 의정관 카르벤'",
+"en": "'To Knight Commander Kairen. The library's secret corridor guards the royal holdings; let no one in. — Councilor Karben'"
+},
+{
+"id": "D2658",
+"ko": "기사단장 카이렌에게. 서고 비밀 회랑은 왕실 보관품을 지키는 곳이니 누구도 들이지 말 것. — 의정관 카르벤'",
+"en": "To Knight Commander Kairen. The library's secret corridor guards the royal holdings; let no one in. — Councilor Karben'"
+},
+{
+"id": "D2659",
+"ko": "(서신 끝에 작은 그림: 책장 셋째 칸, 왕실 문장을 누르라)",
+"en": "(A small drawing at the end of the letter: third shelf, press the royal crest)"
+},
+{
+"id": "D2660",
+"ko": "이야기 물건: 의정관의 서신",
+"en": "Story item: Councilor's Letter"
+},
+{
+"id": "D2661",
+"ko": "책장 셋째 칸의 문장을 누르자 책장이 옆으로 밀렸어요! 숨은 비밀 회랑이에요",
+"en": "You pressed the crest on the third shelf and the bookshelf slid aside! A hidden secret corridor"
+},
+{
+"id": "D2662",
+"ko": "허수아비 연속 공격",
+"en": "Scarecrow Combo"
+},
+{
+"id": "D2663",
+"ko": "회피 훈련",
+"en": "Dodge Training"
+},
+{
+"id": "D2664",
+"ko": "모의 전투",
+"en": "Mock Battle"
+},
+{
+"id": "D2665",
+"ko": "이미 훈련 중이에요",
+"en": "Already training"
+},
+{
+"id": "D2666",
+"ko": "허수아비 앞",
+"en": "In front of the scarecrow"
+},
+{
+"id": "D2667",
+"ko": "허수아비 앞에 서서 공격하면 시작해요! 20초 동안 최대한 많이 때려요",
+"en": "Stand in front of the scarecrow and attack to start! Hit as much as you can in 20 seconds"
+},
+{
+"id": "D2668",
+"ko": "회피 훈련 원 안으로 들어가면 시작해요! 바닥 경고를 25초 동안 피해요 (맞아도 다치지 않아요)",
+"en": "Step inside the dodge training ring to start! Dodge the ground warnings for 25 seconds (you won't get hurt)"
+},
+{
+"id": "D2669",
+"ko": "모의 전투 시작! 훈련 기사를 빨리 이길수록 좋은 등급이에요 (훈련 기사는 다치지 않아요)",
+"en": "Mock battle start! The faster you beat the training knight, the better the grade (the knight won't get hurt)"
+},
+{
+"id": "D2670",
+"ko": "훈련 중단:",
+"en": "Training stopped:"
+},
+{
+"id": "D2671",
+"ko": "다음에 다시 해 봐요",
+"en": "Try again next time"
+},
+{
+"id": "D2672",
+"ko": "훈련",
+"en": "Training"
+},
+{
+"id": "D2673",
+"ko": "등급",
+"en": "Grade"
+},
+{
+"id": "D2674",
+"ko": "피해",
+"en": "Damage"
+},
+{
+"id": "D2675",
+"ko": "(공격력의",
+"en": "(ATK ×"
+},
+{
+"id": "D2676",
+"ko": "배)",
+"en": ")"
+},
+{
+"id": "D2677",
+"ko": "맞은 횟수",
+"en": "Hits taken"
+},
+{
+"id": "D2678",
+"ko": "번",
+"en": "times"
+},
+{
+"id": "D2679",
+"ko": "걸린 시간",
+"en": "Time taken"
+},
+{
+"id": "D2680",
+"ko": "등급!",
+"en": "Grade!"
+},
+{
+"id": "D2681",
+"ko": "교관 하르덴",
+"en": "Instructor Harden"
+},
+{
+"id": "D2682",
+"ko": "결과:",
+"en": "Result:"
+},
+{
+"id": "D2683",
+"ko": "· 훈련 증표",
+"en": "· Training Tokens"
+},
+{
+"id": "D2684",
+"ko": "· 경험치",
+"en": "· EXP"
+},
+{
+"id": "D2685",
+"ko": "· 왕성강 1",
+"en": "· Castle Steel 1"
+},
+{
+"id": "D2686",
+"ko": "훌륭하군! 기사단에 들어와도 되겠어.",
+"en": "Excellent! You could join the Knights."
+},
+{
+"id": "D2687",
+"ko": "아직 멀었군. 몇 번이고 다시 와.",
+"en": "Still a long way to go. Come back as often as you like."
+},
+{
+"id": "D2688",
+"ko": "좋아, 꾸준히 하면 더 나아질 거야.",
+"en": "Good, keep at it and you'll get better."
+},
+{
+"id": "D2689",
+"ko": "쓰러졌어요",
+"en": "You fell"
+},
+{
+"id": "D2690",
+"ko": "훈련장을 벗어났어요",
+"en": "You left the training ground"
+},
+{
+"id": "D2691",
+"ko": "허수아비를 때리지 않아 훈련이 끝났어요",
+"en": "Training ended because you stopped hitting the scarecrow"
+},
+{
+"id": "D2692",
+"ko": "시작! 바닥 경고를 피해요",
+"en": "Start! Dodge the ground warnings"
+},
+{
+"id": "D2693",
+"ko": "맞음! (",
+"en": "Hit! ("
+},
+{
+"id": "D2694",
+"ko": "상대가 사라졌어요",
+"en": "Your opponent disappeared"
+},
+{
+"id": "D2695",
+"ko": "훈련 기사: \"오늘은 여기까지! 숨 좀 돌리게.\"",
+"en": "Training Knight: \"That's enough for today! Catch your breath.\""
+},
+{
+"id": "D2696",
+"ko": "시간이 다 됐어요",
+"en": "Time's up"
+},
+{
+"id": "D2697",
+"ko": "항복!",
+"en": "I yield!"
+},
+{
+"id": "D2698",
+"ko": "막음!",
+"en": "Blocked!"
+},
+{
+"id": "D2699",
+"ko": "…멈춰라. 여기까지 오다니, 서고의 책장을 연 건가.",
+"en": "…Halt. You came this far — so you opened the library bookshelf."
+},
+{
+"id": "D2700",
+"ko": "나는 왕국 기사단장 카이렌. 이 회랑 아래를 지키라는 왕명을 받았다.",
+"en": "I am Kairen, Knight Commander of the kingdom. I was ordered by royal command to guard what lies beneath this corridor."
+},
+{
+"id": "D2701",
+"ko": "네가 무엇을 찾는지는 묻지 않겠다. 조사를 그만두고 돌아가라.",
+"en": "I won't ask what you seek. Stop your investigation and turn back."
+},
+{
+"id": "D2702",
+"ko": "…돌아가지 않겠다면, 검으로 증명해라!",
+"en": "…If you won't turn back, prove yourself with your sword!"
+},
+{
+"id": "D2703",
+"ko": "기사단장 카이렌과의 결투! 결투의 방 쇠창살이 닫혔어요",
+"en": "Duel with Knight Commander Kairen! The bars of the dueling chamber have closed"
+},
+{
+"id": "D2704",
+"ko": "2단계! 연속 베기·검기·회전 베기",
+"en": "Phase 2! Combo slashes, sword waves, spin slash"
+},
+{
+"id": "D2705",
+"ko": "카이렌: \"제법이군. 이제부터는 진심이다!\"",
+"en": "Kairen: \"Not bad. Now I'm serious!\""
+},
+{
+"id": "D2706",
+"ko": "3단계! 기사의 결의",
+"en": "Phase 3! The Knight's Resolve"
+},
+{
+"id": "D2707",
+"ko": "카이렌: \"왕국을 위해… 여기서 물러설 수는 없다!\" — 공격이 빨라져요",
+"en": "Kairen: \"For the kingdom… I cannot back down here!\" — his attacks get faster"
+},
+{
+"id": "D2708",
+"ko": "베기!",
+"en": "Slash!"
+},
+{
+"id": "D2709",
+"ko": "방패 밀치기!",
+"en": "Shield Push!"
+},
+{
+"id": "D2710",
+"ko": "밀려났다!",
+"en": "Knocked back!"
+},
+{
+"id": "D2711",
+"ko": "돌진! 옆으로 피해요",
+"en": "Charge! Dodge sideways"
+},
+{
+"id": "D2712",
+"ko": "반격 자세! 지금은 때리지 마세요",
+"en": "Counter stance! Don't hit him now"
+},
+{
+"id": "D2713",
+"ko": "반격 자세",
+"en": "Counter Stance"
+},
+{
+"id": "D2714",
+"ko": "검기! 줄 밖으로",
+"en": "Sword wave! Get out of the line"
+},
+{
+"id": "D2715",
+"ko": "일직선 검기 3번!",
+"en": "Three straight sword waves!"
+},
+{
+"id": "D2716",
+"ko": "회전 베기! 멀리 떨어져요",
+"en": "Spin slash! Stay far away"
+},
+{
+"id": "D2717",
+"ko": "방어 강화! 잠깐 피해가 반으로 줄어요",
+"en": "Defense up! Damage is halved briefly"
+},
+{
+"id": "D2718",
+"ko": "필살기! 큰 원 밖으로",
+"en": "Ultimate! Get outside the big circle"
+},
+{
+"id": "D2719",
+"ko": "필살!",
+"en": "Ultimate!"
+},
+{
+"id": "D2720",
+"ko": "큰 빈틈!",
+"en": "Big opening!"
+},
+{
+"id": "D2721",
+"ko": "첫 결투 승리!",
+"en": "First duel victory!"
+},
+{
+"id": "D2722",
+"ko": "카이렌 첫 결투 보상: 기사단장의 인장·왕실 비밀 통로 열쇠·왕실 문장 조각 3·2500골드. 왕성 지하로 가는 길과 지하 통로가 열렸어요",
+"en": "Kairen first duel reward: Knight Commander's Seal, Royal Secret Passage Key, Royal Crest Fragment 3, 2500 gold. The way to the Castle Undercroft and the underground passage are open"
+},
+{
+"id": "D2723",
+"ko": "카이렌과 다시 겨뤄 이겼어요: 훈련 증표 4·왕실 문장 조각·왕성강 2·정제 마력석·800골드",
+"en": "You beat Kairen again: Training Token 4, Royal Crest Fragment, Castle Steel 2, Refined Mana Stone, 800 gold"
+},
+{
+"id": "D2724",
+"ko": "(카이렌이 검을 내리고 한쪽 무릎을 꿇어요)",
+"en": "(Kairen lowers his sword and kneels on one knee)"
+},
+{
+"id": "D2725",
+"ko": "…그만. 내가 졌다.",
+"en": "…Enough. I lose."
+},
+{
+"id": "D2726",
+"ko": "…또 내가 졌군. 자네 검은 올 때마다 날카로워지는군.",
+"en": "…I lost again. Your blade gets sharper every time."
+},
+{
+"id": "D2727",
+"ko": "기사단의 훈련 증표다. 가져가게.",
+"en": "A knight training token. Take it."
+},
+{
+"id": "D2728",
+"ko": "성문 수비대장 브란",
+"en": "Gate Captain Bran"
+},
+{
+"id": "D2729",
+"ko": "왕성 성문 수비대장 브란이오. 수상한 자는 한 발짝도 못 들어가오.",
+"en": "I'm Bran, captain of the castle gate. No suspicious person gets a single step inside."
+},
+{
+"id": "D2730",
+"ko": "자네 이야기는 들었소. 광장 쪽은 평화롭지만, 뒷골목은 조심하시오.",
+"en": "I've heard about you. The square is peaceful, but be careful in the back alley."
+},
+{
+"id": "D2731",
+"ko": "자네 덕에 성문 일이 한결 수월해졌소.",
+"en": "Thanks to you, gate duty has gotten much easier."
+},
+{
+"id": "D2732",
+"ko": "왕국의 공로자께 경례!",
+"en": "Salute to the hero of the kingdom!"
+},
+{
+"id": "D2733",
+"ko": "성문 경비병",
+"en": "Gate Guard"
+},
+{
+"id": "D2734",
+"ko": "멈춰라! 검문을 받았는가?",
+"en": "Halt! Have you been inspected?"
+},
+{
+"id": "D2735",
+"ko": "지나가도 좋소.",
+"en": "You may pass."
+},
+{
+"id": "D2736",
+"ko": "왕성 협력자시군요. 수고가 많으십니다.",
+"en": "A castle ally. Thank you for your hard work."
+},
+{
+"id": "D2737",
+"ko": "성벽 위 감시탑에선 광산 쪽 길까지 보이지.",
+"en": "From the watchtower on the wall you can see all the way to the mine road."
+},
+{
+"id": "D2738",
+"ko": "요즘 밤마다 성 밖으로 짐마차가 드나든다는 소문이 있어.",
+"en": "Rumor has it wagons go in and out of the castle every night lately."
+},
+{
+"id": "D2739",
+"ko": "순찰 경비병",
+"en": "Patrol Guard"
+},
+{
+"id": "D2740",
+"ko": "성문 앞 광장 순찰 중이오.",
+"en": "Patrolling the gate square."
+},
+{
+"id": "D2741",
+"ko": "행상인 오르소",
+"en": "Peddler Orso"
+},
+{
+"id": "D2742",
+"ko": "좋은 가죽과 천이 있소!",
+"en": "I've got fine leather and cloth!"
+},
+{
+"id": "D2743",
+"ko": "짐 나르는 일꾼",
+"en": "Porter"
+},
+{
+"id": "D2744",
+"ko": "비켜요, 비켜! 짐 지나가요!",
+"en": "Make way, make way! Cargo coming through!"
+},
+{
+"id": "D2745",
+"ko": "아, 모험가 양반. 오늘도 짐이 산더미네.",
+"en": "Ah, adventurer. A mountain of cargo again today."
+},
+{
+"id": "D2746",
+"ko": "떠돌이 상인",
+"en": "Wandering Merchant"
+},
+{
+"id": "D2747",
+"ko": "왕성 안은 물건값이 두 배야. 그래도 사람은 늘 북적이지.",
+"en": "Prices inside the castle are double. Still, it's always crowded."
+},
+{
+"id": "D2748",
+"ko": "꽃 파는 아이 리나",
+"en": "Flower Girl Rina"
+},
+{
+"id": "D2749",
+"ko": "꽃 사세요~ 성 밖 꽃밭에서 땄어요!",
+"en": "Flowers for sale~ Picked from the field outside the castle!"
+},
+{
+"id": "D2750",
+"ko": "언니(오빠), 꽃밭에 예쁜 꽃 또 피었어요!",
+"en": "More pretty flowers bloomed in the flower field!"
+},
+{
+"id": "D2751",
+"ko": "순례자",
+"en": "Pilgrim"
+},
+{
+"id": "D2752",
+"ko": "광산 쪽에서 왔다고? 그 길로 오는 사람은 드물지.",
+"en": "You came from the mine? Few people come by that road."
+},
+{
+"id": "D2753",
+"ko": "성문 게시판에 '검은 수정을 보면 신고할 것'이라고 붙어 있더군.",
+"en": "The gate board says 'Report any black crystal you see'."
+},
+{
+"id": "D2754",
+"ko": "무기상 레오",
+"en": "Arms Dealer Leo"
+},
+{
+"id": "D2755",
+"ko": "방어구 장인 미라",
+"en": "Armorsmith Mira"
+},
+{
+"id": "D2756",
+"ko": "왕성 대장장이 토르",
+"en": "Castle Blacksmith Thor"
+},
+{
+"id": "D2757",
+"ko": "강화사 세린",
+"en": "Enhancer Serin"
+},
+{
+"id": "D2758",
+"ko": "잡화상 펠릭스",
+"en": "Merchant Felix"
+},
+{
+"id": "D2759",
+"ko": "연금술사 노바",
+"en": "Alchemist Nova"
+},
+{
+"id": "D2760",
+"ko": "요리사 한나",
+"en": "Cook Hanna"
+},
+{
+"id": "D2761",
+"ko": "창고지기 바스",
+"en": "Storekeeper Bas"
+},
+{
+"id": "D2762",
+"ko": "여관 주인 고든",
+"en": "Innkeeper Gordon"
+},
+{
+"id": "D2763",
+"ko": "길드 접수원 엘리",
+"en": "Guild Clerk Ellie"
+},
+{
+"id": "D2764",
+"ko": "시장 상인 마르타",
+"en": "Market Merchant Martha"
+},
+{
+"id": "D2765",
+"ko": "과일 장수",
+"en": "Fruit Seller"
+},
+{
+"id": "D2766",
+"ko": "사과 하나 사 가요! …돈이 없다고? 그럼 구경만.",
+"en": "Buy an apple! …No money? Then just look."
+},
+{
+"id": "D2767",
+"ko": "단골이니까 하나 덤이야!",
+"en": "You're a regular, so here's one extra!"
+},
+{
+"id": "D2768",
+"ko": "천 장수",
+"en": "Cloth Seller"
+},
+{
+"id": "D2769",
+"ko": "왕궁에서 쓰는 천은 다 우리 가게 거야. 요즘 의정관 댁에서 검은 천을 잔뜩 사 갔지.",
+"en": "All the cloth used in the palace comes from my shop. Lately the Councilor's house bought loads of black cloth."
+}
+]

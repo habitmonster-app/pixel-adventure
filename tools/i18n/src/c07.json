@@ -1,0 +1,1547 @@
+[
+{
+"id": "D2770",
+"ko": "광석 상인",
+"en": "Ore Merchant"
+},
+{
+"id": "D2771",
+"ko": "광장 시민",
+"en": "Citizen"
+},
+{
+"id": "D2772",
+"ko": "분수 물이 참 맑지? 왕성의 자랑이야.",
+"en": "The fountain water is so clear, isn't it? The castle's pride."
+},
+{
+"id": "D2773",
+"ko": "요즘 기사단 순찰이 부쩍 늘었어.",
+"en": "Knight patrols have really increased lately."
+},
+{
+"id": "D2774",
+"ko": "당신이 뒷골목 밀수단을 쫓아냈다면서? 고마워!",
+"en": "They say you drove off the smugglers in the back alley? Thank you!"
+},
+{
+"id": "D2775",
+"ko": "장 보는 부인",
+"en": "Shopping Lady"
+},
+{
+"id": "D2776",
+"ko": "물건값이 또 올랐어. 검은 수정 때문이래나 뭐래나.",
+"en": "Prices went up again. Something about black crystal."
+},
+{
+"id": "D2777",
+"ko": "심부름하는 소년",
+"en": "Errand Boy"
+},
+{
+"id": "D2778",
+"ko": "길드에 편지 갖다주는 중이에요!",
+"en": "I'm delivering a letter to the guild!"
+},
+{
+"id": "D2779",
+"ko": "형(누나)은 훈련장 가 봤어요? 나도 커서 기사가 될 거예요!",
+"en": "Have you been to the training ground? I'm going to be a knight when I grow up!"
+},
+{
+"id": "D2780",
+"ko": "짐꾼",
+"en": "Porter"
+},
+{
+"id": "D2781",
+"ko": "남쪽 주택가 쪽은 조용해. 동쪽 골목만 빼고.",
+"en": "The south residences are quiet. Except the east alley."
+},
+{
+"id": "D2782",
+"ko": "산책하는 귀부인",
+"en": "Strolling Lady"
+},
+{
+"id": "D2783",
+"ko": "어머, 모험가인가요? 조심하세요.",
+"en": "Oh, an adventurer? Be careful."
+},
+{
+"id": "D2784",
+"ko": "광장 분수는 왕궁 정원 분수와 물길이 이어져 있대요.",
+"en": "They say the square fountain shares a waterway with the palace garden fountain."
+},
+{
+"id": "D2785",
+"ko": "광장 순찰병",
+"en": "Square Patrol"
+},
+{
+"id": "D2786",
+"ko": "기사단장님 명령으로 광장 순찰을 늘렸소.",
+"en": "By the Knight Commander's order, we've increased square patrols."
+},
+{
+"id": "D2787",
+"ko": "하나! 둘! …허수아비는 대답이 없어서 좋아.",
+"en": "One! Two! …The nice thing about scarecrows is they don't talk back."
+},
+{
+"id": "D2788",
+"ko": "교관님 눈에 띄면 큰일 나. 열심히 하는 척해.",
+"en": "If the instructor notices you, you're in trouble. Pretend to work hard."
+},
+{
+"id": "D2789",
+"ko": "당신 훈련 기록 봤어요. 대단하던데요!",
+"en": "I saw your training records. Impressive!"
+},
+{
+"id": "D2790",
+"ko": "달리기 훈련 기사",
+"en": "Running Knight"
+},
+{
+"id": "D2791",
+"ko": "헉… 헉… 열 바퀴째…",
+"en": "Huff… huff… lap ten…"
+},
+{
+"id": "D2792",
+"ko": "궁술 연습생",
+"en": "Archery Trainee"
+},
+{
+"id": "D2793",
+"ko": "활은 도적들이 더 잘 쏘더라. 나는 칼이 좋아.",
+"en": "Rogues are better with bows. I prefer swords."
+},
+{
+"id": "D2794",
+"ko": "대련 순번 기사",
+"en": "Sparring Knight"
+},
+{
+"id": "D2795",
+"ko": "모의 전투장은 교관님께 말씀드리면 쓸 수 있어요.",
+"en": "You can use the mock battle ground if you ask the instructor."
+},
+{
+"id": "D2796",
+"ko": "왕궁 근위병",
+"en": "Palace Guard"
+},
+{
+"id": "D2797",
+"ko": "추천장을 확인했소. 들어가시오.",
+"en": "Recommendation confirmed. Enter."
+},
+{
+"id": "D2798",
+"ko": "왕궁은 허락받은 사람만 들어갈 수 있소.",
+"en": "Only those with permission may enter the palace."
+},
+{
+"id": "D2799",
+"ko": "기사단장 카이렌 님은 왕궁 안에 계시오. 요즘은 밤에도 회랑을 지키시지.",
+"en": "Knight Commander Kairen is inside the palace. Lately he guards the corridor even at night."
+},
+{
+"id": "D2800",
+"ko": "귀족 엘라인 부인",
+"en": "Lady Elaine"
+},
+{
+"id": "D2801",
+"ko": "로웬 백작",
+"en": "Count Rowen"
+},
+{
+"id": "D2802",
+"ko": "왕궁 시종",
+"en": "Palace Attendant"
+},
+{
+"id": "D2803",
+"ko": "바쁘니 나중에 말씀하세요.",
+"en": "I'm busy, talk to me later."
+},
+{
+"id": "D2804",
+"ko": "의정관님 심부름이 요즘 부쩍 많아졌어요.",
+"en": "The Councilor has been sending me on so many errands lately."
+},
+{
+"id": "D2805",
+"ko": "산책하는 귀족",
+"en": "Strolling Noble"
+},
+{
+"id": "D2806",
+"ko": "흠, 평민이 귀족 거리에 무슨 일이지?",
+"en": "Hmm, what business does a commoner have on Noble Street?"
+},
+{
+"id": "D2807",
+"ko": "그대가 소문의 모험가로군.",
+"en": "So you're the adventurer everyone's talking about."
+},
+{
+"id": "D2808",
+"ko": "왕성 협력자라… 언제 우리 저택에 차라도 마시러 오게.",
+"en": "A castle ally… come have tea at our mansion sometime."
+},
+{
+"id": "D2809",
+"ko": "왕국의 공로자를 뵙게 되어 영광이오.",
+"en": "It's an honor to meet the hero of the kingdom."
+},
+{
+"id": "D2810",
+"ko": "귀족 아가씨",
+"en": "Young Noblewoman"
+},
+{
+"id": "D2811",
+"ko": "정원 벚꽃이 한창이에요. 꽃은 마음대로 따면 안 돼요!",
+"en": "The garden cherry blossoms are in full bloom. You mustn't pick flowers as you please!"
+},
+{
+"id": "D2812",
+"ko": "귀족 거리 순찰병",
+"en": "Noble Street Patrol"
+},
+{
+"id": "D2813",
+"ko": "귀족 거리에서 소란 피우지 마시오.",
+"en": "Don't cause a commotion on Noble Street."
+},
+{
+"id": "D2814",
+"ko": "정보상 루크",
+"en": "Informant Luke"
+},
+{
+"id": "D2815",
+"ko": "왕궁 안에서는 조용히.",
+"en": "Quiet inside the palace."
+},
+{
+"id": "D2816",
+"ko": "큰 회랑 끝이 왕좌의 방이오. 국왕 폐하는 지금 지방 순행 중이시오.",
+"en": "The end of the great hall is the throne room. His Majesty is currently touring the provinces."
+},
+{
+"id": "D2817",
+"ko": "시종장",
+"en": "Chamberlain"
+},
+{
+"id": "D2818",
+"ko": "왕궁 손님이시군요. 서고와 집무실은 함부로 들어가면 안 됩니다.",
+"en": "You're a palace guest. Don't wander into the library or offices."
+},
+{
+"id": "D2819",
+"ko": "의정관 카르벤 님은 서고에서 오래 머무르시지요.",
+"en": "Councilor Karben spends a long time in the library."
+},
+{
+"id": "D2820",
+"ko": "왕실 사서",
+"en": "Royal Librarian"
+},
+{
+"id": "D2821",
+"ko": "서고에서는 정숙.",
+"en": "Silence in the library."
+},
+{
+"id": "D2822",
+"ko": "서쪽 벽 책장은 의정관님 전용이에요. 아무도 손대면 안 된대요.",
+"en": "The west wall bookshelf is for the Councilor only. Nobody is allowed to touch it."
+},
+{
+"id": "D2823",
+"ko": "검은 수정? 쉿… 밤마다 왕실 문장이 찍힌 상자가 동쪽 뒷골목으로 들어간대.",
+"en": "Black crystal? Shh… every night crates bearing the royal crest go into the east back alley."
+},
+{
+"id": "D2824",
+"ko": "누가 받는지는 몰라. 다만 상자를 나르는 놈들 옷에 검은 가루가 묻어 있더라고.",
+"en": "I don't know who receives them. But the guys carrying them had black dust on their clothes."
+},
+{
+"id": "D2825",
+"ko": "밤늦게 기사단 사람들이 술 마시며 그러더군. 기사단장님이 요즘 밤마다 혼자 왕궁 회랑을 지키신다고.",
+"en": "Late at night some knights were drinking and saying the Knight Commander guards the palace corridor alone every night lately."
+},
+{
+"id": "D2826",
+"ko": "왕실 보관품을 지킨다나. 무슨 보관품인지는 기사들도 모른대.",
+"en": "Guarding royal holdings, apparently. Even the knights don't know what holdings."
+},
+{
+"id": "D2827",
+"ko": "길드에도 이상한 의뢰가 들어왔어요. '광산 쪽 길에서 짐마차 호위' — 의뢰인 이름은 비어 있고, 돈은 의정관 댁에서 나왔대요.",
+"en": "The guild got a strange request too. 'Escort a wagon on the mine road' — the client's name was blank, and the money came from the Councilor's house."
+},
+{
+"id": "D2828",
+"ko": "훈련장 교관 하르덴 님이라면 기사단 사정을 잘 알 거예요.",
+"en": "Instructor Harden at the training ground would know the knights' situation well."
+},
+{
+"id": "D2829",
+"ko": "소문 듣기",
+"en": "Hear rumors"
+},
+{
+"id": "D2830",
+"ko": "소문",
+"en": "Rumor"
+},
+{
+"id": "D2831",
+"ko": "🔍 검은 수정 소문 묻기",
+"en": "🔍 Ask about black crystal rumors"
+},
+{
+"id": "D2832",
+"ko": "당신의 왕성 평판: '",
+"en": "Your castle reputation: '"
+},
+{
+"id": "D2833",
+"ko": "점)",
+"en": "pts)"
+},
+{
+"id": "D2834",
+"ko": "· 다음 '",
+"en": "· next '"
+},
+{
+"id": "D2835",
+"ko": "'까지",
+"en": "' in"
+},
+{
+"id": "D2836",
+"ko": "까지",
+"en": "up to"
+},
+{
+"id": "D2837",
+"ko": "· 가장 높은 단계예요!",
+"en": "· highest rank!"
+},
+{
+"id": "D2838",
+"ko": "평판은 왕성 퀘스트·곁다리 부탁·기사단 훈련·조사·밀수단 처치로 올라요.",
+"en": "Reputation rises through castle quests, side requests, knight training, investigations, and defeating smugglers."
+},
+{
+"id": "D2839",
+"ko": "평판이 오르면 사람들 대화가 바뀌고 새 부탁이 생겨요. (메인 이야기는 평판과 상관없이 진행돼요)",
+"en": "As reputation rises, people's dialogue changes and new requests appear. (The main story progresses regardless of reputation)"
+},
+{
+"id": "D2840",
+"ko": "통행증은 잘 가지고 있소? 왕성 안에서 소란은 피우지 마시오.",
+"en": "Got your pass? Don't cause trouble inside the castle."
+},
+{
+"id": "D2841",
+"ko": "검문이오. 어디서 왔소?",
+"en": "Inspection. Where are you from?"
+},
+{
+"id": "D2842",
+"ko": "검문 받기",
+"en": "Get inspected"
+},
+{
+"id": "D2843",
+"ko": "왕성 평판 묻기",
+"en": "Ask about castle reputation"
+},
+{
+"id": "D2844",
+"ko": "이야기 듣기",
+"en": "Hear their story"
+},
+{
+"id": "D2845",
+"ko": "왕성 시장 재료는 내가 제일 싸게 팔아!",
+"en": "I sell castle market materials the cheapest!"
+},
+{
+"id": "D2846",
+"ko": "재료 사기·팔기",
+"en": "Buy · sell materials"
+},
+{
+"id": "D2847",
+"ko": "무기상 레오: 왕성 기사들도 여기서 칼을 사 가지.",
+"en": "Arms Dealer Leo: Even the castle knights buy their swords here."
+},
+{
+"id": "D2848",
+"ko": "무기 사기·팔기",
+"en": "Buy · sell weapons"
+},
+{
+"id": "D2849",
+"ko": "방어구 사기·팔기",
+"en": "Buy · sell armor"
+},
+{
+"id": "D2850",
+"ko": "물약 사기·팔기",
+"en": "Buy · sell potions"
+},
+{
+"id": "D2851",
+"ko": "왕성 대장간이오. 왕성강만 있으면 기사단 장비도 만들어 주지.",
+"en": "This is the castle smithy. With castle steel I can even make knight gear."
+},
+{
+"id": "D2852",
+"ko": "왕성 제작 (장비·장신구·상급 회복약)",
+"en": "Castle Crafting (gear, accessories, superior healing potions)"
+},
+{
+"id": "D2853",
+"ko": "왕성강 제련 ×1 (",
+"en": "Smelt Castle Steel ×1 ("
+},
+{
+"id": "D2854",
+"ko": "왕성강 제련 ×5",
+"en": "Smelt Castle Steel ×5"
+},
+{
+"id": "D2855",
+"ko": "강화소로 가기 (옆집)",
+"en": "Go to the enhancer (next door)"
+},
+{
+"id": "D2856",
+"ko": "왕성 강화소예요. 강화주문서 1장(+6부터 2장)으로 한 번 강화해요 (+10까지 · 실패하면 -1 · 장비는 절대 안 깨져요).",
+"en": "The castle enhancer. Each enhance uses 1 Enhance Scroll (2 from +6) (up to +10 · -1 on failure · gear never breaks)."
+},
+{
+"id": "D2857",
+"ko": "장비 강화하기",
+"en": "Enhance gear"
+},
+{
+"id": "D2858",
+"ko": "연금술사 노바: 수정과 약초로 못 만드는 건 없지.",
+"en": "Alchemist Nova: There's nothing I can't make with crystals and herbs."
+},
+{
+"id": "D2859",
+"ko": "정제 마력석 만들기 ×1 (",
+"en": "Make Refined Mana Stone ×1 ("
+},
+{
+"id": "D2860",
+"ko": "정제 마력석 ×3",
+"en": "Refined Mana Stone ×3"
+},
+{
+"id": "D2861",
+"ko": "상급 회복약·왕성 제작 보기",
+"en": "View superior healing potions · castle crafting"
+},
+{
+"id": "D2862",
+"ko": "요리사 한나: 배가 든든해야 싸움도 잘하지!",
+"en": "Cook Hanna: A full stomach makes for a good fight!"
+},
+{
+"id": "D2863",
+"ko": "요리하기",
+"en": "Cook"
+},
+{
+"id": "D2864",
+"ko": "창고지기 바스: 샘빛 마을 창고와 같은 창고예요. 어디서 맡겨도 같이 쓰여요.",
+"en": "Storekeeper Bas: Same storage as Springlight Village. Store anywhere and use it everywhere."
+},
+{
+"id": "D2865",
+"ko": "여관 주인 고든: 왕성 여관에 온 걸 환영하오!",
+"en": "Innkeeper Gordon: Welcome to the castle inn!"
+},
+{
+"id": "D2866",
+"ko": "쉬기 (체력·마나 회복 · 저장)",
+"en": "Rest (restore HP & MP · save)"
+},
+{
+"id": "D2867",
+"ko": "왕성 모험가 길드예요. 게시판에서 할 일을 확인해요.",
+"en": "The castle adventurers' guild. Check the board for tasks."
+},
+{
+"id": "D2868",
+"ko": "왕성 평판 보기",
+"en": "View castle reputation"
+},
+{
+"id": "D2869",
+"ko": "교관 하르덴: 기사단 훈련장이다. 전사든 도적이든 마법사든 훈련은 누구나 받을 수 있지.",
+"en": "Instructor Harden: This is the knights' training ground. Warrior, rogue, or mage — anyone can train."
+},
+{
+"id": "D2870",
+"ko": "(최고 기록:",
+"en": "(Best:"
+},
+{
+"id": "D2871",
+"ko": "교관과 이야기하기",
+"en": "Talk to the instructor"
+},
+{
+"id": "D2872",
+"ko": "광장에서 소문을 듣고 왔다고? 기사단 사정이 궁금한 모양이군.",
+"en": "You heard rumors in the square? Curious about the knights, I see."
+},
+{
+"id": "D2873",
+"ko": "좋아, 먼저 실력을 보여 줘. 훈련 하나를 해 보게. 등급에 따라 보상도 주지.",
+"en": "Good, show me your skill first. Try one training. You'll get rewards based on your grade."
+},
+{
+"id": "D2874",
+"ko": "허수아비 연속 공격 (20초)",
+"en": "Scarecrow Combo (20s)"
+},
+{
+"id": "D2875",
+"ko": "회피 훈련 (25초 · 바닥 경고 피하기)",
+"en": "Dodge Training (25s · dodge ground warnings)"
+},
+{
+"id": "D2876",
+"ko": "모의 전투 (훈련 기사와 대련)",
+"en": "Mock Battle (spar with a training knight)"
+},
+{
+"id": "D2877",
+"ko": "훈련 증표 교환 (가진 것",
+"en": "Trade Training Tokens (have"
+},
+{
+"id": "D2878",
+"ko": "귀족 엘라인 부인:",
+"en": "Lady Elaine:"
+},
+{
+"id": "D2879",
+"ko": "의정관 일은 조심하세요. 그분은 왕궁 서고에 자주 머물러요.",
+"en": "Be careful with the Councilor. He often stays in the palace library."
+},
+{
+"id": "D2880",
+"ko": "어머, 낯선 분이네요. 무슨 일이죠?",
+"en": "Oh, a stranger. What is it?"
+},
+{
+"id": "D2881",
+"ko": "밀수 장부 보여 주기",
+"en": "Show the smuggling ledger"
+},
+{
+"id": "D2882",
+"ko": "요즘 의정관 카르벤 님이 왕궁 서고에서 밤을 새우신대요.",
+"en": "They say Councilor Karben stays up all night in the palace library lately."
+},
+{
+"id": "D2883",
+"ko": "카르벤 님은 원래 왕실 기록관이었어요. 옛 봉인 이야기를 아주 좋아하셨죠.",
+"en": "Karben was originally the royal archivist. He loved stories of the old seals."
+},
+{
+"id": "D2884",
+"ko": "…사실 카르벤 님이 오래된 왕실 금서를 찾는다는 소문이 있어요. 마계문에 관한 책이래요.",
+"en": "…Actually, there's a rumor Karben is searching for old forbidden royal books. Books about the Demon Gates."
+},
+{
+"id": "D2885",
+"ko": "로웬 백작:",
+"en": "Count Rowen:"
+},
+{
+"id": "D2886",
+"ko": "흠, 평민이 무슨 일이지?",
+"en": "Hmm, what business does a commoner have here?"
+},
+{
+"id": "D2887",
+"ko": "그대가 요즘 소문의 모험가로군.",
+"en": "So you're the adventurer everyone's talking about."
+},
+{
+"id": "D2888",
+"ko": "왕성 협력자여, 반갑네.",
+"en": "Welcome, castle ally."
+},
+{
+"id": "D2889",
+"ko": "왕국의 공로자께서 오셨군!",
+"en": "The hero of the kingdom has arrived!"
+},
+{
+"id": "D2890",
+"ko": "귀족 거리는 산책하는 곳이지, 떠드는 곳이 아니라네.",
+"en": "Noble Street is for strolling, not for making noise."
+},
+{
+"id": "D2891",
+"ko": "기사단장 카이렌은 고지식할 만큼 충직한 사람이네. 왕명이라면 목숨도 걸지.",
+"en": "Knight Commander Kairen is loyal to the point of stubbornness. He'd stake his life on a royal order."
+},
+{
+"id": "D2892",
+"ko": "카이렌에게 왕명을 전하는 건 늘 의정관이었지. 국왕 폐하는 몇 달째 순행 중이시고.",
+"en": "It was always the Councilor who delivered royal orders to Kairen. His Majesty has been touring for months."
+},
+{
+"id": "D2893",
+"ko": "정보상 루크: 쉿, 목소리 낮춰. 여긴 귀가 많은 골목이야.",
+"en": "Informant Luke: Shh, keep your voice down. This alley has many ears."
+},
+{
+"id": "D2894",
+"ko": "검은 수정 거래를 묻기",
+"en": "Ask about the black crystal trade"
+},
+{
+"id": "D2895",
+"ko": "검은 수정을 쫓는다고? 간이 크군.",
+"en": "You're chasing black crystal? You've got guts."
+},
+{
+"id": "D2896",
+"ko": "밀수단 놈들은 저 안쪽 창고 마당에 모여. 망꾼 둘이 지키지 — 바라보는 쪽(부채꼴)에 들어가면 들켜. 뒤로 돌아가.",
+"en": "The smugglers gather in the warehouse yard further in. Two lookouts guard it — step into the direction they're facing (the fan) and you're spotted. Go around behind."
+},
+{
+"id": "D2897",
+"ko": "골목 곳곳에 흔적이 남아 있을 거야. 부서진 상자, 마차 바퀴 자국, 빈 보관함. 셋 다 찾으면 낡은 창고 지하실이 어딘지 알게 될걸.",
+"en": "There'll be traces around the alley. A broken crate, wagon wheel tracks, an empty case. Find all three and you'll know where the old warehouse cellar is."
+},
+{
+"id": "D2898",
+"ko": "정보상",
+"en": "Informant"
+},
+{
+"id": "D2899",
+"ko": "외부인한테 공짜 정보는 없어.",
+"en": "No free info for outsiders."
+},
+{
+"id": "D2900",
+"ko": "뒷골목 지하 창고에서 왕궁까지 옛 통로가 있다는 말이 있지. 쇠창살로 막혀 있지만.",
+"en": "They say there's an old passage from the back alley's underground storeroom to the palace. It's blocked by iron bars though."
+},
+{
+"id": "D2901",
+"ko": "자네는 믿을 만하군. 의정관 카르벤… 그 사람은 검은 수정으로 '문'을 연다는 옛 기록을 찾고 있대.",
+"en": "You're trustworthy. Councilor Karben… he's looking for old records about opening a 'gate' with black crystal."
+},
+{
+"id": "D2902",
+"ko": "기사단장 카이렌: 그대 덕에 눈을 떴다. 언제든 검을 겨뤄 주지.",
+"en": "Knight Commander Kairen: You opened my eyes. I'll cross swords with you anytime."
+},
+{
+"id": "D2903",
+"ko": "⬇ 왕성 지하로 내려가기 (8장)",
+"en": "⬇ Go down to the Castle Undercroft (Ch.8)"
+},
+{
+"id": "D2904",
+"ko": "왕성 지하 1층",
+"en": "Castle Undercroft B1"
+},
+{
+"id": "D2905",
+"ko": "다시 겨루기 (훈련 증표·희귀 재료)",
+"en": "Duel again (training tokens · rare materials)"
+},
+{
+"id": "D2906",
+"ko": "카이렌: \"숨 좀 돌리고 오게.\" (",
+"en": "Kairen: \"Catch your breath first.\" ("
+},
+{
+"id": "D2907",
+"ko": "초 뒤)",
+"en": "s left)"
+},
+{
+"id": "D2908",
+"ko": "카이렌: \"좋다, 결투의 방으로 들어오게!\"",
+"en": "Kairen: \"Good, come into the dueling chamber!\""
+},
+{
+"id": "D2909",
+"ko": "이 계단 아래가 오래된 봉인 시설이다. 마계문을 처음 봉인할 때 쓴 곳이라더군.",
+"en": "Below these stairs is an old seal facility. They say it was used when the Demon Gates were first sealed."
+},
+{
+"id": "D2910",
+"ko": "의정관 카르벤이 무엇을 꾸미는지는 아직 모른다. 하지만 그 답은 저 아래에 있을 것이다.",
+"en": "I don't yet know what Councilor Karben is plotting. But the answer must be down there."
+},
+{
+"id": "D2911",
+"ko": "채굴 명령서를 가지고 왔다고? …이 인장은 진짜 왕실 인장이로군.",
+"en": "You brought a mining order? …This seal is a genuine royal seal."
+},
+{
+"id": "D2912",
+"ko": "광산은 몇 해 전에 닫혔소. 그런데 이런 명령서가 아직 돌아다닌다니.",
+"en": "The mine closed years ago. Yet orders like this are still going around."
+},
+{
+"id": "D2913",
+"ko": "좋소, 임시 통행증을 내주겠소. 성문을 지나 광장으로 가시오.",
+"en": "Very well, I'll issue you a temporary pass. Go through the gate to the square."
+},
+{
+"id": "D2914",
+"ko": "이야기 물건: 왕성 임시 통행증 — 성문을 지날 수 있어요",
+"en": "Story item: Castle Temporary Pass — lets you through the gate"
+},
+{
+"id": "D2915",
+"ko": "이 장부… 수령인이 의정관 카르벤이라고요?",
+"en": "This ledger… the recipient is Councilor Karben?"
+},
+{
+"id": "D2916",
+"ko": "카르벤 님은 원래 왕실 기록관이었어요. 요즘 왕궁 서고에서 밤을 새우신다는 말이 있었죠.",
+"en": "Karben was originally the royal archivist. There's been talk that he stays up nights in the palace library."
+},
+{
+"id": "D2917",
+"ko": "왕궁에 들어가 보세요. 제 추천장이면 근위병이 막지 않을 거예요.",
+"en": "Go into the palace. With my recommendation the guards won't stop you."
+},
+{
+"id": "D2918",
+"ko": "서고와 기사단장 집무실을 살펴보세요. 국왕 폐하의 초상화도요 — 폐하는 늘 중요한 걸 그림 뒤에 숨기셨죠.",
+"en": "Look around the library and the Knight Commander's office. And His Majesty's portrait — he always hid important things behind paintings."
+},
+{
+"id": "D2919",
+"ko": "이야기 물건: 귀족의 추천장 — 왕궁에 들어갈 수 있어요",
+"en": "Story item: Noble's Recommendation — lets you enter the palace"
+},
+{
+"id": "D2920",
+"ko": "귀족의 신뢰",
+"en": "A Noble's Trust"
+},
+{
+"id": "D2921",
+"ko": "왕성강 2개",
+"en": "2 Castle Steel"
+},
+{
+"id": "D2922",
+"ko": "정제 마력석 2개",
+"en": "2 Refined Mana Stones"
+},
+{
+"id": "D2923",
+"ko": "왕실 문장 조각 1개",
+"en": "1 Royal Crest Fragment"
+},
+{
+"id": "D2924",
+"ko": "강화주문서 1장",
+"en": "1 Enhance Scroll"
+},
+{
+"id": "D2925",
+"ko": "상급 회복약 2병",
+"en": "2 Superior Healing Potions"
+},
+{
+"id": "D2926",
+"ko": "훈련 증표 교환 (가진 증표",
+"en": "Trade Training Tokens (have"
+},
+{
+"id": "D2927",
+"ko": "개)",
+"en": ")"
+},
+{
+"id": "D2928",
+"ko": "증표",
+"en": "Tokens"
+},
+{
+"id": "D2929",
+"ko": "개 →",
+"en": "→"
+},
+{
+"id": "D2930",
+"ko": "훈련 증표가 모자라요 (",
+"en": "Not enough training tokens ("
+},
+{
+"id": "D2931",
+"ko": "을(를) 받았어요",
+"en": "received"
+},
+{
+"id": "D2932",
+"ko": "← 돌아가기",
+"en": "← Back"
+},
+{
+"id": "D2933",
+"ko": "성문 통과",
+"en": "Through the Gate"
+},
+{
+"id": "D2934",
+"ko": "진동핵 결정에 새겨진 글씨, 기억나? '왕성 지하 보관소로'.",
+"en": "Remember the writing on the quake core crystal? 'To the castle undercroft vault'."
+},
+{
+"id": "D2935",
+"ko": "광산 입구 동쪽 끝 길을 따라가면 왕성이야. 성벽이 하늘만큼 높지.",
+"en": "Follow the road at the east end of the mine entrance and you'll reach the castle. Its walls are as high as the sky."
+},
+{
+"id": "D2936",
+"ko": "검문이 깐깐할 거야. 그 채굴 명령서를 성문 수비대장에게 보여 줘. 왕국 인장이 찍혀 있으니 그냥 넘기진 못할 거야.",
+"en": "The inspection will be strict. Show that mining order to the gate captain. With the royal seal on it, he can't just ignore it."
+},
+{
+"id": "D2937",
+"ko": "…채굴 명령서? 이 인장은 진짜 왕실 인장이로군.",
+"en": "…A mining order? This seal is a genuine royal seal."
+},
+{
+"id": "D2938",
+"ko": "광산은 몇 해 전에 닫혔소. 그런데 이런 명령서가 아직 돌아다닌다니…",
+"en": "The mine closed years ago. Yet orders like this are still going around…"
+},
+{
+"id": "D2939",
+"ko": "좋소. 임시 통행증을 내주겠소. 성문을 지나 중앙 광장에서 소문부터 모아 보시오. 왕성 일은 시장 사람들이 제일 먼저 알지.",
+"en": "Very well. I'll issue you a temporary pass. Go through the gate and start by gathering rumors in the central square. Market folk always hear castle news first."
+},
+{
+"id": "D2940",
+"ko": "광장 정보 수집",
+"en": "Gather Info in the Square"
+},
+{
+"id": "D2941",
+"ko": "(중앙 광장: 시장 상인 마르타·여관 주인 고든·길드 접수원 엘리에게 '검은 수정 소문'을 물어봐요)",
+"en": "(Central Square: ask Market Merchant Martha, Innkeeper Gordon, and Guild Clerk Ellie about 'black crystal rumors')"
+},
+{
+"id": "D2942",
+"ko": "(밤마다 왕실 문장이 찍힌 상자가 동쪽 뒷골목으로 들어간대요)",
+"en": "(Every night crates bearing the royal crest go into the east back alley)"
+},
+{
+"id": "D2943",
+"ko": "(기사단장 카이렌은 밤마다 왕궁 회랑을 지키고, 수상한 의뢰비는 의정관 댁에서 나왔대요)",
+"en": "(Knight Commander Kairen guards the palace corridor every night, and the suspicious request fee came from the Councilor's house)"
+},
+{
+"id": "D2944",
+"ko": "(먼저 광장 서쪽 기사단 훈련장의 교관 하르덴을 만나 봐요)",
+"en": "(First, meet Instructor Harden at the knights' training ground west of the square)"
+},
+{
+"id": "D2945",
+"ko": "훈련장 방문",
+"en": "Visit the Training Ground"
+},
+{
+"id": "D2946",
+"ko": "(광장 서쪽 기사단 훈련장: 교관 하르덴에게 말을 걸고, 훈련을 한 번 해 봐요 — 허수아비·회피·모의 전투 중 아무거나)",
+"en": "(Knights' training ground west of the square: talk to Instructor Harden and do one training — scarecrow, dodge, or mock battle)"
+},
+{
+"id": "D2947",
+"ko": "(교관 하르덴: \"솜씨가 괜찮군. 요즘 기사단장님은 밤마다 혼자 왕궁 회랑을 지키신다네.\")",
+"en": "(Instructor Harden: \"Not bad. Lately the Knight Commander guards the palace corridor alone every night.\")"
+},
+{
+"id": "D2948",
+"ko": "(교관 하르덴: \"뒷골목에서 왕실 상자를 봤다는 말이 있지. 기사단은 손대지 말라는 명령을 받았어. 자네라면…\")",
+"en": "(Instructor Harden: \"There's talk of royal crates seen in the back alley. The knights were ordered not to touch them. But you…\")"
+},
+{
+"id": "D2949",
+"ko": "(광장 동쪽 뒷골목으로 가 봐요)",
+"en": "(Head to the back alley east of the square)"
+},
+{
+"id": "D2950",
+"ko": "밀수 조직과 검은 수정 거래",
+"en": "The Smugglers and the Black Crystal Trade"
+},
+{
+"id": "D2951",
+"ko": "(광장 동쪽 뒷골목: 정보상 루크를 만나고, 수상한 흔적 3곳을 조사해 낡은 창고 지하실로 들어가요)",
+"en": "(Back alley east of the square: meet Informant Luke, inspect 3 suspicious traces, and enter the old warehouse cellar)"
+},
+{
+"id": "D2952",
+"ko": "(망꾼이 바라보는 쪽에 들어가면 밀수단이 몰려와요. 밀수단 전투원 6명을 쓰러뜨리고 지하 창고의 장부를 찾아요)",
+"en": "(Step into a lookout's view and the smugglers swarm you. Defeat 6 Smuggler Fighters and find the ledger in the underground storeroom)"
+},
+{
+"id": "D2953",
+"ko": "(밀수 장부: '검은 수정 — 왕궁 서고로. 수령인: 의정관 카르벤')",
+"en": "(Smuggling ledger: 'Black crystal — to the palace library. Recipient: Councilor Karben')"
+},
+{
+"id": "D2954",
+"ko": "(왕실 문장 상자, 검은 수정, 그리고 의정관… 왕궁 안에 누군가 있어요)",
+"en": "(Royal crest crates, black crystal, and the Councilor… someone inside the palace is involved)"
+},
+{
+"id": "D2955",
+"ko": "(광장 북쪽 귀족 거리의 엘라인 부인이 의정관을 잘 안대요)",
+"en": "(Lady Elaine on Noble Street north of the square knows the Councilor well)"
+},
+{
+"id": "D2956",
+"ko": "왕궁 비밀 회랑 탐색",
+"en": "Explore the Palace Secret Corridor"
+},
+{
+"id": "D2957",
+"ko": "(귀족 거리: 엘라인 부인에게 밀수 장부를 보여 주고 왕궁 추천장을 받아요)",
+"en": "(Noble Street: show Lady Elaine the smuggling ledger and get a palace recommendation)"
+},
+{
+"id": "D2958",
+"ko": "(왕궁: 왕좌의 방 국왕 초상화·기사단장 집무실 책상을 살피고, 왕실 서고의 수상한 책장을 조사해요)",
+"en": "(Palace: examine the king's portrait in the throne room and the Knight Commander's desk, then inspect the suspicious bookshelf in the Royal Library)"
+},
+{
+"id": "D2959",
+"ko": "(책장 뒤로 좁은 비밀 회랑이 이어져요. 저 끝에서 쇠 부딪히는 소리가 울려요…)",
+"en": "(A narrow secret corridor continues behind the bookshelf. The clang of steel echoes from the far end…)"
+},
+{
+"id": "D2960",
+"ko": "(누군가 회랑 끝을 지키고 있어요. 기사단장 카이렌이에요)",
+"en": "(Someone guards the end of the corridor. It's Knight Commander Kairen)"
+},
+{
+"id": "D2961",
+"ko": "(비밀 회랑 끝 결투의 방. 기사단장 카이렌이 길을 막고 있어요)",
+"en": "(The dueling chamber at the end of the secret corridor. Knight Commander Kairen blocks the way)"
+},
+{
+"id": "D2962",
+"ko": "(바닥 경고를 보면 피하고, 반격 자세일 땐 때리지 말아요. 돌진·필살기 뒤 빈틈에 때려요)",
+"en": "(Dodge ground warnings, and don't hit him in counter stance. Strike in the opening after his charge or ultimate)"
+},
+{
+"id": "D2963",
+"ko": "(체력 60% 아래: 연속 베기·검기·회전 베기·방어 강화 / 30% 아래: 기사의 결의 — 빠른 연속기·일직선 검기·필살기)",
+"en": "(Below 60% HP: combo slashes, sword waves, spin slash, defense up / below 30%: Knight's Resolve — fast combos, straight sword waves, ultimate)"
+},
+{
+"id": "D2964",
+"ko": "…훌륭하다. 내 검이 밀렸군.",
+"en": "…Splendid. My blade was outmatched."
+},
+{
+"id": "D2965",
+"ko": "나는 왕국에 충성을 맹세한 기사다. 이 회랑 아래를 지키라는 명을 받았을 뿐이지.",
+"en": "I am a knight sworn to the kingdom. I was only ordered to guard what lies beneath this corridor."
+},
+{
+"id": "D2966",
+"ko": "하지만 그 명을 전한 자가 의정관 카르벤이었다. 그 장부가 진짜라면… 내가 지킨 것은 왕국이 아니었을지도 모르겠군.",
+"en": "But the one who delivered that order was Councilor Karben. If that ledger is real… what I guarded may not have been the kingdom."
+},
+{
+"id": "D2967",
+"ko": "이 아래에는 아주 오래된 봉인 시설이 있다. 마계문을 처음 봉인할 때 쓴 곳이라 들었다.",
+"en": "Beneath here is a very old seal facility. I heard it was used when the Demon Gates were first sealed."
+},
+{
+"id": "D2968",
+"ko": "기사단장의 인장과 비밀 통로 열쇠를 받게. 왕성 지하로 내려가는 길이 열릴 것이다.",
+"en": "Take the Knight Commander's Seal and the secret passage key. The way down to the Castle Undercroft will open."
+},
+{
+"id": "D2969",
+"ko": "— 7장 '왕성의 비밀' 끝. 8장 '봉인된 기록'으로 이어져요 —",
+"en": "— End of Ch.7 'Secrets of the Castle'. Continues in Ch.8 'The Sealed Records' —"
+},
+{
+"id": "D2970",
+"ko": "마르타",
+"en": "Martha"
+},
+{
+"id": "D2971",
+"ko": "여관 주인",
+"en": "Innkeeper"
+},
+{
+"id": "D2972",
+"ko": "길드 접수원",
+"en": "Guild Clerk"
+},
+{
+"id": "D2973",
+"ko": "교관과 이야기",
+"en": "Talk to the instructor"
+},
+{
+"id": "D2974",
+"ko": "훈련 1번",
+"en": "Train once"
+},
+{
+"id": "D2975",
+"ko": "엘라인 부인",
+"en": "Lady Elaine"
+},
+{
+"id": "D2976",
+"ko": "왕궁 들어가기",
+"en": "Enter the palace"
+},
+{
+"id": "D2977",
+"ko": "국왕 초상화",
+"en": "King's Portrait"
+},
+{
+"id": "D2978",
+"ko": "집무실 책상",
+"en": "Office Desk"
+},
+{
+"id": "D2979",
+"ko": "카이렌과 결투",
+"en": "Duel Kairen"
+},
+{
+"id": "D2980",
+"ko": "7장 ·",
+"en": "Ch.7 ·"
+},
+{
+"id": "D2981",
+"ko": "7장",
+"en": "Ch.7"
+},
+{
+"id": "D2982",
+"ko": "곁다리 부탁",
+"en": "Side Request"
+},
+{
+"id": "D2983",
+"ko": "교관 하르덴 · 훈련",
+"en": "Instructor Harden · Training"
+},
+{
+"id": "D2984",
+"ko": "지하 창고 책상",
+"en": "Underground Storeroom Desk"
+},
+{
+"id": "D2985",
+"ko": "기사단장 집무실 책상",
+"en": "Knight Commander's Office Desk"
+},
+{
+"id": "D2986",
+"ko": "왕실 서고 · 수상한 책장",
+"en": "Royal Library · Suspicious Bookshelf"
+},
+{
+"id": "D2987",
+"ko": "결투의 방 · 기사단장 카이렌",
+"en": "Dueling Chamber · Knight Commander Kairen"
+},
+{
+"id": "D2988",
+"ko": "밀수 창고 마당 (밀수단)",
+"en": "Smugglers' Yard (smugglers)"
+},
+{
+"id": "D2989",
+"ko": "성 밖 꽃밭의 꽃",
+"en": "Flowers from the Field Outside the Castle"
+},
+{
+"id": "D2990",
+"ko": "성 밖 꽃밭에 꽃이 한창이오. 4송이만 따다 주면 좋은 천을 주겠소.",
+"en": "The flower field outside the castle is in full bloom. Pick me 4 flowers and I'll give you fine cloth."
+},
+{
+"id": "D2991",
+"ko": "성문 오른쪽, 울타리 친 꽃밭이오.",
+"en": "It's the fenced flower field to the right of the gate."
+},
+{
+"id": "D2992",
+"ko": "고맙소! 왕성 귀부인들이 꽃을 아주 좋아하거든.",
+"en": "Thanks! The castle ladies love flowers."
+},
+{
+"id": "D2993",
+"ko": "왕성 요리 재료",
+"en": "Castle Cooking Ingredients"
+},
+{
+"id": "D2994",
+"ko": "방문 모험가님이시죠? 성 밖에서 약초 5개만 캐다 주세요. 기사단 저녁에 넣을 거예요.",
+"en": "You're a visiting adventurer, right? Please gather 5 herbs outside the castle. They're for the knights' dinner."
+},
+{
+"id": "D2995",
+"ko": "고마워요! 기사단 사람들이 맛있다고 할 거예요.",
+"en": "Thank you! The knights will love it."
+},
+{
+"id": "D2996",
+"ko": "훈련용 목재",
+"en": "Training Timber"
+},
+{
+"id": "D2997",
+"ko": "허수아비를 새로 세워야 하네. 성 밖 숲 가장자리에서 목재 4개를 구해 오게.",
+"en": "We need to put up new scarecrows. Get 4 timber from the forest edge outside the castle."
+},
+{
+"id": "D2998",
+"ko": "좋은 목재군. 이걸로 허수아비 세 개는 세우겠어.",
+"en": "Good timber. That'll make three scarecrows."
+},
+{
+"id": "D2999",
+"ko": "백작의 정원 꽃",
+"en": "The Count's Garden Flowers"
+},
+{
+"id": "D3000",
+"ko": "왕성 협력자여, 부탁이 있네. 정원 꽃밭의 꽃 6송이를 모아 주게. 국왕 폐하 돌아오실 때 장식할 걸세.",
+"en": "Castle ally, I have a request. Gather 6 flowers from the garden flower bed. They're decorations for His Majesty's return."
+},
+{
+"id": "D3001",
+"ko": "훌륭하네! 이건 우리 가문이 모아 둔 왕실 문장 조각이네.",
+"en": "Splendid! This is a royal crest fragment my family has kept."
+},
+{
+"id": "D3002",
+"ko": "성문 앞 광장 · 검문소",
+"en": "Gate Square · Checkpoint"
+},
+{
+"id": "D3003",
+"ko": "왕성 정문 → 중앙 광장",
+"en": "Castle Main Gate → Central Square"
+},
+{
+"id": "D3004",
+"ko": "정문",
+"en": "Main Gate"
+},
+{
+"id": "D3005",
+"ko": "수비대장",
+"en": "Gate Captain"
+},
+{
+"id": "D3006",
+"ko": "행상인 오르소 (재료)",
+"en": "Peddler Orso (materials)"
+},
+{
+"id": "D3007",
+"ko": "행상인",
+"en": "Peddler"
+},
+{
+"id": "D3008",
+"ko": "← 폐광 입구 길",
+"en": "← Old Mine Road"
+},
+{
+"id": "D3009",
+"ko": "광산 길",
+"en": "Mine Road"
+},
+{
+"id": "D3010",
+"ko": "꽃밭",
+"en": "Flower Field"
+},
+{
+"id": "D3011",
+"ko": "왕성 대장간 (왕성 제작·제련)",
+"en": "Castle Smithy (castle crafting · smelting)"
+},
+{
+"id": "D3012",
+"ko": "왕성 강화소",
+"en": "Castle Enhancer"
+},
+{
+"id": "D3013",
+"ko": "강화소",
+"en": "Enhancer"
+},
+{
+"id": "D3014",
+"ko": "요리 공방",
+"en": "Cooking Workshop"
+},
+{
+"id": "D3015",
+"ko": "왕성 창고",
+"en": "Castle Storage"
+},
+{
+"id": "D3016",
+"ko": "왕성 여관 (쉬기)",
+"en": "Castle Inn (rest)"
+},
+{
+"id": "D3017",
+"ko": "모험가 길드",
+"en": "Adventurers' Guild"
+},
+{
+"id": "D3018",
+"ko": "길드",
+"en": "Guild"
+},
+{
+"id": "D3019",
+"ko": "분수 광장",
+"en": "Fountain Square"
+},
+{
+"id": "D3020",
+"ko": "분수",
+"en": "Fountain"
+},
+{
+"id": "D3021",
+"ko": "시장 상인 마르타 (재료)",
+"en": "Market Merchant Martha (materials)"
+},
+{
+"id": "D3022",
+"ko": "시장",
+"en": "Market"
+},
+{
+"id": "D3023",
+"ko": "← 기사단 훈련장",
+"en": "← Knights' Training Ground"
+},
+{
+"id": "D3024",
+"ko": "← 훈련장",
+"en": "← Training Ground"
+},
+{
+"id": "D3025",
+"ko": "↑ 귀족 거리·왕궁",
+"en": "↑ Noble Street · Palace"
+},
+{
+"id": "D3026",
+"ko": "↑ 귀족 거리",
+"en": "↑ Noble Street"
+},
+{
+"id": "D3027",
+"ko": "→ 뒷골목",
+"en": "→ Back Alley"
+},
+{
+"id": "D3028",
+"ko": "↓ 성문",
+"en": "↓ Gate"
+},
+{
+"id": "D3029",
+"ko": "교관 하르덴 (훈련·증표 교환)",
+"en": "Instructor Harden (training · token trade)"
+},
+{
+"id": "D3030",
+"ko": "교관",
+"en": "Instructor"
+},
+{
+"id": "D3031",
+"ko": "과녁",
+"en": "Targets"
+},
+{
+"id": "D3032",
+"ko": "→ 중앙 광장",
+"en": "→ Central Square"
+},
+{
+"id": "D3033",
+"ko": "→ 광장",
+"en": "→ Square"
+},
+{
+"id": "D3034",
+"ko": "왕궁 정문",
+"en": "Palace Main Gate"
+},
+{
+"id": "D3035",
+"ko": "엘라인",
+"en": "Elaine"
+},
+{
+"id": "D3036",
+"ko": "서쪽 정원",
+"en": "West Garden"
+},
+{
+"id": "D3037",
+"ko": "동쪽 정원",
+"en": "East Garden"
+},
+{
+"id": "D3038",
+"ko": "↓ 중앙 광장",
+"en": "↓ Central Square"
+},
+{
+"id": "D3039",
+"ko": "↓ 광장",
+"en": "↓ Square"
+},
+{
+"id": "D3040",
+"ko": "밀수 창고 마당 Lv33",
+"en": "Smugglers' Yard Lv33"
+},
+{
+"id": "D3041",
+"ko": "낡은 창고 · 지하실 문",
+"en": "Old Warehouse · Cellar Door"
+},
+{
+"id": "D3042",
+"ko": "지하실",
+"en": "Cellar"
+},
+{
+"id": "D3043",
+"ko": "검은 수정 보관소 Lv34",
+"en": "Black Crystal Store Lv34"
+},
+{
+"id": "D3044",
+"ko": "수정 보관소",
+"en": "Crystal Store"
+},
+{
+"id": "D3045",
+"ko": "지하 밀수 창고 Lv34",
+"en": "Underground Smuggling Den Lv34"
+},
+{
+"id": "D3046",
+"ko": "지하 창고",
+"en": "Underground Storeroom"
+},
+{
+"id": "D3047",
+"ko": "← 중앙 광장",
+"en": "← Central Square"
+},
+{
+"id": "D3048",
+"ko": "← 광장",
+"en": "← Square"
+},
+{
+"id": "D3049",
+"ko": "현관",
+"en": "Entrance"
+},
+{
+"id": "D3050",
+"ko": "왕좌의 방 (국왕 초상화)",
+"en": "Throne Room (King's Portrait)"
+},
+{
+"id": "D3051",
+"ko": "서고",
+"en": "Library"
+},
+{
+"id": "D3052",
+"ko": "집무실",
+"en": "Office"
+},
+{
+"id": "D3053",
+"ko": "숨은 비밀 회랑 Lv34~35",
+"en": "Hidden Secret Corridor Lv34~35"
+},
+{
+"id": "D3054",
+"ko": "비밀 회랑",
+"en": "Secret Corridor"
+},
+{
+"id": "D3055",
+"ko": "결투의 방 · 기사단장 카이렌 Lv35",
+"en": "Dueling Chamber · Knight Commander Kairen Lv35"
+},
+{
+"id": "D3056",
+"ko": "성 외곽·성문 + 중앙 광장·시장 + 기사단 훈련장 + 귀족 거리·왕궁 정원 + 뒷골목·밀수 창고 + 왕궁·비밀 회랑",
+"en": "Castle outskirts & gate + central square & market + knights' training ground + noble street & palace garden + back alley & smugglers' den + palace & secret corridor"
+},
+{
+"id": "D3057",
+"ko": "광산 동쪽 길 끝, 하늘만큼 높은 성벽의 왕성이에요. 북적이는 시장과 분수 광장, 기사단 훈련장, 벚꽃 정원의 귀족 거리… 그리고 어두운 뒷골목과 왕궁 깊은 곳의 비밀.",
+"en": "At the end of the road east of the mine stands the castle with walls as high as the sky. A bustling market and fountain square, the knights' training ground, a noble street of cherry blossom gardens… and dark back alleys and secrets deep in the palace."
+},
+{
+"id": "D3058",
+"ko": "왕궁 서고 비밀 회랑 끝 결투의 방 (7장 마지막 퀘스트)",
+"en": "Dueling chamber at the end of the palace library's secret corridor (Ch.7 final quest)"
+},
+{
+"id": "D3059",
+"ko": "멈춰라! 왕성 성문 검문이다.",
+"en": "Halt! Castle gate inspection."
+},
+{
+"id": "D3060",
+"ko": "광산 쪽 길에서 왔다고? 그 길은 몇 해째 아무도 안 다니는 길인데…",
+"en": "You came from the mine road? Nobody has used that road in years…"
+},
+{
+"id": "D3061",
+"ko": "성문을 지나려면 수비대장 브란 님께 검문을 받아라. 저기 성문 앞 광장에 계신다.",
+"en": "To pass the gate, get inspected by Captain Bran. He's at the gate square over there."
+},
+{
+"id": "D3062",
+"ko": "성문 앞 광장의 수비대장 브란에게 검문을 받아요",
+"en": "Get inspected by Captain Bran at the gate square"
+},
+{
+"id": "D3063",
+"ko": "7장 '왕성의 비밀'을 끝냈어요! 8장 '봉인된 기록'으로 가는 길이 열렸어요 (왕궁 비밀 회랑 결투의 방 북쪽 계단)",
+"en": "You finished Ch.7 'Secrets of the Castle'! The road to Ch.8 'The Sealed Records' is open (stairs north of the dueling chamber in the palace secret corridor)"
+},
+{
+"id": "D3064",
+"ko": "🏰 왕성 · 7장 Lv.31~35 →",
+"en": "🏰 Castle · Ch.7 Lv.31~35 →"
+},
+{
+"id": "D3065",
+"ko": "🏰 왕성 외곽 Lv.31",
+"en": "🏰 Castle Outskirts Lv.31"
+},
+{
+"id": "D3066",
+"ko": "🏰 왕성 정문 → 중앙 광장",
+"en": "🏰 Castle Main Gate → Central Square"
+},
+{
+"id": "D3067",
+"ko": "🔒 왕성 정문 · 검문을 받아요",
+"en": "🔒 Castle Main Gate · get inspected"
+},
+{
+"id": "D3068",
+"ko": "← 폐광 입구",
+"en": "← Old Mine Entrance"
+},
+{
+"id": "D3069",
+"ko": "🔒 뒷골목",
+"en": "🔒 Back Alley"
+},
+{
+"id": "D3070",
+"ko": "⚔ 기사단 훈련장 Lv.32",
+"en": "⚔ Knights' Training Ground Lv.32"
+},
+{
+"id": "D3071",
+"ko": "초 · 피해",
+"en": "s · damage"
+},
+{
+"id": "D3072",
+"ko": "허수아비를 때리면 시작",
+"en": "Hit the scarecrow to start"
+},
+{
+"id": "D3073",
+"ko": "초 · 맞은 횟수",
+"en": "s · hits taken"
+},
+{
+"id": "D3074",
+"ko": "원 안으로 들어가면 시작",
+"en": "Step into the ring to start"
+},
+{
+"id": "D3075",
+"ko": "👑 왕궁 정문",
+"en": "👑 Palace Main Gate"
+},
+{
+"id": "D3076",
+"ko": "🔒 왕궁 · 허락받은 사람만",
+"en": "🔒 Palace · permitted only"
+},
+{
+"id": "D3077",
+"ko": "⬇ 지하 밀수 창고",
+"en": "⬇ Underground Smuggling Den"
+},
+{
+"id": "D3078",
+"ko": "🔒 지하실 문 · 흔적",
+"en": "🔒 Cellar Door · traces"
+}
+]

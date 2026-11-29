@@ -1,0 +1,2127 @@
+[
+{
+"id": "D656",
+"ko": "8장 왕성 지하: 푸른 돌벽·바닥·수로(LPC 동굴·실내 타일 색 바꿈 조합), 봉인 망령·망령 기사·정예 봉인감시자·봉인 기술자(Universal LPC 옷·갑옷·무기 조합) — 작가 목록은 아래 '전체 목록' 주소. 중계석·문양 발판·수문 바퀴·벽 장치·기록대·룬 감시구·균열 파편체·봉인실 수호병기는 LPC 색감으로 직접 그림.",
+"en": "Ch.8 Castle Undercroft: blue stone walls, floors, channels (recolored LPC cave and interior tiles), seal wraith, wraith knight, elite sealwatcher, seal engineer (Universal LPC clothes, armor, weapons) — artists in the 'full list' link below. Relay stones, glyph plates, sluice wheels, wall devices, record stands, rune watch-orbs, rift shardling, and seal chamber guardian drawn by hand in the LPC palette."
+},
+{
+"id": "D657",
+"ko": "7장 왕성: 집·지붕·성벽·바닥돌·분수·정원·실내 벽·카펫·책장·가구(LPC Exterior/Interior/Outside 타일 모음 조합, 색만 바꿈), 시민·상인·기사·귀족·밀수단·근위병·친위대장·기사단장 카이렌(Universal LPC 몸·옷·갑옷·무기 조합) — 작가 목록은 아래 '전체 목록' 주소. 간판·깃발·과녁·수정 보관함은 LPC 색감으로 직접 그림.",
+"en": "Ch.7 Royal Castle: houses, roofs, walls, paving, fountain, gardens, interior walls, carpets, bookshelves, furniture (LPC Exterior/Interior/Outside tile sets, recolored), citizens, merchants, knights, nobles, smugglers, royal guards, guard captain, Knight Commander Kairen (Universal LPC body, clothes, armor, weapons) — artists in the 'full list' link below. Signs, flags, targets, and crystal cases drawn by hand in the LPC palette."
+},
+{
+"id": "D658",
+"ko": "6장 버려진 광산: 동굴 바닥·물·횃불·상자(LPC 타일 모음, 색만 바꿈), 광산 박쥐(LPC 박쥐, Charles Sanchez(CharlesGabriel)), 수정 벌레(LPC 굴지렁이), 공명 슬라임(LPC 슬라임), 오염된 광부 고블린(Universal LPC 고블린·옷 조합) — 작가 목록은 아래 '전체 목록' 주소. 레일 정거장·수정·장치·봉인 철문·공명 골렘·진동핵 거상은 LPC 색감으로 직접 그림.",
+"en": "Ch.6 Abandoned Mine: cave floor, water, torches, crates (LPC tile sets, recolored), mine bat (LPC bat, Charles Sanchez (CharlesGabriel)), crystal worm (LPC cave worm), resonance slime (LPC slime), corrupted goblin miner (Universal LPC goblin and clothes) — artists in the 'full list' link below. Rail station, crystals, devices, sealed iron gate, resonance golem, and quake core colossus drawn by hand in the LPC palette."
+},
+{
+"id": "D659",
+"ko": "5장 고블린 던전: 동굴 바닥·벽(Lanea Zimmerman(Sharm), Matthew Krohn(Makrohn)), 침대·탁자·감옥 문·뼈(Sharm), 톱니·파이프·쇠문(Steampun-a-fy: Amaris / Krusimira), 도구·갑옷·방패(Tuomo Untinen), 횃불(Daniel Armstrong(HughSpectrum)), 침대(Janna, CC0) — LPC 타일 모음의 조각을 잘라 배치 (CC-BY 3.0 / CC-BY-SA 3.0 / OGA-BY 3.0). 레일·광차·레버·수정·용광로·폭발 상자·기계는 LPC 색감으로 직접 그림. 고블린 몬스터: Universal LPC 부위 조합(고블린 머리·몸·판금 갑옷·투구·철퇴·새총·석궁, 작가 목록은 아래 '전체 목록' 주소).",
+"en": "Ch.5 Goblin Dungeon: cave floor and walls (Lanea Zimmerman (Sharm), Matthew Krohn (Makrohn)), beds, tables, prison doors, bones (Sharm), gears, pipes, iron doors (Steampun-a-fy: Amaris / Krusimira), tools, armor, shields (Tuomo Untinen), torches (Daniel Armstrong (HughSpectrum)), bed (Janna, CC0) — pieces cut from LPC tile sets and arranged (CC-BY 3.0 / CC-BY-SA 3.0 / OGA-BY 3.0). Rails, minecarts, levers, crystals, furnace, explosive crates, and machines drawn by hand in the LPC palette. Goblin monsters: Universal LPC parts (goblin head, body, plate armor, helm, mace, sling, crossbow; artists in the 'full list' link below)."
+},
+{
+"id": "D660",
+"ko": "작가:",
+"en": "Artists:"
+},
+{
+"id": "D661",
+"ko": "전체 목록(작가·라이선스·원본 그림): https://github.com/habitmonster-app/pixel-adventure/tree/app-capacitor/CREDITS",
+"en": "Full list (artists · licenses · original art): https://github.com/habitmonster-app/pixel-adventure/tree/app-capacitor/CREDITS"
+},
+{
+"id": "D662",
+"ko": "CC-BY-SA 3.0 라이선스: https://creativecommons.org/licenses/by-sa/3.0/",
+"en": "CC-BY-SA 3.0 license: https://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"id": "D663",
+"ko": "이 없어요. 잡화점에서 살 수 있어요.",
+"en": "— none left. You can buy them at the General Store."
+},
+{
+"id": "D664",
+"ko": "자동 사냥을 켰어요",
+"en": "Auto Hunt ON"
+},
+{
+"id": "D665",
+"ko": "자동 사냥을 껐어요",
+"en": "Auto Hunt OFF"
+},
+{
+"id": "D666",
+"ko": "기본",
+"en": "Basic"
+},
+{
+"id": "D667",
+"ko": "검술",
+"en": "Swordsmanship"
+},
+{
+"id": "D668",
+"ko": "강타",
+"en": "Power Strike"
+},
+{
+"id": "D669",
+"ko": "검 단련",
+"en": "Sword Training"
+},
+{
+"id": "D670",
+"ko": "연속 베기",
+"en": "Double Slash"
+},
+{
+"id": "D671",
+"ko": "회전 베기",
+"en": "Whirlwind"
+},
+{
+"id": "D672",
+"ko": "날 세우기",
+"en": "Sharpen"
+},
+{
+"id": "D673",
+"ko": "쪼개기",
+"en": "Cleave"
+},
+{
+"id": "D674",
+"ko": "칼바람",
+"en": "Blade Wind"
+},
+{
+"id": "D675",
+"ko": "검의 달인",
+"en": "Sword Master"
+},
+{
+"id": "D676",
+"ko": "폭풍 베기",
+"en": "Storm Slash"
+},
+{
+"id": "D677",
+"ko": "일격 필살",
+"en": "Fatal Blow"
+},
+{
+"id": "D678",
+"ko": "검기 폭발",
+"en": "Sword Burst"
+},
+{
+"id": "D679",
+"ko": "대지 가르기",
+"en": "Earth Splitter"
+},
+{
+"id": "D680",
+"ko": "수호",
+"en": "Guardian"
+},
+{
+"id": "D681",
+"ko": "방패 올리기",
+"en": "Raise Shield"
+},
+{
+"id": "D682",
+"ko": "단단한 몸",
+"en": "Tough Body"
+},
+{
+"id": "D683",
+"ko": "방패 치기",
+"en": "Shield Bash"
+},
+{
+"id": "D684",
+"ko": "철벽",
+"en": "Iron Wall"
+},
+{
+"id": "D685",
+"ko": "숨 고르기",
+"en": "Catch Breath"
+},
+{
+"id": "D686",
+"ko": "두꺼운 갑옷",
+"en": "Thick Armor"
+},
+{
+"id": "D687",
+"ko": "수호의 함성",
+"en": "Guardian's Cry"
+},
+{
+"id": "D688",
+"ko": "강철 피부",
+"en": "Steel Skin"
+},
+{
+"id": "D689",
+"ko": "반격 태세",
+"en": "Counter Stance"
+},
+{
+"id": "D690",
+"ko": "불굴의 의지",
+"en": "Indomitable Will"
+},
+{
+"id": "D691",
+"ko": "성벽",
+"en": "Fortress"
+},
+{
+"id": "D692",
+"ko": "불굴",
+"en": "Unyielding"
+},
+{
+"id": "D693",
+"ko": "투지",
+"en": "Fighting Spirit"
+},
+{
+"id": "D694",
+"ko": "돌진",
+"en": "Charge"
+},
+{
+"id": "D695",
+"ko": "분노",
+"en": "Rage"
+},
+{
+"id": "D696",
+"ko": "함성",
+"en": "War Cry"
+},
+{
+"id": "D697",
+"ko": "피의 갈증",
+"en": "Bloodthirst"
+},
+{
+"id": "D698",
+"ko": "땅 구르기",
+"en": "Ground Slam"
+},
+{
+"id": "D699",
+"ko": "광기",
+"en": "Frenzy"
+},
+{
+"id": "D700",
+"ko": "짓밟기",
+"en": "Stomp"
+},
+{
+"id": "D701",
+"ko": "투사의 피",
+"en": "Brawler's Blood"
+},
+{
+"id": "D702",
+"ko": "맹렬한 돌격",
+"en": "Fierce Charge"
+},
+{
+"id": "D703",
+"ko": "전투 본능",
+"en": "Battle Instinct"
+},
+{
+"id": "D704",
+"ko": "광폭화",
+"en": "Berserk"
+},
+{
+"id": "D705",
+"ko": "전장의 군주",
+"en": "Warlord"
+},
+{
+"id": "D706",
+"ko": "단검술",
+"en": "Daggers"
+},
+{
+"id": "D707",
+"ko": "급소 찌르기",
+"en": "Vital Stab"
+},
+{
+"id": "D708",
+"ko": "칼날 연마",
+"en": "Blade Honing"
+},
+{
+"id": "D709",
+"ko": "난도질",
+"en": "Slash Flurry"
+},
+{
+"id": "D710",
+"ko": "피의 칼날",
+"en": "Bleeding Blade"
+},
+{
+"id": "D711",
+"ko": "비틀어 찌르기",
+"en": "Twisting Stab"
+},
+{
+"id": "D712",
+"ko": "약점 간파",
+"en": "Find Weakness"
+},
+{
+"id": "D713",
+"ko": "회전 칼날",
+"en": "Spinning Blades"
+},
+{
+"id": "D714",
+"ko": "쌍검술",
+"en": "Dual Wield"
+},
+{
+"id": "D715",
+"ko": "그림자 일격",
+"en": "Shadow Strike"
+},
+{
+"id": "D716",
+"ko": "냉혹함",
+"en": "Ruthless"
+},
+{
+"id": "D717",
+"ko": "칼춤",
+"en": "Blade Dance"
+},
+{
+"id": "D718",
+"ko": "죽음의 표식",
+"en": "Mark of Death"
+},
+{
+"id": "D719",
+"ko": "사격",
+"en": "Archery"
+},
+{
+"id": "D720",
+"ko": "조준 사격",
+"en": "Aimed Shot"
+},
+{
+"id": "D721",
+"ko": "매의 눈",
+"en": "Hawk Eye"
+},
+{
+"id": "D722",
+"ko": "화살 세례",
+"en": "Arrow Volley"
+},
+{
+"id": "D723",
+"ko": "독침",
+"en": "Poison Dart"
+},
+{
+"id": "D724",
+"ko": "사냥꾼의 손",
+"en": "Hunter's Hands"
+},
+{
+"id": "D725",
+"ko": "꿰뚫는 화살",
+"en": "Piercing Arrow"
+},
+{
+"id": "D726",
+"ko": "덫 놓기",
+"en": "Set Trap"
+},
+{
+"id": "D727",
+"ko": "바람 읽기",
+"en": "Read the Wind"
+},
+{
+"id": "D728",
+"ko": "연사",
+"en": "Rapid Fire"
+},
+{
+"id": "D729",
+"ko": "명사수",
+"en": "Marksman"
+},
+{
+"id": "D730",
+"ko": "폭발 화살",
+"en": "Explosive Arrow"
+},
+{
+"id": "D731",
+"ko": "화살비",
+"en": "Arrow Rain"
+},
+{
+"id": "D732",
+"ko": "은신",
+"en": "Stealth"
+},
+{
+"id": "D733",
+"ko": "질풍",
+"en": "Gust"
+},
+{
+"id": "D734",
+"ko": "날렵함",
+"en": "Agility"
+},
+{
+"id": "D735",
+"ko": "연막",
+"en": "Smoke Screen"
+},
+{
+"id": "D736",
+"ko": "회피술",
+"en": "Evasion"
+},
+{
+"id": "D737",
+"ko": "기습",
+"en": "Ambush"
+},
+{
+"id": "D738",
+"ko": "그림자 걸음",
+"en": "Shadow Step"
+},
+{
+"id": "D739",
+"ko": "독안개",
+"en": "Poison Fog"
+},
+{
+"id": "D740",
+"ko": "숨결 고르기",
+"en": "Steady Breath"
+},
+{
+"id": "D741",
+"ko": "잔상",
+"en": "Afterimage"
+},
+{
+"id": "D742",
+"ko": "생존 본능",
+"en": "Survival Instinct"
+},
+{
+"id": "D743",
+"ko": "바람 가르기",
+"en": "Wind Cutter"
+},
+{
+"id": "D744",
+"ko": "그림자 난무",
+"en": "Shadow Frenzy"
+},
+{
+"id": "D745",
+"ko": "불꽃",
+"en": "Flame"
+},
+{
+"id": "D746",
+"ko": "불덩이",
+"en": "Fireball"
+},
+{
+"id": "D747",
+"ko": "불씨 다루기",
+"en": "Ember Mastery"
+},
+{
+"id": "D748",
+"ko": "화염 고리",
+"en": "Fire Ring"
+},
+{
+"id": "D749",
+"ko": "불꽃 심장",
+"en": "Flame Heart"
+},
+{
+"id": "D750",
+"ko": "화염 줄기",
+"en": "Flame Jet"
+},
+{
+"id": "D751",
+"ko": "타오르는 마력",
+"en": "Blazing Mana"
+},
+{
+"id": "D752",
+"ko": "화염탄",
+"en": "Fire Bolts"
+},
+{
+"id": "D753",
+"ko": "불기둥",
+"en": "Fire Pillar"
+},
+{
+"id": "D754",
+"ko": "업화",
+"en": "Hellfire"
+},
+{
+"id": "D755",
+"ko": "불꽃 폭풍",
+"en": "Firestorm"
+},
+{
+"id": "D756",
+"ko": "운석",
+"en": "Meteor"
+},
+{
+"id": "D757",
+"ko": "얼음",
+"en": "Frost"
+},
+{
+"id": "D758",
+"ko": "얼음 화살",
+"en": "Ice Arrow"
+},
+{
+"id": "D759",
+"ko": "서늘한 정신",
+"en": "Cool Mind"
+},
+{
+"id": "D760",
+"ko": "냉기 갑옷",
+"en": "Frost Armor"
+},
+{
+"id": "D761",
+"ko": "얼음 피부",
+"en": "Ice Skin"
+},
+{
+"id": "D762",
+"ko": "서리 폭발",
+"en": "Frost Nova"
+},
+{
+"id": "D763",
+"ko": "혹한",
+"en": "Deep Chill"
+},
+{
+"id": "D764",
+"ko": "얼음 창",
+"en": "Ice Spear"
+},
+{
+"id": "D765",
+"ko": "얼음 방벽",
+"en": "Ice Barrier"
+},
+{
+"id": "D766",
+"ko": "우박",
+"en": "Hail"
+},
+{
+"id": "D767",
+"ko": "빙결 숙련",
+"en": "Freeze Mastery"
+},
+{
+"id": "D768",
+"ko": "얼음 감옥",
+"en": "Ice Prison"
+},
+{
+"id": "D769",
+"ko": "눈보라",
+"en": "Blizzard"
+},
+{
+"id": "D770",
+"ko": "신비",
+"en": "Arcane"
+},
+{
+"id": "D771",
+"ko": "번개",
+"en": "Lightning"
+},
+{
+"id": "D772",
+"ko": "마나 집중",
+"en": "Mana Focus"
+},
+{
+"id": "D773",
+"ko": "치유",
+"en": "Heal"
+},
+{
+"id": "D774",
+"ko": "현자의 지혜",
+"en": "Sage's Wisdom"
+},
+{
+"id": "D775",
+"ko": "마력 화살",
+"en": "Magic Missile"
+},
+{
+"id": "D776",
+"ko": "마력 방패",
+"en": "Mana Shield"
+},
+{
+"id": "D777",
+"ko": "연쇄 번개",
+"en": "Chain Lightning"
+},
+{
+"id": "D778",
+"ko": "정신 수양",
+"en": "Meditation"
+},
+{
+"id": "D779",
+"ko": "점멸",
+"en": "Blink"
+},
+{
+"id": "D780",
+"ko": "비전 숙련",
+"en": "Arcane Mastery"
+},
+{
+"id": "D781",
+"ko": "시간 가속",
+"en": "Haste"
+},
+{
+"id": "D782",
+"ko": "천벌",
+"en": "Judgment"
+},
+{
+"id": "D783",
+"ko": "최대 체력",
+"en": "Max HP"
+},
+{
+"id": "D784",
+"ko": "받는 피해 감소",
+"en": "Damage Taken -"
+},
+{
+"id": "D785",
+"ko": "치명타 확률",
+"en": "Crit Chance"
+},
+{
+"id": "D786",
+"ko": "때린 피해만큼 체력 회복",
+"en": "Lifesteal"
+},
+{
+"id": "D787",
+"ko": "회피 확률",
+"en": "Dodge Chance"
+},
+{
+"id": "D788",
+"ko": "스킬 대기시간 감소",
+"en": "Cooldown Reduction"
+},
+{
+"id": "D789",
+"ko": "앞의 적을 공격력의",
+"en": "Strikes the enemy ahead for"
+},
+{
+"id": "D790",
+"ko": "로 벱니다",
+"en": "of ATK"
+},
+{
+"id": "D791",
+"ko": "초 기절",
+"en": "s stun"
+},
+{
+"id": "D792",
+"ko": "앞의 적을",
+"en": "Strikes the enemy ahead"
+},
+{
+"id": "D793",
+"ko": "번, 공격력의",
+"en": "times, each for"
+},
+{
+"id": "D794",
+"ko": "씩 벱니다",
+"en": "of ATK"
+},
+{
+"id": "D795",
+"ko": "둘레 적 모두에게 공격력의",
+"en": "Hits all nearby enemies for"
+},
+{
+"id": "D796",
+"ko": "초 얼림",
+"en": "s freeze"
+},
+{
+"id": "D797",
+"ko": "초 느리게",
+"en": "s slow"
+},
+{
+"id": "D798",
+"ko": "앞으로 폭발이 차례로 터지며 나아가 공격력의",
+"en": "Explosions burst forward one after another for"
+},
+{
+"id": "D799",
+"ko": "앞으로",
+"en": "Forward"
+},
+{
+"id": "D800",
+"ko": "칸 돌진하며 부딪힌 적에게 공격력의",
+"en": "tiles dash, hitting enemies for"
+},
+{
+"id": "D801",
+"ko": "가까운 적 뒤로 순간이동해 공격력의",
+"en": "Teleports behind the nearest enemy, dealing"
+},
+{
+"id": "D802",
+"ko": "날려 공격력의",
+"en": "fired, each dealing"
+},
+{
+"id": "D803",
+"ko": "발을",
+"en": "shots"
+},
+{
+"id": "D804",
+"ko": "적 자리에 쏟아져 둘레에 공격력의",
+"en": "Rains on the enemy area, dealing"
+},
+{
+"id": "D805",
+"ko": "초 묶기",
+"en": "s root"
+},
+{
+"id": "D806",
+"ko": "가까운 적",
+"en": "nearest enemies"
+},
+{
+"id": "D807",
+"ko": "마리를 차례로 공격력의",
+"en": "in a chain, dealing"
+},
+{
+"id": "D808",
+"ko": "초 동안",
+"en": "s:"
+},
+{
+"id": "D809",
+"ko": "최대 체력의",
+"en": "Max HP"
+},
+{
+"id": "D810",
+"ko": "% 회복",
+"en": "% restored"
+},
+{
+"id": "D811",
+"ko": "다른 직업 스킬이에요",
+"en": "That's another class's skill"
+},
+{
+"id": "D812",
+"ko": "최고 레벨이에요",
+"en": "Already max level"
+},
+{
+"id": "D813",
+"ko": "부터 배울 수 있어요",
+"en": "— learnable from this level"
+},
+{
+"id": "D814",
+"ko": "'을(를) 먼저 배워야 해요",
+"en": "' must be learned first"
+},
+{
+"id": "D815",
+"ko": "을(를) 먼저 배워야 해요",
+"en": "must be learned first"
+},
+{
+"id": "D816",
+"ko": "' 또는 '",
+"en": "' or '"
+},
+{
+"id": "D817",
+"ko": "또는 '",
+"en": "or '"
+},
+{
+"id": "D818",
+"ko": "스킬 포인트가 없어요 (레벨이 오르면 1씩 생겨요)",
+"en": "No skill points (you get 1 per level up)"
+},
+{
+"id": "D819",
+"ko": "아직 배우지 않은 스킬이에요",
+"en": "You haven't learned this skill yet"
+},
+{
+"id": "D820",
+"ko": "대기 중 (",
+"en": "On cooldown ("
+},
+{
+"id": "D821",
+"ko": "초)",
+"en": "s)"
+},
+{
+"id": "D822",
+"ko": "MP가 모자라요 (필요",
+"en": "Not enough MP (need"
+},
+{
+"id": "D823",
+"ko": "가까이에 적이 없어요",
+"en": "No enemies nearby"
+},
+{
+"id": "D824",
+"ko": "기술 트리 · 남은 포인트",
+"en": "Skill Tree · Points left"
+},
+{
+"id": "D825",
+"ko": "스킬 포인트",
+"en": "Skill Points"
+},
+{
+"id": "D826",
+"ko": "· 필요 레벨",
+"en": "· Req. Level"
+},
+{
+"id": "D827",
+"ko": ">배우기 +1",
+"en": ">Learn +1"
+},
+{
+"id": "D828",
+"ko": "배우기 +1",
+"en": "Learn +1"
+},
+{
+"id": "D829",
+"ko": "시험용: 모든 스킬 트리 받기 (전부 최고 레벨)",
+"en": "Test: get all skill trees (all max level)"
+},
+{
+"id": "D830",
+"ko": "액티브(버튼으로 씀)",
+"en": "Active (use with button)"
+},
+{
+"id": "D831",
+"ko": "점 없음 = 패시브(늘 적용)",
+"en": "No dot = Passive (always on)"
+},
+{
+"id": "D832",
+"ko": "패시브 · 늘 적용",
+"en": "Passive · always on"
+},
+{
+"id": "D833",
+"ko": "액티브 · 대기",
+"en": "Active · CD"
+},
+{
+"id": "D834",
+"ko": "초 · MP",
+"en": "s · MP"
+},
+{
+"id": "D835",
+"ko": "지금:",
+"en": "Now:"
+},
+{
+"id": "D836",
+"ko": "아직 배우지 않았어요",
+"en": "Not learned yet"
+},
+{
+"id": "D837",
+"ko": "다음",
+"en": "Next"
+},
+{
+"id": "D838",
+"ko": "배우면",
+"en": "When learned"
+},
+{
+"id": "D839",
+"ko": "(을)를 배웠어요",
+"en": "learned"
+},
+{
+"id": "D840",
+"ko": "시험용:",
+"en": "Test:"
+},
+{
+"id": "D841",
+"ko": "스킬 36개를 모두 최고 레벨로 받았어요",
+"en": "All 36 skills set to max level"
+},
+{
+"id": "D842",
+"ko": "스킬 포인트를 모두 되돌렸어요",
+"en": "All skill points reset"
+},
+{
+"id": "D843",
+"ko": "MP가 가득해요",
+"en": "MP is full"
+},
+{
+"id": "D844",
+"ko": "을(를) 마셨어요 (MP +",
+"en": "drunk (MP +"
+},
+{
+"id": "D845",
+"ko": "번:",
+"en": ":"
+},
+{
+"id": "D846",
+"ko": "번: 비어 있음",
+"en": ": empty"
+},
+{
+"id": "D847",
+"ko": "약초",
+"en": "Herb"
+},
+{
+"id": "D848",
+"ko": "푸른 꽃",
+"en": "Blue Flower"
+},
+{
+"id": "D849",
+"ko": "나무",
+"en": "Wood"
+},
+{
+"id": "D850",
+"ko": "철광석",
+"en": "Iron Ore"
+},
+{
+"id": "D851",
+"ko": "가죽",
+"en": "Leather"
+},
+{
+"id": "D852",
+"ko": "무너진 울타리",
+"en": "Broken Fence"
+},
+{
+"id": "D853",
+"ko": "채집을 멈췄어요",
+"en": "Stopped gathering"
+},
+{
+"id": "D854",
+"ko": "개를 채집했어요 (가진 것",
+"en": "gathered (have"
+},
+{
+"id": "D855",
+"ko": "채집 중",
+"en": "Gathering"
+},
+{
+"id": "D856",
+"ko": "남색 물약",
+"en": "Indigo Potion"
+},
+{
+"id": "D857",
+"ko": "보라 물약",
+"en": "Purple Potion"
+},
+{
+"id": "D858",
+"ko": "마나 물약이 없어요. 잡화점에서 사거나 약초꾼에게서 만들 수 있어요.",
+"en": "No mana potions. Buy them at the General Store or have the Herbalist make them."
+},
+{
+"id": "D859",
+"ko": "새벽풀·맑은샘물·마을 철조각은 마을 가까이에서 채집해요. 척후의 발톱은 토끼·고블린·척후 마수, 마른목재는 쥐마물도 떨어뜨려요. 이야기를 진행하면 더 생겨요.",
+"en": "Dawngrass, Clear Spring Water, and Village Iron Scraps are gathered near the village. Scout Claws drop from rabbits, goblins, and scout beasts; Dry Timber also drops from rat fiends. More appear as the story goes on."
+},
+{
+"id": "D860",
+"ko": "최종 봉인구 = 순수 봉인초 3(봉인 문양을 맑게 이어 줌 · 외곽 의식장 봉인초 숲) · 타버린 기둥목 2(봉인구의 틀 · 관문 아래 광장의 탄 기둥) · 사도 피막 3(새는 마기를 가두는 막 · 피막마수·사도 수하·친위대). 셋 다 퀘스트 보상으로도 꼭 받아요. 한 번 만들면 써도 사라지지 않아요 (100% 성공 · 모든 직업).",
+"en": "Final Seal Orb = Pure Sealgrass 3 (keeps the seal glyphs clear · Sealgrass Wood in the Outer Ritual Ground) · Burnt Pillar Wood 2 (the orb's frame · burnt pillars in the Square Below the Gate) · Apostle Membrane 3 (a film that traps leaking demon energy · membrane beasts, apostle's minions, guards). You also get all three as quest rewards. Once made, it never disappears when used (100% success · all classes)."
+},
+{
+"id": "D861",
+"ko": "균열석 파편은 황무지·잔해 지대 곳곳의 붉은 결정에서, 전초기지 목재는 무너진 울타리·보급 상자에서 얻어요. 균열 정수는 소균열을 안정시키거나 마족에게서, 마족 강철은 정예 결계 파괴자·균열 수문장에게서 나와요. 결계 부품은 전초기지 작업대에서 만들어요.",
+"en": "Rift Stone Shards come from red crystals across the wasteland and debris zone; Outpost Timber from broken fences and supply crates. Rift Essence comes from stabilizing small rifts or from demons; Demon Steel from the elite barrier breaker and the rift gatekeeper. Barrier Parts are made at the outpost workbench."
+},
+{
+"id": "D862",
+"ko": "룬 파편은 지하 1층 곳곳(조사)·망령·룬 감시구에게서, 정화 이끼는 지하 2층 수로 가에서 채집해요. 봉인 금속편은 망령 기사·정예 봉인감시자·수호병기, 잔류 마력은 중계석·벽 장치를 고치거나 균열 파편체에게서 얻어요. 설계도 조각은 봉인감시자·수호병기에게서 나와요. 봉인 조율구는 한 번 만들면 계속 써요.",
+"en": "Rune Shards come from all over B1 (inspect), wraiths, and rune watch-orbs; Purifying Moss is gathered along the B2 channels. Seal Metal comes from wraith knights, the elite sealwatcher, and the guardian; Residual Mana from repairing relay stones and wall devices or from rift shardlings. Blueprint Fragments drop from sealwatchers and the guardian. The Seal Tuner, once made, can be used forever."
+},
+{
+"id": "D863",
+"ko": "왕성강은 대장장이 토르에게서 제련(철광석·은광석·석탄), 정제 마력석은 연금술사 노바에게서(검은 수정 조각·수정 가루). 고급 가죽·고급 천은 시장 상인에게 사거나 밀수단에게서, 왕실 문장 조각은 근위병·친위대장·카이렌·훈련 S등급에서 얻어요. 훈련 증표는 교관 하르덴에게 교환해요.",
+"en": "Castle Steel is smelted by Blacksmith Thor (iron ore, silver ore, coal); Refined Mana Stone is made by Alchemist Nova (black crystal shards, crystal dust). Fine Leather and Fine Cloth are bought from market merchants or taken from smugglers; Royal Crest Fragments come from royal guards, the guard captain, Kairen, and S-rank training. Trade Training Tokens with Instructor Harden."
+},
+{
+"id": "D864",
+"ko": "석탄·푸른 수정·보라 공명 수정·진동 수정 원석·오래된 기계 부품은 버려진 광산에서 캐요. 광부 장비 파편·박쥐 날개·공명 점액·수정 가루는 광산 몬스터가 떨어뜨려요. 진동 수정 원석은 고급 채광 곡괭이가 있어야 캘 수 있어요. 광부 방어구·진동핵 갑옷은 설계도가 있어야 보여요.",
+"en": "Coal, Blue Crystal, Purple Resonance Crystal, Raw Quake Crystal, and Old Machine Parts are mined in the Abandoned Mine. Miner Gear Scraps, Bat Wings, Resonance Slime, and Crystal Dust drop from mine monsters. Raw Quake Crystal needs a Fine Mining Pick. Miner armor and Quake Core armor only appear once you have the blueprint."
+},
+{
+"id": "D865",
+"ko": "은광석·쿤 수정 파편·고블린 부품·마력석·화약 가루는 고블린 던전에서 채집하거나 고블린에게서 얻어요. 두룬의 기계핵·고블린 설계도가 있으면 고블린 장비를 만들 수 있어요.",
+"en": "Silver Ore, Kun Crystal Shards, Goblin Parts, Mana Stones, and Gunpowder are gathered in the Goblin Dungeon or taken from goblins. With Durun's Machine Core and Goblin Blueprints you can craft goblin gear."
+},
+{
+"id": "D866",
+"ko": "붉은 약초·질긴 목재·독버섯·독가시는 가시왕숲에서 채집, 가시덩굴은 덩굴을 베거나 덩굴 괴물에게서, 엄니·늑대 가죽·발톱은 짐승 몬스터, 가시왕 송곳니·가죽은 가시왕 멧돼지가 떨어뜨려요.",
+"en": "Red Herbs, Tough Timber, Poison Mushrooms, and Poison Thorns are gathered in Thorn King Forest; Thorn Vines from cutting vines or from vine monsters; Tusks, Wolf Pelts, and Claws from beasts; Thorn King Fangs and Hide drop from the Thorn King Boar."
+},
+{
+"id": "D867",
+"ko": "숲 약초·안개버섯·고목 수액·이끼·독초·오래된 목재·희귀 버섯은 안개숲에서 채집, 거미줄·늑대 송곳니·나방 가루는 몬스터, 고목의 정수는 꿈뿌리 고목이 떨어뜨려요.",
+"en": "Forest Herbs, Mist Mushrooms, Old Tree Sap, Moss, Poison Weeds, Old Timber, and Rare Mushrooms are gathered in Mistwood; Spider Silk, Wolf Fangs, and Moth Dust drop from monsters; Elder Tree Essence drops from the Dreamroot Elder."
+},
+{
+"id": "D868",
+"ko": "새벽풀·푸른 꽃은 풀숲, 맑은샘물은 샘가에서 채집해요.",
+"en": "Dawngrass and Blue Flowers are gathered in the grass; Clear Spring Water at the spring."
+},
+{
+"id": "D869",
+"ko": "철광석은 위험한 땅 쪽, 나무는 숲, 가죽은 짐승 몬스터가 떨어뜨려요.",
+"en": "Iron Ore is near the Dangerous Land, Wood in the forest, and Leather drops from beasts."
+},
+{
+"id": "D870",
+"ko": ">만들기",
+"en": ">Make"
+},
+{
+"id": "D871",
+"ko": "만들기",
+"en": "Craft"
+},
+{
+"id": "D872",
+"ko": "1장 '마지막 약초밭'을 끝내면 열려요.",
+"en": "Unlocks after finishing Ch.1 'The Last Herb Patch'."
+},
+{
+"id": "D873",
+"ko": "1장 '마지막 약초밭'을 끝내면 요리(새벽 원정 식량)를 배울 수 있어요.",
+"en": "Finish Ch.1 'The Last Herb Patch' to learn cooking (Dawn Expedition Rations)."
+},
+{
+"id": "D874",
+"ko": "만들 수 있는 장비가 없어요.",
+"en": "No gear to make."
+},
+{
+"id": "D875",
+"ko": "을(를) 만들었어요!",
+"en": "crafted!"
+},
+{
+"id": "D876",
+"ko": "제작 성공!",
+"en": "Crafted!"
+},
+{
+"id": "D877",
+"ko": "별등이 꺼진 밤",
+"en": "The Night the Star Lamp Went Out"
+},
+{
+"id": "D878",
+"ko": "어서 오게, 젊은 원정대원. 이 마을엔 아직 이름이 없다네.",
+"en": "Welcome, young adventurer. This village doesn't have a name yet."
+},
+{
+"id": "D879",
+"ko": "마을 한가운데 '별등'이 켜져야 마을 이름을 지을 수 있다는 옛말이 있지. 그런데 별등의 불씨인 별 조각을 누가 훔쳐 갔어.",
+"en": "An old saying goes that the village can only be named once the 'Star Lamp' in the center is lit. But someone stole the star shard that is its flame."
+},
+{
+"id": "D880",
+"ko": "먼저 몸부터 풀어 보게. 마을 앞 들판의 쥐 좀도둑 5마리를 잡아 오게.",
+"en": "First, warm up. Hunt 5 Rat Thieves in the field near the village."
+},
+{
+"id": "D881",
+"ko": "제법이군! 그 녀석들 주머니에서 반짝이는 별 가루가 나왔어.",
+"en": "Not bad! Shiny star dust came out of their pockets."
+},
+{
+"id": "D882",
+"ko": "별 조각이 들판을 지나간 게 분명해.",
+"en": "The star shard must have passed through the field."
+},
+{
+"id": "D883",
+"ko": "약초꾼 찾아가기",
+"en": "Find the Herbalist"
+},
+{
+"id": "D884",
+"ko": "원정을 하다 보면 다치기 마련이지. 남쪽의 약초꾼 소리를 찾아가 보게.",
+"en": "Adventurers always get hurt. Go find Sori the Herbalist to the south."
+},
+{
+"id": "D885",
+"ko": "촌장님이 보냈구나? 좋아, 내가 약초 캐는 법을 알려 줄게.",
+"en": "The elder sent you? Good, I'll teach you how to gather herbs."
+},
+{
+"id": "D886",
+"ko": "약초 캐기",
+"en": "Herb Gathering"
+},
+{
+"id": "D887",
+"ko": "마을 밖 풀숲에 빨간 열매가 달린 약초가 있어.",
+"en": "There are herbs with red berries in the grass outside the village."
+},
+{
+"id": "D888",
+"ko": "가까이 가서 '채집' 버튼을 누르면 돼. 3개만 가져와 줘.",
+"en": "Get close and press 'Gather'. Just bring me 3."
+},
+{
+"id": "D889",
+"ko": "잘했어! 이제 물약을 만들어 볼까?",
+"en": "Well done! Shall we make a potion now?"
+},
+{
+"id": "D890",
+"ko": "첫 물약",
+"en": "First Potion"
+},
+{
+"id": "D891",
+"ko": "약초 2개면 빨간 물약을 만들 수 있어.",
+"en": "2 herbs make a Red Potion."
+},
+{
+"id": "D892",
+"ko": "나한테 말을 걸면 제작 창이 열려. 빨간 물약을 하나 만들어 봐.",
+"en": "Talk to me to open the crafting window. Make one Red Potion."
+},
+{
+"id": "D893",
+"ko": "완벽해! 이건 선물이야.",
+"en": "Perfect! This is a gift."
+},
+{
+"id": "D894",
+"ko": "푸른 꽃을 모으면 마나 물약도 만들 수 있어. 꼭 기억해!",
+"en": "Collect Blue Flowers and you can make mana potions too. Remember that!"
+},
+{
+"id": "D895",
+"ko": "흔들리는 별",
+"en": "The Flickering Star"
+},
+{
+"id": "D896",
+"ko": "너구나, 별 조각을 찾는 원정대원이.",
+"en": "So you're the adventurer searching for the star shard."
+},
+{
+"id": "D897",
+"ko": "별 조각의 기운을 쫓고 있었어. 너른 들판의 고블린들이 반짝이는 걸 들고 다닌대.",
+"en": "I've been tracking its energy. They say goblins in the Wide Field carry something shiny."
+},
+{
+"id": "D898",
+"ko": "고블린 6마리를 잡아서 확인해 줘.",
+"en": "Defeat 6 goblins and check."
+},
+{
+"id": "D899",
+"ko": "역시! 고블린들 손에 별 가루가 묻어 있었어.",
+"en": "I knew it! The goblins had star dust on their hands."
+},
+{
+"id": "D900",
+"ko": "별 조각은 더 깊은 숲으로 옮겨졌나 봐.",
+"en": "The shard must have been taken into the deep forest."
+},
+{
+"id": "D901",
+"ko": "깊은 숲 정찰",
+"en": "Deep Forest Patrol"
+},
+{
+"id": "D902",
+"ko": "새벽 님 얘기 들었어. 깊은 숲에서 멧돼지 투사들이 길을 막고 있어.",
+"en": "I heard from Saebyeok. Boar Brawlers are blocking the road in the deep forest."
+},
+{
+"id": "D903",
+"ko": "멧돼지 투사 6마리를 쫓아내 줘. 그래야 숲 안쪽을 볼 수 있어.",
+"en": "Drive off 6 Boar Brawlers so we can see inside the forest."
+},
+{
+"id": "D904",
+"ko": "고마워! 숲 안쪽에서 아주 큰 발자국을 봤어.",
+"en": "Thanks! I saw huge footprints deep in the forest."
+},
+{
+"id": "D905",
+"ko": "오크 같아… 대장장이 무쇠 아저씨한테 장비부터 맞추는 게 좋겠어.",
+"en": "Looks like an orc… Better get geared up by Blacksmith Musoe first."
+},
+{
+"id": "D906",
+"ko": "원정 장비 재료",
+"en": "Expedition Gear Materials"
+},
+{
+"id": "D907",
+"ko": "맨몸으로 오크를 상대할 순 없지.",
+"en": "You can't face an orc bare-handed."
+},
+{
+"id": "D908",
+"ko": "위험한 땅 가까이에 철광석이 박힌 바위가 있어. 철광석 5개를 캐 와.",
+"en": "Near the Dangerous Land there are rocks with iron ore. Mine 5 Iron Ore."
+},
+{
+"id": "D909",
+"ko": "좋은 광석이군! 이제 직접 장비를 만들어 봐.",
+"en": "Good ore! Now try making gear yourself."
+},
+{
+"id": "D910",
+"ko": "나만의 장비",
+"en": "My Own Gear"
+},
+{
+"id": "D911",
+"ko": "내 가게에서 '장비 만들기'를 누르면 제작 창이 열려.",
+"en": "Press 'Make Gear' in my shop to open the crafting window."
+},
+{
+"id": "D912",
+"ko": "숲의 나무, 짐승 몬스터의 가죽도 필요할 거야. 장비 하나를 만들어 와.",
+"en": "You'll need forest wood and beast leather too. Make one piece of gear."
+},
+{
+"id": "D913",
+"ko": "훌륭해! 이제 진짜 원정대원 같군.",
+"en": "Excellent! Now you look like a real adventurer."
+},
+{
+"id": "D914",
+"ko": "도마뱀의 길목",
+"en": "Lizard Pass"
+},
+{
+"id": "D915",
+"ko": "별 조각의 빛이 남쪽 위험한 땅에서 느껴져.",
+"en": "I sense the shard's light in the Dangerous Land to the south."
+},
+{
+"id": "D916",
+"ko": "그런데 도마뱀 전사들이 길목을 지키고 있어. 8마리를 물리쳐 줘.",
+"en": "But Lizard Warriors guard the pass. Defeat 8 of them."
+},
+{
+"id": "D917",
+"ko": "길이 열렸어!",
+"en": "The road is open!"
+},
+{
+"id": "D918",
+"ko": "이제 남은 건… 별 조각을 훔친 녀석이야. 촌장님께 알려 드려.",
+"en": "All that's left… is the thief who stole the shard. Tell the elder."
+},
+{
+"id": "D919",
+"ko": "준비의 시간",
+"en": "Time to Prepare"
+},
+{
+"id": "D920",
+"ko": "별 조각을 훔친 건 그림자 오크 군주라네. 아주 강한 녀석이지.",
+"en": "The one who stole the star shard is the Shadow Orc Lord. A very strong foe."
+},
+{
+"id": "D921",
+"ko": "레벨 12가 되면 다시 오게. 그때 길을 알려 주겠네.",
+"en": "Come back at level 12. I'll show you the way then."
+},
+{
+"id": "D922",
+"ko": "준비가 됐군. 눈빛이 달라졌어.",
+"en": "You're ready. Your eyes have changed."
+},
+{
+"id": "D923",
+"ko": "그림자 오크 군주",
+"en": "Shadow Orc Lord"
+},
+{
+"id": "D924",
+"ko": "위험한 땅 가장 깊은 곳에 그림자 오크 군주가 있네.",
+"en": "The Shadow Orc Lord is in the deepest part of the Dangerous Land."
+},
+{
+"id": "D925",
+"ko": "별 조각을 되찾아 오게. 이 마을의 이름이 자네에게 달렸어!",
+"en": "Bring back the star shard. This village's name depends on you!"
+},
+{
+"id": "D926",
+"ko": "별 조각이다…! 이제 별등을 다시 켤 수 있어!",
+"en": "The star shard…! Now we can light the Star Lamp again!"
+},
+{
+"id": "D927",
+"ko": "(광장의 별등에 불이 켜졌어요. 이제 이 마을은 '별빛 마을'이에요)",
+"en": "(The Star Lamp in the square is lit. This village is now 'Starlight Village')"
+},
+{
+"id": "D928",
+"ko": "고맙네, 원정대원. 하지만 별 조각은 하나가 아니라네…",
+"en": "Thank you, adventurer. But there is more than one star shard…"
+},
+{
+"id": "D929",
+"ko": "— 1장 끝. 이야기는 2장에서 계속돼요 —",
+"en": "— End of Ch.1. The story continues in Ch.2 —"
+},
+{
+"id": "D930",
+"ko": "처치",
+"en": "defeated"
+},
+{
+"id": "D931",
+"ko": "모으기",
+"en": "collected"
+},
+{
+"id": "D932",
+"ko": "에게 가기",
+"en": "— go see"
+},
+{
+"id": "D933",
+"ko": "되기 (",
+"en": "reach ("
+},
+{
+"id": "D934",
+"ko": "퀘스트 완료!",
+"en": "Quest Complete!"
+},
+{
+"id": "D935",
+"ko": "에게 돌아가요",
+"en": "— return"
+},
+{
+"id": "D936",
+"ko": "보상:",
+"en": "Reward:"
+},
+{
+"id": "D937",
+"ko": "경험치 +",
+"en": "EXP +"
+},
+{
+"id": "D938",
+"ko": "1장 '붉은 새벽'을 끝냈어요!",
+"en": "You finished Ch.1 'Red Dawn'!"
+},
+{
+"id": "D939",
+"ko": "새 퀘스트:",
+"en": "New Quest:"
+},
+{
+"id": "D940",
+"ko": "📜 1장 끝",
+"en": "📜 End of Ch.1"
+},
+{
+"id": "D941",
+"ko": "별빛 마을이 되었어요",
+"en": "It became Starlight Village"
+},
+{
+"id": "D942",
+"ko": "이 되면",
+"en": "— at level"
+},
+{
+"id": "D943",
+"ko": "에게",
+"en": "→"
+},
+{
+"id": "D944",
+"ko": "에게 말 걸기",
+"en": "— talk"
+},
+{
+"id": "D945",
+"ko": "에게 보고하기",
+"en": "— report"
+},
+{
+"id": "D946",
+"ko": "위험한 땅 깊은 곳에서 무서운 기운이 느껴져요…",
+"en": "A terrifying presence lurks deep in the Dangerous Land…"
+},
+{
+"id": "D947",
+"ko": "⚒ 장비 만들기 (재료로 더 좋은 장비)",
+"en": "⚒ Make Gear (better gear from materials)"
+},
+{
+"id": "D948",
+"ko": "신속 물약",
+"en": "Swift Potion"
+},
+{
+"id": "D949",
+"ko": "해독제",
+"en": "Antidote"
+},
+{
+"id": "D950",
+"ko": "이 없어요. 잡화점에서 사거나 만들 수 있어요.",
+"en": "— none left. Buy one at the General Store or craft it."
+},
+{
+"id": "D951",
+"ko": "지금은 독에 걸리지 않았어요",
+"en": "You're not poisoned right now"
+},
+{
+"id": "D952",
+"ko": "신속!",
+"en": "Swift!"
+},
+{
+"id": "D953",
+"ko": "을(를) 마셨어요 (",
+"en": "drunk ("
+},
+{
+"id": "D954",
+"ko": "초 동안 빨라져요)",
+"en": "s faster)"
+},
+{
+"id": "D955",
+"ko": "해독!",
+"en": "Cured!"
+},
+{
+"id": "D956",
+"ko": "해독제를 마셨어요 (독이 풀리고 15초 동안 안 걸려요)",
+"en": "Drank an Antidote (poison cured, immune for 15s)"
+},
+{
+"id": "D957",
+"ko": "☠ 독",
+"en": "☠ Poison"
+},
+{
+"id": "D958",
+"ko": "초",
+"en": "s"
+},
+{
+"id": "D959",
+"ko": "· 눌러서 해독",
+"en": "· tap to cure"
+},
+{
+"id": "D960",
+"ko": "🍞 식량",
+"en": "🍞 Food"
+},
+{
+"id": "D961",
+"ko": "분",
+"en": "min"
+},
+{
+"id": "D962",
+"ko": "💨 신속",
+"en": "💨 Swift"
+},
+{
+"id": "D963",
+"ko": "일반",
+"en": "Common"
+},
+{
+"id": "D964",
+"ko": "고급",
+"en": "Uncommon"
+},
+{
+"id": "D965",
+"ko": "희귀",
+"en": "Rare"
+},
+{
+"id": "D966",
+"ko": "영웅",
+"en": "Epic"
+},
+{
+"id": "D967",
+"ko": "전설",
+"en": "Legendary"
+},
+{
+"id": "D968",
+"ko": "푸른 달 망토",
+"en": "Blue Moon Cape"
+},
+{
+"id": "D969",
+"ko": "자줏빛 별 망토",
+"en": "Violet Star Cape"
+},
+{
+"id": "D970",
+"ko": "황금 해 망토",
+"en": "Golden Sun Cape"
+},
+{
+"id": "D971",
+"ko": "마력 목걸이",
+"en": "Mana Necklace"
+},
+{
+"id": "D972",
+"ko": "용의 심장 목걸이",
+"en": "Dragonheart Necklace"
+},
+{
+"id": "D973",
+"ko": "바람 귀걸이",
+"en": "Wind Earrings"
+},
+{
+"id": "D974",
+"ko": "별빛 귀걸이",
+"en": "Starlight Earrings"
+},
+{
+"id": "D975",
+"ko": "영웅의 귀걸이",
+"en": "Hero's Earrings"
+},
+{
+"id": "D976",
+"ko": "전설의 귀걸이",
+"en": "Legendary Earrings"
+},
+{
+"id": "D977",
+"ko": "질풍 장화",
+"en": "Gale Boots"
+},
+{
+"id": "D978",
+"ko": "그림자 장화",
+"en": "Shadow Boots"
+},
+{
+"id": "D979",
+"ko": "천마 장화",
+"en": "Pegasus Boots"
+},
+{
+"id": "D980",
+"ko": "쇠 손가락 장갑",
+"en": "Iron-finger Gloves"
+},
+{
+"id": "D981",
+"ko": "용가죽 장갑",
+"en": "Dragonhide Gloves"
+},
+{
+"id": "D982",
+"ko": "전설의 장갑",
+"en": "Legendary Gloves"
+},
+{
+"id": "D983",
+"ko": "튼튼한 허리띠",
+"en": "Sturdy Belt"
+},
+{
+"id": "D984",
+"ko": "영웅의 허리띠",
+"en": "Hero's Belt"
+},
+{
+"id": "D985",
+"ko": "전설의 허리띠",
+"en": "Legendary Belt"
+},
+{
+"id": "D986",
+"ko": "수호자 휘장",
+"en": "Guardian Tabard"
+},
+{
+"id": "D987",
+"ko": "별빛 휘장",
+"en": "Starlight Tabard"
+},
+{
+"id": "D988",
+"ko": "구르기 (Shift)",
+"en": "Roll (Shift)"
+},
+{
+"id": "D989",
+"ko": "구르기",
+"en": "Roll"
+},
+{
+"id": "D990",
+"ko": "기력이 모자라요",
+"en": "Not enough stamina"
+},
+{
+"id": "D991",
+"ko": "기력이 다 떨어져서 걸어요",
+"en": "Out of stamina, walking"
+},
+{
+"id": "D992",
+"ko": "기력",
+"en": "Stamina"
+},
+{
+"id": "D993",
+"ko": "달리기 켜기/끄기 (G)",
+"en": "Toggle running (G)"
+},
+{
+"id": "D994",
+"ko": "\" data-q=\"n\" title=\"달리기 켜기/끄기 (G)\">",
+"en": "\" data-q=\"n\" title=\"Toggle running (G)\">"
+},
+{
+"id": "D995",
+"ko": "data-q=\"n\" title=\"달리기 켜기/끄기 (G)\">",
+"en": "data-q=\"n\" title=\"Toggle running (G)\">"
+},
+{
+"id": "D996",
+"ko": "달리는 중",
+"en": "Running"
+},
+{
+"id": "D997",
+"ko": "대시 (V)",
+"en": "Dash (V)"
+},
+{
+"id": "D998",
+"ko": "대시",
+"en": "Dash"
+},
+{
+"id": "D999",
+"ko": ": 활을 들어야 쓸 수 있어요",
+"en": ": requires a bow"
+},
+{
+"id": "D1000",
+"ko": ": 활 말고 근접 무기(단검·검)를 들어야 쓸 수 있어요",
+"en": ": requires a melee weapon (dagger/sword), not a bow"
+},
+{
+"id": "D1001",
+"ko": ": 방패를 들어야 쓸 수 있어요",
+"en": ": requires a shield"
+},
+{
+"id": "D1002",
+"ko": ": 방패를 빼고 양손검으로 싸워야 쓸 수 있어요",
+"en": ": requires fighting without a shield"
+},
+{
+"id": "D1003",
+"ko": "🏹 활을 들었을 때만 쓸 수 있어요",
+"en": "🏹 Only usable with a bow"
+},
+{
+"id": "D1004",
+"ko": "🗡 근접 무기(단검·검)를 들었을 때만 쓸 수 있어요",
+"en": "🗡 Only usable with a melee weapon (dagger/sword)"
+},
+{
+"id": "D1005",
+"ko": "🛡 방패를 들었을 때만 쓸 수 있어요",
+"en": "🛡 Only usable with a shield"
+},
+{
+"id": "D1006",
+"ko": "⚔ 방패가 없을 때만 쓸 수 있어요",
+"en": "⚔ Only usable without a shield"
+},
+{
+"id": "D1007",
+"ko": "이미 +10이에요. 더는 강화할 수 없어요.",
+"en": "Already +10. Can't enhance further."
+},
+{
+"id": "D1008",
+"ko": "강화주문서가 없어요.",
+"en": "No Enhance Scrolls."
+},
+{
+"id": "D1009",
+"ko": "✨ 강화 성공!",
+"en": "✨ Enhance succeeded!"
+},
+{
+"id": "D1010",
+"ko": "강화 성공 +",
+"en": "Enhance success +"
+},
+{
+"id": "D1011",
+"ko": "💥 강화 실패…",
+"en": "💥 Enhance failed…"
+},
+{
+"id": "D1012",
+"ko": "(장비는 그대로 있어요)",
+"en": "(the gear is still there)"
+},
+{
+"id": "D1013",
+"ko": "강화 실패 +",
+"en": "Enhance failed +"
+},
+{
+"id": "D1014",
+"ko": "주문서 사기 (",
+"en": "Buy scroll ("
+},
+{
+"id": "D1015",
+"ko": "골드)",
+"en": "gold)"
+},
+{
+"id": "D1016",
+"ko": "시험용: 주문서 20장",
+"en": "Test: 20 scrolls"
+},
+{
+"id": "D1017",
+"ko": "낀 장비가 없어요. 장비를 껴야 강화할 수 있어요.",
+"en": "No gear equipped. Equip gear to enhance it."
+},
+{
+"id": "D1018",
+"ko": "📜 강화주문서",
+"en": "📜 Enhance Scroll"
+},
+{
+"id": "D1019",
+"ko": "장 (성공·실패 모두 1장 써요)",
+"en": "(success or fail, uses 1)"
+},
+{
+"id": "D1020",
+"ko": ">강화하기",
+"en": ">Enhance"
+},
+{
+"id": "D1021",
+"ko": "강화하기",
+"en": "Enhance"
+},
+{
+"id": "D1022",
+"ko": "성공 확률",
+"en": "Success rate"
+},
+{
+"id": "D1023",
+"ko": "성공하면:",
+"en": "On success:"
+},
+{
+"id": "D1024",
+"ko": "실패하면",
+"en": "On fail:"
+},
+{
+"id": "D1025",
+"ko": "로 내려가요 · 장비는 절대 안 깨져요 · 실패할 때마다 이 단계 확률 +5%",
+"en": "(level drops) · gear never breaks · each fail +5% to this level's rate"
+},
+{
+"id": "D1026",
+"ko": "최고 단계 +10이에요",
+"en": "Max level is +10"
+},
+{
+"id": "D1027",
+"ko": "장비를 고르고 강화하기를 누르세요. 몬스터도 가끔 주문서를 떨어뜨려요.",
+"en": "Pick gear and tap Enhance. Monsters sometimes drop scrolls too."
+},
+{
+"id": "D1028",
+"ko": "골드가 모자라요.",
+"en": "Not enough gold."
+},
+{
+"id": "D1029",
+"ko": "강화주문서 1장을 샀어요.",
+"en": "Bought 1 Enhance Scroll."
+},
+{
+"id": "D1030",
+"ko": "시험용: 강화주문서 20장을 받았어요.",
+"en": "Test: received 20 Enhance Scrolls."
+},
+{
+"id": "D1031",
+"ko": "방어",
+"en": "DEF"
+},
+{
+"id": "D1032",
+"ko": "능력치 없음",
+"en": "No stats"
+},
+{
+"id": "D1033",
+"ko": "촌장 해송",
+"en": "Elder Haesong"
+},
+{
+"id": "D1034",
+"ko": "샘빛 마을에 온 걸 환영하네… 하필 이런 때에.",
+"en": "Welcome to Springlight Village… at a time like this, of all times."
+},
+{
+"id": "D1035",
+"ko": "붉은 새벽 뒤로 마물들이 마을 밖을 어슬렁거려. 조심하게.",
+"en": "Since the Red Dawn, fiends prowl outside the village. Be careful."
+},
+{
+"id": "D1036",
+"ko": "대장장이 도란",
+"en": "Blacksmith Doran"
+},
+{
+"id": "D1037",
+"ko": "마을 주변 재료로도 쓸 만한 장비를 만들 수 있어.",
+"en": "You can make decent gear even from local materials."
+},
+{
+"id": "D1038",
+"ko": "제작 창의 '새벽 장비'에서 만들어 봐.",
+"en": "Try it under 'Dawn Gear' in the crafting window."
+},
+{
+"id": "D1039",
+"ko": "약초사 유나",
+"en": "Herbalist Yuna"
+},
+{
+"id": "D1040",
+"ko": "기록관 리아",
+"en": "Archivist Ria"
+},
+{
+"id": "D1041",
+"ko": "300년 전, 사람과 마족은 일곱 마계문을 봉인했어.",
+"en": "300 years ago, humans and demons sealed the seven Demon Gates."
+},
+{
+"id": "D1042",
+"ko": "그중 첫 번째 문이 열렸다는 기록이… 정말이라면 큰일이야.",
+"en": "The records say the first gate has opened… if that's true, we're in trouble."
+},
+{
+"id": "D1043",
+"ko": "사냥꾼 하루",
+"en": "Hunter Haru"
+},
+{
+"id": "D1044",
+"ko": "대장장이 도란: 튼튼한 걸로 골라 가게.",
+"en": "Blacksmith Doran: Pick something sturdy."
+},
+{
+"id": "D1045",
+"ko": "사냥꾼 하루: 직업에 맞는 무기를 골라 봐!",
+"en": "Hunter Haru: Pick a weapon that suits your class!"
+},
+{
+"id": "D1046",
+"ko": "새벽풀",
+"en": "Dawngrass"
+},
+{
+"id": "D1047",
+"ko": "마른목재",
+"en": "Dry Timber"
+},
+{
+"id": "D1048",
+"ko": "맑은샘물",
+"en": "Clear Spring Water"
+},
+{
+"id": "D1049",
+"ko": "마을 철조각",
+"en": "Village Iron Scrap"
+},
+{
+"id": "D1050",
+"ko": "척후의 발톱",
+"en": "Scout Claw"
+},
+{
+"id": "D1051",
+"ko": "금간 마계표식",
+"en": "Cracked Demon Mark"
+},
+{
+"id": "D1052",
+"ko": "울타리는 이미 고쳤어요",
+"en": "The fence is already fixed"
+},
+{
+"id": "D1053",
+"ko": "울타리 수리: 마른목재 2개, 마을 철조각 1개가 필요해요 (지금",
+"en": "Fence repair: needs 2 Dry Timber and 1 Village Iron Scrap (have"
+},
+{
+"id": "D1054",
+"ko": "울타리 수리!",
+"en": "Fence repaired!"
+},
+{
+"id": "D1055",
+"ko": "동쪽 문 울타리를 고쳤어요. 척후대장이 멀리 돌진하지 못해요!",
+"en": "You fixed the east gate fence. The scout captain can't charge far now!"
+},
+{
+"id": "D1056",
+"ko": "회색 쥐마물",
+"en": "Gray Rat Fiend"
+},
+{
+"id": "D1057",
+"ko": "척후 마수",
+"en": "Scout Beast"
+},
+{
+"id": "D1058",
+"ko": "척후대장 붉은발",
+"en": "Scout Captain Redfoot"
+},
+{
+"id": "D1059",
+"ko": "척후대장이 금간 마계표식을 떨어뜨렸어요!",
+"en": "The scout captain dropped a Cracked Demon Mark!"
+},
+{
+"id": "D1060",
+"ko": "검은 종소리",
+"en": "The Black Bell"
+},
+{
+"id": "D1061",
+"ko": "(뎅… 뎅… 마을 종이 무겁게 울려요)",
+"en": "(Dong… dong… the village bell tolls heavily)"
+},
+{
+"id": "D1062",
+"ko": "큰일이네! 새벽하늘이 붉게 물들더니 마을 밖에 마물들이 나타났어.",
+"en": "This is bad! The dawn sky turned red and fiends appeared outside the village."
+},
+{
+"id": "D1063",
+"ko": "대장장이 도란에게 가 보게. 마을 지킬 준비를 하고 있을 거야.",
+"en": "Go see Blacksmith Doran. He'll be preparing to defend the village."
+},
+{
+"id": "D1064",
+"ko": "왔구나! 마계 쪽 문이 열렸다는 소문이 진짜였나 봐.",
+"en": "You came! The rumor that the gate to the demon realm opened must be true."
+},
+{
+"id": "D1065",
+"ko": "동쪽 들판에 아직 주민들이 남아 있어. 그들부터 구해야 해.",
+"en": "There are still villagers in the east field. We must save them first."
+},
+{
+"id": "D1066",
+"ko": "한밤의 피난",
+"en": "Midnight Evacuation"
+},
+{
+"id": "D1067",
+"ko": "동문 밖 동쪽 들판에서 주민 셋이 마물에게 쫓기고 있어.",
+"en": "Three villagers are being chased by fiends in the east field outside the east gate."
+},
+{
+"id": "D1068",
+"ko": "주민에게 다가가 말을 걸면 너를 따라올 거야. 마을 안까지 데려와 줘!",
+"en": "Talk to a villager and they'll follow you. Bring them into the village!"
+},
+{
+"id": "D1069",
+"ko": "모두 무사하구나… 정말 고마워.",
+"en": "Everyone's safe… thank you so much."
+},
+{
+"id": "D1070",
+"ko": "다친 사람들을 치료해야 해. 약초사 유나를 도와줘.",
+"en": "The wounded need treatment. Help Herbalist Yuna."
+},
+{
+"id": "D1071",
+"ko": "마지막 약초밭",
+"en": "The Last Herb Patch"
+},
+{
+"id": "D1072",
+"ko": "피난 온 사람들이 다쳤어. 회복약이 필요해.",
+"en": "The evacuees are hurt. We need healing potions."
+},
+{
+"id": "D1073",
+"ko": "마을 밖 풀숲의 새벽풀 3개, 샘가의 맑은샘물 2개를 모아 줘.",
+"en": "Gather 3 Dawngrass in the grass outside the village and 2 Clear Spring Water at the spring."
+},
+{
+"id": "D1074",
+"ko": "가까이 가서 '채집'을 누르면 돼.",
+"en": "Get close and press 'Gather'."
+},
+{
+"id": "D1075",
+"ko": "고마워! 이걸로 약을 만들 수 있어.",
+"en": "Thank you! I can make medicine with this."
+},
+{
+"id": "D1076",
+"ko": "(이제 제작 창 '새벽 장비'에서 마을 재료로 장비를 만들 수 있어요)",
+"en": "(You can now craft gear from village materials under 'Dawn Gear' in the crafting window)"
+},
+{
+"id": "D1077",
+"ko": "첫 회복약",
+"en": "First Healing Potion"
+},
+{
+"id": "D1078",
+"ko": "새벽풀 2개와 맑은샘물 2개면 초급 회복약 2병이 나와.",
+"en": "2 Dawngrass and 2 Clear Spring Water make 2 Basic Healing Potions."
+},
+{
+"id": "D1079",
+"ko": "나한테 말을 걸면 제작 창이 열려. 초급 회복약을 만들어 봐.",
+"en": "Talk to me to open the crafting window. Make a Basic Healing Potion."
+},
+{
+"id": "D1080",
+"ko": "잘 만들었어! 도란 아저씨가 찾던데? 마물들이 또 몰려온대.",
+"en": "Nicely done! Doran was looking for you. More fiends are coming."
+}
+]

@@ -1,0 +1,1987 @@
+[
+{
+"id": "D3941",
+"ko": "2단계! 분신 — 진짜는 발밑 금빛 문양 · 그림자가 아래로",
+"en": "Phase 2! Clones — the real one has a golden glyph at his feet · shadow falls downward"
+},
+{
+"id": "D3942",
+"ko": "베르샤르가 분신을 만들어요! 진짜는 발밑에 금빛 문양이 늘 있고, 그림자가 제단 반대쪽(아래)으로 떨어져요",
+"en": "Bershar makes clones! The real one always has a golden glyph at his feet, and his shadow falls away from the altar (downward)"
+},
+{
+"id": "D3943",
+"ko": "3단계! 봉인 끊기 — 검은 줄이 이어진 원으로 가서 조사 버튼",
+"en": "Phase 3! Severing the seal — go to the circle at the end of the black line and press inspect"
+},
+{
+"id": "D3944",
+"ko": "베르샤르가 바깥 봉인 연결을 끊으려 해요! 검은 줄 끝의 원에서 조사 버튼을 눌러 막아요",
+"en": "Bershar is trying to sever the outer seal links! Press inspect in the circle at the end of the black line to stop him"
+},
+{
+"id": "D3945",
+"ko": "봉인이 흔들려요! 잠시 마기 갑옷 (피해 줄어듦) · 곧 다시 기회",
+"en": "The seal is shaking! Brief demon armor (less damage) · another chance soon"
+},
+{
+"id": "D3946",
+"ko": "연결을 막지 못했어요 · 베르샤르가 잠시 마기 갑옷을 둘러요 (봉인석은 그대로예요) · 다음 연결 때 다시 막아요",
+"en": "You couldn't stop the link · Bershar briefly dons demon armor (seal stones unchanged) · stop it next time"
+},
+{
+"id": "D3947",
+"ko": "검은 창 찌르기! 방향은 이미 정해졌어요 — 줄 밖으로",
+"en": "Black spear thrust! The direction is already set — get out of the line"
+},
+{
+"id": "D3948",
+"ko": "크게 휘두르기! 뒤로 물러나요 — 그 뒤 빈틈",
+"en": "Big swing! Back off — then an opening"
+},
+{
+"id": "D3949",
+"ko": "마창 던지기! 곧은 줄에서 비켜요",
+"en": "Spear throw! Step off the straight line"
+},
+{
+"id": "D3950",
+"ko": "분신! 진짜는 금빛 문양·아래로 떨어지는 그림자",
+"en": "Clones! The real one has a golden glyph and a shadow falling downward"
+},
+{
+"id": "D3951",
+"ko": "분신",
+"en": "Clone"
+},
+{
+"id": "D3952",
+"ko": "봉인 끊기! 검은 줄 끝 원으로 — 조사 버튼",
+"en": "Severing the seal! To the circle at the end of the black line — inspect button"
+},
+{
+"id": "D3953",
+"ko": "베르샤르가 바깥 봉인 연결을 끊으려 해요! 검은 줄 끝 원에서 조사 버튼",
+"en": "Bershar is trying to sever the outer seal links! Inspect at the circle at the end of the black line"
+},
+{
+"id": "D3954",
+"ko": "반격 기회!",
+"en": "Counter chance!"
+},
+{
+"id": "D3955",
+"ko": "연결을 막았어요! 반격 기회",
+"en": "Stopped the link! Counter chance"
+},
+{
+"id": "D3956",
+"ko": "봉인 연결을 지켰어요! 베르샤르가 휘청거려요 — 반격 기회",
+"en": "Protected the seal link! Bershar staggers — counter chance"
+},
+{
+"id": "D3957",
+"ko": "(검은 창이 부러지고, 베르샤르가 제단 앞에 무릎을 꿇어요)",
+"en": "(The black spear breaks, and Bershar kneels before the altar)"
+},
+{
+"id": "D3958",
+"ko": "…아직이다… 문은… 아직 내 뒤에 열려 있다…",
+"en": "…Not yet… the gate… is still open behind me…"
+},
+{
+"id": "D3959",
+"ko": "베르샤르를 제압했어요! 가운데 제단에서 '최종 봉인구 사용'으로 마계문을 닫아요",
+"en": "Bershar is subdued! Close the Demon Gate with 'Use the Final Seal Orb' at the central altar"
+},
+{
+"id": "D3960",
+"ko": "베르샤르는 제압된 채예요. 가운데 제단에서 '최종 봉인구 사용'으로 마계문을 닫아요",
+"en": "Bershar remains subdued. Close the Demon Gate with 'Use the Final Seal Orb' at the central altar"
+},
+{
+"id": "D3961",
+"ko": "봉인 제단 · 싸움 중에는 쓸 수 없어요",
+"en": "Seal Altar · can't be used during a fight"
+},
+{
+"id": "D3962",
+"ko": "최종 봉인구가 없어요 · 준비 거점의 봉인 조립대에서 만들어요",
+"en": "No Final Seal Orb · make it at the seal assembly table in the staging camp"
+},
+{
+"id": "D3963",
+"ko": "리아의 기록대로 봉인구를 다시 챙겼어요",
+"en": "Took the seal orb again as Ria recorded"
+},
+{
+"id": "D3964",
+"ko": "첫 승리 보상: 베르샤르의 잔재 3 · 역전류 결정 2 · 6000골드 · 시즌 1 완료 기록",
+"en": "First victory reward: Bershar's Remnant 3 · Reverse-flow Crystal 2 · 6000 gold · Season 1 completion record"
+},
+{
+"id": "D3965",
+"ko": "봉인의 기억: 기억 속 베르샤르가 나타났어요! 제단 둘레로 들어가면 시작돼요 (세계는 바뀌지 않아요)",
+"en": "Memories of the Seal: Bershar from memory appeared! Enter around the altar to begin (the world doesn't change)"
+},
+{
+"id": "D3966",
+"ko": "(기억 속 베르샤르가 빛 속으로 흩어져요. 닫힌 문은 그대로 닫혀 있어요)",
+"en": "(Bershar from memory scatters into light. The closed gate stays closed)"
+},
+{
+"id": "D3967",
+"ko": "봉인의 기억 보상: 베르샤르의 잔재 1 · 역전류 결정 2 · 사도 피막 1 · 1500골드",
+"en": "Memories of the Seal reward: Bershar's Remnant 1 · Reverse-flow Crystal 2 · Apostle Membrane 1 · 1500 gold"
+},
+{
+"id": "D3968",
+"ko": "· 준비 거점으로 돌아가요",
+"en": "· return to the staging camp"
+},
+{
+"id": "D3969",
+"ko": "분신이었어요!",
+"en": "It was a clone!"
+},
+{
+"id": "D3970",
+"ko": "봉인구로 마계문을 닫으세요 · 가운데 제단에서 '최종 봉인구 사용'",
+"en": "Close the Demon Gate with the seal orb · 'Use the Final Seal Orb' at the central altar"
+},
+{
+"id": "D3971",
+"ko": "막음",
+"en": "Blocked"
+},
+{
+"id": "D3972",
+"ko": "최종 봉인구가 있어야 문을 닫을 수 있어요 · 준비 거점의 봉인 조립대에서 만들어요",
+"en": "You need the Final Seal Orb to close the gate · make it at the seal assembly table in the staging camp"
+},
+{
+"id": "D3973",
+"ko": "✔ 최종 봉인구",
+"en": "✔ Final Seal Orb"
+},
+{
+"id": "D3974",
+"ko": "있음",
+"en": "Have"
+},
+{
+"id": "D3975",
+"ko": "✔ 봉인석",
+"en": "✔ Seal stones"
+},
+{
+"id": "D3976",
+"ko": "카이렌이 뒤를 맡음",
+"en": "Kairen guards the rear"
+},
+{
+"id": "D3977",
+"ko": "· 체력 물약",
+"en": "· HP potions"
+},
+{
+"id": "D3978",
+"ko": "개 (꼭 필요하진 않아요)",
+"en": "(not strictly needed)"
+},
+{
+"id": "D3979",
+"ko": "(추천 전투력 없음)",
+"en": "(no recommended power)"
+},
+{
+"id": "D3980",
+"ko": "마지막 결전",
+"en": "The Final Battle"
+},
+{
+"id": "D3981",
+"ko": "준비 상태 —",
+"en": "Readiness —"
+},
+{
+"id": "D3982",
+"ko": "· 결전의 문을 열까요? 쓰러지면 이 쉼터에서 다시 시작해요.",
+"en": "· Open the gate of the final battle? If you fall, you restart at this refuge."
+},
+{
+"id": "D3983",
+"ko": "⚔ 마지막 결전 시작",
+"en": "⚔ Start the final battle"
+},
+{
+"id": "D3984",
+"ko": "결전의 문이 열렸어요. 제단 둘레로 들어가면 베르샤르가 나타나요",
+"en": "The gate of the final battle is open. Enter around the altar and Bershar appears"
+},
+{
+"id": "D3985",
+"ko": "더 준비하기",
+"en": "Prepare more"
+},
+{
+"id": "D3986",
+"ko": "최종 봉인구를 제단에 꽂았어요",
+"en": "You planted the Final Seal Orb in the altar"
+},
+{
+"id": "D3987",
+"ko": "세 봉인석의 빛이 가운데 제단으로 모여요",
+"en": "The light of the three seal stones gathers at the central altar"
+},
+{
+"id": "D3988",
+"ko": "네리아: \"문양을 붙잡았어요!\" · 카이렌: \"버텨라, 거의 다 됐다!\"",
+"en": "Neria: \"I've got the glyphs!\" · Kairen: \"Hold on, almost there!\""
+},
+{
+"id": "D3989",
+"ko": "첫 번째 마계문이 천천히 닫혀요",
+"en": "The First Demon Gate slowly closes"
+},
+{
+"id": "D3990",
+"ko": "붉은 빛이 걷혀요",
+"en": "The red light lifts"
+},
+{
+"id": "D3991",
+"ko": "소식",
+"en": "News"
+},
+{
+"id": "D3992",
+"ko": "봉인 성공 소식이 준비 거점과 왕성에 닿았어요. 왕성 광장에 종이 울리고, 전초기지의 등불이 밤새 켜져 있었대요.",
+"en": "News of the sealing reached the staging camp and the castle. The bell rang in the castle square, and the outpost's lanterns stayed lit all night."
+},
+{
+"id": "D3993",
+"ko": "후일담",
+"en": "Epilogue"
+},
+{
+"id": "D3994",
+"ko": "카르벤 의정관은 검은 수정 운송장과 왕국 장치라는 증거 앞에서 왕실 조사를 받기 시작했어요. 카이렌은 닫힌 문 앞에 초소를 세우기로 했고, 네리아는 마계 쪽 일족에게 소식을 전하러 떠날 준비를 해요.",
+"en": "Faced with the evidence of black crystal shipping notes and kingdom devices, Councilor Karben came under royal investigation. Kairen decided to build a post before the closed gate, and Neria prepares to leave to bring the news to her clan on the demon side."
+},
+{
+"id": "D3995",
+"ko": "건너뛰기 ▶▶",
+"en": "Skip ▶▶"
+},
+{
+"id": "D3996",
+"ko": "네리아",
+"en": "Neria"
+},
+{
+"id": "D3997",
+"ko": "(눌러서 다음)",
+"en": "(tap for next)"
+},
+{
+"id": "D3998",
+"ko": "리아의 기록판 — 일곱 봉인",
+"en": "Ria's Record Tablet — The Seven Seals"
+},
+{
+"id": "D3999",
+"ko": "첫 번째 봉인이 닫히자, 나머지 여섯 봉인 문양이 저마다 다른 빛으로 떨려요.",
+"en": "As the first seal closes, the other six seal glyphs tremble, each with a different light."
+},
+{
+"id": "D4000",
+"ko": "시즌 2 — 아직 갈 수 없는 곳이에요 · (눌러서 끝)",
+"en": "Season 2 — a place you can't reach yet · (tap to end)"
+},
+{
+"id": "D4001",
+"ko": "닫힘",
+"en": "Closed"
+},
+{
+"id": "D4002",
+"ko": "📜 시즌 1 완료 기록",
+"en": "📜 Season 1 Completion Record"
+},
+{
+"id": "D4003",
+"ko": "완료한 날:",
+"en": "Completed on:"
+},
+{
+"id": "D4004",
+"ko": "· 그때 레벨",
+"en": "· level at the time"
+},
+{
+"id": "D4005",
+"ko": "베르샤르에게 한 대답:",
+"en": "Your answer to Bershar:"
+},
+{
+"id": "D4006",
+"ko": "② 왕들이 탐낸 진실을 물었다",
+"en": "② Asked about the truth the kings coveted"
+},
+{
+"id": "D4007",
+"ko": "① 제안을 거절했다",
+"en": "① Refused the offer"
+},
+{
+"id": "D4008",
+"ko": "첫 번째 마계문: 닫힘 · 남은 봉인 여섯 (시즌 2)",
+"en": "First Demon Gate: closed · six seals remain (Season 2)"
+},
+{
+"id": "D4009",
+"ko": "보이는 첫 번째 문",
+"en": "The First Gate in Sight"
+},
+{
+"id": "D4010",
+"ko": "(카이렌: \"대좌 동쪽 철문 너머가 첫 번째 마계문이다. 왕성에서 기록관도 와 있을 걸세.\")",
+"en": "(Kairen: \"Beyond the iron gate east of the pedestal is the First Demon Gate. The archivist from the castle should be there too.\")"
+},
+{
+"id": "D4011",
+"ko": "(최종 준비 거점에서 리아를 만나고, 관문 앞 광장에서 관문 몸체를 살펴봐요)",
+"en": "(Meet Ria at the final staging camp, and examine the gate body at the square before the gate)"
+},
+{
+"id": "D4012",
+"ko": "(리아: \"관문 문양을 보니 마지막 봉인구 만드는 법이 보여요. 봉인 조립대에 적어 둘게요.\")",
+"en": "(Ria: \"Looking at the gate's glyphs, I can see how to make the final seal orb. I'll write it at the seal assembly table.\")"
+},
+{
+"id": "D4013",
+"ko": "(바깥 의식장의 봉인석 셋이 꺼져 있어요. 베르샤르가 깨 놓은 거예요)",
+"en": "(The three seal stones in the outer ritual ground are dark. Bershar broke them)"
+},
+{
+"id": "D4014",
+"ko": "셋으로 나뉜 봉인",
+"en": "The Seal Split in Three"
+},
+{
+"id": "D4015",
+"ko": "(관문 앞 광장 동쪽 길로 외곽 의식장에 가요. 봉인석 셋이 짧은 갈래길 끝에 있어요)",
+"en": "(Take the east road from the square before the gate to the outer ritual ground. The three seal stones are at the ends of short side paths)"
+},
+{
+"id": "D4016",
+"ko": "(봉인석 1: 파괴 장치를 멈추고 습격을 막아요 · 봉인석 2: 역류를 피하며 안정화 · 봉인석 3: 기록을 읽고 오염원을 정화해요)",
+"en": "(Seal Stone 1: stop the breaker devices and hold off the attack · Seal Stone 2: stabilize while dodging backflow · Seal Stone 3: read the record and purify the corruption source)"
+},
+{
+"id": "D4017",
+"ko": "(되살린 봉인석마다 가운데로 가는 지름길이 열려요)",
+"en": "(Each restored seal stone opens a shortcut to the center)"
+},
+{
+"id": "D4018",
+"ko": "세 봉인석이 모두 깨어났어요! 빛이 가운데 의식 원으로 이어지는 게 느껴져요.",
+"en": "All three seal stones are awake! I can feel the light linking to the central ritual circle."
+},
+{
+"id": "D4019",
+"ko": "이제 관문 안쪽, 사도의 전당으로 가는 길이 열렸어요.",
+"en": "Now the way inside the gate, to the Hall of the Apostle, is open."
+},
+{
+"id": "D4020",
+"ko": "두 세계의 협력",
+"en": "Two Worlds United"
+},
+{
+"id": "D4021",
+"ko": "(준비 거점으로 돌아가요. 네리아에게 봉인 원리를 듣고, 리아에게 고대 봉인 기록을 보여 주고, 카이렌에게 뒤를 맡겨요)",
+"en": "(Return to the staging camp. Hear how the seal works from Neria, show Ria the Ancient Seal Record, and ask Kairen to guard the rear)"
+},
+{
+"id": "D4022",
+"ko": "네리아 님은 마계 문양을, 저는 왕국 기록을, 단장님은 뒤를 — 이제 마지막 조각만 남았어요.",
+"en": "Neria the demon glyphs, me the kingdom records, the commander the rear — only the last piece remains."
+},
+{
+"id": "D4023",
+"ko": "봉인 조립대에서 최종 봉인구를 만들어 주세요.",
+"en": "Please make the Final Seal Orb at the seal assembly table."
+},
+{
+"id": "D4024",
+"ko": "마지막 조합",
+"en": "The Final Combination"
+},
+{
+"id": "D4025",
+"ko": "(봉인 조립대에서 '최종 봉인구'를 만들어요: 순수 봉인초 3 · 타버린 기둥목 2 · 사도 피막 3 · 140골드)",
+"en": "(Make the 'Final Seal Orb' at the seal assembly table: Pure Sealgrass 3 · Burnt Pillar Wood 2 · Apostle Membrane 3 · 140 gold)"
+},
+{
+"id": "D4026",
+"ko": "(이미 가지고 있으면 바로 완료돼요)",
+"en": "(If you already have it, it completes immediately)"
+},
+{
+"id": "D4027",
+"ko": "봉인구가… 따뜻하게 빛나요. 이걸 제단에 꽂으면 돼요.",
+"en": "The seal orb… glows warmly. Just plant this in the altar."
+},
+{
+"id": "D4028",
+"ko": "써도 사라지지 않으니 걱정 말아요. 다녀오세요.",
+"en": "It isn't used up, so don't worry. Go on."
+},
+{
+"id": "D4029",
+"ko": "마계 사도의 제안",
+"en": "The Demon Apostle's Offer"
+},
+{
+"id": "D4030",
+"ko": "(관문 앞 광장 가운데로 들어가 사도의 전당으로 가요. 전당을 지키는 베르샤르 친위대를 쓰러뜨려요)",
+"en": "(Enter the center of the square before the gate and head to the Hall of the Apostle. Defeat Bershar's Guard protecting the hall)"
+},
+{
+"id": "D4031",
+"ko": "(전당 끝 쉼터에서 쉬고 '마지막 결전 시작'을 고른 뒤, 제단의 베르샤르와 이야기해요)",
+"en": "(Rest at the refuge at the end of the hall, choose 'Start the final battle', then talk to Bershar at the altar)"
+},
+{
+"id": "D4032",
+"ko": "(베르샤르의 제안에 답했어요. 이제 싸움뿐이에요)",
+"en": "(You answered Bershar's offer. Now only battle remains)"
+},
+{
+"id": "D4033",
+"ko": "첫 번째 봉인",
+"en": "The First Seal"
+},
+{
+"id": "D4034",
+"ko": "(베르샤르를 마지막까지 몰아붙여 제압하고, 가운데 제단에서 '최종 봉인구 사용'으로 마계문을 닫아요)",
+"en": "(Drive Bershar to the very end and subdue him, then close the Demon Gate with 'Use the Final Seal Orb' at the central altar)"
+},
+{
+"id": "D4035",
+"ko": "(찌르기는 방향이 먼저 정해져요 · 분신은 발밑 문양과 그림자로 · 봉인 끊기는 검은 줄 끝 원에서 조사 버튼)",
+"en": "(Thrust direction is set first · tell clones by the glyph at their feet and their shadow · for seal severing, inspect at the circle at the end of the black line)"
+},
+{
+"id": "D4036",
+"ko": "…첫 번째 봉인을 기록했어요. 당신 이름과 함께요.",
+"en": "…I've recorded the first seal. Along with your name."
+},
+{
+"id": "D4037",
+"ko": "— 10장 '첫 번째 마계문' 끝 · 시즌 1 '마계문 전쟁' 첫 이야기 완료 —",
+"en": "— End of Ch.10 'The First Demon Gate' · Season 1 'Demon Gate War' first story complete —"
+},
+{
+"id": "D4038",
+"ko": "(캐릭터·장비는 그대로예요. 봉인의 기억(회고전)은 제단에서, 엔딩 다시 보기는 리아에게서 · 쉼터 모닥불 옆에서 왕성으로 귀환할 수 있어요)",
+"en": "(Your character and gear stay as they are. Memories of the Seal (rematch) at the altar, ending replay with Ria · you can return to the castle from beside the refuge campfire)"
+},
+{
+"id": "D4039",
+"ko": "준비 거점 도착",
+"en": "Arrive at the staging camp"
+},
+{
+"id": "D4040",
+"ko": "리아 만나기",
+"en": "Meet Ria"
+},
+{
+"id": "D4041",
+"ko": "봉인석 1 (전투)",
+"en": "Seal Stone 1 (combat)"
+},
+{
+"id": "D4042",
+"ko": "봉인석 2 (역류)",
+"en": "Seal Stone 2 (backflow)"
+},
+{
+"id": "D4043",
+"ko": "봉인석 3 (숲·정화)",
+"en": "Seal Stone 3 (woods · purify)"
+},
+{
+"id": "D4044",
+"ko": "네리아 · 봉인 원리",
+"en": "Neria · how the seal works"
+},
+{
+"id": "D4045",
+"ko": "리아 · 고대 기록",
+"en": "Ria · ancient record"
+},
+{
+"id": "D4046",
+"ko": "카이렌 · 뒤를 맡기기",
+"en": "Kairen · guard the rear"
+},
+{
+"id": "D4047",
+"ko": "최종 봉인구 만들기",
+"en": "Make the Final Seal Orb"
+},
+{
+"id": "D4048",
+"ko": "결전 앞 쉼터 · 결전 시작",
+"en": "Pre-battle refuge · start the battle"
+},
+{
+"id": "D4049",
+"ko": "베르샤르의 제안",
+"en": "Bershar's offer"
+},
+{
+"id": "D4050",
+"ko": "베르샤르 제압",
+"en": "Subdue Bershar"
+},
+{
+"id": "D4051",
+"ko": "엔딩",
+"en": "Ending"
+},
+{
+"id": "D4052",
+"ko": "(봉인초",
+"en": "(Sealgrass"
+},
+{
+"id": "D4053",
+"ko": "/3 · 기둥목",
+"en": "/3 · Pillar Wood"
+},
+{
+"id": "D4054",
+"ko": "/2 · 피막",
+"en": "/2 · Membrane"
+},
+{
+"id": "D4055",
+"ko": "10장 ·",
+"en": "Ch.10 ·"
+},
+{
+"id": "D4056",
+"ko": "10장",
+"en": "Ch.10"
+},
+{
+"id": "D4057",
+"ko": "관문 몸체",
+"en": "Gate Body"
+},
+{
+"id": "D4058",
+"ko": "봉인석 1 · 파괴 장치",
+"en": "Seal Stone 1 · Breaker Devices"
+},
+{
+"id": "D4059",
+"ko": "봉인석 1",
+"en": "Seal Stone 1"
+},
+{
+"id": "D4060",
+"ko": "봉인석 3 · 고대 기록",
+"en": "Seal Stone 3 · Ancient Record"
+},
+{
+"id": "D4061",
+"ko": "봉인석 3 · 오염원을 지키는 적",
+"en": "Seal Stone 3 · Enemies guarding the source"
+},
+{
+"id": "D4062",
+"ko": "봉인석 3 · 오염원",
+"en": "Seal Stone 3 · Corruption Source"
+},
+{
+"id": "D4063",
+"ko": "봉인석 3",
+"en": "Seal Stone 3"
+},
+{
+"id": "D4064",
+"ko": "봉인 조립대 · 최종 봉인구",
+"en": "Seal Assembly Table · Final Seal Orb"
+},
+{
+"id": "D4065",
+"ko": "봉인초 숲 · 순수 봉인초",
+"en": "Sealgrass Wood · Pure Sealgrass"
+},
+{
+"id": "D4066",
+"ko": "관문 아래 광장 · 탄 기둥",
+"en": "Square Below the Gate · Burnt Pillars"
+},
+{
+"id": "D4067",
+"ko": "역류의 길 · 피막마수",
+"en": "Backflow Path · Membrane Beasts"
+},
+{
+"id": "D4068",
+"ko": "사도의 전당 · 베르샤르 친위대",
+"en": "Hall of the Apostle · Bershar's Guard"
+},
+{
+"id": "D4069",
+"ko": "결전 앞 쉼터 · 마지막 결전 시작",
+"en": "Pre-battle Refuge · Start the final battle"
+},
+{
+"id": "D4070",
+"ko": "중앙 봉인 제단 · 베르샤르",
+"en": "Central Seal Altar · Bershar"
+},
+{
+"id": "D4071",
+"ko": "중앙 봉인 제단 · 최종 봉인구 사용",
+"en": "Central Seal Altar · Use the Final Seal Orb"
+},
+{
+"id": "D4072",
+"ko": "준비 중",
+"en": "In preparation"
+},
+{
+"id": "D4073",
+"ko": "— 9장 '균열의 경계' 끝. 10장 '첫 번째 마계문'으로 이어져요 (대좌 동쪽 철문) —",
+"en": "— End of Ch.9 'Rift Border'. Continues in Ch.10 'The First Demon Gate' (iron gate east of the pedestal) —"
+},
+{
+"id": "D4074",
+"ko": "최종 준비 거점 · 리아·네리아·카이렌·봉인 조립대",
+"en": "Final Staging Camp · Ria, Neria, Kairen, Seal Assembly Table"
+},
+{
+"id": "D4075",
+"ko": "← 균열 수문장의 대좌",
+"en": "← Rift Gatekeeper's Pedestal"
+},
+{
+"id": "D4076",
+"ko": "← 대좌",
+"en": "← Pedestal"
+},
+{
+"id": "D4077",
+"ko": "관문 아래 광장 Lv46 (탄 기둥)",
+"en": "Square Below the Gate Lv46 (burnt pillars)"
+},
+{
+"id": "D4078",
+"ko": "아래 광장",
+"en": "Lower Square"
+},
+{
+"id": "D4079",
+"ko": "돌계단",
+"en": "Stone Stairs"
+},
+{
+"id": "D4080",
+"ko": "첫 번째 마계문 · 관문 몸체",
+"en": "First Demon Gate · Gate Body"
+},
+{
+"id": "D4081",
+"ko": "마계문",
+"en": "Demon Gate"
+},
+{
+"id": "D4082",
+"ko": "→ 외곽 의식장",
+"en": "→ Outer Ritual Ground"
+},
+{
+"id": "D4083",
+"ko": "→ 의식장",
+"en": "→ Ritual Ground"
+},
+{
+"id": "D4084",
+"ko": "의식장 입구 (쉬기)",
+"en": "Ritual Ground Entrance (rest)"
+},
+{
+"id": "D4085",
+"ko": "가운데 의식 원 Lv48",
+"en": "Central Ritual Circle Lv48"
+},
+{
+"id": "D4086",
+"ko": "의식 원",
+"en": "Ritual Circle"
+},
+{
+"id": "D4087",
+"ko": "봉인석 1 · 깨진 빈터 (전투)",
+"en": "Seal Stone 1 · Broken Clearing (combat)"
+},
+{
+"id": "D4088",
+"ko": "봉인석 2",
+"en": "Seal Stone 2"
+},
+{
+"id": "D4089",
+"ko": "봉인석 3 · 봉인초 숲 (정예)",
+"en": "Seal Stone 3 · Sealgrass Wood (elite)"
+},
+{
+"id": "D4090",
+"ko": "고대 기록",
+"en": "Ancient Record"
+},
+{
+"id": "D4091",
+"ko": "사도의 전당 Lv49 (친위대)",
+"en": "Hall of the Apostle Lv49 (guards)"
+},
+{
+"id": "D4092",
+"ko": "전당",
+"en": "Hall"
+},
+{
+"id": "D4093",
+"ko": "결전 앞 쉼터 (체크포인트)",
+"en": "Pre-battle Refuge (checkpoint)"
+},
+{
+"id": "D4094",
+"ko": "중앙 봉인 제단 · 베르샤르 Lv50",
+"en": "Central Seal Altar · Bershar Lv50"
+},
+{
+"id": "D4095",
+"ko": "최종 준비 거점 + 관문 접근로 · 외곽 의식장(봉인석 3) · 사도의 전당 + 중앙 봉인 제단",
+"en": "Final Staging Camp + Gate Approach · Outer Ritual Ground (3 seal stones) · Hall of the Apostle + Central Seal Altar"
+},
+{
+"id": "D4096",
+"ko": "중앙 봉인 제단 (시즌 1 마지막 전투)",
+"en": "Central Seal Altar (Season 1 final battle)"
+},
+{
+"id": "D4097",
+"ko": "에서 다시 일어났어요. 베르샤르와의 싸움은 처음부터 · 되살린 봉인석과 봉인구는 그대로예요",
+"en": "— you got back up. The Bershar fight restarts · restored seal stones and the seal orb stay as they are"
+},
+{
+"id": "D4098",
+"ko": "…저것이 첫 번째 마계문이다.",
+"en": "…That is the First Demon Gate."
+},
+{
+"id": "D4099",
+"ko": "하늘까지 닿은 기둥 사이로 마계가 숨을 쉬고 있군. 저 거점에서 마지막 준비를 하세.",
+"en": "The demon realm breathes between pillars that reach the sky. Let's make our final preparations at that camp."
+},
+{
+"id": "D4100",
+"ko": "→ 첫 번째 마계문 · 10장 Lv.46~50",
+"en": "→ First Demon Gate · Ch.10 Lv.46~50"
+},
+{
+"id": "D4101",
+"ko": "첫 번째 마계문 (닫힘) · 아래 통로로 전당",
+"en": "First Demon Gate (closed) · hall via the lower passage"
+},
+{
+"id": "D4102",
+"ko": "관문 안쪽 · 사도의 전당 (열림)",
+"en": "Inside the Gate · Hall of the Apostle (open)"
+},
+{
+"id": "D4103",
+"ko": "🔒 관문 안쪽 · 봉인석",
+"en": "🔒 Inside the Gate · seal stones"
+},
+{
+"id": "D4104",
+"ko": "← 첫 번째 마계문 앞",
+"en": "← Before the First Demon Gate"
+},
+{
+"id": "D4105",
+"ko": "(되살림)",
+"en": "(restored)"
+},
+{
+"id": "D4106",
+"ko": "(꺼짐)",
+"en": "(dark)"
+},
+{
+"id": "D4107",
+"ko": "🔒 지름길 ·",
+"en": "🔒 Shortcut ·"
+},
+{
+"id": "D4108",
+"ko": "을 되살리면 열려요",
+"en": "— opens when restored"
+},
+{
+"id": "D4109",
+"ko": "파괴 장치",
+"en": "Breaker Device"
+},
+{
+"id": "D4110",
+"ko": "오염원 · 정화해요",
+"en": "Corruption Source · purify it"
+},
+{
+"id": "D4111",
+"ko": "오염원 (지키는 적)",
+"en": "Corruption Source (guarded)"
+},
+{
+"id": "D4112",
+"ko": "· 체크포인트",
+"en": "· Checkpoint"
+},
+{
+"id": "D4113",
+"ko": "결전의 문 (열림)",
+"en": "Gate of the Final Battle (open)"
+},
+{
+"id": "D4114",
+"ko": "결전의 문 · 쉼터에서 결전 시작",
+"en": "Gate of the Final Battle · start the battle at the refuge"
+},
+{
+"id": "D4115",
+"ko": "봉인의 기억 (쉬는 중",
+"en": "Memories of the Seal (resting"
+},
+{
+"id": "D4116",
+"ko": "봉인의 기억 · 회고전",
+"en": "Memories of the Seal · Rematch"
+},
+{
+"id": "D4117",
+"ko": "🔆 최종 봉인구 사용 — 마계문을 닫아요",
+"en": "🔆 Use the Final Seal Orb — close the Demon Gate"
+},
+{
+"id": "D4118",
+"ko": "봉인석 1 · 지금 되살려요",
+"en": "Seal Stone 1 · restore it now"
+},
+{
+"id": "D4119",
+"ko": "봉인석 1 ·",
+"en": "Seal Stone 1 ·"
+},
+{
+"id": "D4120",
+"ko": "/2차 습격 · 남은 적",
+"en": "/2 waves · enemies left"
+},
+{
+"id": "D4121",
+"ko": "역류 안정화",
+"en": "Backflow stabilization"
+},
+{
+"id": "D4122",
+"ko": "/3 · 지금 조사 버튼! (",
+"en": "/3 · press inspect now! ("
+},
+{
+"id": "D4123",
+"ko": "/3 · 역류 줄을 피해요",
+"en": "/3 · dodge the backflow lines"
+},
+{
+"id": "D4124",
+"ko": "⛓ 연결 끊기 · 조사 버튼 (",
+"en": "⛓ Sever link · inspect button ("
+},
+{
+"id": "D4125",
+"ko": "연결점",
+"en": "Link Point"
+},
+{
+"id": "D4126",
+"ko": "봉인의 기억 ·",
+"en": "Memories of the Seal ·"
+},
+{
+"id": "D4127",
+"ko": "마계 사도 베르샤르 Lv.50 ·",
+"en": "Demon Apostle Bershar Lv.50 ·"
+},
+{
+"id": "D4128",
+"ko": "제압됨",
+"en": "Subdued"
+},
+{
+"id": "D4129",
+"ko": "· 마기 갑옷",
+"en": "· Demon Armor"
+},
+{
+"id": "D4130",
+"ko": "봉인구로 마계문을 닫으세요 · 가운데 제단",
+"en": "Close the Demon Gate with the seal orb · central altar"
+},
+{
+"id": "D4131",
+"ko": "베르샤르",
+"en": "Bershar"
+},
+{
+"id": "D4132",
+"ko": "방어 중에는 결계 울타리 밖으로 나갈 수 없어요 · 습격을 다 막으면 열려요",
+"en": "You can't leave the barrier fence during the defense · it opens once all attacks are held off"
+},
+{
+"id": "D4133",
+"ko": "봉인된 마계문 쉼터",
+"en": "Sealed Demon Gate Refuge"
+},
+{
+"id": "D4134",
+"ko": "(체크포인트)",
+"en": "(Checkpoint)"
+},
+{
+"id": "D4135",
+"ko": "지금은 귀환할 수 없어요 (싸움·이동이 끝난 뒤에 다시 눌러요)",
+"en": "You can't return right now (press again after the fight or travel ends)"
+},
+{
+"id": "D4136",
+"ko": "왕성 중앙 광장으로 돌아왔어요",
+"en": "Returned to the castle central square"
+},
+{
+"id": "D4137",
+"ko": "🏆 시즌 1 완료",
+"en": "🏆 Season 1 Complete"
+},
+{
+"id": "D4138",
+"ko": "시즌 1 완료 ·",
+"en": "Season 1 complete ·"
+},
+{
+"id": "D4139",
+"ko": "왕성으로 돌아가 제작과 탐험을 이어갈 수 있어요. 캐릭터·장비·가방·강화·퀘스트·숙련도는 그대로예요.",
+"en": "Return to the castle to keep crafting and exploring. Your character, gear, bag, enhancements, quests, and proficiency stay as they are."
+},
+{
+"id": "D4140",
+"ko": "🧭 계속 탐험",
+"en": "🧭 Keep Exploring"
+},
+{
+"id": "D4141",
+"ko": "여기서 자유롭게 둘러봐요 · 쉼터 모닥불 옆 '왕성으로 귀환'으로 언제든 왕성에 갈 수 있어요",
+"en": "Explore freely here · use 'Return to Castle' beside the refuge campfire anytime to go to the castle"
+},
+{
+"id": "D4142",
+"ko": "지금은 귀환할 수 없어요",
+"en": "You can't return right now"
+},
+{
+"id": "D4143",
+"ko": "돌아왔군. 첫 번째 마계문이 닫혔다는 전령이 자네보다 먼저 닿았다.",
+"en": "You're back. The messenger saying the First Demon Gate closed arrived before you."
+},
+{
+"id": "D4144",
+"ko": "자네가 제단에 봉인구를 꽂아 문을 닫은 일, 왕국 기사단의 이름으로 기록해 두겠다.",
+"en": "That you planted the seal orb in the altar and closed the gate will be recorded in the name of the kingdom's knights."
+},
+{
+"id": "D4145",
+"ko": "이제 잠시 쉬게. 광장의 대장간·강화사·연금술사는 그대로 문을 열어 두었다. 사냥과 채집도 이어 가면 된다.",
+"en": "Rest for now. The smithy, enhancer, and alchemist in the square are still open. You can keep hunting and gathering."
+},
+{
+"id": "D4146",
+"ko": "기사단장 카이렌: 첫 번째 마계문을 닫은 사람이 돌아왔군. 왕성 사람들이 모두 자네 이름을 알고 있다.",
+"en": "Knight Commander Kairen: The one who closed the First Demon Gate has returned. Everyone in the castle knows your name."
+},
+{
+"id": "D4147",
+"ko": "무기 베기",
+"en": "Weapon Slash"
+},
+{
+"id": "D4148",
+"ko": "내려찍기 충격",
+"en": "Slam Impact"
+},
+{
+"id": "D4149",
+"ko": "전투 함성",
+"en": "War Cry"
+},
+{
+"id": "D4150",
+"ko": "뿌리 줄기",
+"en": "Root Tendrils"
+},
+{
+"id": "D4151",
+"ko": "독 포자",
+"en": "Poison Spores"
+},
+{
+"id": "D4152",
+"ko": "가시 솟기",
+"en": "Thorn Spikes"
+},
+{
+"id": "D4153",
+"ko": "덩굴 휘두르기",
+"en": "Vine Swing"
+},
+{
+"id": "D4154",
+"ko": "돌진 잔상",
+"en": "Dash Afterimage"
+},
+{
+"id": "D4155",
+"ko": "폭탄 폭발",
+"en": "Bomb Blast"
+},
+{
+"id": "D4156",
+"ko": "핵 에너지 파동",
+"en": "Core Energy Pulse"
+},
+{
+"id": "D4157",
+"ko": "수정 분출",
+"en": "Crystal Burst"
+},
+{
+"id": "D4158",
+"ko": "직선 검기·광선",
+"en": "Straight Sword Wave · Beam"
+},
+{
+"id": "D4159",
+"ko": "회전 충격파",
+"en": "Spinning Shockwave"
+},
+{
+"id": "D4160",
+"ko": "방어막",
+"en": "Barrier"
+},
+{
+"id": "D4161",
+"ko": "봉인 문양",
+"en": "Seal Glyph"
+},
+{
+"id": "D4162",
+"ko": "십자 균열",
+"en": "Cross Rift"
+},
+{
+"id": "D4163",
+"ko": "균열 폭발",
+"en": "Rift Explosion"
+},
+{
+"id": "D4164",
+"ko": "마창 찌르기",
+"en": "Demon Spear Thrust"
+},
+{
+"id": "D4165",
+"ko": "분신 출현",
+"en": "Clone Appearance"
+},
+{
+"id": "D4166",
+"ko": "저장 공간에 기록하지 못했어요.",
+"en": "Couldn't write to storage."
+},
+{
+"id": "D4167",
+"ko": "탭을 닫기 전에 복구 파일을 보관하세요.",
+"en": "Keep a recovery file before closing the tab."
+},
+{
+"id": "D4168",
+"ko": "현재 저장 내보내기",
+"en": "Export current save"
+},
+{
+"id": "D4169",
+"ko": "다시 저장",
+"en": "Save again"
+},
+{
+"id": "D4170",
+"ko": "저장 내보내기 실패",
+"en": "Save export failed"
+},
+{
+"id": "D4171",
+"ko": "내보내기에도 실패했어요. 이 화면을 닫지 말고 파일을 확인해 주세요.",
+"en": "Export failed too. Don't close this screen; please check the file."
+},
+{
+"id": "D4172",
+"ko": "저장했어요",
+"en": "Saved"
+},
+{
+"id": "D4173",
+"ko": "(기본",
+"en": "(base"
+},
+{
+"id": "D4174",
+"ko": "% + 실패 보너스",
+"en": "% + fail bonus"
+},
+{
+"id": "D4175",
+"ko": "왕성 뒷골목",
+"en": "Castle Back Alley"
+},
+{
+"id": "D4176",
+"ko": "왕궁 비밀 회랑",
+"en": "Palace Secret Corridor"
+},
+{
+"id": "D4177",
+"ko": "마계문 준비 거점",
+"en": "Demon Gate Staging Camp"
+},
+{
+"id": "D4178",
+"ko": "설정",
+"en": "Settings"
+},
+{
+"id": "D4179",
+"ko": "⚙️ 설정",
+"en": "⚙️ Settings"
+},
+{
+"id": "D4180",
+"ko": "자동 사냥 물약",
+"en": "Auto-hunt Potions"
+},
+{
+"id": "D4181",
+"ko": "자동 사냥 중에 체력·마나가 이만큼 떨어지면 물약을 마셔요.",
+"en": "During auto-hunt, drink a potion when HP/MP drops this low."
+},
+{
+"id": "D4182",
+"ko": "화면 흔들림",
+"en": "Screen Shake"
+},
+{
+"id": "D4183",
+"ko": "\">켜기",
+"en": "\">On"
+},
+{
+"id": "D4184",
+"ko": "켜기",
+"en": "On"
+},
+{
+"id": "D4185",
+"ko": "\">끄기",
+"en": "\">Off"
+},
+{
+"id": "D4186",
+"ko": "설정은 이 기기에 저장돼요. 캐릭터 저장과는 따로예요.",
+"en": "Settings are saved on this device, separate from character saves."
+},
+{
+"id": "D4187",
+"ko": "효과음",
+"en": "Sound Effects"
+},
+{
+"id": "D4188",
+"ko": "배경음",
+"en": "Music"
+},
+{
+"id": "D4189",
+"ko": "체력이 이하면",
+"en": "When HP is below"
+},
+{
+"id": "D4190",
+"ko": "마나가 이하면",
+"en": "When MP is below"
+},
+{
+"id": "D4191",
+"ko": "균열의 경계 · 전초기지",
+"en": "Rift Border · Outpost"
+},
+{
+"id": "D4192",
+"ko": "첫 번째 마계문 · 준비 거점",
+"en": "First Demon Gate · Staging Camp"
+},
+{
+"id": "D4193",
+"ko": "쓰러진 상태예요",
+"en": "You're down"
+},
+{
+"id": "D4194",
+"ko": "대화·이동이 끝난 뒤에 쓸 수 있어요",
+"en": "Usable after the dialogue or travel ends"
+},
+{
+"id": "D4195",
+"ko": "싸움이 끝난 뒤에 쓸 수 있어요",
+"en": "Usable after the fight ends"
+},
+{
+"id": "D4196",
+"ko": "지금은 순간이동할 수 없어요 ·",
+"en": "Can't teleport right now ·"
+},
+{
+"id": "D4197",
+"ko": "(으)로 순간이동 (-",
+"en": "— teleport (-"
+},
+{
+"id": "D4198",
+"ko": "✨ 순간이동 · 한 번 가 본 뒤에 쓸 수 있어요",
+"en": "✨ Teleport · usable after visiting once"
+},
+{
+"id": "D4199",
+"ko": "(으)로 순간이동 ·",
+"en": "— teleport ·"
+},
+{
+"id": "D4200",
+"ko": "추가 공격력",
+"en": "Bonus ATK"
+},
+{
+"id": "D4201",
+"ko": "치명타가 터질 때",
+"en": "On critical hits"
+},
+{
+"id": "D4202",
+"ko": "보스 피해",
+"en": "Boss Damage"
+},
+{
+"id": "D4203",
+"ko": "보스에게만",
+"en": "Bosses only"
+},
+{
+"id": "D4204",
+"ko": "스킬 피해",
+"en": "Skill Damage"
+},
+{
+"id": "D4205",
+"ko": "스킬로 때릴 때만",
+"en": "Only when hitting with skills"
+},
+{
+"id": "D4206",
+"ko": "추가 방어력",
+"en": "Bonus DEF"
+},
+{
+"id": "D4207",
+"ko": "근접 공격 피해 감소",
+"en": "Melee Damage Reduction"
+},
+{
+"id": "D4208",
+"ko": "몬스터가 직접 붙어 때릴 때",
+"en": "When monsters hit you up close"
+},
+{
+"id": "D4209",
+"ko": "원거리 공격 피해 감소",
+"en": "Ranged Damage Reduction"
+},
+{
+"id": "D4210",
+"ko": "몬스터가 쏜 화살·마법탄에 맞을 때",
+"en": "When hit by monster arrows or magic bolts"
+},
+{
+"id": "D4211",
+"ko": "중독 시간 감소",
+"en": "Poison Duration Reduction"
+},
+{
+"id": "D4212",
+"ko": "중독에 걸렸을 때",
+"en": "When poisoned"
+},
+{
+"id": "D4213",
+"ko": "최대 마나",
+"en": "Max MP"
+},
+{
+"id": "D4214",
+"ko": "개수",
+"en": "count"
+},
+{
+"id": "D4215",
+"ko": "착용",
+"en": "equipped"
+},
+{
+"id": "D4216",
+"ko": "옵션 줄",
+"en": "option lines"
+},
+{
+"id": "D4217",
+"ko": "[픽셀원정대 v81] 저장 변환 검사 실패 · 원래 저장을 그대로 둬요",
+"en": "[Pixel Adventure v81] Save conversion check failed · keeping the original save"
+},
+{
+"id": "D4218",
+"ko": "[픽셀원정대 v81] 원래 저장 백업 실패 · 이번에는 바꾸지 않아요",
+"en": "[Pixel Adventure v81] Original save backup failed · not converting this time"
+},
+{
+"id": "D4219",
+"ko": "제작 창 ·",
+"en": "Crafting ·"
+},
+{
+"id": "D4220",
+"ko": "잠긴 장비는 팔 수 없어요. 장비 정보에서 잠금을 풀어 주세요.",
+"en": "Locked gear can't be sold. Unlock it in gear info."
+},
+{
+"id": "D4221",
+"ko": "전설의 핵",
+"en": "Legendary Core"
+},
+{
+"id": "D4222",
+"ko": "보스 보상:",
+"en": "Boss reward:"
+},
+{
+"id": "D4223",
+"ko": "+전설의 핵",
+"en": "+Legendary Core"
+},
+{
+"id": "D4224",
+"ko": "전설의 핵을 주웠어요",
+"en": "Picked up a Legendary Core"
+},
+{
+"id": "D4225",
+"ko": "후반 보스(카이렌·봉인실 수호병기·균열 수문장·베르샤르)를 쓰러뜨리면 나와요 · 다시 싸워도 나와요 · 후반 정예도 가끔",
+"en": "Dropped by late bosses (Kairen, Seal Chamber Guardian, Rift Gatekeeper, Bershar) · also on rematches · sometimes from late elites"
+},
+{
+"id": "D4226",
+"ko": "전설의 핵이 모자라요 (",
+"en": "Not enough Legendary Cores ("
+},
+{
+"id": "D4227",
+"ko": "전설 제작 성공! 전설의 핵",
+"en": "Legendary craft success! Legendary Core"
+},
+{
+"id": "D4228",
+"ko": "개를 썼어요",
+"en": "used"
+},
+{
+"id": "D4229",
+"ko": "기본 옵션",
+"en": "Base Options"
+},
+{
+"id": "D4230",
+"ko": "치명타 확률 +",
+"en": "Crit Chance +"
+},
+{
+"id": "D4231",
+"ko": ": 얻을 때",
+"en": ": on obtain"
+},
+{
+"id": "D4232",
+"ko": "줄",
+"en": "lines"
+},
+{
+"id": "D4233",
+"ko": "없음 (일반·고급)",
+"en": "None (Common · Uncommon)"
+},
+{
+"id": "D4234",
+"ko": "없음 (일반·고급은 옵션이 없어요)",
+"en": "None (Common and Uncommon have no options)"
+},
+{
+"id": "D4235",
+"ko": "줄 · 얻을 때 정해졌고 바뀌지 않아요",
+"en": "lines · fixed when obtained, never change"
+},
+{
+"id": "D4236",
+"ko": "나올 수 있는 옵션 (Lv.",
+"en": "Possible options (Lv."
+},
+{
+"id": "D4237",
+"ko": "기준):",
+"en": "basis):"
+},
+{
+"id": "D4238",
+"ko": "옵션:",
+"en": "Options:"
+},
+{
+"id": "D4239",
+"ko": "🔒 잠김",
+"en": "🔒 Locked"
+},
+{
+"id": "D4240",
+"ko": "🔓 잠금",
+"en": "🔓 Lock"
+},
+{
+"id": "D4241",
+"ko": "만들면",
+"en": "When crafted"
+},
+{
+"id": "D4242",
+"ko": "· 옵션",
+"en": "· options"
+},
+{
+"id": "D4243",
+"ko": "줄 (100% 성공)",
+"en": "lines (100% success)"
+},
+{
+"id": "D4244",
+"ko": "다시 만들면 새 장비가 생기고 옵션도 새로 정해져요. 가진 장비 옵션은 바뀌지 않아요.",
+"en": "Crafting again makes a new item with new options. Options on gear you own don't change."
+},
+{
+"id": "D4245",
+"ko": "전설 제작",
+"en": "Legendary Craft"
+},
+{
+"id": "D4246",
+"ko": "\">전설 · 옵션 3줄 · 전설의 핵",
+"en": "\">Legendary · 3 option lines · Legendary Core"
+},
+{
+"id": "D4247",
+"ko": "전설 · 옵션 3줄 · 전설의 핵",
+"en": "Legendary · 3 option lines · Legendary Core"
+},
+{
+"id": "D4248",
+"ko": "전설로 만들기",
+"en": "Craft as Legendary"
+},
+{
+"id": "D4249",
+"ko": "· 랜덤 옵션",
+"en": "· random options"
+},
+{
+"id": "D4250",
+"ko": "· 전설 제작 가능 (전설의 핵",
+"en": "· Legendary craft available (Legendary Core"
+},
+{
+"id": "D4251",
+"ko": "전설 (",
+"en": "Legendary ("
+},
+{
+"id": "D4252",
+"ko": "치명 피해",
+"en": "Crit Dmg"
+},
+{
+"id": "D4253",
+"ko": "근접 감소",
+"en": "Melee Red."
+},
+{
+"id": "D4254",
+"ko": "원거리 감소",
+"en": "Ranged Red."
+},
+{
+"id": "D4255",
+"ko": "중독 감소",
+"en": "Poison Red."
+},
+{
+"id": "D4256",
+"ko": "대기 감소",
+"en": "CD Red."
+},
+{
+"id": "D4257",
+"ko": "장비 랜덤 옵션 · 최대",
+"en": "Gear random options · max"
+},
+{
+"id": "D4258",
+"ko": "최대 마나 (옵션)",
+"en": "Max MP (option)"
+},
+{
+"id": "D4259",
+"ko": "전설 제작 완료! 가방에 들어갔어요.",
+"en": "Legendary craft complete! Added to your bag."
+},
+{
+"id": "D4260",
+"ko": "재료나 전설의 핵이 모자라요.",
+"en": "Not enough materials or Legendary Cores."
+},
+{
+"id": "D4261",
+"ko": "· 채집 시간 -",
+"en": "· gathering time -"
+},
+{
+"id": "D4262",
+"ko": "% (최대",
+"en": "% (max"
+},
+{
+"id": "D4263",
+"ko": "%) · 버려진 광산은 따로 최대 -40%",
+"en": "%) · Abandoned Mine has a separate max of -40%"
+},
+{
+"id": "D4264",
+"ko": "· 아직 효과 없음",
+"en": "· no effect yet"
+},
+{
+"id": "D4265",
+"ko": "시험용",
+"en": "Test"
+},
+{
+"id": "D4266",
+"ko": "시험용 버튼",
+"en": "Test Buttons"
+},
+{
+"id": "D4267",
+"ko": "\">보이기",
+"en": "\">Show"
+},
+{
+"id": "D4268",
+"ko": "보이기",
+"en": "Show"
+},
+{
+"id": "D4269",
+"ko": "\">숨기기",
+"en": "\">Hide"
+},
+{
+"id": "D4270",
+"ko": "숨기기",
+"en": "Hide"
+},
+{
+"id": "D4271",
+"ko": "모든 장비·모든 스킬·주문서 20장 받기 버튼이에요. 보통 놀 때는 숨겨 두세요.",
+"en": "Buttons to get all gear, all skills, and 20 scrolls. Keep them hidden for normal play."
+},
+{
+"id": "D4272",
+"ko": "장비 가루",
+"en": "Gear Dust"
+},
+{
+"id": "D4273",
+"ko": "가방에서 필요 없는 장비를 분해하면 나와요 · 장비를 만들 때 써요",
+"en": "Comes from dismantling unneeded gear in your bag · used to craft gear"
+},
+{
+"id": "D4274",
+"ko": "전설 직접 제작은 대장기술",
+"en": "Direct legendary crafting needs Smithing"
+},
+{
+"id": "D4275",
+"ko": "이 필요해요",
+"en": "required"
+},
+{
+"id": "D4276",
+"ko": "직접 제작은 대장기술",
+"en": "Direct crafting needs Smithing"
+},
+{
+"id": "D4277",
+"ko": "이 필요해요 (지금",
+"en": "required (now"
+},
+{
+"id": "D4278",
+"ko": "재료가 모자라요",
+"en": "Not enough materials"
+},
+{
+"id": "D4279",
+"ko": "골드가 모자라요",
+"en": "Not enough gold"
+},
+{
+"id": "D4280",
+"ko": "장비 가루가 모자라요 (",
+"en": "Not enough Gear Dust ("
+},
+{
+"id": "D4281",
+"ko": "만들지 못했어요",
+"en": "Couldn't craft"
+},
+{
+"id": "D4282",
+"ko": "✨ 제작 대성공!",
+"en": "✨ Great success!"
+},
+{
+"id": "D4283",
+"ko": "눌러서 닫기",
+"en": "Tap to close"
+},
+{
+"id": "D4284",
+"ko": "옵션 없음",
+"en": "No options"
+},
+{
+"id": "D4285",
+"ko": "제작 대성공! [",
+"en": "Great craft success! ["
+},
+{
+"id": "D4286",
+"ko": "개 · 필요 숙련 대장기술",
+"en": "· required: Smithing"
+},
+{
+"id": "D4287",
+"ko": "(지금",
+"en": "(now"
+},
+{
+"id": "D4288",
+"ko": "은 대장기술",
+"en": "— Smithing"
+},
+{
+"id": "D4289",
+"ko": "부터",
+"en": "from"
+},
+{
+"id": "D4290",
+"ko": "대성공 확률 1% (제작 1번마다) → <em style=\"color:",
+"en": "Great success chance 1% (per craft) → <em style=\"color:"
+},
+{
+"id": "D4291",
+"ko": "대성공 없음 (이 제작법의 최고 등급)",
+"en": "No great success (max grade for this recipe)"
+},
+{
+"id": "D4292",
+"ko": "장비 가루 <em style=\"color:",
+"en": "Gear Dust <em style=\"color:"
+},
+{
+"id": "D4293",
+"ko": "· 전설 직접 제작:",
+"en": "· Direct legendary craft:"
+},
+{
+"id": "D4294",
+"ko": "가능 (가루",
+"en": "available (dust"
+},
+{
+"id": "D4295",
+"ko": "+ 전설의 핵)",
+"en": "+ Legendary Core)"
+},
+{
+"id": "D4296",
+"ko": "필요",
+"en": "required"
+},
+{
+"id": "D4297",
+"ko": "개 (제작은 100% 성공)",
+"en": "(crafting always succeeds)"
+},
+{
+"id": "D4298",
+"ko": "\">전설 · 옵션 3개 · 전설의 핵",
+"en": "\">Legendary · 3 options · Legendary Core"
+},
+{
+"id": "D4299",
+"ko": "전설 · 옵션 3개 · 전설의 핵",
+"en": "Legendary · 3 options · Legendary Core"
+},
+{
+"id": "D4300",
+"ko": "· 가루",
+"en": "· dust"
+},
+{
+"id": "D4301",
+"ko": ">전설로 만들기",
+"en": ">Craft as Legendary"
+},
+{
+"id": "D4302",
+"ko": "분해할 수 없는 물건이에요",
+"en": "This item can't be dismantled"
+},
+{
+"id": "D4303",
+"ko": "가방에 있는 장비만 분해할 수 있어요",
+"en": "Only gear in your bag can be dismantled"
+},
+{
+"id": "D4304",
+"ko": "끼고 있는 장비예요. 먼저 해제해 주세요",
+"en": "This gear is equipped. Unequip it first"
+},
+{
+"id": "D4305",
+"ko": "잠긴 장비예요. 먼저 잠금을 풀어 주세요",
+"en": "This gear is locked. Unlock it first"
+},
+{
+"id": "D4306",
+"ko": "이야기에 필요한 물건이라 분해할 수 없어요",
+"en": "Needed for the story, so it can't be dismantled"
+},
+{
+"id": "D4307",
+"ko": "상점에서 산 장비는 분해할 수 없어요 (팔 수는 있어요)",
+"en": "Gear bought from shops can't be dismantled (but can be sold)"
+},
+{
+"id": "D4308",
+"ko": "기본 지급·시험용 장비는 분해할 수 없어요",
+"en": "Starter and test gear can't be dismantled"
+},
+{
+"id": "D4309",
+"ko": "분해",
+"en": "Dismantle"
+},
+{
+"id": "D4310",
+"ko": "· 장비 레벨",
+"en": "· gear level"
+},
+{
+"id": "D4311",
+"ko": "장비 분해",
+"en": "Dismantle Gear"
+},
+{
+"id": "D4312",
+"ko": "받는 것",
+"en": "You get"
+},
+{
+"id": "D4313",
+"ko": "⚠ 되돌릴 수 없어요. 강화 단계·옵션·강화주문서·만들 때 쓴 재료와 골드는 돌아오지 않아요.",
+"en": "⚠ This can't be undone. Enhance levels, options, scrolls, and the materials and gold used to craft it won't come back."
+},
+{
+"id": "D4314",
+"ko": "강화 장비",
+"en": "Enhanced gear"
+},
+{
+"id": "D4315",
+"ko": "예요. 한 번 더 확인해 주세요.",
+"en": ". Please confirm once more."
+},
+{
+"id": "D4316",
+"ko": "분해하기 (1/2)",
+"en": "Dismantle (1/2)"
+},
+{
+"id": "D4317",
+"ko": "분해하기 · 가루",
+"en": "Dismantle · dust"
+},
+{
+"id": "D4318",
+"ko": "정말 분해 (2/2) · 가루",
+"en": "Really dismantle (2/2) · dust"
+},
+{
+"id": "D4319",
+"ko": "분해 · 장비 가루 +",
+"en": "Dismantle · Gear Dust +"
+},
+{
+"id": "D4320",
+"ko": "을(를) 분해했어요 · 장비 가루 +",
+"en": "dismantled · Gear Dust +"
+},
+{
+"id": "D4321",
+"ko": "(가진 것",
+"en": "(have"
+},
+{
+"id": "D4322",
+"ko": "일괄 분해 확인",
+"en": "Confirm Bulk Dismantle"
+},
+{
+"id": "D4323",
+"ko": "일반·고급 · 강화 안 함 · 잠금 안 함 · 끼지 않은 장비",
+"en": "Common · Uncommon · not enhanced · not locked · not equipped"
+},
+{
+"id": "D4324",
+"ko": "개 → 장비 가루",
+"en": "→ Gear Dust"
+},
+{
+"id": "D4325",
+"ko": "개. 희귀 이상·강화 장비는 들어가지 않아요. 되돌릴 수 없어요.",
+"en": ". Rare or higher and enhanced gear aren't included. This can't be undone."
+},
+{
+"id": "D4326",
+"ko": "개 분해",
+"en": "Dismantle"
+},
+{
+"id": "D4327",
+"ko": "개 · 필요 없는 장비는 팔거나 분해할 수 있어요.",
+"en": "· unneeded gear can be sold or dismantled."
+},
+{
+"id": "D4328",
+"ko": ">일반·고급 일괄 분해 (",
+"en": ">Bulk dismantle Common · Uncommon ("
+},
+{
+"id": "D4329",
+"ko": "일반·고급 일괄 분해 (",
+"en": "Bulk dismantle Common · Uncommon ("
+},
+{
+"id": "D4330",
+"ko": "개 분해 · 장비 가루 +",
+"en": "dismantled · Gear Dust +"
+},
+{
+"id": "D4331",
+"ko": "일괄 분해: 장비",
+"en": "Bulk dismantle: gear"
+},
+{
+"id": "D4332",
+"ko": "개 · 장비 가루 +",
+"en": "· Gear Dust +"
+},
+{
+"id": "D4333",
+"ko": "· 일반 자원",
+"en": "· common resources"
+},
+{
+"id": "D4334",
+"ko": "개 획득",
+"en": "gained"
+},
+{
+"id": "D4335",
+"ko": "달성 시",
+"en": "when reached"
+},
+{
+"id": "D4336",
+"ko": "달성 시 -",
+"en": "when reached -"
+},
+{
+"id": "D4337",
+"ko": "· 버려진 광산은 따로 숙련 규칙",
+"en": "· the Abandoned Mine has its own proficiency rules"
+}
+]
