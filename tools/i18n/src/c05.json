@@ -1,0 +1,1812 @@
+[
+{
+"id": "D2035",
+"ko": "싸움이 시작되자 철문이 닫혔어요! 두룬을 쓰러뜨려야 열려요",
+"en": "The iron gate closed as the fight began! Defeat Durun to open it"
+},
+{
+"id": "D2036",
+"ko": "승강기 · 지상 전초기지",
+"en": "Lift · Surface Outpost"
+},
+{
+"id": "D2037",
+"ko": "승강기가 멈춰 있어요",
+"en": "The lift is stopped"
+},
+{
+"id": "D2038",
+"ko": "승강기 · 굴지기 두룬의 방",
+"en": "Lift · Durun the Delver's Chamber"
+},
+{
+"id": "D2039",
+"ko": "고장 난 승강기예요. 굴지기 두룬을 쓰러뜨리면 다시 움직여요 (보스 방 ↔ 지상 지름길)",
+"en": "A broken lift. It works again after you defeat Durun the Delver (boss room ↔ surface shortcut)"
+},
+{
+"id": "D2040",
+"ko": "아직 갈 수 없어요",
+"en": "Can't go there yet"
+},
+{
+"id": "D2041",
+"ko": "버려진 전초기지 · 동굴 입구 (",
+"en": "Abandoned Outpost · Cave Entrance ("
+},
+{
+"id": "D2042",
+"ko": "풀이 짓눌린 끌린 자국을 찾았어요 (무거운 광석 자루)",
+"en": "Found drag marks in the flattened grass (heavy ore sacks)"
+},
+{
+"id": "D2043",
+"ko": "버려진 수레에서 반짝이는 광석 부스러기를 찾았어요",
+"en": "Found glittering ore crumbs in an abandoned cart"
+},
+{
+"id": "D2044",
+"ko": "덤불 사이로 이어진 작은 고블린 발자국을 찾았어요",
+"en": "Found small goblin footprints leading through the bushes"
+},
+{
+"id": "D2045",
+"ko": "말 걸기",
+"en": "Talk"
+},
+{
+"id": "D2046",
+"ko": "용광로 옆 광석 더미에서 보랏빛으로 맥박치는 이상한 광석을 찾았어요",
+"en": "Found a strange ore pulsing violet in the ore pile by the furnace"
+},
+{
+"id": "D2047",
+"ko": "당기기",
+"en": "Pull"
+},
+{
+"id": "D2048",
+"ko": "고치기",
+"en": "Fix"
+},
+{
+"id": "D2049",
+"ko": "멈추기",
+"en": "Stop"
+},
+{
+"id": "D2050",
+"ko": "부서진 다리예요. '기계 장치 수리 도구'가 있으면 고칠 수 있어요 (고블린 던전 제작)",
+"en": "A broken bridge. You can fix it with 'Machine Repair Tools' (Goblin Dungeon crafting)"
+},
+{
+"id": "D2051",
+"ko": "보물고 문이 잠겨 있어요. 열쇠는 지하 2층 고블린 감독관이 갖고 있대요",
+"en": "The treasury door is locked. They say the B2 Goblin Overseer has the key"
+},
+{
+"id": "D2052",
+"ko": "+1 (고급 채광 도구)",
+"en": "+1 (Fine Mining Tools)"
+},
+{
+"id": "D2053",
+"ko": "(철창 너머에 수염이 덥수룩한 광부가 웅크리고 있어요)",
+"en": "(A bearded miner is crouching behind the bars)"
+},
+{
+"id": "D2054",
+"ko": "…사람이야? 고블린이 아니라고? 살았다…",
+"en": "…A person? Not a goblin? I'm saved…"
+},
+{
+"id": "D2055",
+"ko": "난 왕국 광산 조합의 광부 탄이야. 숲 동쪽 광맥을 조사하다 붙잡혔지.",
+"en": "I'm Tan, a miner from the Kingdom Mining Guild. I was caught investigating the vein east of the forest."
+},
+{
+"id": "D2056",
+"ko": "고블린들이 캐는 건 그냥 철이 아니야. 검게 빛나는 수정… 마기를 머금은 돌이야.",
+"en": "What the goblins dig isn't just iron. It's black glowing crystal… stone steeped in demon energy."
+},
+{
+"id": "D2057",
+"ko": "더 이상한 건, 두건을 쓴 사람이 몇 번 내려왔다는 거야. 고블린 대장이 그 사람한테 고개를 숙였어.",
+"en": "Stranger still, a hooded man came down a few times. The goblin chief bowed to him."
+},
+{
+"id": "D2058",
+"ko": "그 사람 망토에… 왕국 문장이 있었어. 설마 했는데.",
+"en": "His cloak… had the royal crest on it. I couldn't believe it."
+},
+{
+"id": "D2059",
+"ko": "아래층 채굴장에서 광석을 녹여 무기를 만든대. 대장 '굴지기 두룬'은 가장 아래에 있어.",
+"en": "They melt the ore in the mine below to make weapons. Their chief, 'Durun the Delver', is at the very bottom."
+},
+{
+"id": "D2060",
+"ko": "(철창 자물쇠는 녹슬어 꿈쩍도 하지 않아요. 두룬을 쓰러뜨리면 탄을 구하러 돌아오기로 해요)",
+"en": "(The rusty cell lock won't budge. You decide to come back for Tan after defeating Durun)"
+},
+{
+"id": "D2061",
+"ko": "(대장실 책상 서랍에서 가죽 장부를 찾았어요)",
+"en": "(Found a leather ledger in the desk drawer of the captain's room)"
+},
+{
+"id": "D2062",
+"ko": "'검은 수정 40상자 — 보름마다 위로 보냄. 받는 이: 두건 쓴 손님'",
+"en": "'40 crates of black crystal — sent up every half month. Recipient: the hooded guest'"
+},
+{
+"id": "D2063",
+"ko": "검은 수정 40상자 — 보름마다 위로 보냄. 받는 이: 두건 쓴 손님'",
+"en": "40 crates of black crystal — sent up every half month. Recipient: the hooded guest'"
+},
+{
+"id": "D2064",
+"ko": "'대가: 강철 300, 화약, 설계도 3장. 설계도는 대장만 볼 것'",
+"en": "'Payment: 300 steel, gunpowder, 3 blueprints. Blueprints for the chief's eyes only'"
+},
+{
+"id": "D2065",
+"ko": "대가: 강철 300, 화약, 설계도 3장. 설계도는 대장만 볼 것'",
+"en": "Payment: 300 steel, gunpowder, 3 blueprints. Blueprints for the chief's eyes only'"
+},
+{
+"id": "D2066",
+"ko": "'손님의 상자에는 언제나 왕관 모양 인장'",
+"en": "'The guest's crates always bear a crown-shaped seal'"
+},
+{
+"id": "D2067",
+"ko": "손님의 상자에는 언제나 왕관 모양 인장'",
+"en": "The guest's crates always bear a crown-shaped seal'"
+},
+{
+"id": "D2068",
+"ko": "누군가 고블린에게 무기 재료와 설계도를 대 주고, 그 대가로 검은 수정을 가져가고 있어요.",
+"en": "Someone is supplying the goblins with weapon materials and blueprints, and taking black crystal in return."
+},
+{
+"id": "D2069",
+"ko": "+고블린의 흔적",
+"en": "+Goblin Traces"
+},
+{
+"id": "D2070",
+"ko": "흔적이 모두 북동쪽 가시덤불 쪽을 가리켜요! 덤불 사이에 숨은 동굴 입구가 있어요",
+"en": "All the traces point to the northeast brambles! A cave entrance is hidden among the bushes"
+},
+{
+"id": "D2071",
+"ko": "붙잡힌 광부 탄",
+"en": "Captive Miner Tan"
+},
+{
+"id": "D2072",
+"ko": "이야기 물건: 포로의 증언",
+"en": "Story item: Prisoner's Testimony"
+},
+{
+"id": "D2073",
+"ko": "+이상한 광석",
+"en": "+Strange Ore"
+},
+{
+"id": "D2074",
+"ko": "이상한 광석: 마기를 머금은 광석이에요. 고블린이 왜 이걸 녹이고 있을까요?",
+"en": "Strange Ore: ore steeped in demon energy. Why are the goblins melting this down?"
+},
+{
+"id": "D2075",
+"ko": "이야기 물건: 거래 장부",
+"en": "Story item: Trade Ledger"
+},
+{
+"id": "D2076",
+"ko": "600 골드",
+"en": "600 gold"
+},
+{
+"id": "D2077",
+"ko": "300 골드",
+"en": "300 gold"
+},
+{
+"id": "D2078",
+"ko": "강화주문서 1",
+"en": "Enhance Scroll 1"
+},
+{
+"id": "D2079",
+"ko": "상자:",
+"en": "Chest:"
+},
+{
+"id": "D2080",
+"ko": "잠겨 있어요",
+"en": "Locked"
+},
+{
+"id": "D2081",
+"ko": "보물고 문을 열었어요! 안쪽 상자 3개를 열어 봐요",
+"en": "Opened the treasury door! Open the 3 chests inside"
+},
+{
+"id": "D2082",
+"ko": "부서진 다리를 고쳤어요! 낭떠러지를 바로 건너는 지름길이 생겼어요",
+"en": "Fixed the broken bridge! Now there's a shortcut straight across the cliff"
+},
+{
+"id": "D2083",
+"ko": "철컥!",
+"en": "Clank!"
+},
+{
+"id": "D2084",
+"ko": "레버를 당겼어요! 광차가 선로를 따라 굴러가요 — 선로에서 비켜요!",
+"en": "Pulled the lever! A minecart rolls down the track — get off the rails!"
+},
+{
+"id": "D2085",
+"ko": "광차에 치였어요!",
+"en": "Hit by the minecart!"
+},
+{
+"id": "D2086",
+"ko": "광차가 바리케이드를 부쉈어요! 동쪽 갱도(아래층 계단)로 가는 길이 열렸어요",
+"en": "The minecart smashed the barricade! The way to the East Shaft (stairs down) is open"
+},
+{
+"id": "D2087",
+"ko": "펑 하기 직전!",
+"en": "About to blow!"
+},
+{
+"id": "D2088",
+"ko": "폭발!",
+"en": "Boom!"
+},
+{
+"id": "D2089",
+"ko": "금 간 바위벽이 무너졌어요! 숨은 희귀 광석 방을 찾았어요",
+"en": "The cracked rock wall collapsed! Found a hidden rare ore room"
+},
+{
+"id": "D2090",
+"ko": "댕!",
+"en": "Clang!"
+},
+{
+"id": "D2091",
+"ko": "쨍그랑!",
+"en": "Crash!"
+},
+{
+"id": "D2092",
+"ko": "경보 종을 부쉈어요! 이제 경보가 울리지 않아요",
+"en": "Smashed the alarm bell! No more alarms"
+},
+{
+"id": "D2093",
+"ko": "종소리",
+"en": "Bell"
+},
+{
+"id": "D2094",
+"ko": "금 간 바위벽이에요. 손으로는 안 돼요 — 근처 폭발 상자를 터뜨려 봐요",
+"en": "A cracked rock wall. Hands won't do — try blowing up a nearby explosive crate"
+},
+{
+"id": "D2095",
+"ko": "망꾼에게 들켰어요! 경보 종으로 달려가요 — 먼저 쓰러뜨리거나 종을 부숴요",
+"en": "A lookout spotted you! He's running to the alarm bell — take him down first or smash the bell"
+},
+{
+"id": "D2096",
+"ko": "댕! 댕! 댕!",
+"en": "Clang! Clang! Clang!"
+},
+{
+"id": "D2097",
+"ko": "경보! 고블린들이 몰려와요!",
+"en": "Alarm! Goblins are swarming in!"
+},
+{
+"id": "D2098",
+"ko": "폭탄!",
+"en": "Bomb!"
+},
+{
+"id": "D2099",
+"ko": "연사!",
+"en": "Rapid fire!"
+},
+{
+"id": "D2100",
+"ko": "곡괭이!",
+"en": "Pickaxe!"
+},
+{
+"id": "D2101",
+"ko": "철퇴 내려치기!",
+"en": "Mace Slam!"
+},
+{
+"id": "D2102",
+"ko": "일해라, 이놈들아!",
+"en": "Get to work, you lot!"
+},
+{
+"id": "D2103",
+"ko": "뜨거운 증기!",
+"en": "Hot steam!"
+},
+{
+"id": "D2104",
+"ko": "북쪽",
+"en": "North"
+},
+{
+"id": "D2105",
+"ko": "남쪽",
+"en": "South"
+},
+{
+"id": "D2106",
+"ko": "북동쪽",
+"en": "Northeast"
+},
+{
+"id": "D2107",
+"ko": "기계를 멈췄어요! (",
+"en": "Machine stopped! ("
+},
+{
+"id": "D2108",
+"ko": "— 보스 철문이 열렸어요!",
+"en": "— the boss iron gate opened!"
+},
+{
+"id": "D2109",
+"ko": "증기 함정도 멈췄어요",
+"en": "The steam traps stopped too"
+},
+{
+"id": "D2110",
+"ko": "굴지기 두룬: \"누가 내 광산에 발을 들였느냐!\" — 철문이 닫혔어요",
+"en": "Durun the Delver: \"Who dares set foot in my mine!\" — the iron gate closed"
+},
+{
+"id": "D2111",
+"ko": "2단계! 폭탄·부하·광차 돌진",
+"en": "Phase 2! Bombs, minions, minecart charge"
+},
+{
+"id": "D2112",
+"ko": "두룬이 화가 났어요! 폭탄을 던지고 부하를 부르고 광차로 돌진해요",
+"en": "Durun is angry! He throws bombs, calls minions, and charges with a minecart"
+},
+{
+"id": "D2113",
+"ko": "3단계! 검은 수정 폭주",
+"en": "Phase 3! Black crystal overload"
+},
+{
+"id": "D2114",
+"ko": "검은 수정이 폭주해요! 공격이 빨라지고 넓은 충격파가 와요",
+"en": "The black crystal is overloading! Faster attacks and wide shockwaves"
+},
+{
+"id": "D2115",
+"ko": "광폭!",
+"en": "Rage!"
+},
+{
+"id": "D2116",
+"ko": "쾅! 빈틈!",
+"en": "Bang! Opening!"
+},
+{
+"id": "D2117",
+"ko": "망치 내려찍기!",
+"en": "Hammer Smash!"
+},
+{
+"id": "D2118",
+"ko": "망치!",
+"en": "Hammer!"
+},
+{
+"id": "D2119",
+"ko": "망치가 박혔다! 빈틈!",
+"en": "The hammer is stuck! Opening!"
+},
+{
+"id": "D2120",
+"ko": "앞쪽 휘두르기!",
+"en": "Front Swing!"
+},
+{
+"id": "D2121",
+"ko": "넓은 충격파! 안쪽→바깥쪽",
+"en": "Wide shockwave! Inner → outer"
+},
+{
+"id": "D2122",
+"ko": "땅 충격파!",
+"en": "Ground shockwave!"
+},
+{
+"id": "D2123",
+"ko": "폭탄 던지기!",
+"en": "Bomb Throw!"
+},
+{
+"id": "D2124",
+"ko": "부하들아, 나와라!",
+"en": "Minions, come out!"
+},
+{
+"id": "D2125",
+"ko": "광차 돌진! 옆으로 피해요",
+"en": "Minecart charge! Dodge sideways"
+},
+{
+"id": "D2126",
+"ko": "검은 수정 과부하! 멀리 피해요",
+"en": "Black crystal overload! Get far away"
+},
+{
+"id": "D2127",
+"ko": "과부하!",
+"en": "Overload!"
+},
+{
+"id": "D2128",
+"ko": "과열! 빈틈!",
+"en": "Overheated! Opening!"
+},
+{
+"id": "D2129",
+"ko": "망꾼을 쓰러뜨렸어요",
+"en": "Defeated the lookout"
+},
+{
+"id": "D2130",
+"ko": "보물고 열쇠를 얻었어요! 지하 1층 감옥 옆 보물고를 열 수 있어요",
+"en": "Got the Treasury Key! You can open the treasury next to the B1 prison"
+},
+{
+"id": "D2131",
+"ko": "고블린 감독관을 쓰러뜨렸어요",
+"en": "Defeated the Goblin Overseer"
+},
+{
+"id": "D2132",
+"ko": "굴지기 두룬 첫 처치! 두룬의 기계핵·고블린 대장 인장·왕국 설계도·1500골드. 탈출 통로와 승강기가 열렸어요",
+"en": "Durun the Delver first kill! Durun's Machine Core, Goblin Chief Seal, Kingdom Blueprint, 1500 gold. The escape passage and lift are open"
+},
+{
+"id": "D2133",
+"ko": "굴지기 두룬을 또 쓰러뜨렸어요 (+500골드)",
+"en": "Defeated Durun the Delver again (+500 gold)"
+},
+{
+"id": "D2134",
+"ko": "5장 '지하의 거래'를 끝냈어요! 6장 '버려진 광산'으로 가는 길이 열렸어요",
+"en": "You finished Ch.5 'Underground Deals'! The road to Ch.6 'Abandoned Mine' is open"
+},
+{
+"id": "D2135",
+"ko": "고블린 던전 · 5장 Lv.21~25 →",
+"en": "Goblin Dungeon · Ch.5 Lv.21~25 →"
+},
+{
+"id": "D2136",
+"ko": "버려진 전초기지 · Lv.21",
+"en": "Abandoned Outpost · Lv.21"
+},
+{
+"id": "D2137",
+"ko": "🕳 숨은 동굴 입구 · 고블린 던전",
+"en": "🕳 Hidden Cave Entrance · Goblin Dungeon"
+},
+{
+"id": "D2138",
+"ko": "⬇ 승강기 · 두룬의 방",
+"en": "⬇ Lift · Durun's Chamber"
+},
+{
+"id": "D2139",
+"ko": "고장 난 승강기",
+"en": "Broken Lift"
+},
+{
+"id": "D2140",
+"ko": "⬆ 지상",
+"en": "⬆ Surface"
+},
+{
+"id": "D2141",
+"ko": "⬇ 지하 2층",
+"en": "⬇ B2"
+},
+{
+"id": "D2142",
+"ko": "경보 종",
+"en": "Alarm Bell"
+},
+{
+"id": "D2143",
+"ko": "🔒 보물고",
+"en": "🔒 Treasury"
+},
+{
+"id": "D2144",
+"ko": "⬆ 지하 1층",
+"en": "⬆ B1"
+},
+{
+"id": "D2145",
+"ko": "⬇ 지하 3층",
+"en": "⬇ B3"
+},
+{
+"id": "D2146",
+"ko": "레버 · 당겨서 광차 보내기",
+"en": "Lever · pull to send the minecart"
+},
+{
+"id": "D2147",
+"ko": "나무 바리케이드",
+"en": "Wooden Barricade"
+},
+{
+"id": "D2148",
+"ko": "부서진 다리",
+"en": "Broken Bridge"
+},
+{
+"id": "D2149",
+"ko": "광차 주의!",
+"en": "Watch for minecarts!"
+},
+{
+"id": "D2150",
+"ko": "⬆ 지하 2층",
+"en": "⬆ B2"
+},
+{
+"id": "D2151",
+"ko": "✔ 멈춘 기계",
+"en": "✔ Stopped machine"
+},
+{
+"id": "D2152",
+"ko": "⚙ 기계",
+"en": "⚙ Machine"
+},
+{
+"id": "D2153",
+"ko": "· 멈추기",
+"en": "· Stop"
+},
+{
+"id": "D2154",
+"ko": "보스 철문 (열림) →",
+"en": "Boss Iron Gate (open) →"
+},
+{
+"id": "D2155",
+"ko": "🔒 보스 철문 · 기계",
+"en": "🔒 Boss Iron Gate · machines"
+},
+{
+"id": "D2156",
+"ko": "🔒 닫힌 철문",
+"en": "🔒 Closed Iron Gate"
+},
+{
+"id": "D2157",
+"ko": "← 지하 3층",
+"en": "← B3"
+},
+{
+"id": "D2158",
+"ko": "탈출 통로 · 승강기 ↑",
+"en": "Escape Passage · Lift ↑"
+},
+{
+"id": "D2159",
+"ko": "굴지기 두룬 Lv.25 ·",
+"en": "Durun the Delver Lv.25 ·"
+},
+{
+"id": "D2160",
+"ko": "단계",
+"en": "Phase"
+},
+{
+"id": "D2161",
+"ko": "· 광폭",
+"en": "· Rage"
+},
+{
+"id": "D2162",
+"ko": "· 빈틈!",
+"en": "· Opening!"
+},
+{
+"id": "D2163",
+"ko": "고블린 던전은 4장(가시왕 멧돼지)을 끝내면 열려요",
+"en": "The Goblin Dungeon opens after finishing Ch.4 (Thorn King Boar)"
+},
+{
+"id": "D2164",
+"ko": "갱도",
+"en": "Shaft"
+},
+{
+"id": "D2165",
+"ko": "지상 전초기지 + 지하 3층 + 보스 방",
+"en": "Surface outpost + B3 + boss room"
+},
+{
+"id": "D2166",
+"ko": "가시왕의 둥지 동쪽, 버려진 전초기지 아래로 고블린이 사는 지하 광산 요새가 이어져요. 횃불·레일·광차·용광로 그리고 붉은 마기의 검은 수정.",
+"en": "East of the Thorn King's Nest, beneath the abandoned outpost, lies a goblin mine fortress. Torches, rails, minecarts, furnaces, and black crystals of red demon energy."
+},
+{
+"id": "D2167",
+"ko": "지하 3층 보스 철문 너머 · 5장 마지막 퀘스트",
+"en": "Beyond the B3 boss iron gate · Ch.5 final quest"
+},
+{
+"id": "D2168",
+"ko": "버려진 전초기지 Lv21",
+"en": "Abandoned Outpost Lv21"
+},
+{
+"id": "D2169",
+"ko": "동굴 입구",
+"en": "Cave Entrance"
+},
+{
+"id": "D2170",
+"ko": "승강기",
+"en": "Lift"
+},
+{
+"id": "D2171",
+"ko": "망보기 초소 (경보 종)",
+"en": "Lookout Post (alarm bell)"
+},
+{
+"id": "D2172",
+"ko": "식당·모닥불 Lv21~22",
+"en": "Mess Hall · Campfire Lv21~22"
+},
+{
+"id": "D2173",
+"ko": "식당",
+"en": "Mess Hall"
+},
+{
+"id": "D2174",
+"ko": "감옥 (포로)",
+"en": "Prison (captive)"
+},
+{
+"id": "D2175",
+"ko": "⬇ 지하 2층 계단",
+"en": "⬇ Stairs to B2"
+},
+{
+"id": "D2176",
+"ko": "큰 갱도 (광차) Lv22~23",
+"en": "Main Shaft (minecarts) Lv22~23"
+},
+{
+"id": "D2177",
+"ko": "용광로 방 · 감독관 Lv24",
+"en": "Furnace Room · Overseer Lv24"
+},
+{
+"id": "D2178",
+"ko": "낭떠러지",
+"en": "Cliff"
+},
+{
+"id": "D2179",
+"ko": "레버·광차 선로",
+"en": "Lever · Minecart Track"
+},
+{
+"id": "D2180",
+"ko": "레버",
+"en": "Lever"
+},
+{
+"id": "D2181",
+"ko": "무너진 갱도 (폭발 상자)",
+"en": "Collapsed Shaft (explosive crates)"
+},
+{
+"id": "D2182",
+"ko": "⬇ 지하 3층 계단",
+"en": "⬇ Stairs to B3"
+},
+{
+"id": "D2183",
+"ko": "큰 제작소 Lv24",
+"en": "Great Workshop Lv24"
+},
+{
+"id": "D2184",
+"ko": "기계 1",
+"en": "Machine 1"
+},
+{
+"id": "D2185",
+"ko": "남쪽 기계실 (증기)",
+"en": "South Machine Room (steam)"
+},
+{
+"id": "D2186",
+"ko": "기계 2",
+"en": "Machine 2"
+},
+{
+"id": "D2187",
+"ko": "기계 3",
+"en": "Machine 3"
+},
+{
+"id": "D2188",
+"ko": "수정 저장고",
+"en": "Crystal Vault"
+},
+{
+"id": "D2189",
+"ko": "보스 철문",
+"en": "Boss Iron Gate"
+},
+{
+"id": "D2190",
+"ko": "굴지기 두룬 Lv25",
+"en": "Durun the Delver Lv25"
+},
+{
+"id": "D2191",
+"ko": "두룬",
+"en": "Durun"
+},
+{
+"id": "D2192",
+"ko": "탐광꾼 도르",
+"en": "Prospector Dor"
+},
+{
+"id": "D2193",
+"ko": "고블린 놈들, 숲에서 광석을 잔뜩 실어 날랐어.",
+"en": "Those goblins hauled loads of ore out of the forest."
+},
+{
+"id": "D2194",
+"ko": "어두운 갱도에선 횃불 근처로 다녀. 바닥이 붉게 빛나면 바로 피하고.",
+"en": "In dark shafts, stay near torches. If the ground glows red, dodge right away."
+},
+{
+"id": "D2195",
+"ko": "광산에서 쓸 건 내가 만들어 주지. 재료만 가져와.",
+"en": "I'll make what you need for the mine. Just bring the materials."
+},
+{
+"id": "D2196",
+"ko": "고블린 던전 제작 (장비·도구·물약)",
+"en": "Goblin Dungeon Crafting (gear, tools, potions)"
+},
+{
+"id": "D2197",
+"ko": "모닥불 곁에서 쉬기",
+"en": "Rest by the campfire"
+},
+{
+"id": "D2198",
+"ko": "가시왕 둥지에서 나온 화약 자루… 고블린 짓이 분명해.",
+"en": "A gunpowder sack from the Thorn King's nest… it's definitely the goblins' doing."
+},
+{
+"id": "D2199",
+"ko": "둥지 동쪽 끝으로 길이 하나 나 있어. 그 너머에 버려진 전초기지가 있지.",
+"en": "There's a road at the east end of the nest. Beyond it is an abandoned outpost."
+},
+{
+"id": "D2200",
+"ko": "거기 탐광꾼 도르가 고블린을 쫓고 있대. 찾아가 봐.",
+"en": "They say Prospector Dor is tracking the goblins there. Go see him."
+},
+{
+"id": "D2201",
+"ko": "로안이 보냈다고? 마침 잘 왔어.",
+"en": "Roan sent you? Good timing."
+},
+{
+"id": "D2202",
+"ko": "고블린들이 숲에서 광석을 실어 나르고 있어. 그런데 그 동굴 입구를 아직 못 찾았지.",
+"en": "The goblins are hauling ore out of the forest. But I still haven't found their cave entrance."
+},
+{
+"id": "D2203",
+"ko": "던전 입구 조사",
+"en": "Dungeon Entrance Search"
+},
+{
+"id": "D2204",
+"ko": "전초기지 주변에 고블린이 지나간 흔적이 있을 거야.",
+"en": "There should be traces of goblins around the outpost."
+},
+{
+"id": "D2205",
+"ko": "서쪽 길가, 남쪽 보급 공터, 전초기지 북동쪽 덤불 — 세 곳을 '조사'해 줘.",
+"en": "The west roadside, the south supply clearing, and the bushes northeast of the outpost — 'Inspect' all three."
+},
+{
+"id": "D2206",
+"ko": "끌린 자국, 광석 부스러기, 작은 발자국… 전부 북동쪽 가시덤불을 가리키는군.",
+"en": "Drag marks, ore crumbs, small footprints… they all point to the northeast brambles."
+},
+{
+"id": "D2207",
+"ko": "덤불 사이 숨은 길 끝에 동굴 입구가 있어. 하지만 초소의 고블린들이 먼저야.",
+"en": "There's a cave entrance at the end of a hidden path in the bushes. But the goblins at the outpost come first."
+},
+{
+"id": "D2208",
+"ko": "초소 돌파",
+"en": "Breaking the Outpost"
+},
+{
+"id": "D2209",
+"ko": "전초기지 울타리 안의 고블린 경비병을 6마리 쓰러뜨려 줘.",
+"en": "Defeat 6 Goblin Guards inside the outpost fence."
+},
+{
+"id": "D2210",
+"ko": "망루 위 투창병도 조심해. 창이 날아오면 옆으로 비켜.",
+"en": "Watch out for the spearmen on the watchtower too. When a spear flies, step aside."
+},
+{
+"id": "D2211",
+"ko": "좋아, 초소가 조용해졌어. 이제 동굴로 들어갈 수 있어.",
+"en": "Good, the outpost is quiet. Now you can enter the cave."
+},
+{
+"id": "D2212",
+"ko": "동굴 안은 어두워. 지하 1층엔 고블린이 사는 굴이 있대. 망꾼이 경보 종을 울리면 떼로 몰려오니, 먼저 종을 부수거나 몰래 지나가.",
+"en": "It's dark inside. They say B1 has the goblins' living quarters. If a lookout rings the alarm bell they'll swarm you, so smash the bell first or sneak past."
+},
+{
+"id": "D2213",
+"ko": "안에서 알게 된 건 쪽지로 남겨 줘. 내가 여기서 기다릴게.",
+"en": "Leave me notes on what you find inside. I'll wait here."
+},
+{
+"id": "D2214",
+"ko": "고블린 거주 구역 탐색",
+"en": "Explore the Goblin Quarters"
+},
+{
+"id": "D2215",
+"ko": "(동굴 안쪽에서 희미하게 사람 목소리가 들려요. 지하 1층 감옥 쪽이에요)",
+"en": "(You faintly hear a human voice deep in the cave. It's from the B1 prison)"
+},
+{
+"id": "D2216",
+"ko": "…고마워. 위에 있는 도르한테 내 얘길 전해 줘.",
+"en": "…Thank you. Tell Dor up top about me."
+},
+{
+"id": "D2217",
+"ko": "그리고 아래층 채굴장의 레버를 당기면 광차가 막힌 길을 부술 거야. 고블린들이 그렇게 길을 막아 뒀거든.",
+"en": "And if you pull the lever in the mine below, a minecart will smash the blocked path. That's how the goblins blocked it."
+},
+{
+"id": "D2218",
+"ko": "(혼잣말)",
+"en": "(to self)"
+},
+{
+"id": "D2219",
+"ko": "채굴장의 비밀",
+"en": "Secret of the Mine"
+},
+{
+"id": "D2220",
+"ko": "(지하 2층 비밀 채굴장: 레버를 당겨 광차로 바리케이드를 부수고, 용광로 옆 이상한 광석을 조사해요)",
+"en": "(B2 Secret Mine: pull the lever to smash the barricade with a minecart, and inspect the strange ore by the furnace)"
+},
+{
+"id": "D2221",
+"ko": "(이상한 광석은 마기를 머금고 맥박치듯 빛나요)",
+"en": "(The strange ore glows, pulsing with demon energy)"
+},
+{
+"id": "D2222",
+"ko": "(고블린이 이런 걸 녹여서 무엇을 만드는 걸까요? 아래층 무기 제작소로 가 봐요)",
+"en": "(What are the goblins making by melting this down? Head to the weapon workshop below)"
+},
+{
+"id": "D2223",
+"ko": "비밀 무기 제작소",
+"en": "The Secret Weapon Workshop"
+},
+{
+"id": "D2224",
+"ko": "(지하 3층 무기 제작소: 기계 3대를 멈추면 보스 철문이 열려요. 대장실 책상도 조사해요)",
+"en": "(B3 Weapon Workshop: stop the 3 machines to open the boss iron gate. Inspect the captain's desk too)"
+},
+{
+"id": "D2225",
+"ko": "(고블린에게 무기 재료와 설계도를 대 준 누군가가 있어요)",
+"en": "(Someone has been supplying the goblins with weapon materials and blueprints)"
+},
+{
+"id": "D2226",
+"ko": "(철문 너머에서 쇠가 부딪히는 소리가 울려요. 굴지기 두룬이에요)",
+"en": "(The clang of iron echoes beyond the gate. It's Durun the Delver)"
+},
+{
+"id": "D2227",
+"ko": "(보스 철문 너머 두룬의 방. 바닥 경고를 보면 바로 피하고, 공격 뒤 빈틈에 때려요)",
+"en": "(Durun's chamber beyond the boss gate. Dodge as soon as you see ground warnings, and strike in the opening after his attacks)"
+},
+{
+"id": "D2228",
+"ko": "(체력 60% 아래: 폭탄·부하·광차 돌진 / 30% 아래: 검은 수정 과부하·넓은 충격파·광폭)",
+"en": "(Below 60% HP: bombs, minions, minecart charge / below 30%: black crystal overload, wide shockwaves, rage)"
+},
+{
+"id": "D2229",
+"ko": "…두룬을 쓰러뜨렸다고? 정말 대단해!",
+"en": "…You defeated Durun? Truly amazing!"
+},
+{
+"id": "D2230",
+"ko": "이 설계도 좀 봐. 고블린이 만들 수 있는 물건이 아니야. 구석에… 왕국 문장이 찍혀 있어.",
+"en": "Look at this blueprint. Goblins couldn't make this. In the corner… there's the royal crest."
+},
+{
+"id": "D2231",
+"ko": "탄의 말과 장부까지 합치면, 누군가 왕국 안에서 고블린에게 무기를 대 주고 검은 수정을 받아 갔다는 거야.",
+"en": "Put together with Tan's story and the ledger, someone inside the kingdom has been supplying goblins with weapons and taking black crystal."
+},
+{
+"id": "D2232",
+"ko": "두룬의 인장에 '버려진 광산'이라는 이름이 새겨져 있어. 검은 수정은 거기서 처음 나왔대.",
+"en": "Durun's seal is engraved with the name 'Abandoned Mine'. They say the black crystal first came from there."
+},
+{
+"id": "D2233",
+"ko": "— 5장 '지하의 거래' 끝. 6장 '버려진 광산'으로 이어져요 —",
+"en": "— End of Ch.5 'Underground Deals'. Continues in Ch.6 'Abandoned Mine' —"
+},
+{
+"id": "D2234",
+"ko": "(굴지기 두룬의 방)",
+"en": "(Durun the Delver's Chamber)"
+},
+{
+"id": "D2235",
+"ko": "5장 ·",
+"en": "Ch.5 ·"
+},
+{
+"id": "D2236",
+"ko": "5장",
+"en": "Ch.5"
+},
+{
+"id": "D2237",
+"ko": "레버 당기기",
+"en": "Pull the lever"
+},
+{
+"id": "D2238",
+"ko": "용광로 옆 광석",
+"en": "Ore by the furnace"
+},
+{
+"id": "D2239",
+"ko": "기계",
+"en": "Machine"
+},
+{
+"id": "D2240",
+"ko": "대장실 책상",
+"en": "Captain's desk"
+},
+{
+"id": "D2241",
+"ko": "지하 2층 어딘가에 금 간 바위벽 너머 희귀 광맥이 있대.",
+"en": "They say there's a rare vein behind a cracked rock wall somewhere in B2."
+},
+{
+"id": "D2242",
+"ko": "폭발 상자를 잘 쓰면 길이 열릴 거야. 희귀 광석 3개를 캐다 줘.",
+"en": "Use the explosive crates well and a path will open. Mine 3 Rare Ore."
+},
+{
+"id": "D2243",
+"ko": "이 빛깔! 이걸로 좋은 장비를 만들 수 있어.",
+"en": "What a color! I can make good gear with this."
+},
+{
+"id": "D2244",
+"ko": "화약 수거",
+"en": "Gunpowder Collection"
+},
+{
+"id": "D2245",
+"ko": "고블린 화약이 숲으로 새어 나가면 큰일이야. 화약 재료 4개를 거둬 와.",
+"en": "If goblin gunpowder leaks into the forest, it's a disaster. Collect 4 Gunpowder Materials."
+},
+{
+"id": "D2246",
+"ko": "좋아, 이건 내가 안전하게 처리할게.",
+"en": "Good, I'll dispose of this safely."
+},
+{
+"id": "D2247",
+"ko": "검은 수정 조사",
+"en": "Black Crystal Investigation"
+},
+{
+"id": "D2248",
+"ko": "검은 수정 조각을 4개만 캐 와 줘. 무엇인지 알아봐야겠어.",
+"en": "Just mine 4 Black Crystal Shards. I need to find out what they are."
+},
+{
+"id": "D2249",
+"ko": "…손에 닿기만 해도 서늘해. 마기야. 확실해.",
+"en": "…It's cold just touching it. Demon energy. No doubt."
+},
+{
+"id": "D2250",
+"ko": "최고 레벨 50에 닿았어요! 제작·강화·숙련도·보스 다시 잡기는 계속할 수 있어요",
+"en": "You reached the max level of 50! You can still craft, enhance, build proficiency, and re-fight bosses"
+},
+{
+"id": "D2251",
+"ko": "▾ 서브 퀘스트",
+"en": "▾ Side Quests"
+},
+{
+"id": "D2252",
+"ko": "개 펴기",
+"en": "— expand"
+},
+{
+"id": "D2253",
+"ko": "▴ 서브 퀘스트 접기",
+"en": "▴ Collapse side quests"
+},
+{
+"id": "D2254",
+"ko": "▾ 지도",
+"en": "▾ Map"
+},
+{
+"id": "D2255",
+"ko": "▴ 접기",
+"en": "▴ Collapse"
+},
+{
+"id": "D2256",
+"ko": "중앙 갱도",
+"en": "Central Shaft"
+},
+{
+"id": "D2257",
+"ko": "수정 채굴장",
+"en": "Crystal Dig"
+},
+{
+"id": "D2258",
+"ko": "붕괴 갱도",
+"en": "Collapsed Shaft"
+},
+{
+"id": "D2259",
+"ko": "심부 수정 광맥",
+"en": "Deep Crystal Vein"
+},
+{
+"id": "D2260",
+"ko": "석탄",
+"en": "Coal"
+},
+{
+"id": "D2261",
+"ko": "푸른 수정",
+"en": "Blue Crystal"
+},
+{
+"id": "D2262",
+"ko": "보라 공명 수정",
+"en": "Purple Resonance Crystal"
+},
+{
+"id": "D2263",
+"ko": "진동 수정 원석",
+"en": "Raw Quake Crystal"
+},
+{
+"id": "D2264",
+"ko": "오래된 기계 부품",
+"en": "Old Machine Part"
+},
+{
+"id": "D2265",
+"ko": "광부 장비 파편",
+"en": "Miner Gear Scrap"
+},
+{
+"id": "D2266",
+"ko": "박쥐 날개",
+"en": "Bat Wing"
+},
+{
+"id": "D2267",
+"ko": "공명 점액",
+"en": "Resonance Slime"
+},
+{
+"id": "D2268",
+"ko": "수정 가루",
+"en": "Crystal Dust"
+},
+{
+"id": "D2269",
+"ko": "진동핵 결정",
+"en": "Quake Core Crystal"
+},
+{
+"id": "D2270",
+"ko": "고대 광산 열쇠",
+"en": "Ancient Mine Key"
+},
+{
+"id": "D2271",
+"ko": "광부의 기록",
+"en": "Miner's Record"
+},
+{
+"id": "D2272",
+"ko": "채굴 명령서",
+"en": "Mining Order"
+},
+{
+"id": "D2273",
+"ko": "진동핵 장비 설계도",
+"en": "Quake Core Gear Blueprint"
+},
+{
+"id": "D2274",
+"ko": "광부 방어구 설계도",
+"en": "Miner Armor Blueprint"
+},
+{
+"id": "D2275",
+"ko": "고급 채광 곡괭이",
+"en": "Fine Mining Pick"
+},
+{
+"id": "D2276",
+"ko": "은제 장검",
+"en": "Silver Longsword"
+},
+{
+"id": "D2277",
+"ko": "공명 단검",
+"en": "Resonance Dagger"
+},
+{
+"id": "D2278",
+"ko": "수정 장궁",
+"en": "Crystal Longbow"
+},
+{
+"id": "D2279",
+"ko": "공명 지팡이",
+"en": "Resonance Staff"
+},
+{
+"id": "D2280",
+"ko": "광부의 강철 투구",
+"en": "Miner's Steel Helm"
+},
+{
+"id": "D2281",
+"ko": "광부 방어구",
+"en": "Miner Armor"
+},
+{
+"id": "D2282",
+"ko": "수정 강화 목걸이",
+"en": "Crystal-Reinforced Necklace"
+},
+{
+"id": "D2283",
+"ko": "공명 차단기",
+"en": "Resonance Breaker"
+},
+{
+"id": "D2284",
+"ko": "진동핵 갑옷",
+"en": "Quake Core Armor"
+},
+{
+"id": "D2285",
+"ko": "고급 채광 곡괭이를 만들었어요! 진동 수정 원석을 캘 수 있고, 더 빨리·더 많이 캐요.",
+"en": "Made a Fine Mining Pick! You can mine Raw Quake Crystal, and mine faster and more."
+},
+{
+"id": "D2286",
+"ko": "진동 수정 원석 채광 · 채광이 빨라지고 희귀 보너스가 늘어요 (한 번 만들면 계속)",
+"en": "Mine Raw Quake Crystal · faster mining and higher rare bonus (permanent once crafted)"
+},
+{
+"id": "D2287",
+"ko": "· 심부 수정 광맥에서 받는 피해 20% 줄임",
+"en": "· 20% less damage taken in the Deep Crystal Vein"
+},
+{
+"id": "D2288",
+"ko": "광산 박쥐",
+"en": "Mine Bat"
+},
+{
+"id": "D2289",
+"ko": "수정 벌레",
+"en": "Crystal Worm"
+},
+{
+"id": "D2290",
+"ko": "오염된 광부 고블린",
+"en": "Corrupted Goblin Miner"
+},
+{
+"id": "D2291",
+"ko": "공명 슬라임",
+"en": "Resonance Slime"
+},
+{
+"id": "D2292",
+"ko": "박쥐 돌진!",
+"en": "Bat Dive!"
+},
+{
+"id": "D2293",
+"ko": "우웅—",
+"en": "Hummm—"
+},
+{
+"id": "D2294",
+"ko": "골렘 내려치기!",
+"en": "Golem Slam!"
+},
+{
+"id": "D2295",
+"ko": "쾅!",
+"en": "Boom!"
+},
+{
+"id": "D2296",
+"ko": "공명 충격파!",
+"en": "Resonance Shockwave!"
+},
+{
+"id": "D2297",
+"ko": "광산 가는 산길이 무너진 바위로 막혀 있어요. 5장 '굴지기 두룬'을 끝내면 열려요",
+"en": "The mountain path to the mine is blocked by fallen rocks. It opens after finishing Ch.5 'Durun the Delver'"
+},
+{
+"id": "D2298",
+"ko": "버려진 전초기지 (고블린 던전 지상)",
+"en": "Abandoned Outpost (Goblin Dungeon surface)"
+},
+{
+"id": "D2299",
+"ko": "광산 입구가 쇠사슬로 잠겨 있어요. 막사의 노광부 하겐에게 먼저 가 봐요",
+"en": "The mine entrance is chained shut. Go see old miner Hagen in the barracks first"
+},
+{
+"id": "D2300",
+"ko": "폐광 입구 (지상)",
+"en": "Old Mine Entrance (surface)"
+},
+{
+"id": "D2301",
+"ko": "중앙 갱도 · 동쪽 정거장",
+"en": "Central Shaft · East Station"
+},
+{
+"id": "D2302",
+"ko": "승강기 · 폐광 입구",
+"en": "Lift · Old Mine Entrance"
+},
+{
+"id": "D2303",
+"ko": "승강기 · 심부 수정 광맥",
+"en": "Lift · Deep Crystal Vein"
+},
+{
+"id": "D2304",
+"ko": "낡은 승강기예요. 진동핵 거상을 쓰러뜨리면 다시 움직여요 (입구 ↔ 가장 깊은 곳 지름길)",
+"en": "An old lift. It works again after you defeat the Quake Core Colossus (entrance ↔ deepest shortcut)"
+},
+{
+"id": "D2305",
+"ko": "공명 장치 (철문 열기)",
+"en": "Resonance Device (opens iron gate)"
+},
+{
+"id": "D2306",
+"ko": "공명 철문이 닫혀 있어요. 보라 공명 수정 3개를 공명 장치에 넣어요 (",
+"en": "The resonance gate is closed. Put 3 Purple Resonance Crystals in the resonance device ("
+},
+{
+"id": "D2307",
+"ko": "무너진 돌무더기",
+"en": "Collapsed Rubble"
+},
+{
+"id": "D2308",
+"ko": "무너진 돌이 길을 막았어요. 공격해서 치워요",
+"en": "Fallen rocks block the way. Attack to clear them"
+},
+{
+"id": "D2309",
+"ko": "도르래 (나무다리 내리기)",
+"en": "Pulley (lower the plank bridge)"
+},
+{
+"id": "D2310",
+"ko": "구덩이에 다리가 없어요. 도르래를 돌려 나무다리를 내려요",
+"en": "There's no bridge over the pit. Turn the pulley to lower the plank bridge"
+},
+{
+"id": "D2311",
+"ko": "공명 기둥",
+"en": "Resonance Pillar"
+},
+{
+"id": "D2312",
+"ko": "봉인 철문이 닫혀 있어요. 공명 기둥 3개를 맞추면 열려요 (",
+"en": "The sealed iron gate is closed. It opens when you tune the 3 resonance pillars ("
+},
+{
+"id": "D2313",
+"ko": "광산 가는 산길 (",
+"en": "Mountain Path to the Mine ("
+},
+{
+"id": "D2314",
+"ko": "레일 갈림길이 엉뚱한 쪽을 가리켜요. 레버",
+"en": "The rail switch points the wrong way. Turn lever"
+},
+{
+"id": "D2315",
+"ko": "을(를) 먼저 돌려요",
+"en": "first"
+},
+{
+"id": "D2316",
+"ko": "광차 정거장",
+"en": "Minecart Station"
+},
+{
+"id": "D2317",
+"ko": "광차 출발! 레일을 따라 동쪽으로 달려요",
+"en": "Minecart departing! Racing east along the rails"
+},
+{
+"id": "D2318",
+"ko": "광차 출발! 서쪽 정거장으로 돌아가요",
+"en": "Minecart departing! Heading back to the west station"
+},
+{
+"id": "D2319",
+"ko": "광차가 레일 다리를 건너 동쪽 정거장에 닿았어요! 아래층 계단이 저 위에 있어요",
+"en": "The minecart crossed the rail bridge and reached the east station! The stairs down are up ahead"
+},
+{
+"id": "D2320",
+"ko": "동쪽 정거장 도착",
+"en": "Arrived at the east station"
+},
+{
+"id": "D2321",
+"ko": "서쪽 정거장 도착",
+"en": "Arrived at the west station"
+},
+{
+"id": "D2322",
+"ko": "레일이",
+"en": "The rails"
+},
+{
+"id": "D2323",
+"ko": "북쪽 막장",
+"en": "North Dig Face"
+},
+{
+"id": "D2324",
+"ko": "남쪽 옛 막장",
+"en": "South Old Dig Face"
+},
+{
+"id": "D2325",
+"ko": "으로 꺾였어요! 갈림길 레버",
+"en": "— turned that way! Switch lever"
+},
+{
+"id": "D2326",
+"ko": "을(를) 돌려야 동쪽 정거장으로 가요",
+"en": "must be turned to reach the east station"
+},
+{
+"id": "D2327",
+"ko": "새로 기름칠한 레일이에요. 버려진 광산이 아니었어요 — 누군가 아직 광차를 굴리고 있어요.",
+"en": "Freshly oiled rails. The mine isn't abandoned — someone is still running minecarts."
+},
+{
+"id": "D2328",
+"ko": "'검은 수정 — 위로'라고 적힌 빈 상자예요. 귀퉁이에 왕관 모양 인장이 찍혀 있어요.",
+"en": "An empty crate marked 'Black crystal — upward'. A crown-shaped seal is stamped on the corner."
+},
+{
+"id": "D2329",
+"ko": "검은 수정 — 위로'라고 적힌 빈 상자예요. 귀퉁이에 왕관 모양 인장이 찍혀 있어요.",
+"en": "An empty crate marked 'Black crystal — upward'. A crown-shaped seal is stamped on the corner."
+},
+{
+"id": "D2330",
+"ko": "방금까지 쓰던 것 같은 곡괭이와 아직 따뜻한 모닥불 자국이에요.",
+"en": "A pickaxe that looks freshly used, and the marks of a still-warm campfire."
+},
+{
+"id": "D2331",
+"ko": "광차 타기",
+"en": "Ride minecart"
+},
+{
+"id": "D2332",
+"ko": "레버 돌리기",
+"en": "Turn lever"
+},
+{
+"id": "D2333",
+"ko": "공명 장치",
+"en": "Resonance Device"
+},
+{
+"id": "D2334",
+"ko": "공명 장치에 보라 공명 수정 3개를 넣어야 해요 (",
+"en": "You need to put 3 Purple Resonance Crystals in the resonance device ("
+},
+{
+"id": "D2335",
+"ko": "/3) — 채굴장 곳곳의 보라 수정을 캐요",
+"en": "/3) — mine the purple crystals around the dig"
+},
+{
+"id": "D2336",
+"ko": "도르래 돌리기",
+"en": "Turn pulley"
+},
+{
+"id": "D2337",
+"ko": "공명 장치에 보라 공명 수정 1개를 넣으면 무언가 열릴 것 같아요",
+"en": "Putting 1 Purple Resonance Crystal in the resonance device might open something"
+},
+{
+"id": "D2338",
+"ko": "공명 기둥 맞추기",
+"en": "Tune resonance pillar"
+},
+{
+"id": "D2339",
+"ko": "버려진 감독 막사 모닥불에서 쉬었어요",
+"en": "Rested by the campfire in the abandoned overseer's hut"
+},
+{
+"id": "D2340",
+"ko": "진동 수정 원석은 너무 단단해요. '고급 채광 곡괭이'가 있어야 캘 수 있어요 (하겐 · 버려진 광산 제작)",
+"en": "Raw Quake Crystal is too hard. You need a 'Fine Mining Pick' (Hagen · Abandoned Mine crafting)"
+},
+{
+"id": "D2341",
+"ko": "+1 (고급 곡괭이)",
+"en": "+1 (Fine Pick)"
+},
+{
+"id": "D2342",
+"ko": "✨ 희귀 보너스!",
+"en": "✨ Rare bonus!"
+},
+{
+"id": "D2343",
+"ko": "채광 숙련 보너스:",
+"en": "Mining proficiency bonus:"
+},
+{
+"id": "D2344",
+"ko": "1개 (확률",
+"en": "+1 (chance"
+},
+{
+"id": "D2345",
+"ko": "채광 중 · 숙련 Lv.",
+"en": "Mining · Proficiency Lv."
+},
+{
+"id": "D2346",
+"ko": "갈림길",
+"en": "Switch"
+},
+{
+"id": "D2347",
+"ko": "→ 동쪽 (정거장 B 쪽)",
+"en": "→ East (toward Station B)"
+},
+{
+"id": "D2348",
+"ko": "↓ 남쪽 옛 막장",
+"en": "↓ South Old Dig Face"
+},
+{
+"id": "D2349",
+"ko": "↑ 북쪽 막장",
+"en": "↑ North Dig Face"
+},
+{
+"id": "D2350",
+"ko": "으로 바꿨어요",
+"en": "— set"
+},
+{
+"id": "D2351",
+"ko": "공명 장치가 울려요! 보라 수정 3개가 빛나며 공명 철문이 열렸어요",
+"en": "The resonance device hums! 3 purple crystals glow and the resonance gate opens"
+},
+{
+"id": "D2352",
+"ko": "(호수 바닥이 검게 빛나요. 수정 기둥들이 아래쪽에서 올라오는 떨림에 맞춰 함께 울려요)",
+"en": "(The lake bed glows black. The crystal pillars ring along with a tremor rising from below)"
+},
+{
+"id": "D2353",
+"ko": "(누군가 일부러 이 떨림을 키우고 있는 것 같아요… 더 깊은 곳이에요)",
+"en": "(Someone seems to be amplifying this tremor on purpose… it's deeper down)"
+},
+{
+"id": "D2354",
+"ko": "도르래를 돌려 나무다리를 내렸어요! 구덩이를 건널 수 있어요",
+"en": "Turned the pulley and lowered the plank bridge! You can cross the pit"
+},
+{
+"id": "D2355",
+"ko": "수정이 울리자 금 간 벽이 무너졌어요! 숨은 광부 보물창고예요",
+"en": "The crystals rang and a cracked wall collapsed! It's a hidden miners' treasure vault"
+},
+{
+"id": "D2356",
+"ko": "공명 기둥 3개가 함께 울려요! 봉인된 거대 철문이 열렸어요",
+"en": "The 3 resonance pillars ring together! The sealed giant gate has opened"
+},
+{
+"id": "D2357",
+"ko": "공명 기둥을 맞췄어요 (",
+"en": "Resonance pillar tuned ("
+},
+{
+"id": "D2358",
+"ko": "(사람 키의 몇 배나 되는 검은 수정이 붉고 보랏빛으로 맥박쳐요)",
+"en": "(A black crystal many times taller than a person pulses red and violet)"
+},
+{
+"id": "D2359",
+"ko": "(가까이 가니 귀가 먹먹해요. 마계문 감시탑에서 느꼈던 그 떨림과 똑같아요)",
+"en": "(Getting close makes your ears ring. It's the same tremor you felt at the Demon Gate Watchtower)"
+},
+{
+"id": "D2360",
+"ko": "(이 검은 수정은 마계문과 이어져 있어요. 고블린이 캐던 검은 수정은 여기서 나온 거예요)",
+"en": "(This black crystal is connected to the Demon Gate. The black crystal the goblins mined came from here)"
+},
+{
+"id": "D2361",
+"ko": "(오래된 거대 드릴 옆에 고블린 글씨와 사람 글씨가 섞인 명령서가 떨어져 있어요)",
+"en": "(Next to an ancient giant drill lies an order written in both goblin and human script)"
+},
+{
+"id": "D2362",
+"ko": "'검은 수정을 더 깊이 캐라. 진동핵을 깨우면 광맥이 열린다.'",
+"en": "'Dig the black crystal deeper. Awaken the quake core and the vein will open.'"
+},
+{
+"id": "D2363",
+"ko": "검은 수정을 더 깊이 캐라. 진동핵을 깨우면 광맥이 열린다.'",
+"en": "Dig the black crystal deeper. Awaken the quake core and the vein will open.'"
+},
+{
+"id": "D2364",
+"ko": "(서명은 찢겨 있지만, 왕국 인장만은 또렷해요)",
+"en": "(The signature is torn off, but the royal seal is clear)"
+},
+{
+"id": "D2365",
+"ko": "이야기 물건: 채굴 명령서",
+"en": "Story item: Mining Order"
+},
+{
+"id": "D2366",
+"ko": "(낡은 광부의 기록 1)",
+"en": "(Old miner's record 1)"
+},
+{
+"id": "D2367",
+"ko": "'광맥 깊은 곳에서 노래하는 돌을 찾았다. 만지면 이가 떨린다.'",
+"en": "'Found a singing stone deep in the vein. Touching it makes my teeth chatter.'"
+},
+{
+"id": "D2368",
+"ko": "광맥 깊은 곳에서 노래하는 돌을 찾았다. 만지면 이가 떨린다.'",
+"en": "Found a singing stone deep in the vein. Touching it makes my teeth chatter.'"
+},
+{
+"id": "D2369",
+"ko": "(광부의 기록 2)",
+"en": "(Miner's record 2)"
+},
+{
+"id": "D2370",
+"ko": "'왕성에서 온 감독관이 광산을 닫으라고 했다. 그런데 닫은 뒤에도 밤마다 누군가 들어간다.'",
+"en": "'An overseer from the castle ordered the mine closed. But even after it closed, someone goes in every night.'"
+},
+{
+"id": "D2371",
+"ko": "왕성에서 온 감독관이 광산을 닫으라고 했다. 그런데 닫은 뒤에도 밤마다 누군가 들어간다.'",
+"en": "An overseer from the castle ordered the mine closed. But even after it closed, someone goes in every night.'"
+},
+{
+"id": "D2372",
+"ko": "(광부의 기록 3)",
+"en": "(Miner's record 3)"
+},
+{
+"id": "D2373",
+"ko": "'진동하는 핵이 깨어났다. 돌이 움직인다. 모두 도망쳐—'",
+"en": "'The quaking core has awoken. The stone moves. Everyone run—'"
+},
+{
+"id": "D2374",
+"ko": "진동하는 핵이 깨어났다. 돌이 움직인다. 모두 도망쳐—'",
+"en": "The quaking core has awoken. The stone moves. Everyone run—'"
+},
+{
+"id": "D2375",
+"ko": "800 골드",
+"en": "800 gold"
+},
+{
+"id": "D2376",
+"ko": "광부의 보물!",
+"en": "Miners' treasure!"
+},
+{
+"id": "D2377",
+"ko": "숨은 보물창고:",
+"en": "Hidden treasure vault:"
+},
+{
+"id": "D2378",
+"ko": "금 간 벽이 무너졌어요! 안쪽에 숨은 광부 보물창고가 있어요",
+"en": "The cracked wall collapsed! A hidden miners' treasure vault is inside"
+},
+{
+"id": "D2379",
+"ko": "무너진 돌을 치웠어요! 길이 열렸어요",
+"en": "Cleared the fallen rocks! The path is open"
+},
+{
+"id": "D2380",
+"ko": "금 간 벽",
+"en": "Cracked Wall"
+},
+{
+"id": "D2381",
+"ko": "돌무더기",
+"en": "Rubble"
+},
+{
+"id": "D2382",
+"ko": "낙석!",
+"en": "Rockfall!"
+},
+{
+"id": "D2383",
+"ko": "낙석에 맞았어요!",
+"en": "Hit by falling rocks!"
+},
+{
+"id": "D2384",
+"ko": "천장이 흔들려요! 바닥에 둥근 그림자가 보이면 바로 비켜요",
+"en": "The ceiling is shaking! Move away as soon as you see round shadows on the ground"
+},
+{
+"id": "D2385",
+"ko": "진동핵 거상이 깨어났어요! 봉인 철문이 닫혔어요",
+"en": "The Quake Core Colossus has awoken! The sealed iron gate closed"
+},
+{
+"id": "D2386",
+"ko": "2단계! 수정 파편·낙석·땅 울림",
+"en": "Phase 2! Crystal shards, rockfall, ground tremor"
+},
+{
+"id": "D2387",
+"ko": "거상의 몸에서 수정이 솟아요! 파편과 낙석, 땅 울림이 와요",
+"en": "Crystals burst from the colossus! Shards, rockfall, and tremors incoming"
+},
+{
+"id": "D2388",
+"ko": "3단계! 진동핵 과부하",
+"en": "Phase 3! Quake core overload"
+},
+{
+"id": "D2389",
+"ko": "진동핵이 과부하됐어요! 공격이 빨라지고 넓은 충격파와 수정 폭발이 와요",
+"en": "The quake core is overloaded! Faster attacks with wide shockwaves and crystal explosions"
+},
+{
+"id": "D2390",
+"ko": "주먹 내려찍기!",
+"en": "Fist Slam!"
+},
+{
+"id": "D2391",
+"ko": "주먹!",
+"en": "Fist!"
+},
+{
+"id": "D2392",
+"ko": "주먹이 박혔다! 빈틈!",
+"en": "The fist is stuck! Opening!"
+},
+{
+"id": "D2393",
+"ko": "앞쪽 충격파!",
+"en": "Front Shockwave!"
+},
+{
+"id": "D2394",
+"ko": "바위 던지기!",
+"en": "Rock Throw!"
+},
+{
+"id": "D2395",
+"ko": "수정 파편! 줄 사이로 피해요",
+"en": "Crystal shards! Dodge between the lines"
+},
+{
+"id": "D2396",
+"ko": "천장이 무너져요! 낙석",
+"en": "The ceiling is collapsing! Rockfall"
+}
+]

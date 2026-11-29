@@ -1,0 +1,127 @@
+[
+{
+"id": "S_name",
+"en": "Seal Knights: Demon Gate War",
+"note": "Store app name, MAX 30 characters. Translate 'Seal Knights' and 'Demon Gate War' naturally; if too long keep within 30 chars."
+},
+{
+"id": "S_subtitle",
+"en": "Pixel Open-World RPG",
+"note": "App Store subtitle, MAX 30 characters"
+},
+{
+"id": "S_short",
+"en": "Classic pixel RPG: auto-hunt, craft gear, enhance to +10, seal the Demon Gates",
+"note": "Google Play short description, MAX 80 characters"
+},
+{
+"id": "S_promo",
+"en": "Season 2 \"The Frozen Oath\": Chapters 11–15 take you north to a frozen harbor, a snowy forest, and the Second Demon Gate.",
+"note": "App Store promotional text, MAX 170 characters"
+},
+{
+"id": "S_keywords",
+"en": "pixel,rpg,retro,knight,warrior,mage,rogue,dungeon,boss,craft,auto,hunt,offline,open world,2d,quest",
+"note": "App Store keywords, MAX 100 characters total, comma separated, no spaces after commas. Use words people in that language actually search for."
+},
+{
+"id": "S_whatsnew",
+"en": "- Now available in 17 languages. Change the language anytime with the 🌐 button in the menu\n- Small fixes and improvements",
+"note": "What's new text. Do not translate '17'. MAX 500 characters"
+},
+{
+"id": "S_full",
+"en": "Three hundred years ago, the knights sealed the Demon Gates.\nNow the dawn sky has turned red, and the seals are breaking.\n\nSeal Knights: Demon Gate War is a classic top-down pixel RPG. Explore a world that runs from a quiet village to the Demon Gates, and play at your own pace.\n\n■ A living pixel world\n- 15 story chapters across a wide, connected world: Springlight Village, Dawn Meadow, Mistwood, Thorn King Forest, the Goblin Dungeon, the Abandoned Mine, the Castle and its undercroft, the Rift Border, the First Demon Gate, and in Season 2 the Frost Road, Frosthaven, Silverwhite Wood, the Icecrystal Citadel, and the Second Demon Gate.\n- Talk to villagers, take on main quests and side quests, and uncover what broke the seals.\n\n■ Make your own knight\n- Choose Warrior, Rogue, or Mage.\n- Customize hair, colors, skin, and beard.\n\n■ Auto-hunt when you're busy\n- Fight with your own hands, or tap AUTO and let your hero hunt for you.\n\n■ Flashy skill action\n- 36 skills for every class, spread across three skill trees.\n- Mages call down fire, frost and lightning; Warriors and Rogues have their own spectacular moves.\n\n■ Crafting and enhancement\n- Gather materials in every region and craft weapons and armor.\n- Common, Uncommon, Rare, Epic, and Legendary gear.\n- Enhance gear up to +10. Enhanced weapons glow, and the glow grows brighter as you go higher.\n- A failed enhancement may lower its level, but the gear never breaks.\n- Collect gear sets and fill out the bestiary.\n\n■ Bosses that test you\n- Most chapters end in a boss battle, from the Thorn King Boar to Icemoon Apostle Serka at the Second Demon Gate.\n\n■ No purchases, fair ads\n- There is nothing to buy. Rewarded ads play only when you choose to watch one.\n- A short ad may appear when you move to a new chapter (at most once every 5 minutes). Watch one rewarded ad and chapter ads stay off for the rest of the day.\n\n■ 17 languages\n- Play in your language. Use the 🌐 button in the menu to switch at any time.\n\nCredits: art is based on the Liberated Pixel Cup (LPC) assets. The full credits list is available in the game.",
+"note": "Google Play / App Store full description, MAX 4000 characters. Use the same place names as you used in the game strings."
+},
+{
+"id": "C1a",
+"en": "Unleash Mighty Magic",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C1b",
+"en": "Fire, frost and lightning at your fingertips",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C2a",
+"en": "Enhance Gear to +10",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C2b",
+"en": "Weapons glow brighter as you enhance",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C3a",
+"en": "Battle the Demon Apostles",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C3b",
+"en": "Seal the open Demon Gates",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C4a",
+"en": "A Living Pixel Village",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C4b",
+"en": "Talk to villagers and take on quests",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C5a",
+"en": "Create Your Own Knight",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C5b",
+"en": "Warrior · Rogue · Mage, with your own look",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C6a",
+"en": "Grow with Auto-Hunt",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C6b",
+"en": "Busy? One tap on AUTO is all it takes",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C7a",
+"en": "Journey to the Frozen North",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C7b",
+"en": "15 chapters across a wide world",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C8a",
+"en": "Your Own Skill Tree",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "C8b",
+"en": "36 skills for every class",
+"note": "Screenshot captions. 'a' = big headline, keep it SHORT (ideally <= 24 characters, max 30). 'b' = subline, max ~48 characters."
+},
+{
+"id": "V_end",
+"en": "Download now",
+"note": "Video end card call to action, short"
+},
+{
+"id": "V_lang",
+"en": "Play in 17 languages",
+"note": "short"
+}
+]

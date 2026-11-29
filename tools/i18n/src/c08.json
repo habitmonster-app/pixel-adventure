@@ -1,0 +1,1617 @@
+[
+{
+"id": "D3079",
+"ko": "⬆ 낡은 창고",
+"en": "⬆ Old Warehouse"
+},
+{
+"id": "D3080",
+"ko": "비밀 지하 통로 → 왕궁",
+"en": "Secret Underground Passage → Palace"
+},
+{
+"id": "D3081",
+"ko": "🔒 녹슨 쇠창살",
+"en": "🔒 Rusty Iron Bars"
+},
+{
+"id": "D3082",
+"ko": "↓ 귀족 거리",
+"en": "↓ Noble Street"
+},
+{
+"id": "D3083",
+"ko": "🔒 결투 중",
+"en": "🔒 Dueling"
+},
+{
+"id": "D3084",
+"ko": "⬇ 왕성 지하 · 8장 봉인된 기록",
+"en": "⬇ Castle Undercroft · Ch.8 The Sealed Records"
+},
+{
+"id": "D3085",
+"ko": "아래로 가는 계단",
+"en": "Stairs down"
+},
+{
+"id": "D3086",
+"ko": "비밀 지하 통로 → 뒷골목",
+"en": "Secret Underground Passage → Back Alley"
+},
+{
+"id": "D3087",
+"ko": "기사단장 카이렌 Lv.35 ·",
+"en": "Knight Commander Kairen Lv.35 ·"
+},
+{
+"id": "D3088",
+"ko": "· 반격 자세",
+"en": "· Counter Stance"
+},
+{
+"id": "D3089",
+"ko": "· 방어 강화",
+"en": "· Defense Up"
+},
+{
+"id": "D3090",
+"ko": "지하 1층 · 잊힌 회랑",
+"en": "B1 · Forgotten Corridor"
+},
+{
+"id": "D3091",
+"ko": "지하 2층 · 봉인 수로",
+"en": "B2 · Seal Channel"
+},
+{
+"id": "D3092",
+"ko": "지하 3층 · 금지된 기록실",
+"en": "B3 · Forbidden Archive"
+},
+{
+"id": "D3093",
+"ko": "룬 파편",
+"en": "Rune Shard"
+},
+{
+"id": "D3094",
+"ko": "정화 이끼",
+"en": "Purifying Moss"
+},
+{
+"id": "D3095",
+"ko": "봉인 금속편",
+"en": "Seal Metal"
+},
+{
+"id": "D3096",
+"ko": "잔류 마력",
+"en": "Residual Mana"
+},
+{
+"id": "D3097",
+"ko": "봉인 장비 설계도 조각",
+"en": "Seal Gear Blueprint Fragment"
+},
+{
+"id": "D3098",
+"ko": "봉인 수호핵",
+"en": "Seal Guardian Core"
+},
+{
+"id": "D3099",
+"ko": "고대 봉인 기록",
+"en": "Ancient Seal Record"
+},
+{
+"id": "D3100",
+"ko": "봉인 조율구",
+"en": "Seal Tuner"
+},
+{
+"id": "D3101",
+"ko": "정화 물약",
+"en": "Purifying Potion"
+},
+{
+"id": "D3102",
+"ko": "룬 장검",
+"en": "Rune Longsword"
+},
+{
+"id": "D3103",
+"ko": "룬 단검",
+"en": "Rune Dagger"
+},
+{
+"id": "D3104",
+"ko": "룬 장궁",
+"en": "Rune Longbow"
+},
+{
+"id": "D3105",
+"ko": "룬 지팡이",
+"en": "Rune Staff"
+},
+{
+"id": "D3106",
+"ko": "봉인 반지",
+"en": "Seal Ring"
+},
+{
+"id": "D3107",
+"ko": "봉인 투구",
+"en": "Seal Helm"
+},
+{
+"id": "D3108",
+"ko": "봉인 갑옷",
+"en": "Seal Armor"
+},
+{
+"id": "D3109",
+"ko": "봉인 목걸이",
+"en": "Seal Necklace"
+},
+{
+"id": "D3110",
+"ko": "재료나 골드가 모자라요",
+"en": "Not enough materials or gold"
+},
+{
+"id": "D3111",
+"ko": "봉인 조율구를 만들었어요! 중계석을 고칠 때 계속 쓸 수 있어요 (닳지 않아요)",
+"en": "Made a Seal Tuner! You can keep using it to repair relay stones (it doesn't wear out)"
+},
+{
+"id": "D3112",
+"ko": "중계석·봉인 장치를 고치는 도구 (한 번 만들면 계속 · 모든 직업)",
+"en": "A tool to repair relay stones and seal devices (permanent once made · all classes)"
+},
+{
+"id": "D3113",
+"ko": "독과 오염을 풀고 60초 동안 다시 안 걸려요",
+"en": "Cures poison and corruption and prevents them for 60s"
+},
+{
+"id": "D3114",
+"ko": "오염!",
+"en": "Corrupted!"
+},
+{
+"id": "D3115",
+"ko": "오염: 8초 동안 조금 느려져요 (정화 물약으로 풀어요)",
+"en": "Corruption: slightly slower for 8s (cure with a Purifying Potion)"
+},
+{
+"id": "D3116",
+"ko": "정화 물약이 없어요. 지하 제작에서 만들어요 (정화 이끼 2·약초 1)",
+"en": "No Purifying Potions. Make them in Undercroft crafting (2 Purifying Moss · 1 Herb)"
+},
+{
+"id": "D3117",
+"ko": "지금은 독이나 오염에 걸리지 않았어요",
+"en": "You're not poisoned or corrupted right now"
+},
+{
+"id": "D3118",
+"ko": "정화!",
+"en": "Purified!"
+},
+{
+"id": "D3119",
+"ko": "정화 물약: 독·오염이 풀리고 60초 동안 안 걸려요",
+"en": "Purifying Potion: poison and corruption cured, immune for 60s"
+},
+{
+"id": "D3120",
+"ko": "봉인 망령",
+"en": "Seal Wraith"
+},
+{
+"id": "D3121",
+"ko": "망령 기사",
+"en": "Wraith Knight"
+},
+{
+"id": "D3122",
+"ko": "룬 감시구",
+"en": "Rune Watch-orb"
+},
+{
+"id": "D3123",
+"ko": "균열 파편체",
+"en": "Rift Shardling"
+},
+{
+"id": "D3124",
+"ko": "정예 봉인감시자",
+"en": "Elite Sealwatcher"
+},
+{
+"id": "D3125",
+"ko": "방어 자세",
+"en": "Guard Stance"
+},
+{
+"id": "D3126",
+"ko": "충격파!",
+"en": "Shockwave!"
+},
+{
+"id": "D3127",
+"ko": "정예 봉인감시자를 쓰러뜨렸어요! 세 번째 중계석을 고칠 수 있어요",
+"en": "Defeated the Elite Sealwatcher! You can repair the third relay stone"
+},
+{
+"id": "D3128",
+"ko": "기사단장 카이렌이 지키는 계단이에요 (7장 결투를 끝내면 내려갈 수 있어요)",
+"en": "Stairs guarded by Knight Commander Kairen (you can go down after finishing the Ch.7 duel)"
+},
+{
+"id": "D3129",
+"ko": "왕궁 · 결투의 방 (비밀 회랑)",
+"en": "Palace · Dueling Chamber (secret corridor)"
+},
+{
+"id": "D3130",
+"ko": "중앙 봉인실 · 봉인 쉼터",
+"en": "Central Seal Chamber · Seal Refuge"
+},
+{
+"id": "D3131",
+"ko": "지하 3층 · 감시자의 방",
+"en": "B3 · Watcher's Chamber"
+},
+{
+"id": "D3132",
+"ko": "싸움 중에는 나갈 수 없어요",
+"en": "You can't leave during a fight"
+},
+{
+"id": "D3133",
+"ko": "지름길 · 지하 1층 중계실 아래",
+"en": "Shortcut · below the B1 relay room"
+},
+{
+"id": "D3134",
+"ko": "녹슨 쇠창살이 잠겨 있어요",
+"en": "The rusty iron bars are locked"
+},
+{
+"id": "D3135",
+"ko": "지름길 · 지하 2층 두 번째 중계실",
+"en": "Shortcut · B2 second relay room"
+},
+{
+"id": "D3136",
+"ko": "바깥 통로 · 지하 1층 입구",
+"en": "Outer Passage · B1 Entrance"
+},
+{
+"id": "D3137",
+"ko": "통로가 막혀 있어요",
+"en": "The passage is blocked"
+},
+{
+"id": "D3138",
+"ko": "동쪽 철문이 닫혀 있어요. 첫 번째 중계석을 되살려야 열려요",
+"en": "The east iron gate is closed. Restore the first relay stone to open it"
+},
+{
+"id": "D3139",
+"ko": "동쪽",
+"en": "East"
+},
+{
+"id": "D3140",
+"ko": "서쪽",
+"en": "West"
+},
+{
+"id": "D3141",
+"ko": "수문 바퀴",
+"en": "Sluice Wheel"
+},
+{
+"id": "D3142",
+"ko": "물에 잠겨 지나갈 수 없어요.",
+"en": "Flooded — can't pass."
+},
+{
+"id": "D3143",
+"ko": "수문 바퀴를 돌려 물을 빼요",
+"en": "Turn the sluice wheel to drain the water"
+},
+{
+"id": "D3144",
+"ko": "두 번째 중계실 쪽 철문이 닫혀 있어요",
+"en": "The iron gate toward the second relay room is closed"
+},
+{
+"id": "D3145",
+"ko": "중앙 봉인실로 가는 철문이 닫혀 있어요. 세 번째 중계석을 되살려야 열려요",
+"en": "The iron gate to the Central Seal Chamber is closed. Restore the third relay stone to open it"
+},
+{
+"id": "D3146",
+"ko": "봉인 기록 보관대는 수호병기를 멈춰야 열려요",
+"en": "The seal record stand opens after you stop the guardian"
+},
+{
+"id": "D3147",
+"ko": "왕성 지하는 7장 기사단장 카이렌과의 결투를 끝내면 열려요",
+"en": "The Castle Undercroft opens after finishing the Ch.7 duel with Knight Commander Kairen"
+},
+{
+"id": "D3148",
+"ko": "왕성 지하 계단 (",
+"en": "Undercroft stairs ("
+},
+{
+"id": "D3149",
+"ko": "왕궁으로 올라가는 계단 (",
+"en": "Stairs up to the palace ("
+},
+{
+"id": "D3150",
+"ko": "왕궁으로 올라가는 계단",
+"en": "Stairs up to the palace"
+},
+{
+"id": "D3151",
+"ko": "수위 높음 · 아래쪽 방들이 물에 잠겼어요",
+"en": "Water high · the lower rooms are flooded"
+},
+{
+"id": "D3152",
+"ko": "서쪽 수문 열림 · 물에 잠긴 방·끊어진 통로가 드러났어요",
+"en": "West sluice open · the flooded room and broken passage are revealed"
+},
+{
+"id": "D3153",
+"ko": "동쪽 수문 열림 · 재료 보관실 계단·중계실 복도가 드러났어요",
+"en": "East sluice open · the storeroom stairs and relay corridor are revealed"
+},
+{
+"id": "D3154",
+"ko": "물을 피했어요",
+"en": "Avoided the water"
+},
+{
+"id": "D3155",
+"ko": "룬 파편 줍기",
+"en": "Pick up rune shard"
+},
+{
+"id": "D3156",
+"ko": "문양 누르기",
+"en": "Press glyph"
+},
+{
+"id": "D3157",
+"ko": "중계석 고치기",
+"en": "Repair relay stone"
+},
+{
+"id": "D3158",
+"ko": "수문 바퀴 돌리기",
+"en": "Turn sluice wheel"
+},
+{
+"id": "D3159",
+"ko": "쇠창살 열기",
+"en": "Open iron bars"
+},
+{
+"id": "D3160",
+"ko": "쇠창살 자물쇠가 중계석과 이어져 있어요. 두 번째 중계석을 먼저 고쳐요",
+"en": "The bar lock is tied to the relay stone. Repair the second relay stone first"
+},
+{
+"id": "D3161",
+"ko": "기록 읽기",
+"en": "Read record"
+},
+{
+"id": "D3162",
+"ko": "장치 고치기",
+"en": "Repair device"
+},
+{
+"id": "D3163",
+"ko": "봉인 쉼터: 쓰러지면 여기서 다시 일어나요",
+"en": "Seal Refuge: if you fall, you get back up here"
+},
+{
+"id": "D3164",
+"ko": "다시 깨우기",
+"en": "Wake again"
+},
+{
+"id": "D3165",
+"ko": "(잔상)",
+"en": "(afterimage)"
+},
+{
+"id": "D3166",
+"ko": "(근위대 대기실 벽에 해 문양이 새겨져 있어요. 문양 아래 점이 하나)",
+"en": "(A sun glyph is carved on the guard room wall. One dot beneath it)"
+},
+{
+"id": "D3167",
+"ko": "(옆에 오래된 근위병의 낙서: '중계석을 깨울 땐 해부터.')",
+"en": "(Next to it, an old guard's scribble: 'Wake the relay stone starting with the sun.')"
+},
+{
+"id": "D3168",
+"ko": "(봉인된 문서함 속 근무 일지예요)",
+"en": "(A duty log inside the sealed document box)"
+},
+{
+"id": "D3169",
+"ko": "'둘째로 별을 누른 뒤에야 달이 대답한다.' (별 문양 옆에 점이 둘)",
+"en": "'Only after pressing the star second does the moon answer.' (two dots beside the star glyph)"
+},
+{
+"id": "D3170",
+"ko": "둘째로 별을 누른 뒤에야 달이 대답한다.' (별 문양 옆에 점이 둘)",
+"en": "Only after pressing the star second does the moon answer.' (two dots beside the star glyph)"
+},
+{
+"id": "D3171",
+"ko": "'첫 봉인은 싸움이 아니라 약속이었다. 사람과 몇몇 마족이 함께 문을 닫았다.'",
+"en": "'The first seal was not a battle but a promise. Humans and some demons closed the gate together.'"
+},
+{
+"id": "D3172",
+"ko": "첫 봉인은 싸움이 아니라 약속이었다. 사람과 몇몇 마족이 함께 문을 닫았다.'",
+"en": "The first seal was not a battle but a promise. Humans and some demons closed the gate together.'"
+},
+{
+"id": "D3173",
+"ko": "(깨진 기사상 사이 벽화예요. 달 문양 아래 점이 셋)",
+"en": "(A mural between the broken knight statues. Three dots under the moon glyph)"
+},
+{
+"id": "D3174",
+"ko": "해(점 1)",
+"en": "Sun (1 dot)"
+},
+{
+"id": "D3175",
+"ko": "별(점 2)",
+"en": "Star (2 dots)"
+},
+{
+"id": "D3176",
+"ko": "달(점 3)",
+"en": "Moon (3 dots)"
+},
+{
+"id": "D3177",
+"ko": "단서",
+"en": "Clue"
+},
+{
+"id": "D3178",
+"ko": "퀘스트 일지에 단서를 적었어요:",
+"en": "Clue noted in the quest log:"
+},
+{
+"id": "D3179",
+"ko": "옛 봉인 기사",
+"en": "Old Seal Knight"
+},
+{
+"id": "D3180",
+"ko": "셋째는 달. 해와 별이 깨어 있어야 달이 길을 연다.",
+"en": "Third is the moon. The moon opens the way only when sun and star are awake."
+},
+{
+"id": "D3181",
+"ko": "…문을 지키는 자여, 약속을 잊지 마라.",
+"en": "…Guardian of the gate, do not forget the promise."
+},
+{
+"id": "D3182",
+"ko": "+룬 파편",
+"en": "+Rune Shard"
+},
+{
+"id": "D3183",
+"ko": "룬 파편 1개 (가진 것",
+"en": "1 Rune Shard (have"
+},
+{
+"id": "D3184",
+"ko": ") — 봉인 조율구 재료",
+"en": ") — Seal Tuner material"
+},
+{
+"id": "D3185",
+"ko": "딸깍…",
+"en": "Click…"
+},
+{
+"id": "D3186",
+"ko": "문양 빛이 흩어졌어요. 순서가 틀린 것 같아요 (벌칙은 없어요 · 다시 눌러요)",
+"en": "The glyph light scattered. The order seems wrong (no penalty · press again)"
+},
+{
+"id": "D3187",
+"ko": "— 단서",
+"en": "— clues"
+},
+{
+"id": "D3188",
+"ko": "봉인 문양이 맞춰졌어요! 중계석에 봉인 조율구를 댈 수 있어요",
+"en": "The seal glyphs are aligned! You can apply the Seal Tuner to the relay stone"
+},
+{
+"id": "D3189",
+"ko": "중계석의 룬이 흐트러져 있어요. 준비 공간의 봉인 기술자에게 '봉인 조율구'를 만들어 달라고 해요 (룬 파편 3 · 200골드)",
+"en": "The relay stone's runes are scattered. Ask the seal engineer in the prep area to make a 'Seal Tuner' (3 Rune Shards · 200 gold)"
+},
+{
+"id": "D3190",
+"ko": "중계석이 반응하지 않아요. 주위 바닥의 해·별·달 문양을 순서대로 먼저 눌러요 (단서",
+"en": "The relay stone doesn't respond. First press the sun, star, and moon glyphs on the floor in order (clues"
+},
+{
+"id": "D3191",
+"ko": "정예 봉인감시자가 중계석을 지키고 있어요. 먼저 쓰러뜨려요",
+"en": "An Elite Sealwatcher is guarding the relay stone. Defeat it first"
+},
+{
+"id": "D3192",
+"ko": "(봉인 조율구를 중계석에 대자 흐트러진 룬이 하나씩 제자리를 찾아요)",
+"en": "(As you apply the Seal Tuner to the relay stone, the scattered runes find their places one by one)"
+},
+{
+"id": "D3193",
+"ko": "(푸른 빛이 차오르고 동쪽 철문이 덜컹 열렸어요)",
+"en": "(Blue light rises and the east iron gate clanks open)"
+},
+{
+"id": "D3194",
+"ko": "(두 번째 중계석이 안정됐어요. 동쪽 복도의 물길도 잠잠해졌어요)",
+"en": "(The second relay stone is stable. The water in the east corridor has calmed)"
+},
+{
+"id": "D3195",
+"ko": "(아래층 계단 앞 철문이 열리고, 남쪽 쇠창살 자물쇠가 헐거워졌어요)",
+"en": "(The iron gate before the stairs down opened, and the south bar lock loosened)"
+},
+{
+"id": "D3196",
+"ko": "(세 번째 중계석이 깨어나자 바닥 문양이 중앙 봉인실 쪽으로 길게 이어져요)",
+"en": "(As the third relay stone wakes, the floor glyphs stretch toward the Central Seal Chamber)"
+},
+{
+"id": "D3197",
+"ko": "(중앙 봉인실로 가는 철문이 열렸어요)",
+"en": "(The iron gate to the Central Seal Chamber opened)"
+},
+{
+"id": "D3198",
+"ko": "중계석",
+"en": "Relay Stone"
+},
+{
+"id": "D3199",
+"ko": "중계석을 되살렸어요 (",
+"en": "Relay stone restored ("
+},
+{
+"id": "D3200",
+"ko": "/3) · 잔류 마력 +2",
+"en": "/3) · Residual Mana +2"
+},
+{
+"id": "D3201",
+"ko": "옛 기술관",
+"en": "Old Engineer"
+},
+{
+"id": "D3202",
+"ko": "중계석은 문을 여는 열쇠가 아니야. 봉인의 숨을 고르게 할 뿐이지.",
+"en": "The relay stones aren't keys to open the gate. They only steady the seal's breath."
+},
+{
+"id": "D3203",
+"ko": "셋이 모두 숨을 쉬면, 가운데 방의 수호병기가 깨어날 거야.",
+"en": "When all three breathe, the guardian in the central chamber will awaken."
+},
+{
+"id": "D3204",
+"ko": "바퀴가 꿈쩍도 안 해요. 물이 빠져나갈 곳이 없어요 — 서쪽 수문을 먼저 열어 물길을 만들어요",
+"en": "The wheel won't budge. The water has nowhere to go — open the west sluice first to make a channel"
+},
+{
+"id": "D3205",
+"ko": "수문:",
+"en": "Sluice:"
+},
+{
+"id": "D3206",
+"ko": "쇠창살이 열렸어요! 지하 1층 중계실로 바로 이어지는 지름길이에요",
+"en": "The iron bars opened! A shortcut straight to the B1 relay room"
+},
+{
+"id": "D3207",
+"ko": "(물이 빠진 방 구석, 물때 낀 문서함이에요)",
+"en": "(A water-stained document box in the corner of the drained room)"
+},
+{
+"id": "D3208",
+"ko": "'수로는 일곱 갈래로 나뉜다. 일곱 문은 하나의 물길처럼 이어져 있어, 한 곳이 무너지면 나머지도 흔들린다.' — 왕궁 기술관",
+"en": "'The channels split seven ways. The seven gates are linked like one waterway; if one falls, the rest shake.' — Palace Engineer"
+},
+{
+"id": "D3209",
+"ko": "수로는 일곱 갈래로 나뉜다. 일곱 문은 하나의 물길처럼 이어져 있어, 한 곳이 무너지면 나머지도 흔들린다.' — 왕궁 기술관",
+"en": "The channels split seven ways. The seven gates are linked like one waterway; if one falls, the rest shake.' — Palace Engineer"
+},
+{
+"id": "D3210",
+"ko": "(숨은 서고의 작은 문서함 속 쪽지예요)",
+"en": "(A note in a small document box in the hidden library)"
+},
+{
+"id": "D3211",
+"ko": "'카르벤 님께. 균열 동쪽 경계에서 사자(使者)가 기다린다고 합니다. 첫째 문의 일은 그쪽에서.'",
+"en": "'To Lord Karben. The envoy waits at the eastern border of the rift. The first gate's business will be handled there.'"
+},
+{
+"id": "D3212",
+"ko": "카르벤 님께. 균열 동쪽 경계에서 사자(使者)가 기다린다고 합니다. 첫째 문의 일은 그쪽에서.'",
+"en": "To Lord Karben. The envoy waits at the eastern border of the rift. The first gate's business will be handled there.'"
+},
+{
+"id": "D3213",
+"ko": "(사자… 누구일까요)",
+"en": "(The envoy… who could it be?)"
+},
+{
+"id": "D3214",
+"ko": "얻었어요:",
+"en": "Got:"
+},
+{
+"id": "D3215",
+"ko": "(벽 가득 그려진 그림: 사람과 뿔 달린 이들이 함께 커다란 문에 손을 얹고 있어요)",
+"en": "(A painting covering the wall: humans and horned beings placing their hands on a great gate together)"
+},
+{
+"id": "D3216",
+"ko": "(그림 아래 글씨: '우리는 문을 닫는다. 대가는 각자의 이름으로 치른다.')",
+"en": "(Writing below the painting: 'We close the gate. Each pays the price in their own name.')"
+},
+{
+"id": "D3217",
+"ko": "(몇몇 마족은 적이 아니라… 계약의 한쪽이었어요)",
+"en": "(Some demons were not enemies… but one side of the pact)"
+},
+{
+"id": "D3218",
+"ko": "(원형 제단 위 석판: 일곱 개의 문이 원으로 이어진 그림이에요)",
+"en": "(A stone tablet on the circular altar: seven gates linked in a circle)"
+},
+{
+"id": "D3219",
+"ko": "'하나의 문이 열리면 나머지 여섯 문의 봉인도 약해진다.'",
+"en": "'When one gate opens, the seals of the other six weaken.'"
+},
+{
+"id": "D3220",
+"ko": "하나의 문이 열리면 나머지 여섯 문의 봉인도 약해진다.'",
+"en": "When one gate opens, the seals of the other six weaken.'"
+},
+{
+"id": "D3221",
+"ko": "(제단 가장자리에 새 흠집이 있어요. 누군가 최근에 석판을 옮기려 했어요)",
+"en": "(Fresh scratches on the edge of the altar. Someone recently tried to move the tablet)"
+},
+{
+"id": "D3222",
+"ko": "(검은 수정 상자마다 왕실 문장이 찍혀 있어요. 7장 밀수 상자와 같아요)",
+"en": "(Each black crystal crate bears the royal crest. Same as the Ch.7 smuggling crates)"
+},
+{
+"id": "D3223",
+"ko": "(상자 속 작업 기록: '중계 장치에 검은 수정을 끼워 명령을 바꿀 것. 수호병기는 침입자 대신 문을 지키는 자를 막게 된다. — 카르벤')",
+"en": "(Work record in the crate: 'Fit black crystal into the relay devices to change the command. The guardian will block the gatekeepers instead of intruders. — Karben')"
+},
+{
+"id": "D3224",
+"ko": "(의정관 카르벤 쪽이 봉인 장치를 바꿔 놓았어요…)",
+"en": "(Councilor Karben's side altered the seal devices…)"
+},
+{
+"id": "D3225",
+"ko": "앞의 기록을 먼저 읽어야 이 내용을 알 수 있을 것 같아요 (벽화의 방 → 원형 제단 → 검은 수정 상자)",
+"en": "You need to read the earlier records first to understand this (Mural Room → Circular Altar → Black Crystal Crates)"
+},
+{
+"id": "D3226",
+"ko": "기록",
+"en": "Record"
+},
+{
+"id": "D3227",
+"ko": "퀘스트 일지에 기록을 적었어요 (",
+"en": "Record noted in the quest log ("
+},
+{
+"id": "D3228",
+"ko": "옛 계약자",
+"en": "Old Pact-keeper"
+},
+{
+"id": "D3229",
+"ko": "일곱 문은 서로를 붙잡고 있다. 하나를 놓으면 모두가 흔들린다.",
+"en": "The seven gates hold one another. Let go of one and all will shake."
+},
+{
+"id": "D3230",
+"ko": "…이 약속을 지키는 이가 끝까지 남아 있기를.",
+"en": "…May those who keep this promise remain to the end."
+},
+{
+"id": "D3231",
+"ko": "책장 셋째 칸의 새 책을 당기자 책장이 옆으로 밀렸어요! 숨은 서고예요",
+"en": "You pulled the new book on the third shelf and the bookcase slid aside! A hidden library"
+},
+{
+"id": "D3232",
+"ko": "봉인 기술자 오윈",
+"en": "Seal Engineer Owin"
+},
+{
+"id": "D3233",
+"ko": "기사단장 카이렌:",
+"en": "Knight Commander Kairen:"
+},
+{
+"id": "D3234",
+"ko": "수호병기를 멈췄다고? …대단하군.",
+"en": "You stopped the guardian? …Impressive."
+},
+{
+"id": "D3235",
+"ko": "나는 이 입구를 지키겠다. 무리하지 말게.",
+"en": "I'll guard this entrance. Don't push yourself."
+},
+{
+"id": "D3236",
+"ko": "📜 고대 봉인 기록 보고하기",
+"en": "📜 Report the Ancient Seal Record"
+},
+{
+"id": "D3237",
+"ko": "카르벤이 지하 장치까지 손댔다니… 왕궁 안의 일은 기사단이 맡겠다.",
+"en": "Karben tampered even with the undercroft devices… the knights will handle matters inside the palace."
+},
+{
+"id": "D3238",
+"ko": "균열의 경계는 왕국 동쪽 끝이다. 길이 정리되면 함께 가세.",
+"en": "The Rift Border is at the kingdom's eastern edge. When the road is clear, let's go together."
+},
+{
+"id": "D3239",
+"ko": "이 시설은 마계문을 처음 봉인할 때 쓴 곳이라 들었다.",
+"en": "I heard this facility was used when the Demon Gates were first sealed."
+},
+{
+"id": "D3240",
+"ko": "중계석 셋을 되살리면 가운데 봉인실이 열린다고 기술자가 그러더군.",
+"en": "The engineer says restoring the three relay stones will open the central seal chamber."
+},
+{
+"id": "D3241",
+"ko": "무엇이 기다리든, 쓰러뜨리기보다 멈추는 쪽을 생각하게. 이곳은 왕국의 봉인 시설이니.",
+"en": "Whatever awaits, think of stopping it rather than destroying it. This is the kingdom's seal facility."
+},
+{
+"id": "D3242",
+"ko": "봉인 기술자 오윈:",
+"en": "Seal Engineer Owin:"
+},
+{
+"id": "D3243",
+"ko": "조율구는 잘 쓰고 있나? 닳지 않으니 아껴 쓸 필요는 없어.",
+"en": "Using the tuner well? It doesn't wear out, so no need to save it."
+},
+{
+"id": "D3244",
+"ko": "왕궁 기술관 소속 오윈이오. 중계석을 고치려면 봉인 조율구가 있어야 하오.",
+"en": "I'm Owin of the palace engineers. To repair the relay stones you need a Seal Tuner."
+},
+{
+"id": "D3245",
+"ko": "봉인 장치에 대해 묻기",
+"en": "Ask about the seal devices"
+},
+{
+"id": "D3246",
+"ko": "이 아래엔 중계석이 셋 있소. 층마다 하나씩.",
+"en": "There are three relay stones below. One on each floor."
+},
+{
+"id": "D3247",
+"ko": "중계석이 흐트러져서 수호병기가 이상하게 굴고 있소. 조율구로 룬을 제자리에 맞추면 되오.",
+"en": "The relay stones are scattered, so the guardian is acting strangely. Align the runes with the tuner."
+},
+{
+"id": "D3248",
+"ko": "룬 파편 3개와 200골드면 조율구를 만들어 주지. 파편은 이 층 곳곳에 떨어져 있소.",
+"en": "3 Rune Shards and 200 gold and I'll make you a tuner. The shards are scattered around this floor."
+},
+{
+"id": "D3249",
+"ko": "지하 제작 (조율구·정화 물약·룬 장비)",
+"en": "Undercroft Crafting (tuner, purifying potions, rune gear)"
+},
+{
+"id": "D3250",
+"ko": "물약 사기",
+"en": "Buy potions"
+},
+{
+"id": "D3251",
+"ko": "수로는 수문 바퀴 두 개로 물 높이를 바꾸오. 서쪽을 먼저 열어야 동쪽이 도오.",
+"en": "The channels change water levels with two sluice wheels. Open the west one first, then the east turns."
+},
+{
+"id": "D3252",
+"ko": "셋째 층 기록실은… 최근에 누가 드나든 흔적이 있었소. 검은 수정 상자 말이오.",
+"en": "The archive on the third floor… there were signs someone came and went recently. Black crystal crates, that is."
+},
+{
+"id": "D3253",
+"ko": "…봉인 기록 보관대에 이런 글이 남아 있었다고?",
+"en": "…That was left on the seal record stand?"
+},
+{
+"id": "D3254",
+"ko": "카르벤이 지하 장치까지 손댔단 말인가. 수호병기에게 문지기를 막으라 명하다니.",
+"en": "Karben tampered even with the undercroft devices. Ordering the guardian to block the gatekeepers…"
+},
+{
+"id": "D3255",
+"ko": "중계석을 되살린 건 문을 연 게 아니다. 봉인의 숨을 고른 것뿐이지. 잘했네.",
+"en": "Restoring the relay stones didn't open the gate. It only steadied the seal's breath. Well done."
+},
+{
+"id": "D3256",
+"ko": "'첫째 문은 균열의 경계 너머'… 왕국 동쪽 끝 붉은 황무지다.",
+"en": "'The first gate lies beyond the Rift Border'… the red wasteland at the kingdom's eastern edge."
+},
+{
+"id": "D3257",
+"ko": "첫째 문은 균열의 경계 너머'… 왕국 동쪽 끝 붉은 황무지다.",
+"en": "The first gate lies beyond the Rift Border'… the red wasteland at the kingdom's eastern edge."
+},
+{
+"id": "D3258",
+"ko": "기사단도 준비하겠다. 길이 정리되면 함께 가세.",
+"en": "The knights will prepare too. When the road is clear, let's go together."
+},
+{
+"id": "D3259",
+"ko": "봉인실 수호병기가 깨어났어요! 전당 철문이 닫혔어요",
+"en": "The Seal Chamber Guardian awoke! The hall's iron gate closed"
+},
+{
+"id": "D3260",
+"ko": "(쿠웅… 봉인실 한가운데 돌 거인이 눈을 떠요)",
+"en": "(Rumble… a stone giant opens its eyes in the middle of the seal chamber)"
+},
+{
+"id": "D3261",
+"ko": "…명령 확인. 문지기 접근. 제거.",
+"en": "…Command confirmed. Gatekeeper approaching. Eliminate."
+},
+{
+"id": "D3262",
+"ko": "(검은 수정 때문에 명령이 뒤틀렸어요! 쓰러뜨리지 말고 멈춰야 해요)",
+"en": "(The black crystal has twisted its commands! Stop it instead of destroying it)"
+},
+{
+"id": "D3263",
+"ko": "2단계! 보호막 — 연결선이 이어진 벽 장치를 고쳐요",
+"en": "Phase 2! Shield — repair the wall devices linked by lines"
+},
+{
+"id": "D3264",
+"ko": "수호병기가 보호막을 펼쳤어요! ✖ 표시와 연결선이 이어진 벽 장치를 고치면 보호막이 사라져요",
+"en": "The guardian raised a shield! Repair the wall devices with ✖ marks linked by lines to remove it"
+},
+{
+"id": "D3265",
+"ko": "3단계! 바닥 문양·파동 — 안전 원 안으로",
+"en": "Phase 3! Floor glyphs and pulses — get inside the safe circle"
+},
+{
+"id": "D3266",
+"ko": "소환",
+"en": "Summon"
+},
+{
+"id": "D3267",
+"ko": "내려치기! 정면에서 비켜요",
+"en": "Slam! Get out of the front"
+},
+{
+"id": "D3268",
+"ko": "룬 광선! 줄 밖으로",
+"en": "Rune beam! Get out of the line"
+},
+{
+"id": "D3269",
+"ko": "바닥 문양 폭발!",
+"en": "Floor glyph explosion!"
+},
+{
+"id": "D3270",
+"ko": "회전 광선! 빛줄기가 돌아요",
+"en": "Spinning beam! The light rotates"
+},
+{
+"id": "D3271",
+"ko": "파편체 소환! (최대 2마리)",
+"en": "Shardling summon! (up to 2)"
+},
+{
+"id": "D3272",
+"ko": "연속 바닥 문양! 줄을 따라 터져요",
+"en": "Chain floor glyphs! They burst along the line"
+},
+{
+"id": "D3273",
+"ko": "봉인 파동! 빛나는 안전 원 안으로",
+"en": "Seal pulse! Get inside the glowing safe circle"
+},
+{
+"id": "D3274",
+"ko": "큰 일격! 큰 원 밖으로 — 그 뒤 긴 빈틈",
+"en": "Heavy blow! Get outside the big circle — a long opening follows"
+},
+{
+"id": "D3275",
+"ko": "큰 일격!",
+"en": "Heavy blow!"
+},
+{
+"id": "D3276",
+"ko": "보호막 해제!",
+"en": "Shield down!"
+},
+{
+"id": "D3277",
+"ko": "벽 장치를 고쳤어요! 보호막이 사라지고 수호병기가 잠깐 멈췄어요",
+"en": "Repaired the wall device! The shield is gone and the guardian is briefly stopped"
+},
+{
+"id": "D3278",
+"ko": "수호병기를 멈췄어요!",
+"en": "The guardian has stopped!"
+},
+{
+"id": "D3279",
+"ko": "첫 승리 보상: 봉인 수호핵 · 고대 봉인 기록 · 설계도 조각 2 · 봉인 금속편 3 · 3500골드 · 9장 길 해금! 뒤쪽 기록 보관대와 바깥 통로가 열렸어요",
+"en": "First victory reward: Seal Guardian Core · Ancient Seal Record · Blueprint Fragment 2 · Seal Metal 3 · 3500 gold · Ch.9 road unlocked! The record stand behind and the outer passage are open"
+},
+{
+"id": "D3280",
+"ko": "수호병기를 다시 멈췄어요: 봉인 금속편 2 · 룬 파편 2 · 잔류 마력 2 · 설계도 조각 · 900골드",
+"en": "Stopped the guardian again: Seal Metal 2 · Rune Shard 2 · Residual Mana 2 · Blueprint Fragment · 900 gold"
+},
+{
+"id": "D3281",
+"ko": "(수호병기의 빛이 꺼지고 무릎을 꿇듯 멈춰요)",
+"en": "(The guardian's light fades and it stops as if kneeling)"
+},
+{
+"id": "D3282",
+"ko": "…명령 오류 해제. 대기 상태로 돌아간다.",
+"en": "…Command error cleared. Returning to standby."
+},
+{
+"id": "D3283",
+"ko": "(시설은 무사해요. 뒤쪽 봉인 기록 보관대와 바깥 통로의 철문이 열렸어요)",
+"en": "(The facility is unharmed. The seal record stand behind and the outer passage's iron gate opened)"
+},
+{
+"id": "D3284",
+"ko": "…대기 상태로 돌아간다.",
+"en": "…Returning to standby."
+},
+{
+"id": "D3285",
+"ko": "수호병기가 다시 움직이기 시작해요! 전당 안으로 들어가면 싸움이 시작돼요 (봉인 금속편·설계도 조각)",
+"en": "The guardian is moving again! Entering the hall starts the fight (Seal Metal · Blueprint Fragments)"
+},
+{
+"id": "D3286",
+"ko": "(봉인 기록 보관대에 고대 봉인 기록이 놓여 있어요)",
+"en": "(An Ancient Seal Record lies on the seal record stand)"
+},
+{
+"id": "D3287",
+"ko": "'봉인실의 수호병기는 문을 지키는 자를 돕도록 만들어졌다.'",
+"en": "'The seal chamber guardian was made to aid those who guard the gate.'"
+},
+{
+"id": "D3288",
+"ko": "봉인실의 수호병기는 문을 지키는 자를 돕도록 만들어졌다.'",
+"en": "The seal chamber guardian was made to aid those who guard the gate.'"
+},
+{
+"id": "D3289",
+"ko": "'첫 봉인의 계약자 가운데 하나, 문지기 일족 — 그 이름은 지워져 있다.'",
+"en": "'One of the first seal's pact-makers, the Gatekeeper clan — their name has been erased.'"
+},
+{
+"id": "D3290",
+"ko": "첫 봉인의 계약자 가운데 하나, 문지기 일족 — 그 이름은 지워져 있다.'",
+"en": "One of the first seal's pact-makers, the Gatekeeper clan — their name has been erased.'"
+},
+{
+"id": "D3291",
+"ko": "'일곱 문 가운데 첫째 문은 균열의 경계 너머에 있다.'",
+"en": "'The first of the seven gates lies beyond the Rift Border.'"
+},
+{
+"id": "D3292",
+"ko": "일곱 문 가운데 첫째 문은 균열의 경계 너머에 있다.'",
+"en": "The first of the seven gates lies beyond the Rift Border.'"
+},
+{
+"id": "D3293",
+"ko": "(기록 끝에 새 잉크로 덧쓴 글씨: '첫째 문의 열쇠는 사람의 왕국 안에 있다. — K')",
+"en": "(Fresh ink added at the end of the record: 'The key to the first gate lies within the human kingdom. — K')"
+},
+{
+"id": "D3294",
+"ko": "(K… 카르벤? 아니면 다른 누구일까요. 카이렌에게 알려야 해요)",
+"en": "(K… Karben? Or someone else? You must tell Kairen)"
+},
+{
+"id": "D3295",
+"ko": "이야기 물건: 고대 봉인 기록 — 지하 1층 입구의 카이렌에게 보고해요",
+"en": "Story item: Ancient Seal Record — report to Kairen at the B1 entrance"
+},
+{
+"id": "D3296",
+"ko": "보호막",
+"en": "Shield"
+},
+{
+"id": "D3297",
+"ko": "방패!",
+"en": "Shield!"
+},
+{
+"id": "D3298",
+"ko": "왕궁 아래로",
+"en": "Beneath the Palace"
+},
+{
+"id": "D3299",
+"ko": "(카이렌: \"결투의 방 북쪽 계단이 왕성 지하 봉인 시설로 이어진다. 함께 내려가 보세.\")",
+"en": "(Kairen: \"The stairs north of the dueling chamber lead to the seal facility under the castle. Let's go down together.\")"
+},
+{
+"id": "D3300",
+"ko": "(왕궁 비밀 회랑 결투의 방 북쪽 계단으로 내려가, 준비 공간의 카이렌과 봉인 기술자를 만나요)",
+"en": "(Go down the stairs north of the dueling chamber in the palace secret corridor and meet Kairen and the seal engineer in the prep area)"
+},
+{
+"id": "D3301",
+"ko": "(봉인 기술자: \"중계석 셋을 되살려야 하오. 먼저 조율구부터.\")",
+"en": "(Seal Engineer: \"We must restore the three relay stones. The tuner comes first.\")"
+},
+{
+"id": "D3302",
+"ko": "(이 층 어딘가에 해·별·달 문양의 단서가 있대요)",
+"en": "(There are clues to the sun, star, and moon glyphs somewhere on this floor)"
+},
+{
+"id": "D3303",
+"ko": "잊힌 문양",
+"en": "Forgotten Glyphs"
+},
+{
+"id": "D3304",
+"ko": "(지하 1층: 근위대 대기실·문서 보관실·기사상의 전당에서 문양 단서 3개를 찾아요)",
+"en": "(B1: find 3 glyph clues in the guard waiting room, the document archive, and the hall of knight statues)"
+},
+{
+"id": "D3305",
+"ko": "(룬 파편 3개로 봉인 조율구를 만들고, 중계실 바닥 문양을 순서대로 누른 뒤 첫 번째 중계석을 고쳐요)",
+"en": "(Make a Seal Tuner from 3 Rune Shards, press the relay room floor glyphs in order, then repair the first relay stone)"
+},
+{
+"id": "D3306",
+"ko": "(첫 번째 중계석이 숨을 쉬어요. 동쪽 철문 너머 계단이 아래층으로 이어져요)",
+"en": "(The first relay stone breathes. The stairs beyond the east iron gate lead down)"
+},
+{
+"id": "D3307",
+"ko": "잠긴 수로",
+"en": "The Flooded Channels"
+},
+{
+"id": "D3308",
+"ko": "(지하 2층 봉인 수로: 수문 바퀴로 물 높이를 바꿔 잠긴 길을 열어요)",
+"en": "(B2 Seal Channel: change water levels with the sluice wheels to open flooded paths)"
+},
+{
+"id": "D3309",
+"ko": "(서쪽 수문을 먼저 열어 물길을 만들고, 동쪽 수문을 돌려 두 번째 중계실로 가요)",
+"en": "(Open the west sluice first to make a channel, then turn the east sluice and head to the second relay room)"
+},
+{
+"id": "D3310",
+"ko": "(두 번째 중계석이 안정됐어요. 중계실 남쪽 쇠창살을 열면 1층으로 가는 지름길이 생겨요)",
+"en": "(The second relay stone is stable. Open the bars south of the relay room for a shortcut to B1)"
+},
+{
+"id": "D3311",
+"ko": "오래된 계약",
+"en": "The Old Pact"
+},
+{
+"id": "D3312",
+"ko": "(지하 3층 금지된 기록실: 벽화의 방 → 원형 제단 → 검은 수정 상자 순서로 기록을 읽어요)",
+"en": "(B3 Forbidden Archive: read the records in order — Mural Room → Circular Altar → Black Crystal Crates)"
+},
+{
+"id": "D3313",
+"ko": "(감시자의 방의 정예 봉인감시자를 쓰러뜨리고 세 번째 중계석을 고쳐요)",
+"en": "(Defeat the Elite Sealwatcher in the Watcher's Chamber and repair the third relay stone)"
+},
+{
+"id": "D3314",
+"ko": "(옛 봉인은 사람과 몇몇 마족의 계약이었고, 일곱 문은 서로 이어져 있어요)",
+"en": "(The old seal was a pact between humans and some demons, and the seven gates are linked)"
+},
+{
+"id": "D3315",
+"ko": "(그리고 카르벤 쪽이 장치를 바꿔 놓았어요… 중앙 봉인실로 가요)",
+"en": "(And Karben's side altered the devices… head to the Central Seal Chamber)"
+},
+{
+"id": "D3316",
+"ko": "뒤틀린 수호 명령",
+"en": "The Twisted Guardian Command"
+},
+{
+"id": "D3317",
+"ko": "(중앙 봉인실: 봉인 쉼터에서 쉬고 전당으로 들어가요. 쓰러지면 쉼터에서 다시 일어나요)",
+"en": "(Central Seal Chamber: rest at the Seal Refuge and enter the hall. If you fall, you get up at the refuge)"
+},
+{
+"id": "D3318",
+"ko": "(바닥 경고를 보고 피해요. 2단계엔 연결선이 이어진 ✖ 벽 장치를 고쳐 보호막을 없애요. 3단계엔 빛나는 안전 원 안으로)",
+"en": "(Dodge ground warnings. In phase 2, repair the ✖ wall devices linked by lines to remove the shield. In phase 3, get inside the glowing safe circle)"
+},
+{
+"id": "D3319",
+"ko": "(수호병기가 멈췄어요. 시설은 무사해요)",
+"en": "(The guardian has stopped. The facility is unharmed)"
+},
+{
+"id": "D3320",
+"ko": "(뒤쪽 봉인 기록 보관대를 살펴봐요)",
+"en": "(Examine the seal record stand behind it)"
+},
+{
+"id": "D3321",
+"ko": "균열로 향하는 길",
+"en": "The Road to the Rift"
+},
+{
+"id": "D3322",
+"ko": "(봉인 기록 보관대의 고대 봉인 기록을 읽고, 지하 1층 입구의 기사단장 카이렌에게 보고해요)",
+"en": "(Read the Ancient Seal Record on the record stand and report to Knight Commander Kairen at the B1 entrance)"
+},
+{
+"id": "D3323",
+"ko": "…자네 덕에 왕국은 아직 버티고 있다.",
+"en": "…Thanks to you, the kingdom still stands."
+},
+{
+"id": "D3324",
+"ko": "봉인실은 멈췄고, 기록은 우리 손에 있다. 하지만 카르벤과 '사자'의 일은 이제 시작이겠지.",
+"en": "The seal chamber has stopped, and the records are in our hands. But Karben's and the 'envoy's' scheme is only beginning."
+},
+{
+"id": "D3325",
+"ko": "— 8장 '봉인된 기록' 끝. 9장 '균열의 경계'로 이어져요 (왕성 지하 1층 돌계단) —",
+"en": "— End of Ch.8 'The Sealed Records'. Continues in Ch.9 'Rift Border' (stone stairs in Undercroft B1) —"
+},
+{
+"id": "D3326",
+"ko": "지하로 내려가기",
+"en": "Go down"
+},
+{
+"id": "D3327",
+"ko": "카이렌",
+"en": "Kairen"
+},
+{
+"id": "D3328",
+"ko": "봉인 기술자",
+"en": "Seal Engineer"
+},
+{
+"id": "D3329",
+"ko": "해 단서",
+"en": "Sun clue"
+},
+{
+"id": "D3330",
+"ko": "별 단서",
+"en": "Star clue"
+},
+{
+"id": "D3331",
+"ko": "달 단서",
+"en": "Moon clue"
+},
+{
+"id": "D3332",
+"ko": "문양 순서",
+"en": "Glyph order"
+},
+{
+"id": "D3333",
+"ko": "중계석 1",
+"en": "Relay Stone 1"
+},
+{
+"id": "D3334",
+"ko": "봉인 수로",
+"en": "Seal Channel"
+},
+{
+"id": "D3335",
+"ko": "서쪽 수문",
+"en": "West sluice"
+},
+{
+"id": "D3336",
+"ko": "동쪽 수문",
+"en": "East sluice"
+},
+{
+"id": "D3337",
+"ko": "중계석 2",
+"en": "Relay Stone 2"
+},
+{
+"id": "D3338",
+"ko": "벽화",
+"en": "Mural"
+},
+{
+"id": "D3339",
+"ko": "검은 수정 상자",
+"en": "Black Crystal Crates"
+},
+{
+"id": "D3340",
+"ko": "봉인감시자",
+"en": "Sealwatcher"
+},
+{
+"id": "D3341",
+"ko": "중계석 3",
+"en": "Relay Stone 3"
+},
+{
+"id": "D3342",
+"ko": "수호병기 멈추기",
+"en": "Stop the guardian"
+},
+{
+"id": "D3343",
+"ko": "카이렌에게 보고",
+"en": "Report to Kairen"
+},
+{
+"id": "D3344",
+"ko": "(단서:",
+"en": "(Clues:"
+},
+{
+"id": "D3345",
+"ko": "(지금:",
+"en": "(Now:"
+},
+{
+"id": "D3346",
+"ko": "8장 ·",
+"en": "Ch.8 ·"
+},
+{
+"id": "D3347",
+"ko": "8장",
+"en": "Ch.8"
+},
+{
+"id": "D3348",
+"ko": "문양 단서 ·",
+"en": "Glyph clue ·"
+},
+{
+"id": "D3349",
+"ko": "봉인 기술자 · 조율구 만들기",
+"en": "Seal Engineer · make tuner"
+},
+{
+"id": "D3350",
+"ko": "중계실 바닥 문양 ·",
+"en": "Relay room floor glyphs ·"
+},
+{
+"id": "D3351",
+"ko": "첫 번째 중계석",
+"en": "First relay stone"
+},
+{
+"id": "D3352",
+"ko": "지하 2층 봉인 수로",
+"en": "B2 Seal Channel"
+},
+{
+"id": "D3353",
+"ko": "서쪽 수문 바퀴",
+"en": "West sluice wheel"
+},
+{
+"id": "D3354",
+"ko": "서쪽 수문 바퀴 (먼저)",
+"en": "West sluice wheel (first)"
+},
+{
+"id": "D3355",
+"ko": "동쪽 수문 바퀴",
+"en": "East sluice wheel"
+},
+{
+"id": "D3356",
+"ko": "두 번째 중계석",
+"en": "Second relay stone"
+},
+{
+"id": "D3357",
+"ko": "벽화의 방 · 기록",
+"en": "Mural Room · record"
+},
+{
+"id": "D3358",
+"ko": "원형 제단 · 기록",
+"en": "Circular Altar · record"
+},
+{
+"id": "D3359",
+"ko": "검은 수정 상자 · 기록",
+"en": "Black Crystal Crates · record"
+},
+{
+"id": "D3360",
+"ko": "감시자의 방 · 정예 봉인감시자",
+"en": "Watcher's Chamber · Elite Sealwatcher"
+},
+{
+"id": "D3361",
+"ko": "세 번째 중계석",
+"en": "Third relay stone"
+},
+{
+"id": "D3362",
+"ko": "중앙 봉인실 · 수호병기",
+"en": "Central Seal Chamber · Guardian"
+},
+{
+"id": "D3363",
+"ko": "기사단장 카이렌 (보고)",
+"en": "Knight Commander Kairen (report)"
+},
+{
+"id": "D3364",
+"ko": "왕성 지하 계단",
+"en": "Undercroft stairs"
+},
+{
+"id": "D3365",
+"ko": "지하 입구 · 준비 공간 (카이렌·기술자·쉬기)",
+"en": "Undercroft Entrance · Prep Area (Kairen, engineer, rest)"
+},
+{
+"id": "D3366",
+"ko": "준비 공간",
+"en": "Prep Area"
+},
+{
+"id": "D3367",
+"ko": "근위대 대기실 Lv36",
+"en": "Guard Waiting Room Lv36"
+},
+{
+"id": "D3368",
+"ko": "대기실",
+"en": "Waiting Room"
+},
+{
+"id": "D3369",
+"ko": "문서 보관실",
+"en": "Document Archive"
+},
+{
+"id": "D3370",
+"ko": "깨진 기사상의 전당 Lv36~37",
+"en": "Hall of Broken Knights Lv36~37"
+},
+{
+"id": "D3371",
+"ko": "기사상의 전당",
+"en": "Hall of Knights"
+},
+{
+"id": "D3372",
+"ko": "무너진 초소 (선택)",
+"en": "Collapsed Post (optional)"
+},
+{
+"id": "D3373",
+"ko": "중계실 1",
+"en": "Relay Room 1"
+},
+{
+"id": "D3374",
+"ko": "↓ 지하 2층",
+"en": "↓ B2"
+},
+{
+"id": "D3375",
+"ko": "↓ 2층",
+"en": "↓ B2"
+},
+{
+"id": "D3376",
+"ko": "↑ 왕궁",
+"en": "↑ Palace"
+},
+{
+"id": "D3377",
+"ko": "계단참",
+"en": "Landing"
+},
+{
+"id": "D3378",
+"ko": "수로",
+"en": "Channel"
+},
+{
+"id": "D3379",
+"ko": "물에 잠긴 방 (선택)",
+"en": "Flooded Room (optional)"
+},
+{
+"id": "D3380",
+"ko": "잠긴 방",
+"en": "Flooded Room"
+},
+{
+"id": "D3381",
+"ko": "수로 뒤 재료 보관실 (선택)",
+"en": "Storeroom Behind the Channel (optional)"
+},
+{
+"id": "D3382",
+"ko": "재료실",
+"en": "Storeroom"
+},
+{
+"id": "D3383",
+"ko": "두 번째 중계실 Lv38",
+"en": "Second Relay Room Lv38"
+},
+{
+"id": "D3384",
+"ko": "중계실 2",
+"en": "Relay Room 2"
+},
+{
+"id": "D3385",
+"ko": "↓ 지하 3층",
+"en": "↓ B3"
+},
+{
+"id": "D3386",
+"ko": "↓ 3층",
+"en": "↓ B3"
+},
+{
+"id": "D3387",
+"ko": "도착",
+"en": "Arrival"
+},
+{
+"id": "D3388",
+"ko": "금지된 기록 보관실 Lv38~39",
+"en": "Forbidden Archive Lv38~39"
+},
+{
+"id": "D3389",
+"ko": "기록 보관실",
+"en": "Archive"
+},
+{
+"id": "D3390",
+"ko": "벽화의 방 (기록 1)",
+"en": "Mural Room (record 1)"
+},
+{
+"id": "D3391",
+"ko": "원형 제단 (기록 2)",
+"en": "Circular Altar (record 2)"
+},
+{
+"id": "D3392",
+"ko": "제단",
+"en": "Altar"
+},
+{
+"id": "D3393",
+"ko": "검은 수정 상자 방 (기록 3)",
+"en": "Black Crystal Crate Room (record 3)"
+},
+{
+"id": "D3394",
+"ko": "수정 상자",
+"en": "Crystal Crates"
+},
+{
+"id": "D3395",
+"ko": "숨은 서고 (선택)",
+"en": "Hidden Library (optional)"
+},
+{
+"id": "D3396",
+"ko": "봉인감시자의 방 · 세 번째 중계석",
+"en": "Sealwatcher's Chamber · Third Relay Stone"
+},
+{
+"id": "D3397",
+"ko": "감시자",
+"en": "Watcher"
+},
+{
+"id": "D3398",
+"ko": "→ 중앙 봉인실",
+"en": "→ Central Seal Chamber"
+},
+{
+"id": "D3399",
+"ko": "→ 봉인실",
+"en": "→ Seal Chamber"
+},
+{
+"id": "D3400",
+"ko": "봉인 쉼터 (체크포인트·쉬기)",
+"en": "Seal Refuge (checkpoint · rest)"
+},
+{
+"id": "D3401",
+"ko": "쉼터",
+"en": "Refuge"
+}
+]
