@@ -71,11 +71,21 @@
  async function privacyNeeded(){const A=P().AdMob;if(!A||!A.requestConsentInfo||!A.showPrivacyOptionsForm)return false;
   try{const ci=await Promise.race([A.requestConsentInfo(),new Promise(r=>setTimeout(()=>r(null),8000))]);return !!(ci&&ci.privacyOptionsRequirementStatus==='REQUIRED');}catch(e){return false;}}
  async function showPrivacy(){const A=P().AdMob;await A.showPrivacyOptionsForm();}
+ // ----- 별점·리뷰 (2026-12-06): 애플·구글 공식 별점 창 (@capawesome/capacitor-app-review) -----
+ // request: 공식 창을 부탁해요. 실제로 뜰지는 애플·구글이 정해요(1년에 몇 번까지만). 실패해도 조용히 넘어가요.
+ // openStore: 스토어의 리뷰 쓰는 화면을 바로 열어요 (설정의 '별점 남기기' 버튼).
+ const STORE_IOS_ID='6832184914';
+ async function rvRequest(){const R=P().AppReview;if(!R||!R.requestReview)return false;
+  try{await Promise.race([R.requestReview(),new Promise(r=>setTimeout(r,5000))]);return true;}catch(e){return false;}}
+ async function rvOpenStore(){const R=P().AppReview;
+  try{if(R&&R.openAppStore){await R.openAppStore({appId:STORE_IOS_ID});return true;}}catch(e){}
+  try{window.open(IOS?'https://apps.apple.com/app/id'+STORE_IOS_ID+'?action=write-review':'https://play.google.com/store/apps/details?id=com.habitmonster.pixeladventure','_system');}catch(e){}return false;}
  // ----- 결제: 없음 (2026-11-09 사용자 결정: 광고로만) -----
  window.APP={
   version:1,
   isBackground:()=>bg,
   ads:{removed:()=>false,showRewarded,showInterstitial,preloadInterstitial:()=>inited?iLoad():Promise.resolve(false),privacyNeeded,showPrivacy},
+  review:{request:rvRequest,openStore:rvOpenStore},
   shop:{products:async()=>[],buy:async()=>({ok:false,err:'noshop'})},// 게임이 상점을 그리려면 이 칸이 있어야 해요(빈 상점)
   // cloud: 클라우드 저장은 다음 단계에서 넣어요 (없으면 게임이 버튼을 숨겨요)
  };
