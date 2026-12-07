@@ -9402,7 +9402,7 @@ function psnApply84(d,tier,dur){if(!P||hero.st==='dead')return false;const t=now
  const was=PSN;
  if(was&&t<was.u){if(d>was.d){was.d=d;was.tier=Math.max(was.tier||1,tier);}was.u=Math.max(was.u,t+dur);}
  else{PSN={u:t+dur,d,t:1,acc:0,tier,warn:0};pop(hero.x,hero.y-62,tier>1?'강한 중독!':'중독!','#9be04a');
-  if(!PSNTIP84||t-PSNTIP84>30){PSNTIP84=t;toast((tier>1?'강한 독':'독')+'에 걸렸어요! '+(PSN84().cure?'해독제(AUTO)를 써요.':'해독제 칸을 누르면 풀려요.'),'w');}}
+  if(!PSNTIP84||t-PSNTIP84>30){PSNTIP84=t;toast((n=>window.LANG!=='ko'&&window.trEN?trEN(n):n)(tier>1?'강한 독':'독')+'에 걸렸어요! '+(PSN84().cure?'해독제(AUTO)를 써요.':'해독제 칸을 누르면 풀려요.'),'w');}}
  PSN81=PSN;return true;}
 let PSNTIP84=0;
 const psnD84=(lv,a0,tier)=>Math.max(1,(a0||1)*PSNK84(lv)*(PSNT84[tier]||1));
