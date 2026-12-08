@@ -5,7 +5,7 @@ import ADMIN_HTML from './admin.js';
 
 const FREE = 2, ADMAX = 2, DAYMAX = FREE + ADMAX;       // 하루 도전 (서버도 같은 한도로 막아요)
 const START = 1000, MIN_WIN_DUR = 5;                     // 매주 시작 점수, 이보다 짧은 승리는 무효
-const WKREW = [[1, 300], [3, 200], [10, 100], [30, 50]], JOIN_DIA = 10;
+const WKREW = [[1, 100], [3, 70], [10, 40], [30, 20]], JOIN_DIA = 5;
 const CLS = ['warrior', 'rogue', 'mage'];
 const NICK_RE = /^[0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ]{2,10}$/;
 const BAD = ['시발', '씨발', '병신', '개새', '좆', 'fuck', 'shit', 'admin', '운영자', '관리자', '훈련병'];

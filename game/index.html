@@ -12572,7 +12572,7 @@ const MAIL_IN=[
   re:{ko:'🔄 상대 새로 찾기',en:'🔄 New opponents'},
   winP:{ko:'이기면 +{n}',en:'Win +{n}'},
   weekly:{ko:'주간 순위 보상 (매주 월요일 0시 정산)',en:'Weekly rewards (Mondays 00:00)'},
-  wk:{ko:'1위 💎300 · 2~3위 💎200 · 4~10위 💎100 · 11~30위 💎50 · 참가 💎10 · 매주 점수는 1,000점(브론즈)부터 다시 시작',en:'1st 💎300 · 2–3 💎200 · 4–10 💎100 · 11–30 💎50 · Joined 💎10 · Scores reset to 1,000 (Bronze) weekly'},
+  wk:{ko:'1위 💎100 · 2~3위 💎70 · 4~10위 💎40 · 11~30위 💎20 · 참가 💎5 · 매주 점수는 1,000점(브론즈)부터 다시 시작',en:'1st 💎100 · 2–3 💎70 · 4–10 💎40 · 11–30 💎20 · Joined 💎5 · Scores reset to 1,000 (Bronze) weekly'},
   winRew:{ko:'이길 때마다 💎{a} (하루 최대 💎{b})',en:'Each win 💎{a} (max 💎{b}/day)'},
   noLog:{ko:'아직 나에게 도전한 사람이 없어요',en:'No one has challenged you yet'},
   defW:{ko:'{n}님의 도전을 막아냈어요',en:'You defended against {n}'},
@@ -12627,7 +12627,7 @@ const MAIL_IN=[
  const tierI=sc=>{let i=0;TIERS.forEach((t,j)=>{if((sc|0)>=t.s)i=j;});return i;};
  const tierB=(sc,big)=>{const t=TIERS[tierI(sc)];return `<span class="ar-tier${big?' big':''}" style="--tc:${t.c}">${t.i} ${t.n[LG()]||t.n.en}</span>`;};
  const gainOf=(my,opp,rev)=>{let d=Math.max(10,Math.min(30,Math.round(20+((opp|0)-(my|0))/20)));if(rev)d=Math.round(d*1.5);return d;};
- const WKREW=[[1,300],[3,200],[10,100],[30,50]];const wkDia=(rank,fought)=>{if(!fought)return 0;for(const [r,d] of WKREW)if(rank<=r)return d;return 10;};
+ const WKREW=[[1,100],[3,70],[10,40],[30,20]];const wkDia=(rank,fought)=>{if(!fought)return 0;for(const [r,d] of WKREW)if(rank<=r)return d;return 5;};
 
  // ---------------- 기사단 훈련병 (컴퓨터 상대, 이 기기 안에서 만들어요) ----------------
  // 실제 사람이 적을 때 빈자리를 채워요. 순위표에는 안 나오고, 카드에 '훈련병'이라고 보여요.
