@@ -1,0 +1,14 @@
+# 봉인 기사단 투기장 + 운영 화면 서버 (Cloudflare Workers + D1)
+name = "bongin-arena"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bongin-arena"
+database_id = "여기에-D1-데이터베이스-ID"   # 'npx wrangler d1 create bongin-arena' 하면 나오는 값
+
+[triggers]
+crons = ["0 18 * * *"]   # 매일 한국 시간 새벽 3시 청소
+
+# 운영 화면 비밀번호는 여기 적지 말고: npx wrangler secret put ADMIN_PW

@@ -12542,6 +12542,7 @@ const MAIL_IN=[
    - 사냥 쪽 숫자(장비·강화·스킬)는 안 건드려요. 투기장 안에서만 PV 배율을 붙여요. */
 (function(){
  const ARENA_URL='';            // Cloudflare 서버 주소가 생기면 여기에 (비어 있으면 가짜 서버)
+ const APPV='1.1.8';         // 앱 버전(운영 화면 통계용) — 버전 올릴 때 같이 바꿔요
  const OPEN_LV=15,FREE=2,ADMAX=2,WIN_DIA=2,WIN_DIA_MAX=10,TIME=60;
  // 투기장 안에서만 쓰는 배율 (사냥 숫자는 그대로)
  const PV={hp:3,dmg:1,ls:.5,heal:.5,stun:.4,stunMax:1,dodgeMax:30,drMax:40,pot:3,potHeal:.25};
@@ -12571,7 +12572,7 @@ const MAIL_IN=[
   re:{ko:'🔄 상대 새로 찾기',en:'🔄 New opponents'},
   winP:{ko:'이기면 +{n}',en:'Win +{n}'},
   weekly:{ko:'주간 순위 보상 (매주 월요일 0시 정산)',en:'Weekly rewards (Mondays 00:00)'},
-  wk:{ko:'1위 💎300 · 2~3위 💎200 · 4~10위 💎100 · 11~30위 💎50 · 참가 💎10',en:'1st 💎300 · 2–3 💎200 · 4–10 💎100 · 11–30 💎50 · Joined 💎10'},
+  wk:{ko:'1위 💎300 · 2~3위 💎200 · 4~10위 💎100 · 11~30위 💎50 · 참가 💎10 · 매주 점수는 1,000점(브론즈)부터 다시 시작',en:'1st 💎300 · 2–3 💎200 · 4–10 💎100 · 11–30 💎50 · Joined 💎10 · Scores reset to 1,000 (Bronze) weekly'},
   winRew:{ko:'이길 때마다 💎{a} (하루 최대 💎{b})',en:'Each win 💎{a} (max 💎{b}/day)'},
   noLog:{ko:'아직 나에게 도전한 사람이 없어요',en:'No one has challenged you yet'},
   defW:{ko:'{n}님의 도전을 막아냈어요',en:'You defended against {n}'},
@@ -12590,6 +12591,13 @@ const MAIL_IN=[
   quitQ:{ko:'포기하면 진 것으로 쳐요. 포기할까요?',en:'Giving up counts as a loss. Give up?'},
   yes:{ko:'포기',en:'Give up'},no:{ko:'계속 싸우기',en:'Keep fighting'},
   ctrl:{ko:'왼쪽을 끌어서 움직이고, 오른쪽 버튼으로 공격·스킬을 써요',en:'Drag on the left to move, tap buttons on the right'},
+  npc:{ko:'훈련병',en:'Trainee'},pc:{ko:'기사',en:'Knight'},
+  npcN:{ko:'훈련병 = 기사단이 보낸 연습 상대(컴퓨터). 기사 = 다른 사람의 캐릭터',en:'Trainee = practice opponent (computer). Knight = another player'},
+  next:{ko:'{t}까지 {n}',en:'{n} to {t}'},
+  rv:{ko:'복수하기',en:'Revenge'},rvB:{ko:'이기면 점수 1.5배',en:'Win: 1.5× score'},rvDone:{ko:'복수함',en:'Done'},rvGone:{ko:'그 사람을 찾을 수 없어요',en:'Player not found'},rvWin:{ko:'복수 성공!',en:'Revenge!'},
+  ban:{ko:'투기장을 쓸 수 없는 기기예요',en:'This device cannot use the Arena'},
+  rwT:{ko:'지난주 투기장 보상',en:'Last week\'s Arena reward'},rwB:{ko:'지난주 {r}위를 했어요! 💎{n}을 받으세요',en:'You placed #{r} last week! Claim 💎{n}'},claim:{ko:'받기',en:'Claim'},
+  tierUp:{ko:'{t} 등급으로 올랐어요!',en:'Promoted to {t}!'},tierDn:{ko:'{t} 등급으로 내려갔어요',en:'Dropped to {t}'},
   srvErr:{ko:'투기장 서버에 연결하지 못했어요. 잠시 뒤 다시 해 주세요',en:'Could not reach the Arena server. Try again later'}
  };
  const T=(k,o)=>{const e=TX[k]||{};let s=e[LG()]||e.en||e.ko||k;if(o)for(const x in o)s=s.split('{'+x+'}').join(o[x]);return s;};
@@ -12611,86 +12619,118 @@ const MAIL_IN=[
   return {cls:P.cls,lv:P.lv|0,look:Object.assign({},P.look),eq,enh,sk,qs:(P.qs||[]).filter(Boolean),
    st:{atk:st.atk,def:st.def,hp:st.hp,sp:st.sp,crit:st.crit||0,ls:st.ls||0,dr:st.dr||0,dodge:st.dodge||0,cdr:st.cdr||0},cp:combatPower(),v:1};}
 
- // ---------------- 서버 (지금은 가짜 서버) ----------------
- const MK='pxarena142_mock';
+ // ---------------- 주(週)·등급 ----------------
+ // 한 주 = 한국 시간 월요일 0시부터. 매주 점수가 1000점으로 돌아가요(서버도 같은 셈).
+ function wkKey(t){const k=new Date((t||Date.now())+9*3600000);const d=(k.getUTCDay()+6)%7;k.setUTCDate(k.getUTCDate()-d);return k.toISOString().slice(0,10);}
+ const TIERS=[{n:{ko:'브론즈',en:'Bronze'},s:0,c:'#c98a5a',i:'🥉'},{n:{ko:'실버',en:'Silver'},s:1100,c:'#c8d0dc',i:'🥈'},{n:{ko:'골드',en:'Gold'},s:1250,c:'#ffd34a',i:'🥇'},
+  {n:{ko:'플래티넘',en:'Platinum'},s:1450,c:'#7fe0d0',i:'💠'},{n:{ko:'마스터',en:'Master'},s:1700,c:'#c98bff',i:'👑'}];
+ const tierI=sc=>{let i=0;TIERS.forEach((t,j)=>{if((sc|0)>=t.s)i=j;});return i;};
+ const tierB=(sc,big)=>{const t=TIERS[tierI(sc)];return `<span class="ar-tier${big?' big':''}" style="--tc:${t.c}">${t.i} ${t.n[LG()]||t.n.en}</span>`;};
+ const gainOf=(my,opp,rev)=>{let d=Math.max(10,Math.min(30,Math.round(20+((opp|0)-(my|0))/20)));if(rev)d=Math.round(d*1.5);return d;};
+ const WKREW=[[1,300],[3,200],[10,100],[30,50]];const wkDia=(rank,fought)=>{if(!fought)return 0;for(const [r,d] of WKREW)if(rank<=r)return d;return 10;};
+
+ // ---------------- 기사단 훈련병 (컴퓨터 상대, 이 기기 안에서 만들어요) ----------------
+ // 실제 사람이 적을 때 빈자리를 채워요. 순위표에는 안 나오고, 카드에 '훈련병'이라고 보여요.
  const NICKS=['바람검','달빛도적','불꽃마녀','검은늑대','은빛방패','새벽별','한밤궁수','푸른서리','작은용사','철벽기사','그림자칼','별똥별','마계사냥꾼','초록요정','붉은여우','하늘빛','강철주먹','눈꽃마법','고요한검','폭풍전야','Aria','Kaito','Luna','Rex','Mira','Nox','Sora','Vex','Iris','Odin'];
  const SETS=[[0,'d1'],[25,'m6'],[31,'k7'],[36,'k8'],[41,'k9']];
- function fakeChar(lv,cls,i){const look={hs:(Math.random()*LOOK.hair.length)|0,hc:(Math.random()*HAIRC.length)|0,sk:(Math.random()*4)|0,bd:Math.random()<.3?1+((Math.random()*2)|0):0};
+ function fakeChar(lv,cls,i,cpT){const look={hs:(Math.random()*LOOK.hair.length)|0,hc:(Math.random()*HAIRC.length)|0,sk:(Math.random()*4)|0,bd:Math.random()<.3?1+((Math.random()*2)|0):0};
   const c=newChar(cls,look,NICKS[i%NICKS.length]);c.lv=lv;
   let set='d1';for(const [l,s] of SETS)if(lv>=l)set=s;
   const S=SET104.find(s=>s.id===set);const eq=Object.assign({},c.eq);
   if(S)for(const gr of S.g){let k=gr[0];if(gr.length>1&&/_(sword|dagger|bow|staff)$/.test(gr[0])){k=cls==='warrior'?gr[0]:cls==='mage'?gr[3]:(Math.random()<.5?gr[1]:gr[2]);}
    else if(gr.length>1)k=gr[(Math.random()*gr.length)|0];const g=GEAR[k];if(!g||!g.s)continue;if(g.s==='shield'&&cls!=='warrior')continue;if(g.s==='head'&&Math.random()<.55)continue;eq[g.s]=k;}
   c.eq=eq;c.enh={};const enh={};for(const s in eq)if(Math.random()<.6){const n=(Math.random()*Math.min(10,lv/5))|0;if(n){c.enh[eq[s]]=n;enh[s]=n;}}
-  // 스킬: 배울 수 있는 것부터 차례로 점수 나눠 주기
   let pts=lv-1;const sk={};for(const b of SKT[cls])for(const s of b.s){if(pts<=0)break;if(lv<s.need)continue;const n=Math.min(s.max,pts,1+((Math.random()*s.max)|0));sk[s.id]=n;pts-=n;}
   c.sk=sk;const st=statsOf(c);const qs=Object.keys(sk).filter(id=>SKBY[id].t!=='pas').slice(-6);
-  // 가짜 서버 전용: 내 전투력 둘레(70~135%)로 맞춰요
-  const cp0=combatPower(c),k=Math.max(.3,(combatPower()*rr(.7,1.35))/Math.max(1,cp0));for(const x of ['atk','def','hp'])st[x]=Math.round(st[x]*k);
+  // 전투력을 원하는 값(cpT) 둘레로 맞춰요
+  const cp0=combatPower(c),k=cpT?Math.max(.3,cpT/Math.max(1,cp0)):1;for(const x of ['atk','def','hp'])st[x]=Math.round(st[x]*k);
   return {cls,lv,look,eq,enh,sk,qs,st:{atk:st.atk,def:st.def,hp:st.hp,sp:st.sp,crit:st.crit||0,ls:st.ls||0,dr:st.dr||0,dodge:st.dodge||0,cdr:st.cdr||0},cp:Math.round(cp0*k),v:1};}
+ const randLv=()=>Math.max(OPEN_LV,Math.min(typeof LVCAP!=='undefined'?LVCAP:55,Math.round(Math.max(OPEN_LV,P.lv|0)+rr(-8,6))));
+ const CL3=['warrior','rogue','mage'];
+ const TK='pxarena142_trn';
+ function trainees(){const my=combatPower(),wk=wkKey();let t=null;try{t=JSON.parse(localStorage.getItem(TK)||'null');}catch(e){}
+  if(!t||t.v!==1||t.wk!==wk||Math.abs(my/(t.cp||1)-1)>.3){const L=[];
+   for(let i=0;i<30;i++){const s=fakeChar(randLv(),CL3[i%3],i,my*rr(.7,1.35));L.push({id:'npc:'+i,npc:1,nick:NICKS[i],snap:s,score:Math.max(500,Math.round(1000+(s.cp/my-1)*600+rr(-40,40))),w:0,l:0});}
+   t={v:1,wk,cp:my,list:L};try{localStorage.setItem(TK,JSON.stringify(t));}catch(e){}}
+  return t.list;}
+
+ // ---------------- 가짜 서버 (ARENA_URL 이 비어 있을 때만) ----------------
+ // 실제 사람 3명이 있는 것처럼 흉내 내요(카드에 '기사'). 저장은 pxarena142_mock 따로.
+ const MK='pxarena142_mock';
  function mockDB(){let m=null;try{m=JSON.parse(localStorage.getItem(MK)||'null');}catch(e){}
-  if(!m||!m.list||m.v!==1){const L=[],lv0=Math.max(OPEN_LV,P.lv|0),cl=['warrior','rogue','mage'];
-   for(let i=0;i<30;i++){const lv=Math.max(OPEN_LV,Math.min(typeof LVCAP!=='undefined'?LVCAP:55,Math.round(lv0+rr(-8,6))));
-    L.push({id:'m'+i,nick:NICKS[i],snap:fakeChar(lv,cl[i%3],i),score:0,w:(rr(0,40))|0,l:(rr(0,30))|0,seen:Date.now()-rr(0,86400000*3)});}
-   const my=combatPower();for(const x of L)x.score=Math.max(300,Math.round(1000+(x.snap.cp/my-1)*700+rr(-60,60)));
-   m={v:1,list:L,me:null,log:[]};}
+  if(!m||!m.list||m.v!==2){const L=[],my=combatPower();
+   for(let i=0;i<3;i++){const s=fakeChar(randLv(),CL3[(i+1)%3],i+12,my*rr(.75,1.3));L.push({id:'p'+i,nick:NICKS[(i*7+3)%NICKS.length]+(i<4?'':String(i)),snap:s,score:0,w:0,l:0});}
+   m={v:2,list:L,me:null,log:[],wk:''};}
+  const wk=wkKey();if(m.wk!==wk){ // 새 주: 지난주 순위로 보상 남기고 모두 1000점부터
+   if(m.wk&&m.me){const r=mockRank(m).find(x=>x.id==='me');const d=wkDia(r?r.rank:99,m.me.fw);if(d)m.reward={wk:m.wk,rank:r?r.rank:0,dia:d};}
+   for(const x of m.list){x.score=Math.round(1000+rr(-30,260));x.w=(rr(0,8))|0;x.l=(rr(0,6))|0;}if(m.me){m.me.score=1000;m.me.w=0;m.me.l=0;m.me.fw=0;}m.wk=wk;}
   return m;}
  const mockSave=m=>{try{localStorage.setItem(MK,JSON.stringify(m));}catch(e){}};
  function mockRank(m){const all=m.list.concat(m.me?[m.me]:[]).filter(x=>!x.hid).sort((a,b)=>b.score-a.score);all.forEach((x,i)=>x.rank=i+1);return all;}
+ const pub=x=>({id:x.id,nick:x.nick,snap:x.snap,score:x.score,w:x.w,l:x.l});
  const MOCK={
-  async hello(o){const m=mockDB();if(!m.me)m.me={id:'me',nick:o.nick,score:1000,w:0,l:0};Object.assign(m.me,{nick:o.nick,snap:o.snap,seen:Date.now()});
-   // 가짜 방어 기록: 다른 사람이 가끔 내게 도전한 것처럼
-   if(!m.lastDef||Date.now()-m.lastDef>3600000){m.lastDef=Date.now();const n=(rr(0,3))|0;for(let i=0;i<n;i++){const o2=m.list[(Math.random()*m.list.length)|0],w=Math.random()<.5;
-    m.log.unshift({nick:o2.nick,cls:o2.snap.cls,win:w,t:Date.now()-rr(0,3600000),d:w?6:-5});m.me.score=Math.max(0,m.me.score+(w?6:-5));}m.log=m.log.slice(0,30);}
-   mockRank(m);mockSave(m);return {me:m.me};},
-  async find(){const m=mockDB();const my=m.me?m.me.snap.cp:combatPower();
-   const pool=m.list.filter(x=>!x.hid).map(x=>({x,r:x.snap.cp/my})).sort((a,b)=>a.r-b.r);
-   const pickN=(lo,hi)=>{const c=pool.filter(p=>p.r>=lo&&p.r<hi);return c.length?c[(Math.random()*c.length)|0].x:null;};
-   const out=[];const used=new Set();for(const [lo,hi] of [[0,.92],[.92,1.08],[1.08,9]]){let o=pickN(lo,hi);if(!o||used.has(o.id)){const rest=pool.filter(p=>!used.has(p.x.id));o=rest.length?rest[(Math.random()*rest.length)|0].x:null;}if(o){used.add(o.id);out.push(o);}}
-   out.sort((a,b)=>a.snap.cp-b.snap.cp);return out.map(o=>({id:o.id,nick:o.nick,snap:o.snap,score:o.score,w:o.w,l:o.l}));},
-  async result(o){const m=mockDB();const opp=m.list.find(x=>x.id===o.opp);if(!m.me||!opp)return {delta:0,me:m.me};
-   const d=o.win?Math.max(10,Math.min(30,Math.round(20+(opp.score-m.me.score)/20))):-Math.min(m.me.score,10);
-   m.me.score+=d;if(o.win){m.me.w++;opp.l++;opp.score=Math.max(0,opp.score-5);}else{m.me.l++;opp.w++;opp.score+=5;}
+  async hello(o){const m=mockDB();if(!m.me)m.me={id:'me',nick:o.nick,score:1000,w:0,l:0};Object.assign(m.me,{nick:o.nick,snap:o.snap});
+   if(!m.lastDef||Date.now()-m.lastDef>3600000){m.lastDef=Date.now();const n=1+((rr(0,3))|0);for(let i=0;i<n;i++){const o2=m.list[(Math.random()*m.list.length)|0],w=Math.random()<.45;
+    m.log.unshift({id:o2.id,nick:o2.nick,cls:o2.snap.cls,win:w,t:Date.now()-rr(0,3600000),d:w?5:-5,rv:0});m.me.score=Math.max(0,m.me.score+(w?5:-5));}m.log=m.log.slice(0,30);}
+   mockRank(m);mockSave(m);return {me:m.me,reward:m.reward&&!m.reward.got?m.reward:null,wk:m.wk};},
+  async claim(o){const m=mockDB();if(m.reward&&m.reward.wk===o.wk)m.reward.got=1;mockSave(m);return {ok:1};},
+  async find(){const m=mockDB();return {list:m.list.filter(x=>!x.hid).map(pub)};},
+  async opp(o){const m=mockDB();const x=m.list.find(y=>y.id===o.id);return x?pub(x):null;},
+  async result(o){const m=mockDB();if(!m.me)return {delta:0,me:null};const opp=o.npc?null:m.list.find(x=>x.id===o.opp);
+   const os=opp?opp.score:(o.npc&&o.npc.score)||1000;const d=o.win?gainOf(m.me.score,os,o.rev):-Math.min(m.me.score,10);
+   m.me.score+=d;m.me.fw=1;if(o.win)m.me.w++;else m.me.l++;
+   if(opp){if(o.win){opp.l++;opp.score=Math.max(0,opp.score-5);}else{opp.w++;opp.score+=5;}}
+   if(o.rev){const L=m.log.find(x=>(x.f||x.t)===o.rev);if(L)L.rv=1;}
    mockRank(m);mockSave(m);return {delta:d,me:m.me};},
-  async rank(){const m=mockDB();return mockRank(m).slice(0,30).map(x=>({rank:x.rank,nick:x.nick,cls:x.snap.cls,lv:x.snap.lv,cp:x.snap.cp,score:x.score,w:x.w,l:x.l,me:x.id==='me',snap:x.snap}));},
-  async log(){return mockDB().log;}};
- // 진짜 서버 (Cloudflare Workers) — 주소만 넣으면 같은 모양으로 불러요
+  async rank(){const m=mockDB();return {list:mockRank(m).slice(0,30).map(x=>({rank:x.rank,nick:x.nick,cls:x.snap.cls,lv:x.snap.lv,cp:x.snap.cp,score:x.score,w:x.w,l:x.l,me:x.id==='me',snap:x.snap}))};},
+  async log(){return {list:mockDB().log};},
+  async ping(){return {ok:1};}};
+ // 진짜 서버 (Cloudflare Workers, server/arena-worker) — 주소만 넣으면 같은 모양으로 불러요
  const NET={
-  async call(p,body){const r=await fetch(ARENA_URL+p,{method:body?'POST':'GET',headers:{'content-type':'application/json','x-dev':dev()},body:body?JSON.stringify(body):undefined});if(!r.ok)throw new Error('http '+r.status);return r.json();},
-  hello(o){return this.call('/hello',o);},find(){return this.call('/find',{});},result(o){return this.call('/result',o);},
-  rank(){return this.call('/rank');},log(){return this.call('/log');}};
+  async call(p,body){const r=await fetch(ARENA_URL+p,{method:body?'POST':'GET',headers:{'content-type':'application/json','x-dev':dev()},body:body?JSON.stringify(body):undefined});
+   if(r.status===403){const e=new Error('banned');e.ban=1;throw e;}if(!r.ok)throw new Error('http '+r.status);return r.json();},
+  hello(o){return this.call('/hello',o);},claim(o){return this.call('/claim',o);},find(){return this.call('/find',{});},opp(o){return this.call('/opp',o);},
+  result(o){return this.call('/result',o);},rank(){return this.call('/rank');},log(){return this.call('/log');},ping(o){return this.call('/ping',o);}};
  const API=ARENA_URL?NET:MOCK;
+
+ // 상대 3명 고르기: 실제 사람(기사)을 먼저, 모자라면 훈련병으로 채워요 (약함·비슷함·강함)
+ function pick3(real){const my=combatPower(),used=new Set(),out=[];const all=real.map(x=>({x,r:x.snap.cp/my})),tr=trainees().map(x=>({x,r:x.snap.cp/my}));
+  const any=(L,lo,hi)=>{const c=L.filter(p=>p.r>=lo&&p.r<hi&&!used.has(p.x.id));return c.length?c[(Math.random()*c.length)|0].x:null;};
+  for(const [lo,hi] of [[0,.92],[.92,1.08],[1.08,99]]){let o=any(all,lo,hi)||any(tr,lo,hi)||any(all,0,99)||any(tr,0,99);if(o){used.add(o.id);out.push(o);}}
+  return out.sort((a,b)=>a.snap.cp-b.snap.cp);}
 
  // ---------------- 투기장 창 ----------------
  const pan=document.createElement('div');pan.id='pAr142';pan.className='pan';pan.setAttribute('data-noi18n','1');
  H(pan,'<div class="ph"><span id="arH"></span><button id="arX">✕</button></div><div class="pb" id="arB"></div>');
  $('pMenu').parentNode.appendChild(pan);PANS.push('pAr142');$('arX').onclick=()=>pan.style.display='none';
  let TAB='f',ME=null,OPPS=null,RANK=null,LOG=null,busy=0;
- function portrait(cv,s){buildSheet(s.look,s.eq).then(r=>{if(!cv.isConnected&&!cv.dataset.keep)return;const g=cv.getContext('2d');g.imageSmoothingEnabled=false;g.clearRect(0,0,cv.width,cv.height);g.drawImage(r.sheet,40,256+34,48,48,0,0,cv.width,cv.height);}).catch(()=>{});}
+ function portrait(cv,s){buildSheet(s.look,s.eq).then(r=>{const g=cv.getContext('2d');g.imageSmoothingEnabled=false;g.clearRect(0,0,cv.width,cv.height);g.drawImage(r.sheet,40,256+34,48,48,0,0,cv.width,cv.height);}).catch(()=>{});}
  const CLSI={warrior:'⚔️',rogue:'🗡️',mage:'🔮'};
  const CLSN={warrior:{ko:'전사',en:'Warrior'},rogue:{ko:'도적',en:'Rogue'},mage:{ko:'마법사',en:'Mage'}};
  const clsN=c=>(CLSN[c]&&(CLSN[c][LG()]||CLSN[c].en))||c;
+ const who=o=>o.npc?`<i class="ar-who npc">${T('npc')}</i>`:`<i class="ar-who pc">${T('pc')}</i>`;
  function draw(){if(!isOpen('pAr142')||!P)return;H($('arH'),'🏟️ '+T('title'));const s=day(),left=triesLeft(),adl=Math.max(0,ADMAX-(s.ad|0));
-  const me=ME||{score:1000,w:0,l:0};
-  let h=`<div class="ar-me"><canvas id="arMeC" width="56" height="56"></canvas><div class="tx"><small>${T('rep')}</small><b>${esc((DB.ar142&&DB.ar142.nick)||'')}</b>
+  const me=ME||{score:1000,w:0,l:0};const ti=tierI(me.score),nx=TIERS[ti+1];
+  let h=`<div class="ar-me"><canvas id="arMeC" width="56" height="56"></canvas><div class="tx"><small>${T('rep')}</small><b>${esc((DB.ar142&&DB.ar142.nick)||'')} ${tierB(me.score,1)}</b>
    <span>${CLSI[P.cls]} ${clsN(P.cls)} · Lv.${P.lv} · ${T('cp')} ${fmt(combatPower())}</span>
-   <span>${T('score')} <em>${fmt(me.score)}</em> · ${T('rank')} <em>${me.rank?me.rank:'-'}</em> · ${T('wl',{w:me.w|0,l:me.l|0})}</span></div>
+   <span>${T('score')} <em>${fmt(me.score)}</em>${nx?` <small class="nx">(${T('next',{t:nx.n[LG()]||nx.n.en,n:nx.s-me.score})})</small>`:''} · ${T('rank')} <em>${me.rank?me.rank:'-'}</em> · ${T('wl',{w:me.w|0,l:me.l|0})}</span></div>
    <div class="tries"><small>${T('tries')}</small><b>${left}</b><button id="arAd" ${adl?'':'disabled'}>${T('adT')}<br><small>${T('adLeft',{n:adl})}</small></button></div></div>
-   <div class="ar-tabs"><button data-t="f" class="${TAB==='f'?'on':''}">${T('tabF')}</button><button data-t="r" class="${TAB==='r'?'on':''}">${T('tabR')}</button><button data-t="l" class="${TAB==='l'?'on':''}">${T('tabL')}</button></div><div class="ar-body">`;
+   <div class="ar-tabs"><button data-t="f" class="${TAB==='f'?'on':''}">${T('tabF')}</button><button data-t="r" class="${TAB==='r'?'on':''}">${T('tabR')}</button><button data-t="l" class="${TAB==='l'?'on':''}">${T('tabL')}${LOG&&LOG.some(x=>!x.win&&!x.rv)?'<b class="dot"></b>':''}</button></div><div class="ar-body">`;
   if(TAB==='f'){h+=`<div class="ar-sub">${T('pick')}</div>`;
    if(!OPPS)h+='<div class="ar-wait">…</div>';
    else{const lab=[['easy','#7fe08a'],['mid','#ffd34a'],['hard','#ff7a6a']];
-    h+='<div class="ar-opps">'+OPPS.map((o,i)=>{const L=lab[Math.min(2,i)];const gain=Math.max(10,Math.min(30,Math.round(20+(o.score-me.score)/20)));
-     return `<div class="ar-opp"><div class="tag" style="background:${L[1]}">${T(L[0])}</div><canvas data-i="${i}" width="64" height="64"></canvas>
-      <b>${esc(o.nick)}</b><span>${CLSI[o.snap.cls]} ${clsN(o.snap.cls)} · Lv.${o.snap.lv}</span><span>${T('cp')} ${fmt(o.snap.cp)}</span><span>${T('score')} ${fmt(o.score)}</span>
+    h+='<div class="ar-opps">'+OPPS.map((o,i)=>{const L=lab[Math.min(2,i)];const gain=gainOf(me.score,o.score);
+     return `<div class="ar-opp${o.npc?' npc':''}"><div class="tag" style="background:${L[1]}">${T(L[0])}</div><canvas data-i="${i}" width="64" height="64"></canvas>
+      <b>${esc(o.nick)}</b>${who(o)}<span>${CLSI[o.snap.cls]} ${clsN(o.snap.cls)} · Lv.${o.snap.lv}</span><span>${T('cp')} ${fmt(o.snap.cp)}</span><span>${tierB(o.score)} ${fmt(o.score)}</span>
       <button data-f="${i}" ${left?'':'disabled'}>${T('fight')}<small>${T('winP',{n:gain})}</small></button></div>`;}).join('')+'</div>';
-    h+=`<div class="ar-row"><button id="arRe">${T('re')}</button><span class="ar-note">${T('winRew',{a:WIN_DIA,b:WIN_DIA_MAX})}</span></div>`;}}
-  else if(TAB==='r'){h+=`<div class="ar-wk"><b>🎁 ${T('weekly')}</b><span>${T('wk')}</span></div>`;
+    h+=`<div class="ar-row"><button id="arRe">${T('re')}</button><span class="ar-note">${T('winRew',{a:WIN_DIA,b:WIN_DIA_MAX})}<br>${T('npcN')}</span></div>`;}}
+  else if(TAB==='r'){h+=`<div class="ar-wk"><b>🎁 ${T('weekly')}</b><span>${T('wk')}</span><span class="tl">${TIERS.map(t=>`<span class="ar-tier" style="--tc:${t.c}">${t.i} ${t.n[LG()]||t.n.en} ${fmt(t.s)}+</span>`).join(' ')}</span></div>`;
    if(!RANK)h+='<div class="ar-wait">…</div>';
-   else h+='<div class="ar-rank">'+RANK.map((x,i)=>`<div class="ar-r${x.me?' me':''}"><em class="n${x.rank<=3?x.rank:''}">${x.rank}</em><canvas data-r="${i}" width="32" height="32"></canvas><b>${esc(x.nick)}</b><span>${CLSI[x.cls]} Lv.${x.lv}</span><span class="cp">${fmt(x.cp)}</span><span class="sc">${fmt(x.score)}</span></div>`).join('')+'</div>';}
+   else h+='<div class="ar-rank">'+RANK.map((x,i)=>`<div class="ar-r${x.me?' me':''}"><em class="n${x.rank<=3?x.rank:''}">${x.rank}</em><canvas data-r="${i}" width="32" height="32"></canvas><b>${esc(x.nick)}</b><span>${CLSI[x.cls]} Lv.${x.lv}</span><span class="cp">${tierB(x.score)}</span><span class="sc">${fmt(x.score)}</span></div>`).join('')+'</div>';}
   else{if(!LOG)h+='<div class="ar-wait">…</div>';else if(!LOG.length)h+=`<div class="ar-wait">${T('noLog')}</div>`;
-   else h+='<div class="ar-log">'+LOG.map(x=>{const m=Math.max(1,Math.round((Date.now()-x.t)/60000));const ago=m<60?m+(LG()==='ko'?'분':'m'):Math.round(m/60)+(LG()==='ko'?'시간':'h');
-    return `<div class="ar-l ${x.win?'w':'l'}"><span>${x.win?'🛡️':'💥'} ${T(x.win?'defW':'defL',{n:'<b>'+esc(x.nick)+'</b>'})}</span><em>${x.d>0?'+':''}${x.d}</em><small>${T('ago',{n:ago})}</small></div>`;}).join('')+'</div>';}
+   else h+='<div class="ar-log">'+LOG.map((x,i)=>{const m=Math.max(1,Math.round((Date.now()-x.t)/60000));const ago=m<60?m+(LG()==='ko'?'분':'m'):Math.round(m/60)+(LG()==='ko'?'시간':'h');
+    const rv=!x.win?(x.rv?`<span class="rvd">${T('rvDone')}</span>`:`<button data-rv="${i}" ${left?'':'disabled'}>⚔ ${T('rv')}<small>${T('rvB')}</small></button>`):'';
+    return `<div class="ar-l ${x.win?'w':'l'}"><span>${x.win?'🛡️':'💥'} ${T(x.win?'defW':'defL',{n:'<b>'+esc(x.nick)+'</b>'})}<small>${T('ago',{n:ago})}</small></span><em>${x.d>0?'+':''}${x.d}</em>${rv}</div>`;}).join('')+'</div>';}
   h+=`</div>${ARENA_URL?'':`<div class="ar-mock">🧪 ${T('mock')}</div>`}`;
   H($('arB'),h);
   portrait($('arMeC'),{look:P.look,eq:P.eq});
@@ -12698,16 +12738,23 @@ const MAIL_IN=[
   if(OPPS)$('arB').querySelectorAll('canvas[data-i]').forEach(c=>portrait(c,OPPS[+c.dataset.i].snap));
   if(RANK)$('arB').querySelectorAll('canvas[data-r]').forEach(c=>portrait(c,RANK[+c.dataset.r].snap));
   $('arB').querySelectorAll('button[data-f]').forEach(b=>b.onclick=()=>startFight(OPPS[+b.dataset.f]));
-  const re=$('arRe');if(re)re.onclick=()=>{OPPS=null;draw();API.find().then(o=>{OPPS=o;draw();}).catch(err);};
+  $('arB').querySelectorAll('button[data-rv]').forEach(b=>b.onclick=()=>revenge(LOG[+b.dataset.rv]));
+  const re=$('arRe');if(re)re.onclick=()=>{OPPS=null;draw();getOpps();};
   const ad=$('arAd');if(ad)ad.onclick=adTry;}
- const err=()=>{toast(T('srvErr'),'w');};
- function load(){if(TAB==='r'&&!RANK)API.rank().then(r=>{RANK=r;draw();}).catch(err);
-  if(TAB==='l'&&!LOG)API.log().then(r=>{LOG=r;draw();}).catch(err);
-  if(TAB==='f'&&!OPPS)API.find().then(o=>{OPPS=o;draw();}).catch(err);}
+ const err=e=>{if(e&&e.ban){pan.style.display='none';toast(T('ban'),'w');return;}toast(T('srvErr'),'w');};
+ function getOpps(){API.find().then(r=>{OPPS=pick3((r&&r.list)||[]);draw();}).catch(e=>{OPPS=pick3([]);draw();err(e);});}
+ function load(){if(TAB==='r'&&!RANK)API.rank().then(r=>{RANK=r.list||[];draw();}).catch(err);
+  if(TAB==='l'&&!LOG)API.log().then(r=>{LOG=r.list||[];draw();}).catch(err);
+  if(TAB==='f'&&!OPPS)getOpps();}
+ function revenge(x){if(!x||x.win||x.rv)return;API.opp({id:x.id}).then(o=>{if(!o){toast(T('rvGone'),'w');return;}o.rev=x.f||x.t;startFight(o);}).catch(err);}
  function adTry(){const s=day();if((s.ad|0)>=ADMAX)return;const ok=()=>{const s2=day();s2.ad=Math.min(ADMAX,(s2.ad|0)+1);try{saveDB();}catch(e){}draw();toast(T('tries')+' +1','g');};
   if(typeof adRemoved86==='function'&&adRemoved86()){ok();return;}if(typeof showAd86==='function')showAd86('arena142',ok);else ok();}
+ // 지난주 순위 보상 받기
+ function showReward(r){if(!r||!r.dia)return;const d=document.createElement('div');d.className='ar-nick';d.setAttribute('data-noi18n','1');
+  H(d,`<div class="box"><b>🎁 ${T('rwT')}</b><p>${T('rwB',{r:r.rank,n:r.dia})}</p><button id="arRw">${T('claim')} 💎${r.dia}</button></div>`);document.body.appendChild(d);
+  $('arRw').onclick=()=>{d.remove();API.claim({wk:r.wk}).then(()=>{DB.dia107=(DB.dia107|0)+r.dia;try{saveDB();}catch(e){}try{refreshSide();}catch(e){}toast('💎 +'+r.dia,'g');}).catch(err);};}
  // 닉네임
- const BAD=['시발','씨발','병신','개새','좆','fuck','shit','admin','운영자','관리자'];
+ const BAD=['시발','씨발','병신','개새','좆','fuck','shit','admin','운영자','관리자','훈련병'];
  function askNick(then){const d=document.createElement('div');d.className='ar-nick';d.setAttribute('data-noi18n','1');
   H(d,`<div class="box"><b>🏟️ ${T('nickT')}</b><p>${T('nickB')}</p><input id="arNk" maxlength="10" value="${esc(P.name||'')}"><div class="er" id="arNkE"></div><button id="arNkOk">${T('ok')}</button></div>`);
   document.body.appendChild(d);const go=()=>{const v=($('arNk').value||'').trim();
@@ -12719,11 +12766,19 @@ const MAIL_IN=[
   dev();day();if(!DB.ar142.nick){askNick(window.openAr142);return;}
   closeAll();['pMenu','pBag','pShop','pChar'].forEach(x=>{const e=$(x);if(e)e.style.display='none';});pan.style.display='flex';
   OPPS=null;RANK=null;LOG=null;draw();
-  API.hello({nick:DB.ar142.nick,snap:snap(),ver:(window.APPVER||'')}).then(r=>{ME=r.me;load();draw();}).catch(err);};
+  API.hello({nick:DB.ar142.nick,snap:snap(),lang:LG(),ver:APPV}).then(r=>{ME=r.me;load();if(TAB!=='l')API.log().then(x=>{LOG=x.list||[];draw();}).catch(()=>{});draw();showReward(r.reward);}).catch(e=>{err(e);load();});};
  const g=document.querySelector('#pMenu .mgrid');
  if(g&&!$('mAr142')){const b=document.createElement('button');b.className='ib';b.id='mAr142';
   H(b,'<svg viewBox="0 0 24 24" fill="none" stroke="#e0b866" stroke-width="1.8"><path d="M4 20h16M6 20V10M18 20V10M3 10h18L12 4z" fill="#2c3a5a"/><path d="M9.5 17l5-5M14.5 17l-5-5" stroke="#ffd34a"/></svg>'+T('menu'));
   b.onclick=()=>window.openAr142();g.appendChild(b);}
+
+ // ---------------- 운영 화면용 익명 신호 (서버가 있을 때만) ----------------
+ // 보내는 것: 무작위 기기 번호, 게임 언어, 앱 버전, 레벨, 직업, 끝낸 장 수. 이름·위치·광고 ID는 안 보내요.
+ function chDone(){try{const cur=P.q?P.q.i|0:0;let n=0;const last={};QUESTS.forEach((q,i)=>{last[q.ch||1]=i;});for(const c in last)if(cur>last[c])n=Math.max(n,+c);return n;}catch(e){return 0;}}
+ let pingT=0;function ping(){if(!ARENA_URL||!P)return;const t=Date.now();if(t-pingT<3600000)return;pingT=t;
+  API.ping({lang:LG(),ver:APPV,lv:P.lv|0,cls:P.cls,ch:chDone(),nick:!!(DB.ar142&&DB.ar142.nick)}).catch(()=>{});}
+ {const _sg=startGame;startGame=function(){const r=_sg.apply(this,arguments);try{setTimeout(ping,3000);}catch(e){}return r;};}
+ addEventListener('visibilitychange',()=>{if(!document.hidden)try{ping();}catch(e){}});
 
  // ======================= 결투장 (게임 세계와 따로) =======================
  const W=480,HH=290,CX=W/2,CY=HH/2+22,RX=196,RY=92;
@@ -12903,12 +12958,13 @@ const MAIL_IN=[
    b.querySelector('i').style.height=left>0?(100*left/tot)+'%':'0';b.classList.toggle('far',!canCast(A,B,id)&&!['buff','heal'].includes(s.t));});}
  async function finish(win,timeup){if(!F||F.end)return;F.end=1;F.endT=2;F.win=win;const o=F.o,dur=Math.max(0,F.t);
   if(timeup)msg(T('timeup'),2.2);
-  let r={delta:0};try{r=await API.result({opp:o.id,win,dur:Math.round(dur*10)/10,cpA:F.A.s.cp,cpB:o.snap.cp});}catch(e){err();}
+  const sc0=(ME&&ME.score)||1000;let r={delta:0};try{r=await API.result({opp:o.id,npc:o.npc?{score:o.score,cp:o.snap.cp,lv:o.snap.lv,cls:o.snap.cls}:null,win,dur:Math.round(dur*10)/10,rev:o.rev||0});}catch(e){err(e);}
   if(r&&r.me)ME=Object.assign(ME||{},r.me);
   let dia=0;const s=day();if(win&&(s.dia|0)<WIN_DIA_MAX){dia=Math.min(WIN_DIA,WIN_DIA_MAX-(s.dia|0));s.dia=(s.dia|0)+dia;DB.dia107=(DB.dia107|0)+dia;try{saveDB();}catch(e){}try{refreshSide();}catch(e){}}
   setTimeout(()=>{if(!F)return;const e=$('arEnd');
    H(e,`<div class="box ${win?'w':'l'}"><b>${win?'🏆 '+T('win'):T('lose')}</b><span>${esc(F.A.nick)} vs ${esc(o.nick)}</span>
-    <div class="sc">${T('score')} <em>${(r.delta>0?'+':'')+(r.delta|0)}</em> → ${fmt((ME&&ME.score)||0)}</div>
+    ${win&&o.rev?`<div class="rvw">⚔ ${T('rvWin')}</div>`:''}<div class="sc">${T('score')} <em>${(r.delta>0?'+':'')+(r.delta|0)}</em> → ${fmt((ME&&ME.score)||0)} ${tierB((ME&&ME.score)||0)}</div>
+    ${(()=>{const a=tierI(sc0),b=tierI((ME&&ME.score)||0);if(a===b)return '';const t=TIERS[b];return `<div class="tch ${b>a?'up':'dn'}">${T(b>a?'tierUp':'tierDn',{t:t.i+' '+(t.n[LG()]||t.n.en)})}</div>`;})()}
     ${win?(dia?`<div class="dia">💎 ${T('dia')} +${dia}</div>`:`<div class="dia off">${T('diaCap')}</div>`):''}
     <button id="arBack">${T('back')}</button></div>`);
    e.style.display='flex';$('arBack').onclick=closeFight;},1200);
@@ -12916,7 +12972,7 @@ const MAIL_IN=[
  function closeFight(){F=null;ov.style.display='none';joy.id=null;joy.x=joy.y=0;OPPS=null;RANK=null;LOG=null;pan.style.display='flex';draw();load();}
  // 게임 돌리는 고리: 결투장 켜져 있으면 세계는 멈추고 결투장만 돌려요
  {const _lp=loop;let lt=0;loop=function(t){if(F){const dt=Math.min(.05,(t-(lt||t))/1000);lt=t;try{step(dt);render();hudU();}catch(e){console.error(e);}requestAnimationFrame(loop);return;}lt=0;_lp(t);};}
- window.AR142={snap,API,MOCK,PV,get F(){return F;},startFight,step,think};
+ window.AR142={snap,API,MOCK,PV,wkKey,tierI,trainees,get F(){return F;},startFight,step,think};
 
  const css=document.createElement('style');css.textContent=`
 #pAr142{left:50%;transform:translateX(-50%);width:min(620px,calc(100% - 16px));bottom:auto;max-height:calc(100% - 60px)}
@@ -12981,6 +13037,16 @@ const MAIL_IN=[
 #arEnd .box>b{font-size:26px;color:#ffe9b0}#arEnd .box.l>b{color:#cfd3e2}
 #arEnd .sc{font-size:14px}#arEnd .sc em{font-style:normal;font-weight:700;color:#ffd34a}#arEnd .dia{font-size:14px;color:#9fe8ff}#arEnd .dia.off{font-size:11px;color:#9aa0b8}
 #arEnd button{margin-top:6px;padding:7px 24px;font-weight:700}
+.ar-tier{display:inline-block;padding:0 6px;border-radius:8px;border:1px solid var(--tc);color:var(--tc);font-size:10px;font-weight:700;line-height:15px;white-space:nowrap;vertical-align:middle}
+.ar-tier.big{font-size:11px;line-height:17px;margin-left:4px}
+.ar-me .nx{color:#9aa0b8;font-size:9.5px}
+.ar-who{font-style:normal;font-size:9.5px;padding:0 6px;border-radius:6px;line-height:15px}.ar-who.pc{background:#2a5a9a;color:#dbeaff}.ar-who.npc{background:#4a4f60;color:#cfd3e2}
+.ar-opp.npc{background:rgba(40,46,66,.5)}
+.ar-tabs button{position:relative}.ar-tabs .dot{position:absolute;right:8px;top:6px;width:8px;height:8px;border-radius:50%;background:#d9342a}
+.ar-l span small{display:block;color:#9aa0b8;font-size:10px}.ar-l button{flex:none;padding:4px 8px;font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;line-height:1.2;border-color:#ff7a6a}
+.ar-l button small{font-weight:400;font-size:9px;color:#ffd34a}.ar-l .rvd{font-size:10.5px;color:#9aa0b8}
+.ar-wk .tl{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+#arEnd .rvw{font-size:15px;color:#ff9a7a;font-weight:700}#arEnd .tch{font-size:14px;font-weight:700}#arEnd .tch.up{color:#7fe08a}#arEnd .tch.dn{color:#ff9a7a}
 @media (max-height:420px){#ar142 .sks{grid-template-columns:repeat(6,42px)}#ar142 .sks button{width:42px;height:42px}#arAtk{width:64px;height:64px}#arAuto,#arPot{width:46px;height:46px}}
 @media (max-width:520px){.ar-r{grid-template-columns:22px 28px 1fr 52px 46px;font-size:10.5px}.ar-r .cp{display:none}.ar-r canvas{width:28px;height:28px}}
 `;document.head.appendChild(css);
