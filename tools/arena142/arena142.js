@@ -7,7 +7,7 @@
    - 싸움은 게임 세계와 따로인 결투장 화면에서 해요. 그동안 세계는 멈춰요(몬스터가 나를 못 때림).
    - 사냥 쪽 숫자(장비·강화·스킬)는 안 건드려요. 투기장 안에서만 PV 배율을 붙여요. */
 (function(){
- const ARENA_URL='';            // Cloudflare 서버 주소가 생기면 여기에 (비어 있으면 가짜 서버)
+ const ARENA_URL='https://bongin-arena.kimdeyer001.workers.dev';            // Cloudflare 서버 주소가 생기면 여기에 (비어 있으면 가짜 서버)
  const APPV='1.1.8';         // 앱 버전(운영 화면 통계용) — 버전 올릴 때 같이 바꿔요
  const OPEN_LV=15,FREE=2,ADMAX=2,WIN_DIA=2,WIN_DIA_MAX=10,TIME=60;
  // 투기장 안에서만 쓰는 배율 (사냥 숫자는 그대로)
