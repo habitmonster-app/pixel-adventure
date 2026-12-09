@@ -4,7 +4,10 @@
 import ADMIN_HTML from './admin.js';
 
 const FREE = 2, ADMAX = 2, DAYMAX = FREE + ADMAX;       // 하루 도전 (서버도 같은 한도로 막아요)
-const START = 1000, MIN_WIN_DUR = 5;                     // 매주 시작 점수, 이보다 짧은 승리는 무효
+const START = 1000, MIN_WIN_DUR = 5;
+// 무료 요금제 보호: 이 계정의 무료 한도(하루 요청 10만·D1 쓰기 10만)는 다이스 서바이버 등 다른 워커와 함께 써요.
+// 그래서 투기장 서버는 하루(UTC) 이 횟수까지만 받고, 넘으면 '잠시 쉬어요'로 답해요(게임은 훈련병만으로 계속 돼요).
+const DAY_CAP = 8000;                     // 매주 시작 점수, 이보다 짧은 승리는 무효
 const WKREW = [[1, 100], [3, 70], [10, 40], [30, 20]], JOIN_DIA = 5;
 const CLS = ['warrior', 'rogue', 'mage'];
 const NICK_RE = /^[0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ]{2,10}$/;
@@ -68,10 +71,16 @@ async function me(env, dev) {
 }
 const pub = r => ({ id: r.pid, nick: r.nick, snap: JSON.parse(r.snap), score: r.score, w: r.w, l: r.l });
 
+async function overCap(env) {
+  const k = 'n:' + new Date().toISOString().slice(0, 10);
+  const r = await env.DB.prepare('INSERT INTO meta(k,v) VALUES(?,1) ON CONFLICT(k) DO UPDATE SET v=CAST(v AS INTEGER)+1 RETURNING v').bind(k).first();
+  return r && (+r.v) > DAY_CAP;
+}
 async function api(req, env, path, dev) {
+  if (await overCap(env)) return J({ err: 'busy' }, 503);
   const body = req.method === 'POST' ? await req.json().catch(() => ({})) : {};
-  if (path === '/ping') { await seen(env, dev, { lang: String(body.lang || '').slice(0, 8), ver: String(body.ver || '').slice(0, 12), lv: num(body.lv, 1, 99) ? body.lv : null, cls: CLS.includes(body.cls) ? body.cls : null, ch: num(body.ch, 0, 99) ? body.ch : 0 });
-    if (num(body.ch, 1, 99)) { const d = dayK(), st = env.DB.prepare('INSERT OR IGNORE INTO chdone(dev,ch,day) VALUES(?,?,?)'); await env.DB.batch(Array.from({ length: body.ch }, (_, i) => st.bind(dev, i + 1, d))); }
+  if (path === '/ping') { const D0 = await env.DB.prepare('SELECT ch FROM devices WHERE dev=?').bind(dev).first(); await seen(env, dev, { lang: String(body.lang || '').slice(0, 8), ver: String(body.ver || '').slice(0, 12), lv: num(body.lv, 1, 99) ? body.lv : null, cls: CLS.includes(body.cls) ? body.cls : null, ch: num(body.ch, 0, 99) ? body.ch : 0 });
+    if (num(body.ch, 1, 99)) { const d = dayK(), st = env.DB.prepare('INSERT OR IGNORE INTO chdone(dev,ch,day) VALUES(?,?,?)'); const old = (D0 && D0.ch) | 0; if (body.ch > old) await env.DB.batch(Array.from({ length: body.ch - old }, (_, i) => st.bind(dev, old + i + 1, d))); }
     return J({ ok: 1 }); }
   await rollWeek(env);
   const D = await env.DB.prepare('SELECT banned,hidden,nick_block FROM devices WHERE dev=?').bind(dev).first();
@@ -185,6 +194,7 @@ async function clean(env) {
   await env.DB.batch([
     env.DB.prepare('DELETE FROM fights WHERE t<?').bind(t - 90 * 86400000),
     env.DB.prepare('DELETE FROM active WHERE day<?').bind(dayK(t - 400 * 86400000)),
+    env.DB.prepare("DELETE FROM meta WHERE k LIKE 'n:%' AND k<?").bind('n:' + new Date(t - 3 * 86400000).toISOString().slice(0, 10)),
     env.DB.prepare('DELETE FROM fighters WHERE dev IN (SELECT dev FROM devices WHERE last_seen<? AND banned=0)').bind(y),
     env.DB.prepare('DELETE FROM chdone WHERE dev IN (SELECT dev FROM devices WHERE last_seen<? AND banned=0)').bind(y),
     env.DB.prepare('DELETE FROM rewards WHERE dev IN (SELECT dev FROM devices WHERE last_seen<? AND banned=0)').bind(y),
