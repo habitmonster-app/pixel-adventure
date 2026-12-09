@@ -10,7 +10,7 @@ const START = 1000, MIN_WIN_DUR = 5;
 const DAY_CAP = 8000;                     // 매주 시작 점수, 이보다 짧은 승리는 무효
 const WKREW = [[1, 100], [3, 70], [10, 40], [30, 20]], JOIN_DIA = 5;
 const CLS = ['warrior', 'rogue', 'mage'];
-const NICK_RE = /^[0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ]{2,10}$/;
+const NICK_RE = /^[\p{L}\p{M}\p{N}]{2,10}$/u;
 const BAD = ['시발', '씨발', '병신', '개새', '좆', 'fuck', 'shit', 'admin', '운영자', '관리자', '훈련병'];
 
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type,x-dev,x-admin', 'access-control-allow-methods': 'GET,POST,OPTIONS' };
