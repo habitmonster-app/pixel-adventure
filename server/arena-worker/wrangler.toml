@@ -12,3 +12,12 @@ database_id = "여기에-D1-데이터베이스-ID"   # 'npx wrangler d1 create b
 crons = ["0 18 * * *"]   # 매일 한국 시간 새벽 3시 청소
 
 # 운영 화면 비밀번호는 여기 적지 말고: npx wrangler secret put ADMIN_PW
+
+# 실시간 결투(같이하기) — Durable Object 하나 (src/duel.js). 무료 요금제는 SQLite 방식만 돼요.
+[[durable_objects.bindings]]
+name = "DUEL"
+class_name = "DuelHub"
+
+[[migrations]]
+tag = "v1-duel"
+new_sqlite_classes = ["DuelHub"]

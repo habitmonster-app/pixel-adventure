@@ -30,7 +30,8 @@
 | `/result` | 싸움 결과 → 점수 계산은 서버가 해요 |
 | `/rank`, `/log` | 순위 상위 30, 방어 기록 |
 | `/claim` | 지난주 보상 받음 표시 |
-| `/admin` | 운영 화면 (숨기기, 닉네임 지우기, 차단) |
+| `/admin` | 운영 화면 (숨기기, 닉네임 지우기, 차단, 실시간 결투 숫자) |
+| `/duel` | 실시간 결투(웹소켓). Durable Object `DuelHub` 하나가 방·알림·정해진 말을 전해 줘요 (`src/duel.js`) |
 
 ## 조작 막기
 
@@ -46,3 +47,12 @@ npx wrangler d1 execute bongin-arena --local --file=schema.sql
 echo ADMIN_PW=test1234 > .dev.vars
 npx wrangler dev --local --port 8787
 ```
+
+## 실시간 결투 (2026-12-10 추가)
+
+- `src/duel.js` 의 Durable Object(`DuelHub`, 이름 'hub' 하나)를 써요. 무료 요금제는 SQLite 방식만 되므로 `wrangler.toml` 에 `new_sqlite_classes` 로 적어 두었어요.
+- Durable Object 는 처음 만들 때 migration 설정이 필요해서 대시보드 붙여 넣기로는 어렵고, 이번 한 번은 `npx wrangler deploy` 로 올려야 해요
+  (`wrangler.toml` 의 `database_id` 를 실제 값으로 바꾼 뒤. 값은 `npx wrangler d1 list` 에서 볼 수 있어요).
+- 무료 한도 막기(`src/duel.js` 맨 위 LIM): 동시 연결 300, 하루 새 연결 12,000, 하루 받은 메시지 600,000(= 요청 3만), 하루 새 방 600,
+  기기마다 1초 25개(80개 넘으면 끊음), 방은 90초 안에 아무도 안 오면 닫힘. 객체가 하나라 시간 한도(13,000 GB-s)는 하루 내내 켜져 있어도 못 넘어요.
+- 웹소켓 연결도 `/duel` 을 거치므로 기존 하루 8,000 요청 한도(DAY_CAP)에 같이 세요.

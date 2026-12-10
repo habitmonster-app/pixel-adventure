@@ -2,6 +2,8 @@
 // 게임 쪽: tools/arena142/arena142.js (ARENA_URL 에 이 서버 주소를 넣으면 가짜 서버 대신 여기로 와요)
 // 운영 화면: <서버 주소>/admin  (비밀번호 = wrangler secret ADMIN_PW)
 import ADMIN_HTML from './admin.js';
+import { DuelHub } from './duel.js';
+export { DuelHub };
 
 const FREE = 2, ADMAX = 2, DAYMAX = FREE + ADMAX;       // 하루 도전 (서버도 같은 한도로 막아요)
 const START = 1000, MIN_WIN_DUR = 5;
@@ -185,7 +187,9 @@ async function admin(req, env) {
   const q = String(b.q || '').trim();
   const rank = (await DB.prepare(`SELECT f.dev,f.nick,f.cls,f.lv,f.cp,f.score,f.w,f.l,f.sus,d.last_seen,d.hidden,d.banned,d.nick_block FROM fighters f JOIN devices d ON d.dev=f.dev
      ${q ? 'WHERE f.nick LIKE ? OR d.nick_block LIKE ?' : ''} ORDER BY d.banned ASC, d.hidden ASC, f.score DESC LIMIT 30`).bind(...(q ? ['%' + q + '%', '%' + q + '%'] : [])).all()).results;
-  return J({ top, langs, days, funnel, cls, rank, wk: wkKey(), now: t });
+  let duel = null;
+  try { if (env.DUEL) duel = await (await env.DUEL.get(env.DUEL.idFromName('hub')).fetch('https://hub/stats')).json(); } catch (e) { }
+  return J({ top, langs, days, funnel, cls, rank, duel, wk: wkKey(), now: t });
 }
 
 // 매일 새벽 3시(한국 시간) 청소: 대전 기록 90일, 오래된 접속 기록, 1년 넘게 안 온 기기 지우기 (개인정보처리방침과 같은 기간)
@@ -209,6 +213,17 @@ export default {
     try {
       if (path === '/admin') return new Response(ADMIN_HTML, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
       if (path === '/admin/api') return await admin(req, env);
+      // 실시간 결투(웹소켓) → Durable Object 'hub' 하나가 받아요 (src/duel.js)
+      if (path === '/duel') {
+        if (!env.DUEL) return J({ err: 'off' }, 404);
+        if (req.headers.get('Upgrade') !== 'websocket') return J({ err: 'ws' }, 426);
+        const d = url.searchParams.get('dev') || '';
+        if (!/^d[0-9a-z]{8,24}$/.test(d)) return J({ err: 'dev' }, 400);
+        if (await overCap(env)) return J({ err: 'busy' }, 503);
+        const D = await env.DB.prepare('SELECT banned FROM devices WHERE dev=?').bind(d).first();
+        if (D && D.banned) return J({ err: 'banned' }, 403);
+        return env.DUEL.get(env.DUEL.idFromName('hub')).fetch(req);
+      }
       const dev = req.headers.get('x-dev') || '';
       if (!/^d[0-9a-z]{8,24}$/.test(dev)) return J({ err: 'dev' }, 400);
       return await api(req, env, path, dev);
