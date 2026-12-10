@@ -186,7 +186,7 @@
    <span>${CLSI[P.cls]} ${clsN(P.cls)} · Lv.${P.lv} · ${T('cp')} ${fmt(combatPower())}</span>
    <span>${T('score')} <em>${fmt(me.score)}</em>${nx?` <small class="nx">(${T('next',{t:nx.n[LG()]||nx.n.en,n:nx.s-me.score})})</small>`:''} · ${T('rank')} <em>${me.rank?me.rank:'-'}</em> · ${T('wl',{w:me.w|0,l:me.l|0})}</span></div>
    <div class="tries"><small>${T('tries')}</small><b>${left}</b><button id="arAd" ${adl?'':'disabled'}>${T('adT')}<br><small>${T('adLeft',{n:adl})}</small></button></div></div>
-   <div class="ar-tabs"><button data-t="f" class="${TAB==='f'?'on':''}">${T('tabF')}</button><button data-t="r" class="${TAB==='r'?'on':''}">${T('tabR')}</button><button data-t="l" class="${TAB==='l'?'on':''}">${T('tabL')}${LOG&&LOG.some(x=>!x.win&&!x.rv)?'<b class="dot"></b>':''}</button></div><div class="ar-body">`;
+   <div class="ar-tabs"><button data-t="f" class="${TAB==='f'?'on':''}">${T('tabF')}</button><button data-t="r" class="${TAB==='r'?'on':''}">${T('tabR')}</button><button data-t="l" class="${TAB==='l'?'on':''}">${T('tabL')}${LOG&&LOG.some(x=>!x.win&&!x.rv)?'<b class="dot"></b>':''}</button><button data-t="d" class="${TAB==='d'?'on':''}">${DT('tab')}${D.rooms.length?'<b class="dot g"></b>':''}</button></div><div class="ar-body">`;
   if(TAB==='f'){h+=`<div class="ar-sub">${T('pick')}</div>`;
    if(!OPPS)h+='<div class="ar-wait">…</div>';
    else{const lab=[['easy','#7fe08a'],['mid','#ffd34a'],['hard','#ff7a6a']];
@@ -198,6 +198,7 @@
   else if(TAB==='r'){h+=`<div class="ar-wk"><b>🎁 ${T('weekly')}</b><span>${T('wk')}</span><span class="tl">${TIERS.map(t=>`<span class="ar-tier" style="--tc:${t.c}">${t.i} ${t.n[LG()]||t.n.en} ${fmt(t.s)}+</span>`).join(' ')}</span></div>`;
    if(!RANK)h+='<div class="ar-wait">…</div>';
    else h+='<div class="ar-rank">'+RANK.map((x,i)=>`<div class="ar-r${x.me?' me':''}"><em class="n${x.rank<=3?x.rank:''}">${x.rank}</em><canvas data-r="${i}" width="32" height="32"></canvas><b>${esc(x.nick)}</b><span>${CLSI[x.cls]} Lv.${x.lv}</span><span class="cp">${tierB(x.score)}</span><span class="sc">${fmt(x.score)}</span></div>`).join('')+'</div>';}
+  else if(TAB==='d'){h+=dTab();}
   else{if(!LOG)h+='<div class="ar-wait">…</div>';else if(!LOG.length)h+=`<div class="ar-wait">${T('noLog')}</div>`;
    else h+='<div class="ar-log">'+LOG.map((x,i)=>{const m=Math.max(1,Math.round((Date.now()-x.t)/60000));const ago=m<60?T('mn',{n:m}):T('hr',{n:Math.round(m/60)});
     const rv=!x.win?(x.rv?`<span class="rvd">${T('rvDone')}</span>`:`<button data-rv="${i}" ${left?'':'disabled'}>⚔ ${T('rv')}<small>${T('rvB')}</small></button>`):'';
@@ -211,12 +212,12 @@
   $('arB').querySelectorAll('button[data-f]').forEach(b=>b.onclick=()=>startFight(OPPS[+b.dataset.f]));
   $('arB').querySelectorAll('button[data-rv]').forEach(b=>b.onclick=()=>revenge(LOG[+b.dataset.rv]));
   const re=$('arRe');if(re)re.onclick=()=>{OPPS=null;draw();getOpps();};
-  const ad=$('arAd');if(ad)ad.onclick=adTry;}
+  const ad=$('arAd');if(ad)ad.onclick=adTry;if(TAB==='d')dBind();}
  const err=e=>{if(e&&e.ban){pan.style.display='none';toast(T('ban'),'w');return;}toast(T('srvErr'),'w');};
  function getOpps(){API.find().then(r=>{OPPS=pick3((r&&r.list)||[]);draw();}).catch(e=>{OPPS=pick3([]);draw();err(e);});}
  function load(){if(TAB==='r'&&!RANK)API.rank().then(r=>{RANK=r.list||[];draw();}).catch(err);
   if(TAB==='l'&&!LOG)API.log().then(r=>{LOG=r.list||[];draw();}).catch(err);
-  if(TAB==='f'&&!OPPS)getOpps();}
+  if(TAB==='f'&&!OPPS)getOpps();if(TAB==='d'){if(D.on)dSend({t:'list'});else dConnect(1);}}
  function revenge(x){if(!x||x.win||x.rv)return;API.opp({id:x.id}).then(o=>{if(!o){toast(T('rvGone'),'w');return;}o.rev=x.f||x.t;startFight(o);}).catch(err);}
  function adTry(){const s=day();if((s.ad|0)>=ADMAX)return;const ok=()=>{const s2=day();s2.ad=Math.min(ADMAX,(s2.ad|0)+1);try{saveDB();}catch(e){}draw();toast(T('tries')+' +1','g');};
   if(typeof adRemoved86==='function'&&adRemoved86()){ok();return;}if(typeof showAd86==='function')showAd86('arena142',ok);else ok();}
@@ -274,7 +275,7 @@
   switch(s.t){case 'heal':return a.hp<a.max*.55;case 'buff':return d<140;case 'strike':case 'multi':return d<(s.rng||42)+14;case 'whirl':return d<(s.rad||58)*.9;
    case 'line':return d<(s.len||130)*.9;case 'dash':return d<(s.dist||120)+30&&d>30;case 'shadow':return d<240;
    case 'proj':case 'chain':return d<(s.rng||200);case 'rain':return d<(s.rng||200);}return false;}
- function cast(a,b,id){const s=SKBY[id],lv=(a.s.sk||{})[id]|0;a.cd[id]=F.t+s.cd*(1-Math.min(40,a.st.cdr||0)/100);a.d=dirTo2(a,b);
+ function cast(a,b,id){if(F.live&&a===F.A)dSend({t:'act',k:'s',id});const s=SKBY[id],lv=(a.s.sk||{})[id]|0;a.cd[id]=F.t+s.cd*(1-Math.min(40,a.st.cdr||0)/100);a.d=dirTo2(a,b);
   a.st_='atk';a.f=0;a.ft=0;a.done=1;const m=s.m?val(s.m,lv):0,col=(SKT[s.cls]&&SKT[s.cls][s.b]&&SKT[s.cls][s.b].c)||'#fff';
   pops(a.x,a.y-80,s.n,'#e8f2ff',.9,2);
   const later=(t,f)=>F.later.push({t:F.t+t,f});
@@ -298,19 +299,20 @@
  function shoot(a,b,m,s,col){const dx=b.x-a.x,dy=(b.y-20)-(a.y-26),l=Math.hypot(dx,dy)||1,v=320;const sh={x:a.x,y:a.y-26,vx:dx/l*v,vy:dy/l*v,l:1,own:a,tg:b,m,s,c:col||'#ffd34a',sz:s?5:3};
   if(s&&GFX&&s.kind){asHero(a,s,()=>{sh.g={x:sh.x,y:sh.y,vx:sh.vx,vy:sh.vy,l:9,mine:1,kind:s.kind,dmg:0,big:1,c:CUR.c,z:CUR.k,p:CUR.p,sk:CUR.sk};});if(sh.g)GSH.push(sh.g);}
   F.shots.push(sh);}
- function dmg(a,b,mult,s,col){if(b.hp<=0||F.end)return;const bs=b.st;
-  if(Math.random()*100<(bs.dodge||0)){pops(b.x,b.y-50,T('dodge'),'#9fd0ff');return;}
+ function dmg(a,b,mult,s,col){if(b.hp<=0||F.end)return;if(F.live&&a===F.B)return;const bs=b.st;
+  if(Math.random()*100<(bs.dodge||0)){pops(b.x,b.y-50,T('dodge'),'#9fd0ff');if(F.live)dSend({t:'hit',dg:1});return;}
   const atk=a.st.atk*(1+((a.buff.atk&&a.buff.atk.u>F.t)?a.buff.atk.v/100:0)),def=bs.def*(1+((b.buff.def&&b.buff.def.u>F.t)?b.buff.def.v/100:0));
   let d=Math.max(1,atk*mult*rr(.85,1.15)*100/(100+def*2.5)*(1-(bs.dr||0)/100)*PV.dmg);const cr=Math.random()*100<((a.st.crit||0)+((a.buff.crit&&a.buff.crit.u>F.t)?a.buff.crit.v:0));if(cr)d*=1.8;d=Math.round(d);
   b.hp=Math.max(0,b.hp-d);b.hit=.18;const dx=b.x-a.x,dy=b.y-a.y,l=Math.hypot(dx,dy)||1;b.kx=dx/l;b.ky=dy/l;b.kb=cr?140:90;
   if(a.st.ls)a.hp=Math.min(a.max,a.hp+d*a.st.ls/100*PV.ls);
   if(s&&s.frz)b.stun=Math.max(b.stun,Math.min(PV.stunMax,s.frz*PV.stun));if(s&&s.slow)b.slow=Math.max(b.slow,s.slow*PV.stun);
+  if(F.live){F.hitT=performance.now();(F.pend=F.pend||[]).push({t:F.hitT,d});dSend({t:'hit',d,cr:cr?1:0,z:s&&s.frz?Math.round(Math.min(PV.stunMax,s.frz*PV.stun)*100)/100:0,sl:s&&s.slow?Math.round(s.slow*PV.stun*100)/100:0});}
   pops(b.x,b.y-48,cr?d+'!':d,cr?'#ffd34a':(b.me?'#ff6b6b':'#fff'),cr?1.1:.8,cr);fxs({k:'hit',x:b.x,y:b.y-24,c:col||'#fff',l:.18});
   if(cr)F.shake=4;}
- function basic(a,b){if(a.st_!=='idle'&&a.st_!=='walk')return;if(a.atkCd>F.t)return;a.d=dirTo2(a,b);a.st_='atk';a.f=0;a.ft=0;a.done=0;a.atkCd=F.t+.12;}
+ function basic(a,b){if(a.st_!=='idle'&&a.st_!=='walk')return;if(a.atkCd>F.t)return;a.d=dirTo2(a,b);a.st_='atk';a.f=0;a.ft=0;a.done=0;a.atkCd=F.t+.12;if(F.live&&a===F.A)dSend({t:'act',k:'a'});}
  function basicHit(a,b){if(a.rk){shoot(a,b,1,null,a.rk==='magic'?'#b48cff':'#f3e2b0');return;}
   const d=Math.hypot(b.x-a.x,b.y-a.y);fxs({k:'slash',x:a.x,y:a.y,d:a.d,r:40,c:'#fff',l:.18});if(d<a.rng+12)dmg(a,b,1,null);}
- function potion(a){if(a.pot<=0||a.potCd>F.t||a.hp>=a.max)return false;a.pot--;a.potCd=F.t+5;const h=a.max*PV.potHeal;a.hp=Math.min(a.max,a.hp+h);pops(a.x,a.y-58,'+'+Math.round(h),'#7fe08a');fxs({k:'ring',x:a.x,y:a.y,r:28,c:'#ff6b8a',l:.4});return true;}
+ function potion(a){if(a.pot<=0||a.potCd>F.t||a.hp>=a.max)return false;a.pot--;a.potCd=F.t+5;const h=a.max*PV.potHeal;a.hp=Math.min(a.max,a.hp+h);pops(a.x,a.y-58,'+'+Math.round(h),'#7fe08a');fxs({k:'ring',x:a.x,y:a.y,r:28,c:'#ff6b8a',l:.4});if(F.live&&a===F.A)dSend({t:'act',k:'p'});return true;}
  function clampA(e){const u=(e.x-CX)/RX,v=(e.y-CY)/RY,d=Math.hypot(u,v);if(d>1){e.x=CX+(e.x-CX)/d;e.y=CY+(e.y-CY)/d;}}
  function move(e,vx,vy,dt){const l=Math.hypot(vx,vy);if(l<.1){if(e.st_==='walk')e.st_='idle';return;}
   const sp=(e.st.sp||80)*((e.buff.sp&&e.buff.sp.u>F.t)?1+e.buff.sp.v/100:1)*(e.slow>0?.5:1);e.x+=vx/l*sp*dt;e.y+=vy/l*sp*dt;clampA(e);
@@ -384,11 +386,13 @@
   try{if(typeof setHunt==='function')setHunt(false);}catch(e){}
   const mine=snap();
   F={t:-1.6,A:mkF(mine,DB.ar142.nick,CX-120,3,1),B:mkF(o.snap,o.nick,CX+120,1,0),o,shots:[],fx:[],later:[],end:0,shake:0,last:performance.now()};
+  await setupF();busy=0;}
+ async function setupF(){const o=F.o;
   const [ra,rb]=await Promise.all([buildSheet(P.look,P.eq),buildSheet(o.snap.look,o.snap.eq)]).catch(()=>[null,null]);
   if(ra){F.A.sheet=ra.sheet;F.A.meta=ra.meta;}if(rb){F.B.sheet=rb.sheet;F.B.meta=rb.meta;}
   portraitC($('arPm'),F.A);portraitC($('arPf'),F.B);
   $('arNm').textContent=RN(F.A.nick);$('arNf').textContent=RN(o.nick);$('arAuto').classList.toggle('on',F.A.auto);
-  gfxStart();drawSk();$('arEnd').style.display='none';H($('arEnd'),'');pan.style.display='none';ov.style.display='block';fit();busy=0;
+  gfxStart();drawSk();$('arEnd').style.display='none';H($('arEnd'),'');pan.style.display='none';ov.style.display='block';fit();$('arChat').style.display='none';$('arQB').style.display='none';
   msg(T('ready'),1.4);setTimeout(()=>{if(F&&!F.end)msg(T('go'),.9);},1500);
   if(!DB.ar142.tip){DB.ar142.tip=1;try{saveDB();}catch(e){}setTimeout(()=>{if(F&&!F.end)msg(T('ctrl'),3);},2600);}}
  function portraitC(cv,e){const g=cv.getContext('2d');g.imageSmoothingEnabled=false;g.clearRect(0,0,40,40);if(e.sheet)g.drawImage(e.sheet,40,256+34,48,48,0,0,40,40);}
@@ -406,15 +410,17 @@
     if(e.kb>0){e.x+=e.kx*e.kb*dt;e.y+=e.ky*e.kb*dt*.6;e.kb=Math.max(0,e.kb-600*dt);clampA(e);}}
    // 나
    if(A.stun<=0){if(A.auto)think(A,B,dt);else{let vx=joy.x+((keys.arrowright||keys.d)?1:0)-((keys.arrowleft||keys.a)?1:0),vy=joy.y+((keys.arrowdown||keys.s)?1:0)-((keys.arrowup||keys.w)?1:0);if(A.st_!=='atk')move(A,vx,vy,dt);}}
-   if(B.stun<=0)think(B,A,dt);
-   if(TIME-F.t<=0){finish(A.hp/A.max>B.hp/B.max,1);}}
+   if(F.live)liveTick(dt);else if(B.stun<=0)think(B,A,dt);
+   if(TIME-F.t<=0){if(!F.live)finish(A.hp/A.max>B.hp/B.max,1);
+    else if(D.role==='h'){const w=A.hp/A.max>B.hp/B.max;dSend({t:'end',w:w?1:0});finish(w,1,'end');}
+    else if(TIME-F.t<=-2.5)finish(A.hp/A.max>B.hp/B.max,1,'end');}}
   for(const e of [A,B])anim2(e,dt,e===A?B:A);
   for(const l of F.later.slice())if(F.t>=l.t){F.later.splice(F.later.indexOf(l),1);if(!F.end||l.g)l.f();}
   for(const s of F.shots){s.x+=s.vx*dt;s.y+=s.vy*dt;s.l-=dt;const b=s.tg;if(s.l>0&&Math.hypot(b.x-s.x,(b.y-24)-s.y)<20){s.l=0;dmg(s.own,b,s.m,s.s,s.c);}}
   F.shots=F.shots.filter(s=>s.l>0);GSH=F.shots.filter(s=>s.g).map(s=>s.g);
   for(const f of F.fx){f.l-=dt;if(f.k==='txt')f.y-=26*dt;}F.fx=F.fx.filter(f=>f.l>0);gfxTick(dt);
   if(F.shake>0)F.shake=Math.max(0,F.shake-dt*20);
-  if(!F.end&&F.t>=0){if(A.hp<=0)finish(false);else if(B.hp<=0)finish(true);}}
+  if(!F.end&&F.t>=0){if(A.hp<=0)finish(false);else if(B.hp<=0&&!F.live)finish(true);}}
  function anim2(e,dt,foe){if(e.hp<=0&&F.end){if(e.st_!=='dead'){e.st_='dead';e.ft=0;}e.ft+=dt*10;e.f=Math.min(5,Math.floor(e.ft));return;}
   if(e.st_==='walk'){e.ft+=dt*10;e.f=1+(Math.floor(e.ft)%8);}
   else if(e.st_==='idle'){e.f=0;e.ft=0;}
@@ -467,15 +473,16 @@
   else if(e.st_==='atk')g.drawImage(e.sheet,Math.min(e.f,(e.meta.n||6)-1)*128,576+e.d*128,128,128,e.x-64,e.y-94,128,128);
   else g.drawImage(e.sheet,e.f*128,e.d*128,128,128,e.x-64,e.y-94,128,128);
   g.globalAlpha=1;if(e.stun>0){g.fillStyle='#ffd34a';g.font='12px sans-serif';g.textAlign='center';g.fillText('💫',e.x,e.y-66);}
-  g.font='bold 10px Galmuri11, sans-serif';g.textAlign='center';g.lineWidth=3;g.strokeStyle='#000';g.strokeText(RN(e.nick),e.x,e.y+12);g.fillStyle=e.me?'#bfe0ff':'#ffc9c0';g.fillText(RN(e.nick),e.x,e.y+12);}
+  g.font='bold 10px Galmuri11, sans-serif';g.textAlign='center';g.lineWidth=3;g.strokeStyle='#000';g.strokeText(RN(e.nick),e.x,e.y+12);g.fillStyle=e.me?'#bfe0ff':'#ffc9c0';g.fillText(RN(e.nick),e.x,e.y+12);sayDraw(g,e);}
  function hudU(){const A=F.A,B=F.B;$('arHm').style.width=(100*A.hp/A.max)+'%';$('arHf').style.width=(100*B.hp/B.max)+'%';
   $('arHmT').textContent=fmt(Math.ceil(A.hp))+' / '+fmt(Math.round(A.max));$('arHfT').textContent=fmt(Math.ceil(B.hp))+' / '+fmt(Math.round(B.max));
   $('arTm').textContent=Math.max(0,Math.ceil(TIME-Math.max(0,F.t)));$('arTm').classList.toggle('low',TIME-F.t<10);
   $('arPotN').textContent=A.pot;$('arPot').disabled=A.pot<=0;
   $('arSks').querySelectorAll('button').forEach(b=>{const id=A.s.qs[+b.dataset.k],s=SKBY[id],left=(A.cd[id]||0)-F.t,tot=s.cd*(1-Math.min(40,A.st.cdr||0)/100);
    b.querySelector('i').style.height=left>0?(100*left/tot)+'%':'0';b.classList.toggle('far',!canCast(A,B,id)&&!['buff','heal'].includes(s.t));});}
- async function finish(win,timeup){if(!F||F.end)return;F.end=1;F.endT=2;F.win=win;const o=F.o,dur=Math.max(0,F.t);
+ async function finish(win,timeup,why){if(!F||F.end)return;F.end=1;F.endT=2;F.win=win;const o=F.o,dur=Math.max(0,F.t);
   if(timeup)msg(T('timeup'),2.2);
+  if(F.live){if(!win&&!timeup&&!why)dSend({t:'dead'});liveEnd(win,why);return;}
   const sc0=(ME&&ME.score)||1000;let r={delta:0};try{r=await API.result({opp:o.id,npc:o.npc?{score:o.score,cp:o.snap.cp,lv:o.snap.lv,cls:o.snap.cls}:null,win,dur:Math.round(dur*10)/10,rev:o.rev||0});}catch(e){err(e);}
   if(r&&r.me)ME=Object.assign(ME||{},r.me);
   let dia=0;const s=day();if(win&&(s.dia|0)<WIN_DIA_MAX){dia=Math.min(WIN_DIA,WIN_DIA_MAX-(s.dia|0));s.dia=(s.dia|0)+dia;DB.dia107=(DB.dia107|0)+dia;try{saveDB();}catch(e){}try{refreshSide();}catch(e){}}
@@ -490,7 +497,197 @@
  function closeFight(){gfxEnd();F=null;ov.style.display='none';joy.id=null;joy.x=joy.y=0;OPPS=null;RANK=null;LOG=null;pan.style.display='flex';draw();load();}
  // 게임 돌리는 고리: 결투장 켜져 있으면 세계는 멈추고 결투장만 돌려요
  {const _lp=loop;let lt=0;loop=function(t){if(F){const dt=Math.min(.05,(t-(lt||t))/1000);lt=t;try{step(dt);render();hudU();}catch(e){console.error(e);}requestAnimationFrame(loop);return;}lt=0;_lp(t);};}
- window.AR142={snap,API,MOCK,PV,wkKey,tierI,trainees,get F(){return F;},startFight,step,think};
+ // ---- 실시간 결투 글 (17개 언어) ----
+ const DL={
+ ko:{tab:'⚔ 실시간',info:'지금 접속한 기사와 바로 1:1 결투해요. 점수·도전 횟수·다이아와 상관없는 친선 결투예요.',make:'⚔ 방 만들기',rooms:'열린 결투방',none:'지금 열린 방이 없어요. 방을 만들면 접속한 기사들에게 알림이 가요.',join:'참가',conn:'결투 서버에 연결하는 중…',off:'결투 서버에 연결하지 못했어요. 잠시 뒤 다시 해 주세요',busy:'지금은 결투 서버가 붐벼요. 잠시 뒤 다시 해 주세요',ban:'{n}님이 결투 상대를 찾아요',banS:'Lv.{l} {c} · 실시간 1:1 결투',mute:'오늘은 그만 보기',full:'이미 다른 기사가 참가했어요',fullB:'한발 늦었어요! 방을 직접 만들거나 다른 방을 찾아보세요.',find:'다른 방 찾기',roomT:'{n}님의 결투방',friendly:'친선 결투 · 점수·다이아 변화 없음',waitO:'상대를 기다리는 중…',waitN:'접속한 기사들에게 알림을 보냈어요',close:'방 닫기',ready:'준비',unready:'준비 취소',rdy:'준비 완료',notRdy:'준비 중',leave:'나가기',me:'나',inM:'{n}님이 들어왔어요',outM:'{n}님이 나갔어요',quick:'정해진 말 · 누르면 바로 보내요',gone:'상대가 나가서 결투가 끝났어요',lost:'연결이 끊겼어요',exp:'아무도 들어오지 않아 방을 닫았어요',again:'방으로 돌아가기',host:'방장',waitS:'{s}초 뒤에 다시 방을 만들 수 있어요',bothR:'둘 다 준비하면 바로 시작해요',
+  p:['안녕하세요!','한 판 해요!','잘 부탁해요!','준비됐어요','잠깐만요','덤벼라!','좋은 승부였어요','한 판 더!','고마워요!','다음에 또 봐요']},
+ en:{tab:'⚔ Live',info:'Duel a knight who is online right now, 1 on 1. Friendly match: no effect on score, challenges or diamonds.',make:'⚔ Create room',rooms:'Open duel rooms',none:'No open rooms right now. Create one and online knights will be notified.',join:'Join',conn:'Connecting to the duel server…',off:'Could not connect to the duel server. Please try again later',busy:'The duel server is busy right now. Please try again later',ban:'{n} is looking for a duel',banS:'Lv.{l} {c} · Live 1v1 duel',mute:'Hide for today',full:'Another knight already joined',fullB:'Just missed it! Create your own room or find another one.',find:'Find another room',roomT:'{n}\'s duel room',friendly:'Friendly duel · No score or diamond change',waitO:'Waiting for an opponent…',waitN:'Online knights have been notified',close:'Close room',ready:'Ready',unready:'Cancel ready',rdy:'Ready',notRdy:'Not ready',leave:'Leave',me:'Me',inM:'{n} joined',outM:'{n} left',quick:'Quick chat · Tap to send',gone:'Your opponent left. The duel is over',lost:'Connection lost',exp:'No one joined, so the room was closed',again:'Back to room',host:'Host',waitS:'You can create a room again in {s}s',bothR:'Starts as soon as both are ready',
+  p:['Hello!','Let\'s duel!','Good luck!','I\'m ready','Wait a sec','Bring it on!','Good game!','One more!','Thanks!','See you!']},
+ ja:{tab:'⚔ リアルタイム',info:'今オンラインの騎士とすぐに1対1で決闘します。スコア・挑戦回数・ダイヤに影響しない親善試合です。',make:'⚔ 部屋を作る',rooms:'開いている決闘部屋',none:'今開いている部屋はありません。部屋を作るとオンラインの騎士に通知が届きます。',join:'参加',conn:'決闘サーバーに接続中…',off:'決闘サーバーに接続できませんでした。しばらくしてからもう一度お試しください',busy:'決闘サーバーが混み合っています。しばらくしてからもう一度お試しください',ban:'{n}さんが決闘相手を探しています',banS:'Lv.{l} {c} · リアルタイム1対1決闘',mute:'今日は表示しない',full:'すでに別の騎士が参加しました',fullB:'一足遅かった！自分で部屋を作るか、別の部屋を探してください。',find:'別の部屋を探す',roomT:'{n}さんの決闘部屋',friendly:'親善試合 · スコア・ダイヤの変化なし',waitO:'相手を待っています…',waitN:'オンラインの騎士に通知しました',close:'部屋を閉じる',ready:'準備',unready:'準備取消',rdy:'準備完了',notRdy:'準備中',leave:'退出',me:'自分',inM:'{n}さんが入室しました',outM:'{n}さんが退出しました',quick:'定型文 · タップで送信',gone:'相手が退出したため決闘は終了しました',lost:'接続が切れました',exp:'誰も入らなかったので部屋を閉じました',again:'部屋に戻る',host:'ホスト',waitS:'{s}秒後にまた部屋を作れます',bothR:'二人とも準備するとすぐ始まります',
+  p:['こんにちは！','一戦やろう！','よろしく！','準備OK','ちょっと待って','かかってこい！','いい勝負だった！','もう一戦！','ありがとう！','またね！']},
+ 'zh-TW':{tab:'⚔ 即時',info:'和現在在線的騎士立刻 1 對 1 決鬥。這是友誼賽，不影響分數、挑戰次數和鑽石。',make:'⚔ 建立房間',rooms:'開放中的決鬥房',none:'現在沒有開放的房間。建立房間後，在線騎士會收到通知。',join:'參加',conn:'正在連線決鬥伺服器…',off:'無法連線決鬥伺服器，請稍後再試',busy:'決鬥伺服器現在很忙，請稍後再試',ban:'{n} 正在尋找決鬥對手',banS:'Lv.{l} {c} · 即時 1 對 1 決鬥',mute:'今天不再顯示',full:'已經有其他騎士參加了',fullB:'慢了一步！自己建立房間或找其他房間吧。',find:'找其他房間',roomT:'{n} 的決鬥房',friendly:'友誼賽 · 分數和鑽石不變',waitO:'等待對手中…',waitN:'已通知在線的騎士',close:'關閉房間',ready:'準備',unready:'取消準備',rdy:'已準備',notRdy:'準備中',leave:'離開',me:'我',inM:'{n} 進入了房間',outM:'{n} 離開了',quick:'快捷訊息 · 點一下就送出',gone:'對手離開了，決鬥結束',lost:'連線中斷',exp:'沒有人加入，房間已關閉',again:'回到房間',host:'房主',waitS:'{s} 秒後可以再建立房間',bothR:'雙方都準備好就立刻開始',
+  p:['你好！','來一場吧！','請多指教！','我準備好了','等我一下','放馬過來！','打得好！','再來一場！','謝謝！','下次見！']},
+ 'zh-HK':{tab:'⚔ 即時',info:'同而家在線嘅騎士即刻 1 對 1 決鬥。呢個係友誼賽，唔影響分數、挑戰次數同鑽石。',make:'⚔ 開房',rooms:'開放緊嘅決鬥房',none:'而家冇開放嘅房。開房之後，在線騎士會收到通知。',join:'參加',conn:'連線緊決鬥伺服器…',off:'連唔到決鬥伺服器，請遲啲再試',busy:'決鬥伺服器而家好忙，請遲啲再試',ban:'{n} 搵緊決鬥對手',banS:'Lv.{l} {c} · 即時 1 對 1 決鬥',mute:'今日唔再顯示',full:'已經有其他騎士參加咗',fullB:'遲咗一步！自己開房或者搵第二間房啦。',find:'搵第二間房',roomT:'{n} 嘅決鬥房',friendly:'友誼賽 · 分數同鑽石唔變',waitO:'等緊對手…',waitN:'已經通知咗在線騎士',close:'關房',ready:'準備',unready:'取消準備',rdy:'準備好',notRdy:'準備緊',leave:'離開',me:'我',inM:'{n} 入咗房',outM:'{n} 走咗',quick:'快捷訊息 · 㩒一下就送出',gone:'對手走咗，決鬥完咗',lost:'斷咗線',exp:'冇人加入，房已經關咗',again:'返去房間',host:'房主',waitS:'{s} 秒後可以再開房',bothR:'兩邊都準備好就即刻開始',
+  p:['你好！','嚟一場！','多多指教！','我準備好','等等我','放馬過嚟！','打得好！','再嚟一場！','多謝！','下次見！']},
+ es:{tab:'⚔ En vivo',info:'Lucha 1 contra 1 con un caballero conectado ahora mismo. Es amistoso: no cambia puntos, desafíos ni diamantes.',make:'⚔ Crear sala',rooms:'Salas de duelo abiertas',none:'No hay salas abiertas. Crea una y se avisará a los caballeros conectados.',join:'Unirse',conn:'Conectando al servidor de duelos…',off:'No se pudo conectar al servidor de duelos. Inténtalo más tarde',busy:'El servidor de duelos está ocupado. Inténtalo más tarde',ban:'{n} busca rival para un duelo',banS:'Nv.{l} {c} · Duelo 1 vs 1 en vivo',mute:'No mostrar hoy',full:'Otro caballero ya se unió',fullB:'¡Por poco! Crea tu propia sala o busca otra.',find:'Buscar otra sala',roomT:'Sala de duelo de {n}',friendly:'Duelo amistoso · Sin cambios de puntos ni diamantes',waitO:'Esperando rival…',waitN:'Se avisó a los caballeros conectados',close:'Cerrar sala',ready:'Listo',unready:'Cancelar',rdy:'Listo',notRdy:'Preparando',leave:'Salir',me:'Yo',inM:'{n} entró',outM:'{n} salió',quick:'Frases rápidas · Toca para enviar',gone:'Tu rival se fue. El duelo terminó',lost:'Se perdió la conexión',exp:'Nadie entró, así que la sala se cerró',again:'Volver a la sala',host:'Anfitrión',waitS:'Podrás crear otra sala en {s} s',bothR:'Empieza en cuanto los dos estén listos',
+  p:['¡Hola!','¡A luchar!','¡Suerte!','Estoy listo','Un momento','¡Ven aquí!','¡Buena pelea!','¡Otra!','¡Gracias!','¡Hasta luego!']},
+ pt:{tab:'⚔ Ao vivo',info:'Duele 1 contra 1 com um cavaleiro online agora. É amistoso: não muda pontos, desafios nem diamantes.',make:'⚔ Criar sala',rooms:'Salas de duelo abertas',none:'Nenhuma sala aberta agora. Crie uma e os cavaleiros online serão avisados.',join:'Entrar',conn:'Conectando ao servidor de duelos…',off:'Não foi possível conectar ao servidor de duelos. Tente mais tarde',busy:'O servidor de duelos está cheio. Tente mais tarde',ban:'{n} procura um oponente para duelar',banS:'Nv.{l} {c} · Duelo 1x1 ao vivo',mute:'Não mostrar hoje',full:'Outro cavaleiro já entrou',fullB:'Quase! Crie sua própria sala ou procure outra.',find:'Procurar outra sala',roomT:'Sala de duelo de {n}',friendly:'Duelo amistoso · Sem mudança de pontos ou diamantes',waitO:'Esperando oponente…',waitN:'Os cavaleiros online foram avisados',close:'Fechar sala',ready:'Pronto',unready:'Cancelar',rdy:'Pronto',notRdy:'Preparando',leave:'Sair',me:'Eu',inM:'{n} entrou',outM:'{n} saiu',quick:'Frases rápidas · Toque para enviar',gone:'Seu oponente saiu. O duelo acabou',lost:'Conexão perdida',exp:'Ninguém entrou, então a sala foi fechada',again:'Voltar à sala',host:'Anfitrião',waitS:'Você pode criar outra sala em {s} s',bothR:'Começa assim que os dois estiverem prontos',
+  p:['Olá!','Vamos duelar!','Boa sorte!','Estou pronto','Só um momento','Pode vir!','Boa luta!','Mais uma!','Obrigado!','Até mais!']},
+ de:{tab:'⚔ Live',info:'Duelliere dich sofort 1 gegen 1 mit einem Ritter, der gerade online ist. Freundschaftsduell: keine Auswirkung auf Punkte, Herausforderungen oder Diamanten.',make:'⚔ Raum erstellen',rooms:'Offene Duellräume',none:'Gerade ist kein Raum offen. Erstelle einen, dann werden Ritter online benachrichtigt.',join:'Beitreten',conn:'Verbinde mit dem Duellserver…',off:'Keine Verbindung zum Duellserver. Bitte später erneut versuchen',busy:'Der Duellserver ist gerade ausgelastet. Bitte später erneut versuchen',ban:'{n} sucht einen Duellgegner',banS:'Lv.{l} {c} · Live-Duell 1 gegen 1',mute:'Heute nicht mehr zeigen',full:'Ein anderer Ritter ist schon beigetreten',fullB:'Knapp verpasst! Erstelle selbst einen Raum oder suche einen anderen.',find:'Anderen Raum suchen',roomT:'Duellraum von {n}',friendly:'Freundschaftsduell · Punkte und Diamanten bleiben gleich',waitO:'Warte auf einen Gegner…',waitN:'Ritter online wurden benachrichtigt',close:'Raum schließen',ready:'Bereit',unready:'Abbrechen',rdy:'Bereit',notRdy:'Nicht bereit',leave:'Verlassen',me:'Ich',inM:'{n} ist beigetreten',outM:'{n} ist gegangen',quick:'Schnellchat · Tippen zum Senden',gone:'Dein Gegner ist gegangen. Das Duell ist vorbei',lost:'Verbindung verloren',exp:'Niemand ist beigetreten, der Raum wurde geschlossen',again:'Zurück zum Raum',host:'Gastgeber',waitS:'Neuer Raum in {s} s möglich',bothR:'Startet, sobald beide bereit sind',
+  p:['Hallo!','Auf ins Duell!','Viel Glück!','Ich bin bereit','Moment mal','Komm nur!','Gutes Spiel!','Noch eine Runde!','Danke!','Bis bald!']},
+ fr:{tab:'⚔ En direct',info:'Affronte tout de suite en 1 contre 1 un chevalier connecté. Duel amical : aucun effet sur les points, les défis ou les diamants.',make:'⚔ Créer un salon',rooms:'Salons de duel ouverts',none:'Aucun salon ouvert pour l\'instant. Crées-en un et les chevaliers connectés seront prévenus.',join:'Rejoindre',conn:'Connexion au serveur de duel…',off:'Impossible de joindre le serveur de duel. Réessaie plus tard',busy:'Le serveur de duel est occupé. Réessaie plus tard',ban:'{n} cherche un adversaire en duel',banS:'Niv.{l} {c} · Duel 1 contre 1 en direct',mute:'Ne plus afficher aujourd\'hui',full:'Un autre chevalier a déjà rejoint',fullB:'Raté de peu ! Crée ton propre salon ou cherches-en un autre.',find:'Chercher un autre salon',roomT:'Salon de duel de {n}',friendly:'Duel amical · Points et diamants inchangés',waitO:'En attente d\'un adversaire…',waitN:'Les chevaliers connectés ont été prévenus',close:'Fermer le salon',ready:'Prêt',unready:'Annuler',rdy:'Prêt',notRdy:'Pas prêt',leave:'Quitter',me:'Moi',inM:'{n} est entré',outM:'{n} est parti',quick:'Messages rapides · Touche pour envoyer',gone:'Ton adversaire est parti. Le duel est terminé',lost:'Connexion perdue',exp:'Personne n\'est venu, le salon a été fermé',again:'Retour au salon',host:'Hôte',waitS:'Nouveau salon possible dans {s} s',bothR:'Commence dès que les deux sont prêts',
+  p:['Salut !','En garde !','Bonne chance !','Je suis prêt','Une seconde','Viens te battre !','Beau combat !','Encore une !','Merci !','À plus !']},
+ it:{tab:'⚔ Dal vivo',info:'Sfida subito 1 contro 1 un cavaliere online adesso. È un duello amichevole: nessun effetto su punti, sfide o diamanti.',make:'⚔ Crea stanza',rooms:'Stanze di duello aperte',none:'Nessuna stanza aperta ora. Creane una e i cavalieri online riceveranno un avviso.',join:'Entra',conn:'Connessione al server dei duelli…',off:'Impossibile connettersi al server dei duelli. Riprova più tardi',busy:'Il server dei duelli è occupato. Riprova più tardi',ban:'{n} cerca un avversario per un duello',banS:'Lv.{l} {c} · Duello 1 contro 1 dal vivo',mute:'Non mostrare oggi',full:'Un altro cavaliere è già entrato',fullB:'Per un soffio! Crea la tua stanza o cercane un\'altra.',find:'Cerca un\'altra stanza',roomT:'Stanza di duello di {n}',friendly:'Duello amichevole · Punti e diamanti invariati',waitO:'In attesa di un avversario…',waitN:'I cavalieri online sono stati avvisati',close:'Chiudi stanza',ready:'Pronto',unready:'Annulla',rdy:'Pronto',notRdy:'Non pronto',leave:'Esci',me:'Io',inM:'{n} è entrato',outM:'{n} è uscito',quick:'Frasi rapide · Tocca per inviare',gone:'L\'avversario è uscito. Il duello è finito',lost:'Connessione persa',exp:'Nessuno è entrato, la stanza è stata chiusa',again:'Torna alla stanza',host:'Host',waitS:'Potrai creare un\'altra stanza tra {s} s',bothR:'Si parte appena siete pronti entrambi',
+  p:['Ciao!','Sfidiamoci!','Buona fortuna!','Sono pronto','Un attimo','Fatti sotto!','Bella sfida!','Un\'altra!','Grazie!','Alla prossima!']},
+ ru:{tab:'⚔ Онлайн',info:'Сразитесь 1 на 1 с рыцарем, который сейчас в сети. Дружеский бой: очки, попытки и алмазы не меняются.',make:'⚔ Создать комнату',rooms:'Открытые комнаты',none:'Открытых комнат пока нет. Создайте свою — рыцари в сети получат уведомление.',join:'Войти',conn:'Подключение к серверу дуэлей…',off:'Не удалось подключиться к серверу дуэлей. Попробуйте позже',busy:'Сервер дуэлей сейчас перегружен. Попробуйте позже',ban:'{n} ищет соперника для дуэли',banS:'Ур.{l} {c} · Дуэль 1 на 1 онлайн',mute:'Не показывать сегодня',full:'Другой рыцарь уже вошёл',fullB:'Чуть-чуть не успели! Создайте свою комнату или найдите другую.',find:'Найти другую комнату',roomT:'Комната дуэли: {n}',friendly:'Дружеская дуэль · Очки и алмазы не меняются',waitO:'Ждём соперника…',waitN:'Рыцари в сети получили уведомление',close:'Закрыть комнату',ready:'Готов',unready:'Отмена',rdy:'Готов',notRdy:'Не готов',leave:'Выйти',me:'Я',inM:'{n} вошёл',outM:'{n} вышел',quick:'Быстрые фразы · Нажмите, чтобы отправить',gone:'Соперник вышел. Дуэль окончена',lost:'Соединение потеряно',exp:'Никто не вошёл, комната закрыта',again:'Вернуться в комнату',host:'Хозяин',waitS:'Новую комнату можно создать через {s} с',bothR:'Бой начнётся, когда оба будут готовы',
+  p:['Привет!','Сразимся!','Удачи!','Я готов','Секунду','Нападай!','Хороший бой!','Ещё раз!','Спасибо!','До встречи!']},
+ tr:{tab:'⚔ Canlı',info:'Şu an çevrimiçi bir şövalyeyle hemen 1\'e 1 düello yap. Dostluk maçıdır: puan, meydan okuma hakkı ve elmas değişmez.',make:'⚔ Oda kur',rooms:'Açık düello odaları',none:'Şu an açık oda yok. Oda kurarsan çevrimiçi şövalyelere bildirim gider.',join:'Katıl',conn:'Düello sunucusuna bağlanılıyor…',off:'Düello sunucusuna bağlanılamadı. Lütfen sonra tekrar dene',busy:'Düello sunucusu şu an yoğun. Lütfen sonra tekrar dene',ban:'{n} düello rakibi arıyor',banS:'Sv.{l} {c} · Canlı 1\'e 1 düello',mute:'Bugün gösterme',full:'Başka bir şövalye çoktan katıldı',fullB:'Kıl payı kaçırdın! Kendi odanı kur ya da başka oda bul.',find:'Başka oda bul',roomT:'{n} adlı oyuncunun düello odası',friendly:'Dostluk düellosu · Puan ve elmas değişmez',waitO:'Rakip bekleniyor…',waitN:'Çevrimiçi şövalyelere bildirim gönderildi',close:'Odayı kapat',ready:'Hazır',unready:'İptal',rdy:'Hazır',notRdy:'Hazır değil',leave:'Çık',me:'Ben',inM:'{n} katıldı',outM:'{n} ayrıldı',quick:'Hazır mesajlar · Göndermek için dokun',gone:'Rakibin ayrıldı. Düello bitti',lost:'Bağlantı koptu',exp:'Kimse katılmadığı için oda kapandı',again:'Odaya dön',host:'Oda sahibi',waitS:'{s} sn sonra yeniden oda kurabilirsin',bothR:'İkiniz de hazır olunca hemen başlar',
+  p:['Merhaba!','Hadi düello!','Bol şans!','Hazırım','Bir saniye','Gel bakalım!','İyi maçtı!','Bir daha!','Teşekkürler!','Görüşürüz!']},
+ id:{tab:'⚔ Langsung',info:'Duel 1 lawan 1 sekarang juga dengan ksatria yang sedang online. Ini duel persahabatan: skor, jatah tantangan, dan berlian tidak berubah.',make:'⚔ Buat ruang',rooms:'Ruang duel terbuka',none:'Belum ada ruang terbuka. Buat ruang dan ksatria yang online akan diberi tahu.',join:'Gabung',conn:'Menghubungkan ke server duel…',off:'Tidak bisa terhubung ke server duel. Coba lagi nanti',busy:'Server duel sedang ramai. Coba lagi nanti',ban:'{n} sedang mencari lawan duel',banS:'Lv.{l} {c} · Duel 1 lawan 1 langsung',mute:'Jangan tampilkan hari ini',full:'Ksatria lain sudah bergabung',fullB:'Sedikit terlambat! Buat ruangmu sendiri atau cari ruang lain.',find:'Cari ruang lain',roomT:'Ruang duel {n}',friendly:'Duel persahabatan · Skor dan berlian tetap',waitO:'Menunggu lawan…',waitN:'Ksatria yang online sudah diberi tahu',close:'Tutup ruang',ready:'Siap',unready:'Batal siap',rdy:'Siap',notRdy:'Belum siap',leave:'Keluar',me:'Aku',inM:'{n} bergabung',outM:'{n} keluar',quick:'Pesan cepat · Ketuk untuk kirim',gone:'Lawan keluar. Duel selesai',lost:'Koneksi terputus',exp:'Tidak ada yang bergabung, ruang ditutup',again:'Kembali ke ruang',host:'Tuan rumah',waitS:'Bisa membuat ruang lagi dalam {s} dtk',bothR:'Langsung mulai saat keduanya siap',
+  p:['Halo!','Ayo duel!','Semoga beruntung!','Aku siap','Tunggu sebentar','Maju sini!','Pertarungan bagus!','Sekali lagi!','Terima kasih!','Sampai jumpa!']},
+ th:{tab:'⚔ เรียลไทม์',info:'ดวลตัวต่อตัวกับอัศวินที่ออนไลน์อยู่ตอนนี้ได้ทันที เป็นการดวลมิตรภาพ ไม่มีผลกับคะแนน จำนวนท้าดวล และเพชร',make:'⚔ สร้างห้อง',rooms:'ห้องดวลที่เปิดอยู่',none:'ตอนนี้ยังไม่มีห้องเปิด สร้างห้องแล้วอัศวินที่ออนไลน์จะได้รับแจ้งเตือน',join:'เข้าร่วม',conn:'กำลังเชื่อมต่อเซิร์ฟเวอร์ดวล…',off:'เชื่อมต่อเซิร์ฟเวอร์ดวลไม่ได้ ลองใหม่อีกครั้งภายหลัง',busy:'เซิร์ฟเวอร์ดวลกำลังยุ่ง ลองใหม่อีกครั้งภายหลัง',ban:'{n} กำลังหาคู่ดวล',banS:'Lv.{l} {c} · ดวล 1 ต่อ 1 แบบเรียลไทม์',mute:'ไม่ต้องแสดงวันนี้',full:'มีอัศวินคนอื่นเข้าร่วมแล้ว',fullB:'ช้าไปนิดเดียว! สร้างห้องเองหรือหาห้องอื่นดูนะ',find:'หาห้องอื่น',roomT:'ห้องดวลของ {n}',friendly:'ดวลมิตรภาพ · คะแนนและเพชรไม่เปลี่ยน',waitO:'กำลังรอคู่ดวล…',waitN:'แจ้งเตือนอัศวินที่ออนไลน์แล้ว',close:'ปิดห้อง',ready:'พร้อม',unready:'ยกเลิก',rdy:'พร้อมแล้ว',notRdy:'ยังไม่พร้อม',leave:'ออก',me:'ฉัน',inM:'{n} เข้ามาแล้ว',outM:'{n} ออกไปแล้ว',quick:'ข้อความด่วน · แตะเพื่อส่ง',gone:'คู่ดวลออกไปแล้ว การดวลจบลง',lost:'การเชื่อมต่อขาดหาย',exp:'ไม่มีใครเข้ามา จึงปิดห้องแล้ว',again:'กลับไปที่ห้อง',host:'เจ้าของห้อง',waitS:'สร้างห้องใหม่ได้ในอีก {s} วินาที',bothR:'เริ่มทันทีเมื่อทั้งสองฝ่ายพร้อม',
+  p:['สวัสดี!','มาดวลกัน!','โชคดีนะ!','พร้อมแล้ว','รอแป๊บนึง','เข้ามาเลย!','สู้ได้ดีมาก!','อีกรอบ!','ขอบคุณ!','แล้วเจอกัน!']},
+ vi:{tab:'⚔ Trực tiếp',info:'Đấu tay đôi ngay với hiệp sĩ đang trực tuyến. Đây là trận giao hữu: không ảnh hưởng điểm, lượt khiêu chiến hay kim cương.',make:'⚔ Tạo phòng',rooms:'Phòng đấu đang mở',none:'Hiện chưa có phòng nào. Tạo phòng để báo cho các hiệp sĩ đang trực tuyến.',join:'Tham gia',conn:'Đang kết nối máy chủ đấu…',off:'Không kết nối được máy chủ đấu. Vui lòng thử lại sau',busy:'Máy chủ đấu đang đông. Vui lòng thử lại sau',ban:'{n} đang tìm đối thủ đấu tay đôi',banS:'Lv.{l} {c} · Đấu 1 đối 1 trực tiếp',mute:'Hôm nay không hiện nữa',full:'Đã có hiệp sĩ khác tham gia',fullB:'Chậm mất một chút! Hãy tự tạo phòng hoặc tìm phòng khác.',find:'Tìm phòng khác',roomT:'Phòng đấu của {n}',friendly:'Đấu giao hữu · Điểm và kim cương không đổi',waitO:'Đang chờ đối thủ…',waitN:'Đã báo cho các hiệp sĩ đang trực tuyến',close:'Đóng phòng',ready:'Sẵn sàng',unready:'Hủy',rdy:'Sẵn sàng',notRdy:'Chưa sẵn sàng',leave:'Rời đi',me:'Tôi',inM:'{n} đã vào',outM:'{n} đã rời đi',quick:'Câu nhanh · Chạm để gửi',gone:'Đối thủ đã rời đi. Trận đấu kết thúc',lost:'Mất kết nối',exp:'Không ai vào nên phòng đã đóng',again:'Về phòng',host:'Chủ phòng',waitS:'Có thể tạo phòng lại sau {s} giây',bothR:'Bắt đầu ngay khi cả hai sẵn sàng',
+  p:['Xin chào!','Đấu nào!','Chúc may mắn!','Tôi sẵn sàng','Chờ chút','Lại đây!','Trận hay lắm!','Thêm trận nữa!','Cảm ơn!','Hẹn gặp lại!']},
+ pl:{tab:'⚔ Na żywo',info:'Stocz pojedynek 1 na 1 z rycerzem, który jest teraz online. To pojedynek towarzyski: punkty, wyzwania i diamenty się nie zmieniają.',make:'⚔ Utwórz pokój',rooms:'Otwarte pokoje pojedynków',none:'Nie ma teraz otwartych pokoi. Utwórz pokój, a rycerze online dostaną powiadomienie.',join:'Dołącz',conn:'Łączenie z serwerem pojedynków…',off:'Nie udało się połączyć z serwerem pojedynków. Spróbuj później',busy:'Serwer pojedynków jest teraz zajęty. Spróbuj później',ban:'{n} szuka przeciwnika do pojedynku',banS:'Poz.{l} {c} · Pojedynek 1 na 1 na żywo',mute:'Nie pokazuj dzisiaj',full:'Inny rycerz już dołączył',fullB:'O włos! Utwórz własny pokój albo znajdź inny.',find:'Znajdź inny pokój',roomT:'Pokój pojedynku: {n}',friendly:'Pojedynek towarzyski · Bez zmian punktów i diamentów',waitO:'Czekam na przeciwnika…',waitN:'Rycerze online dostali powiadomienie',close:'Zamknij pokój',ready:'Gotowy',unready:'Anuluj',rdy:'Gotowy',notRdy:'Nie gotowy',leave:'Wyjdź',me:'Ja',inM:'{n} dołączył',outM:'{n} wyszedł',quick:'Szybkie wiadomości · Dotknij, aby wysłać',gone:'Przeciwnik wyszedł. Pojedynek zakończony',lost:'Utracono połączenie',exp:'Nikt nie dołączył, pokój został zamknięty',again:'Wróć do pokoju',host:'Gospodarz',waitS:'Nowy pokój za {s} s',bothR:'Start, gdy obaj będą gotowi',
+  p:['Cześć!','Do walki!','Powodzenia!','Jestem gotowy','Chwileczkę','Dawaj!','Dobra walka!','Jeszcze raz!','Dzięki!','Na razie!']},
+ nl:{tab:'⚔ Live',info:'Duelleer meteen 1 tegen 1 met een ridder die nu online is. Vriendschappelijk: geen invloed op score, uitdagingen of diamanten.',make:'⚔ Kamer maken',rooms:'Open duelkamers',none:'Er zijn nu geen open kamers. Maak er een en ridders die online zijn krijgen een melding.',join:'Meedoen',conn:'Verbinden met de duelserver…',off:'Kan geen verbinding maken met de duelserver. Probeer het later opnieuw',busy:'De duelserver is nu druk. Probeer het later opnieuw',ban:'{n} zoekt een duelpartner',banS:'Lv.{l} {c} · Live duel 1 tegen 1',mute:'Vandaag niet meer tonen',full:'Een andere ridder doet al mee',fullB:'Net te laat! Maak zelf een kamer of zoek een andere.',find:'Andere kamer zoeken',roomT:'Duelkamer van {n}',friendly:'Vriendschappelijk duel · Score en diamanten blijven gelijk',waitO:'Wachten op een tegenstander…',waitN:'Ridders die online zijn kregen een melding',close:'Kamer sluiten',ready:'Klaar',unready:'Annuleren',rdy:'Klaar',notRdy:'Niet klaar',leave:'Verlaten',me:'Ik',inM:'{n} doet mee',outM:'{n} is weg',quick:'Snelle berichten · Tik om te sturen',gone:'Je tegenstander is weg. Het duel is voorbij',lost:'Verbinding verbroken',exp:'Niemand deed mee, de kamer is gesloten',again:'Terug naar kamer',host:'Gastheer',waitS:'Over {s} s kun je weer een kamer maken',bothR:'Begint zodra jullie allebei klaar zijn',
+  p:['Hallo!','Duel?','Succes!','Ik ben klaar','Even wachten','Kom maar op!','Goed gespeeld!','Nog een keer!','Bedankt!','Tot ziens!']}
+ };
+ const EMO=['👍','😄','😎','😭','😡','🙏','🔥','💪'];
+ const DT=(k,o)=>{const L=DL[LG()]||DL.en;let s=(L[k]!=null?L[k]:(DL.en[k]!=null?DL.en[k]:DL.ko[k]))||k;if(o)for(const x in o)s=s.split('{'+x+'}').join(o[x]);return s;};
+ const PHR=i=>i>=20?(EMO[i-20]||''):((DL[LG()]||DL.en).p[i]||DL.en.p[i]||'');
+ // ======================= 실시간 결투 (같이하기) — 사용자 2026-12-10 =======================
+ // - 누가 방을 만들면, 접속해 있는 다른 기사(레벨 15 이상) 화면 위에 "○○님이 결투 상대를 찾아요 [참가]" 가 8초 떠요.
+ // - [참가] → 바로 그 방으로. 늦게 누른 사람은 '이미 다른 기사가 참가했어요' + [방 만들기]/[다른 방 찾기].
+ // - 방과 결투 중에는 '정해진 말·이모지'만 보낼 수 있어요(번호만 오가고, 받는 쪽 언어로 보여요).
+ // - 친선 결투: 점수·도전 횟수·다이아와 상관없어요. 서버는 server/arena-worker/src/duel.js (무료 한도 막는 장치 포함).
+ // - 싸움 맞추기: 내 캐릭터는 내 기기가 움직이고, 상대는 받은 위치로 따라가요. 맞힌 쪽이 피해를 계산해서 보내고,
+ //   각자 자기 체력의 주인이에요(0이 되면 'dead'). 시간 끝은 방장이 판정해서 'end' 를 보내요.
+ const DUEL_URL=ARENA_URL?ARENA_URL.replace(/^http/,'ws')+'/duel':'';
+ const D={ws:null,on:0,room:null,role:null,opp:null,os:null,rooms:[],rdy:0,ordy:0,log:[],tries:0,next:0,busy:0,wait:0,ban:null,banT:null};
+ const dOk=()=>!!(DUEL_URL&&P&&(P.lv|0)>=OPEN_LV);
+ const dMuted=()=>!!(DB.ar142&&DB.ar142.dmute===dkey127());
+ function dSend(o){if(D.ws&&D.ws.readyState===1){try{D.ws.send(JSON.stringify(o));}catch(e){}}}
+ function dHi(){dSend({t:'hi',nick:(DB.ar142&&DB.ar142.nick)||'',lv:P.lv|0,cls:P.cls,cp:combatPower(),lang:LG()});}
+ function dConnect(force){if(!dOk()||document.hidden)return;if(D.ws&&D.ws.readyState<2)return;if(!force&&dMuted())return;
+  const now=Date.now();if(!force&&now<D.next)return;D.tries++;D.next=now+Math.min(300000,4000*Math.pow(2,Math.min(6,D.tries)));
+  let ws;try{dev();ws=new WebSocket(DUEL_URL+'?dev='+DB.dev142);}catch(e){return;}D.ws=ws;D.busy=0;
+  ws.onopen=()=>{D.tries=0;D.on=1;dHi();dDraw();};
+  ws.onmessage=e=>{let m;try{m=JSON.parse(e.data);}catch(x){return;}try{dMsg(m);}catch(x){console.error(x);}};
+  ws.onclose=()=>{if(D.ws!==ws)return;D.ws=null;D.on=0;dLost();};ws.onerror=()=>{};}
+ function dClose(){const w=D.ws;D.ws=null;D.on=0;if(w)try{w.close();}catch(e){}dLost();}
+ function dLost(){D.rooms=[];banHide();
+  if(F&&F.live&&!F.end){msg(DT('lost'),2.2);finish(false,0,'lost');}
+  if(D.room||D.wait){D.room=null;D.wait=0;roomHide();toast(DT('lost'),'w');}
+  dDraw();}
+ // 앱을 내리면 끊고(방·결투도 끝), 다시 열면 이어요
+ addEventListener('visibilitychange',()=>{if(document.hidden){if(D.ws)dClose();}else setTimeout(()=>dConnect(),800);});
+ {const _sg2=startGame;startGame=function(){const r=_sg2.apply(this,arguments);try{setTimeout(()=>dConnect(),3500);}catch(e){}return r;};}
+
+ function dMsg(m){
+  switch(m.t){
+  case 'rooms':D.rooms=m.list||[];dDraw();break;
+  case 'room+':D.rooms=[m].concat(D.rooms.filter(x=>x.id!==m.id));dDraw();banShow(m);break;
+  case 'room-':D.rooms=D.rooms.filter(x=>x.id!==m.id);if(D.ban&&D.ban.id===m.id)banHide();dDraw();break;
+  case 'opened':D.wait=1;D.room=m.id;D.role='h';D.opp=null;D.os=null;D.log=[];roomShow();break;
+  case 'joined':D.wait=0;D.room=m.id;D.role=m.role;D.opp=m.opp||{};D.os=null;D.rdy=0;D.ordy=0;
+   D.log=[{s:1,t:DT('inM',{n:esc(m.role==='h'?D.opp.nick:(DB.ar142.nick||''))})}];dSend({t:'snap',s:snap()});banHide();roomShow();break;
+  case 'snap':if(m.s&&m.s.st&&m.s.look){D.os=m.s;roomShow();}break;
+  case 'full':banHide();fullShow();break;
+  case 'chat':{const t=PHR(m.p|0);if(!t)break;if(F&&F.live){const e=m.me?F.A:F.B;e.say={t,u:performance.now()+2600};}
+   D.log.push({who:m.me?'me':'op',t});if(D.log.length>30)D.log.shift();roomShow();break;}
+  case 'rdy':D.ordy=m.v?1:0;roomShow();break;
+  case 'go':D.rdy=0;D.ordy=0;liveStart();break;
+  case 'st':liveSt(m);break;case 'act':liveAct(m);break;case 'hit':liveHit(m);break;
+  case 'dead':if(F&&F.live&&!F.end){F.B.hp=0;finish(true,0,'end');}break;
+  case 'end':if(F&&F.live&&!F.end)finish(!m.w,1,'end');break;
+  case 'gone':if(F&&F.live&&!F.end){msg(DT('gone'),2.4);finish(true,0,'gone');}
+   else if(D.room){toast(D.opp?DT('outM',{n:D.opp.nick}):DT('gone'),'w');}
+   D.room=null;D.wait=0;D.opp=null;roomHide();dDraw();break;
+  case 'expired':D.room=null;D.wait=0;roomHide();toast(DT('exp'),'w');dDraw();break;
+  case 'busy':D.busy=1;toast(DT('busy'),'w');dDraw();break;
+  case 'wait':toast(DT('waitS',{s:m.s|0}),'w');break;}}
+
+ // ---- 같이하기 알림 (화면 위에 8초) ----
+ const ban=document.createElement('div');ban.id='d143Ban';ban.setAttribute('data-noi18n','1');document.body.appendChild(ban);
+ function banShow(r){if(!P||F||D.room||D.wait||dMuted()||document.hidden)return;if(typeof talk!=='undefined'&&talk)return;if(ov.style.display==='block')return;
+  D.ban=r;H(ban,`<div class="ic">⚔️</div><div class="tx"><b>${DT('ban',{n:esc(r.nick)})}</b><small>${DT('banS',{l:r.lv|0,c:CLSI[r.cls]+' '+clsN(r.cls)})}</small></div>
+   <button class="go">${DT('join')}</button><button class="x" title="${DT('mute')}">✕</button><i class="bar"></i>`);
+  ban.style.display='flex';ban.classList.remove('in');void ban.offsetWidth;ban.classList.add('in');
+  ban.querySelector('.go').onclick=()=>{const id=r.id;banHide();dJoin(id);};
+  ban.querySelector('.x').onclick=()=>{banHide();DB.ar142=DB.ar142||{};DB.ar142.dmute=dkey127();try{saveDB();}catch(e){}toast(DT('mute'),'s');};
+  clearTimeout(D.banT);D.banT=setTimeout(banHide,8000);}
+ function banHide(){clearTimeout(D.banT);D.ban=null;ban.style.display='none';}
+
+ function needNick(then){if(DB.ar142&&DB.ar142.nick){then();return;}askNick(()=>{dHi();then();});}
+ function dJoin(id){if(F||D.room)return;needNick(()=>{if(!D.on){toast(DT('off'),'w');return;}dHi();dSend({t:'join',id});});}
+ function dOpen(){if(F||D.room)return;if((P.lv|0)<OPEN_LV){toast(T('lock',{n:OPEN_LV}),'w');return;}
+  needNick(()=>{if(!D.on){dConnect(1);toast(DT('conn'),'s');return;}dHi();dSend({t:'open'});});}
+
+ // ---- 늦게 누른 사람: 이미 다른 기사가 참가 ----
+ function fullShow(){const d=document.createElement('div');d.className='ar-nick';d.id='d143Full';d.setAttribute('data-noi18n','1');
+  H(d,`<div class="box"><b>😮 ${DT('full')}</b><p>${DT('fullB')}</p><div class="r2"><button id="dfMk">${DT('make')}</button><button id="dfFind">🔍 ${DT('find')}</button></div><button id="dfX" class="d-x">✕</button></div>`);
+  document.body.appendChild(d);$('dfX').onclick=()=>d.remove();
+  $('dfMk').onclick=()=>{d.remove();dOpen();};
+  $('dfFind').onclick=()=>{d.remove();TAB='d';if(pan.style.display==='flex'){draw();dSend({t:'list'});}else window.openAr142();};}
+
+ // ---- 결투방 ----
+ const room=document.createElement('div');room.id='d143Room';room.className='ar-nick';room.setAttribute('data-noi18n','1');room.style.display='none';document.body.appendChild(room);
+ function slot(nick,lv,cls,isMe,rd,host,cvId){return `<div class="d-slot${isMe?' me':''}"><canvas id="${cvId}" width="56" height="56"></canvas><div><b>${host?'👑 ':''}${esc(nick||'?')}${isMe?` <small>(${DT('me')})</small>`:''}</b><span>${CLSI[cls]||''} ${clsN(cls)} · Lv.${lv|0}</span></div><em class="${rd?'ok':''}">${rd?'✔ '+DT('rdy'):DT('notRdy')}</em></div>`;}
+ function roomShow(){if(!D.room||F){if(!D.room)roomHide();return;}
+  const meS={nick:DB.ar142.nick,lv:P.lv,cls:P.cls},op=D.opp,host=D.role==='h';const hn=host?meS.nick:(op&&op.nick);
+  let h=`<div class="box d-room"><b>🏰 ${DT('roomT',{n:esc(hn||'')})}</b><small class="d-fr">${DT('friendly')}</small><div class="d-slots">`;
+  const mine=slot(meS.nick,meS.lv,meS.cls,1,D.rdy,host,'dCvMe');
+  const theirs=op?slot(op.nick,op.lv,op.cls,0,D.ordy,!host,'dCvOp'):`<div class="d-slot wait"><div class="hg">⏳</div><div><b>${DT('waitO')}</b><span>${DT('waitN')}</span></div></div>`;
+  h+=host?mine+theirs:theirs+mine;h+='</div>';
+  if(op){h+=`<div class="d-log" id="dLog">${D.log.slice(-6).map(x=>x.s?`<i>· ${x.t}</i>`:`<div><b>${esc(x.who==='me'?meS.nick:op.nick)}</b> : ${esc(x.t)}</div>`).join('')}</div>
+   <div class="d-q">${[0,1,2,3,4,5].map(i=>`<button data-p="${i}">${esc(PHR(i))}</button>`).join('')}${[20,21,22,23,25].map(i=>`<button class="e" data-p="${i}">${PHR(i)}</button>`).join('')}</div>
+   <small class="d-fr">${DT('bothR')}</small>
+   <div class="r2"><button id="dLeave">${DT('leave')}</button><button id="dRdy" class="${D.rdy?'':'pri'}">${D.rdy?DT('unready'):'⚔ '+DT('ready')}</button></div>`;}
+  else h+=`<div class="r2"><button id="dLeave">${DT('close')}</button></div>`;
+  h+='</div>';H(room,h);room.style.display='flex';
+  const pm=$('dCvMe');if(pm)portrait(pm,{look:P.look,eq:P.eq});const po=$('dCvOp');if(po&&D.os)portrait(po,D.os);
+  room.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>dSend({t:'chat',p:+b.dataset.p}));
+  $('dLeave').onclick=()=>{dSend({t:'leave'});D.room=null;D.wait=0;D.opp=null;roomHide();dDraw();};
+  const r=$('dRdy');if(r)r.onclick=()=>{if(!D.os){toast(DT('conn'),'s');return;}D.rdy=D.rdy?0:1;dSend({t:'rdy',v:D.rdy});roomShow();};
+  const lg=$('dLog');if(lg)lg.scrollTop=lg.scrollHeight;}
+ function roomHide(){room.style.display='none';}
+
+ // ---- 투기장 창 '⚔ 실시간' 칸 ----
+ function dTab(){let h=`<div class="d-info">🤝 ${DT('info')}</div>`;
+  if(!DUEL_URL)return h+`<div class="ar-wait">${DT('off')}</div>`;
+  if(!D.on){dConnect(1);return h+`<div class="ar-wait">${D.busy?DT('busy'):DT('conn')}</div>`;}
+  h+=`<div class="ar-row"><button id="dMk" class="d-mk">${DT('make')}</button><button id="dRe">🔄</button></div><div class="ar-sub">${DT('rooms')}</div>`;
+  if(!D.rooms.length)h+=`<div class="ar-wait">${DT('none')}</div>`;
+  else h+='<div class="d-list">'+D.rooms.map(r=>`<div class="d-r"><span>${CLSI[r.cls]||''}</span><b>${esc(r.nick)}</b><small>${clsN(r.cls)} · Lv.${r.lv|0} · ${T('cp')} ${fmt(r.cp|0)}</small><button data-j="${esc(r.id)}">${DT('join')}</button></div>`).join('')+'</div>';
+  return h;}
+ function dBind(){const m=$('dMk');if(m)m.onclick=dOpen;const re=$('dRe');if(re)re.onclick=()=>dSend({t:'list'});
+  $('arB').querySelectorAll('button[data-j]').forEach(b=>b.onclick=()=>dJoin(b.dataset.j));}
+ function dDraw(){if(TAB==='d'&&isOpen('pAr142'))draw();}
+
+ // ---- 실시간 결투 ----
+ async function liveStart(){if(!D.os||!D.opp||!P)return;roomHide();banHide();
+  try{if(typeof setHunt==='function')setHunt(false);}catch(e){}closeAll();pan.style.display='none';
+  const host=D.role==='h';
+  F={t:-1.6,live:1,A:mkF(snap(),DB.ar142.nick,host?CX-120:CX+120,host?3:1,1),B:mkF(D.os,D.opp.nick,host?CX+120:CX-120,host?1:3,0),
+   o:{id:'live',nick:D.opp.nick,snap:D.os},shots:[],fx:[],later:[],end:0,shake:0,last:performance.now(),sT:0,hitT:0};
+  F.B.auto=false;F.B.tx=F.B.x;F.B.ty=F.B.y;F.B.rs='idle';
+  await setupF();$('arChat').style.display='block';}
+ function liveTick(dt){const A=F.A,B=F.B;
+  if(B.tx!=null&&!(B.kb>0)){const k=Math.min(1,dt*10);B.x+=(B.tx-B.x)*k;B.y+=(B.ty-B.y)*k;}
+  if(B.st_!=='atk'){B.st_=B.rs||'idle';if(B.rd!=null)B.d=B.rd;}
+  F.sT-=dt;if(F.sT<=0&&!F.end){F.sT=.12;dSend({t:'st',x:Math.round(A.x),y:Math.round(A.y),d:A.d,s:A.st_==='walk'?1:0,h:Math.ceil(A.hp),z:A.stun>0?1:0});}}
+ function liveSt(m){if(!F||!F.live)return;const B=F.B;B.tx=+m.x||B.x;B.ty=+m.y||B.y;B.rd=m.d|0;B.rs=m.s?'walk':'idle';
+  const now=performance.now();F.pend=(F.pend||[]).filter(x=>now-x.t<260);const h=Math.max(0,Math.min(B.max,+m.h||0));B.hp=Math.max(0,h-F.pend.reduce((q,x)=>q+x.d,0));B.stun=m.z?.2:0;}
+ function liveAct(m){if(!F||!F.live||F.end||F.t<-.5)return;const A=F.A,B=F.B;
+  if(m.k==='a'){B.d=dirTo2(B,A);B.st_='atk';B.f=0;B.ft=0;B.done=0;}
+  else if(m.k==='s'&&SKBY[m.id]&&((B.s.sk||{})[m.id]|0))cast(B,A,m.id);
+  else if(m.k==='p'){B.pot=Math.max(0,B.pot-1);pops(B.x,B.y-58,'🧪','#7fe08a');fxs({k:'ring',x:B.x,y:B.y,r:28,c:'#ff6b8a',l:.4});}}
+ function liveHit(m){if(!F||!F.live||F.end)return;const A=F.A,B=F.B;
+  if(m.dg){pops(A.x,A.y-50,T('dodge'),'#9fd0ff');return;}
+  const d=Math.max(0,Math.min(1e7,m.d|0));A.hp=Math.max(0,A.hp-d);A.hit=.18;const dx=A.x-B.x,dy=A.y-B.y,l=Math.hypot(dx,dy)||1;A.kx=dx/l;A.ky=dy/l;A.kb=m.cr?140:90;
+  if(m.z)A.stun=Math.max(A.stun,Math.min(PV.stunMax,+m.z||0));if(m.sl)A.slow=Math.max(A.slow,Math.min(3,+m.sl||0));
+  pops(A.x,A.y-48,m.cr?d+'!':d,m.cr?'#ffd34a':'#ff6b6b',m.cr?1.1:.8,m.cr);fxs({k:'hit',x:A.x,y:A.y-24,c:'#fff',l:.18});if(m.cr)F.shake=4;}
+ // 결투 중 정해진 말 (💬)
+ const qb=document.createElement('div');qb.id='arQB';qb.style.display='none';ov.appendChild(qb);
+ const cb=document.createElement('button');cb.id='arChat';cb.textContent='💬';cb.style.display='none';ov.appendChild(cb);
+ cb.onclick=()=>{if(qb.style.display==='flex'){qb.style.display='none';return;}
+  H(qb,[5,2,4,6,7,8].map(i=>`<button data-p="${i}">${esc(PHR(i))}</button>`).join('')+[20,21,22,23,24,25].map(i=>`<button class="e" data-p="${i}">${PHR(i)}</button>`).join(''));
+  qb.style.display='flex';qb.querySelectorAll('button').forEach(b=>b.onclick=()=>{dSend({t:'chat',p:+b.dataset.p});qb.style.display='none';});};
+ function liveEnd(win,why){$('arChat').style.display='none';qb.style.display='none';
+  setTimeout(()=>{if(!F)return;const e=$('arEnd');
+   H(e,`<div class="box ${win?'w':'l'}"><b>${win?'🏆 '+T('win'):T('lose')}</b><span>${esc(F.A.nick)} vs ${esc(F.o.nick)}</span><small class="d-fr">${DT('friendly')}</small>
+    <div class="r2">${D.room?`<button id="dAg">${DT('again')}</button>`:''}<button id="arBack">${DT('leave')}</button></div></div>`);
+   e.style.display='flex';
+   $('arBack').onclick=()=>{if(D.room)dSend({t:'leave'});D.room=null;D.opp=null;gfxEnd();F=null;ov.style.display='none';joy.id=null;joy.x=joy.y=0;TAB='d';pan.style.display='flex';draw();};
+   const ag=$('dAg');if(ag)ag.onclick=()=>{gfxEnd();F=null;ov.style.display='none';joy.id=null;joy.x=joy.y=0;roomShow();};},1200);
+  try{log('⚔ '+DT('tab').replace('⚔ ','')+': '+(win?T('win'):T('lose'))+' vs '+F.o.nick,win?'g':'s');}catch(e){}}
+ function sayDraw(g,e){if(!e.say||performance.now()>e.say.u)return;g.font='bold 11px Galmuri11, sans-serif';g.textAlign='center';
+  const w=Math.max(24,g.measureText(e.say.t).width+12),x=e.x,y=e.y-104;g.fillStyle='#fffdf4';g.strokeStyle='#2a1c10';g.lineWidth=1.5;
+  g.beginPath();if(g.roundRect)g.roundRect(x-w/2,y-16,w,20,6);else g.rect(x-w/2,y-16,w,20);g.fill();g.stroke();
+  g.beginPath();g.moveTo(x-4,y+4);g.lineTo(x,y+9);g.lineTo(x+4,y+4);g.fill();g.stroke();g.fillStyle='#1d1408';g.fillText(e.say.t,x,y-2);}
+ window.AR142={snap,API,MOCK,PV,wkKey,tierI,trainees,get F(){return F;},startFight,step,think,D,dMsg,dConnect,DL,banShow,roomShow,fullShow};
 
  const css=document.createElement('style');css.textContent=`
 #pAr142{left:50%;transform:translateX(-50%);width:min(620px,calc(100% - 16px));bottom:auto;max-height:calc(100% - 60px)}
@@ -565,6 +762,34 @@
 .ar-l button small{font-weight:400;font-size:9px;color:#ffd34a}.ar-l .rvd{font-size:10.5px;color:#9aa0b8}
 .ar-wk .tl{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
 #arEnd .rvw{font-size:15px;color:#ff9a7a;font-weight:700}#arEnd .tch{font-size:14px;font-weight:700}#arEnd .tch.up{color:#7fe08a}#arEnd .tch.dn{color:#ff9a7a}
+#d143Ban{position:fixed;left:50%;top:calc(58px + env(safe-area-inset-top));transform:translateX(-50%);z-index:290;width:min(460px,calc(100% - 16px));display:none;align-items:center;gap:8px;padding:8px 8px 11px 10px;border-radius:12px;background:linear-gradient(#262033,#17121e);border:2px solid #c9a45c;box-shadow:0 6px 22px #000a}
+#d143Ban.in{animation:dIn .35s ease-out}@keyframes dIn{from{transform:translate(-50%,-24px);opacity:0}}
+#d143Ban .ic{font-size:22px;flex:none}#d143Ban .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+#d143Ban .tx b{font-size:13.5px;color:#ffe9b0;overflow-wrap:anywhere;line-height:1.25}#d143Ban .tx small{font-size:11px;color:#bfb3a0}
+#d143Ban .go{flex:none;background:linear-gradient(#f0c24b,#c98a1c);color:#2a1606;font-weight:800;font-size:14px;border:0;border-radius:9px;padding:8px 14px;box-shadow:0 2px 0 #6b4210}
+#d143Ban .x{flex:none;background:none;border:0;color:#9c8f7a;font-size:15px;padding:4px}
+#d143Ban .bar{position:absolute;left:10px;right:10px;bottom:4px;height:3px;border-radius:2px;background:#f0c24b;transform-origin:left;animation:dBar 8s linear forwards}@keyframes dBar{to{transform:scaleX(0)}}
+.d-x{position:absolute;right:8px;top:6px;background:none!important;border:0!important;color:#9aa0b8;font-size:15px;padding:2px 6px!important}
+#d143Full .box{position:relative}
+#d143Room .box.d-room{width:min(560px,calc(100% - 16px));max-height:calc(100% - 16px);overflow:auto;gap:7px}
+.d-fr{font-size:10.5px;color:#9aa0b8}
+.d-slots{display:flex;gap:8px}.d-slot{flex:1;min-width:0;display:flex;gap:7px;align-items:center;padding:6px;border-radius:8px;background:#151925;border:1px solid #3a4258}
+.d-slot.me{border-color:#c9a45c}.d-slot canvas{width:48px;height:48px;image-rendering:pixelated;background:#1d2232;border-radius:6px;flex:none}
+.d-slot>div{flex:1;min-width:0;display:flex;flex-direction:column}.d-slot b{font-size:12.5px;color:#f1ead8;overflow-wrap:anywhere}.d-slot b small{color:#9aa0b8;font-weight:400}
+.d-slot span{font-size:10.5px;color:#9aa0b8}.d-slot em{font-style:normal;font-size:10.5px;color:#9aa0b8;flex:none;white-space:nowrap}.d-slot em.ok{color:#7fe08a;font-weight:700}
+.d-slot.wait .hg{font-size:26px;width:48px;text-align:center}
+.d-log{background:#151925;border-radius:8px;padding:6px 8px;font-size:12px;line-height:1.6;max-height:92px;min-height:50px;overflow:auto;color:#cfd3e2}.d-log b{color:#ffe9b0}.d-log i{color:#8fd0ff;font-style:normal}
+.d-q,#arQB{display:flex;flex-wrap:wrap;gap:5px}.d-q button,#arQB button{padding:5px 9px;border-radius:14px;font-size:12px;font-weight:700}
+.d-q button.e,#arQB button.e{font-size:17px;padding:1px 7px}
+#d143Room .r2 button.pri{background:linear-gradient(#f0c24b,#c98a1c);color:#2a1606;border-color:#c98a1c}
+.d-info{font-size:11.5px;color:#cfd3e2;line-height:1.5;padding:6px 8px;border-radius:6px;background:rgba(40,46,66,.6)}
+.d-mk{font-weight:700;padding:7px 14px!important;font-size:13px!important}
+.d-list{display:flex;flex-direction:column;gap:4px}.d-r{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:6px;background:rgba(40,46,66,.7)}
+.d-r b{color:#f1ead8;font-size:13px}.d-r small{flex:1;color:#9aa0b8;font-size:10.5px}.d-r button{padding:5px 14px;font-weight:700}
+.ar-tabs .dot.g{background:#3fbf5f}
+#arChat{position:absolute;left:calc(8px + env(safe-area-inset-left));top:calc(64px + env(safe-area-inset-top));width:44px;height:44px;border-radius:50%;font-size:20px;padding:0}
+#arQB{position:absolute;left:calc(58px + env(safe-area-inset-left));top:calc(62px + env(safe-area-inset-top));right:60px;max-width:420px;padding:7px;border-radius:10px;background:#1b1f2bee;border:1px solid #c9a45c;z-index:2}
+#arEnd .r2{display:flex;gap:8px;margin-top:6px}#arEnd .r2 button{margin-top:0}
 @media (max-height:420px){#ar142 .sks{grid-template-columns:repeat(6,42px)}#ar142 .sks button{width:42px;height:42px}#arAtk{width:64px;height:64px}#arAuto,#arPot{width:46px;height:46px}}
 @media (max-width:520px){.ar-r{grid-template-columns:22px 28px 1fr 52px 46px;font-size:10.5px}.ar-r .cp{display:none}.ar-r canvas{width:28px;height:28px}}
 `;document.head.appendChild(css);
