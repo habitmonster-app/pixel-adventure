@@ -41,6 +41,8 @@
  // ---------------- 1) 오늘의 임무 ----------------
  const DM=[{id:'kill',n:60,dia:5},{id:'gather',n:10,dia:5},{id:'enh',n:1,dia:5}];
  const BONUS={dia:10,scroll:2};
+ // 겨울 축제(fest144) 기간에는 보상 2배 (2026-12-13)
+ const MUL=()=>{try{return window.fest144On&&window.fest144On()?2:1;}catch(e){return 1;}};
  const dm=()=>{const t=dkey127();let s=DB.dm140;
   if(!s||typeof s!=='object'||(s.d!==t&&!back127()))s=DB.dm140={d:t,p:{},c:{},b:0};
   s.p=s.p||{};s.c=s.c||{};return s;};
@@ -56,8 +58,8 @@
   const g=[dia?'💎 '+T('dia')+' +'+dia:'',sc?'📜 '+T('scroll')+' +'+sc:''].filter(Boolean).join(', ');
   toast(T('claimed')+': '+g,'g');try{log(what+' — '+g,'g');}catch(e){}}
  function claim(id){if(!P)return;if(back127()){toast(T('date'),'w');return;}const s=dm();
-  if(id==='bonus'){if(s.b||!DM.every(x=>s.c[x.id]))return;s.b=Date.now();give(BONUS.dia,BONUS.scroll,T('bonus'));}
-  else{const x=DM.find(y=>y.id===id);if(!x||s.c[id]||!full(s,x))return;s.c[id]=Date.now();give(x.dia,0,T(id,{n:x.n}));}
+  if(id==='bonus'){if(s.b||!DM.every(x=>s.c[x.id]))return;s.b=Date.now();give(BONUS.dia*MUL(),BONUS.scroll*MUL(),T('bonus'));}
+  else{const x=DM.find(y=>y.id===id);if(!x||s.c[id]||!full(s,x))return;s.c[id]=Date.now();give(x.dia*MUL(),0,T(id,{n:x.n}));}
   badge();draw();}
  // 처치·채집은 qEvent로, 강화는 주문서를 실제로 썼을 때만 셈
  {const _q=qEvent;qEvent=function(t,w,n){const r=_q.apply(this,arguments);try{if(t==='kill')prog('kill',1);else if(t==='gather')prog('gather',1);}catch(e){}return r;};}
@@ -70,11 +72,11 @@
   H($('dmH'),'🗒️ '+T('title'));
   const row=x=>{const p=s.p[x.id]|0,f=full(s,x),c=s.c[x.id];
    return `<div class="dm1${f&&!c?' rd':''}${c?' gt':''}"><div class="tx"><b>${T(x.id,{n:x.n})}</b>
-    <div class="br"><i style="width:${Math.round(100*p/x.n)}%"></i></div><small>${p}/${x.n} · 💎${x.dia}</small></div>
+    <div class="br"><i style="width:${Math.round(100*p/x.n)}%"></i></div><small>${p}/${x.n} · 💎${x.dia*MUL()}${MUL()>1?' <em class="x2">×2</em>':''}</small></div>
     <button data-dm="${x.id}" ${f&&!c?'':'disabled'}>${c?T('claimed'):T('claim')}</button></div>`;};
   const all=DM.every(x=>s.c[x.id]);
   H($('dmB'),DM.map(row).join('')+
-   `<div class="dm1 bn${all&&!s.b?' rd':''}${s.b?' gt':''}"><div class="tx"><b>🎁 ${T('bonus')}</b><small>💎${BONUS.dia} · 📜 ${T('scroll')} ×${BONUS.scroll}</small></div>
+   `<div class="dm1 bn${all&&!s.b?' rd':''}${s.b?' gt':''}"><div class="tx"><b>🎁 ${T('bonus')}</b><small>💎${BONUS.dia*MUL()} · 📜 ${T('scroll')} ×${BONUS.scroll*MUL()}${MUL()>1?' <em class="x2">×2</em>':''}</small></div>
     <button data-dm="bonus" ${all&&!s.b?'':'disabled'}>${s.b?T('claimed'):T('claim')}</button></div>
    <div class="dmn">${T('note')}</div>`);
   $('dmB').querySelectorAll('button[data-dm]').forEach(b=>b.onclick=()=>claim(b.dataset.dm));}
@@ -137,6 +139,7 @@
 .dm1 .br i{display:block;height:100%;background:linear-gradient(90deg,#7fe08a,#c9e07a)}
 .dm1 button{flex:none;padding:5px 12px;min-width:64px}
 .dm1.bn{border-style:dashed}
+.dm1 em.x2{font-style:normal;font-weight:700;color:#8fd3ff;background:rgba(80,140,200,.25);border-radius:4px;padding:0 4px}
 .dmn{font-size:10.5px;color:#9aa0b8;line-height:1.5;padding:2px 2px 0}
 #dmDot{position:absolute;right:-3px;bottom:-3px;width:11px;height:11px;border-radius:50%;background:#d9342a;border:1px solid #fff3;display:none}
 #pOff140{left:50%;top:50%;bottom:auto;transform:translate(-50%,-50%);width:min(360px,calc(100% - 24px));max-height:calc(100% - 24px);z-index:60}
