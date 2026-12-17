@@ -3,6 +3,7 @@
 // 운영 화면: <서버 주소>/admin  (비밀번호 = wrangler secret ADMIN_PW)
 import ADMIN_HTML from './admin.js';
 import { DuelHub } from './duel.js';
+import { postEv, cleanEv, statsAdmin } from './stats.js';
 export { DuelHub };
 
 const FREE = 2, ADMAX = 2, DAYMAX = FREE + ADMAX;       // 하루 도전 (서버도 같은 한도로 막아요)
@@ -84,6 +85,11 @@ async function api(req, env, path, dev) {
   if (path === '/ping') { const D0 = await env.DB.prepare('SELECT ch FROM devices WHERE dev=?').bind(dev).first(); await seen(env, dev, { lang: String(body.lang || '').slice(0, 8), ver: String(body.ver || '').slice(0, 12), lv: num(body.lv, 1, 99) ? body.lv : null, cls: CLS.includes(body.cls) ? body.cls : null, ch: num(body.ch, 0, 99) ? body.ch : 0 });
     if (num(body.ch, 1, 99)) { const d = dayK(), st = env.DB.prepare('INSERT OR IGNORE INTO chdone(dev,ch,day) VALUES(?,?,?)'); const old = (D0 && D0.ch) | 0; if (body.ch > old) await env.DB.batch(Array.from({ length: body.ch - old }, (_, i) => st.bind(dev, old + i + 1, d))); }
     return J({ ok: 1 }); }
+  // 플레이 통계 묶음 (src/stats.js). 같이 접속 기록도 남겨요(유지율용)
+  if (path === '/ev') {
+    await seen(env, dev, { lang: String(body.lang || '').slice(0, 8), ver: String(body.ver || '').slice(0, 12), lv: num(body.lv, 1, 99) ? body.lv : null, cls: CLS.includes(body.cls) ? body.cls : null, ch: num(body.ch, 0, 99) ? body.ch : 0 });
+    return J({ ok: 1, n: await postEv(env, dev, body) });
+  }
   await rollWeek(env);
   const D = await env.DB.prepare('SELECT banned,hidden,nick_block FROM devices WHERE dev=?').bind(dev).first();
   if (D && D.banned) return J({ err: 'banned' }, 403);
@@ -189,10 +195,12 @@ async function admin(req, env) {
      ${q ? 'WHERE f.nick LIKE ? OR d.nick_block LIKE ?' : ''} ORDER BY d.banned ASC, d.hidden ASC, f.score DESC LIMIT 30`).bind(...(q ? ['%' + q + '%', '%' + q + '%'] : [])).all()).results;
   let duel = null;
   try { if (env.DUEL) duel = await (await env.DUEL.get(env.DUEL.idFromName('hub')).fetch('https://hub/stats')).json(); } catch (e) { }
-  return J({ top, langs, days, funnel, cls, rank, duel, wk: wkKey(), now: t });
+  let st = null;
+  try { st = await statsAdmin(env); } catch (e) { st = { err: String(e && e.message || e) }; }
+  return J({ top, langs, days, funnel, cls, rank, duel, st, wk: wkKey(), now: t });
 }
 
-// 매일 새벽 3시(한국 시간) 청소: 대전 기록 90일, 오래된 접속 기록, 1년 넘게 안 온 기기 지우기 (개인정보처리방침과 같은 기간)
+// 매일 새벽 3시(한국 시간) 청소: 플레이 통계 180일(stats.js), 대전 기록 90일, 오래된 접속 기록, 1년 넘게 안 온 기기 지우기 (개인정보처리방침과 같은 기간)
 async function clean(env) {
   const t = Date.now(), y = t - 365 * 86400000;
   await env.DB.batch([
@@ -206,7 +214,7 @@ async function clean(env) {
 }
 
 export default {
-  async scheduled(ev, env, ctx) { ctx.waitUntil(clean(env)); },
+  async scheduled(ev, env, ctx) { ctx.waitUntil(clean(env).then(() => cleanEv(env))); },
   async fetch(req, env) {
     if (req.method === 'OPTIONS') return new Response(null, { headers: CORS });
     const url = new URL(req.url), path = url.pathname.replace(/\/+$/, '') || '/';

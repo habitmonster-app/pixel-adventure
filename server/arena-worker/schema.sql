@@ -18,3 +18,7 @@ CREATE INDEX IF NOT EXISTS fights_a ON fights(a,day);
 CREATE INDEX IF NOT EXISTS fights_day ON fights(day);
 CREATE TABLE IF NOT EXISTS rewards(wk TEXT, dev TEXT, rank INTEGER, dia INTEGER, got INTEGER DEFAULT 0, PRIMARY KEY(wk,dev));
 CREATE TABLE IF NOT EXISTS meta(k TEXT PRIMARY KEY, v TEXT);
+-- 플레이 통계 (2026-12-17, src/stats.js) — 서버가 처음 쓸 때 저절로 만들어요. 숫자만, 180일 뒤 지움
+CREATE TABLE IF NOT EXISTS ev(dev TEXT, t INTEGER, day TEXT, k TEXT, a INTEGER, b INTEGER, c INTEGER);
+CREATE INDEX IF NOT EXISTS ev_day ON ev(day,k);
+CREATE INDEX IF NOT EXISTS ev_dev ON ev(dev,k);
