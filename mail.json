@@ -1,6 +1,49 @@
 {
  "mail": [
   {
+   "id": "privacy-2026-12-24",
+   "date": "2026-12-17",
+   "until": "2027-01-14",
+   "title": {
+    "ko": "개인정보처리방침 변경 안내",
+    "en": "Privacy Policy update",
+    "ja": "プライバシーポリシー変更のお知らせ",
+    "zh-TW": "隱私權政策變更通知",
+    "zh-HK": "私隱政策變更通知",
+    "es": "Cambio en la Política de privacidad",
+    "pt": "Atualização da Política de Privacidade",
+    "de": "Änderung der Datenschutzerklärung",
+    "fr": "Mise à jour de la politique de confidentialité",
+    "it": "Aggiornamento dell’informativa sulla privacy",
+    "ru": "Изменение политики конфиденциальности",
+    "tr": "Gizlilik Politikası güncellemesi",
+    "id": "Pembaruan Kebijakan Privasi",
+    "th": "แจ้งการเปลี่ยนแปลงนโยบายความเป็นส่วนตัว",
+    "vi": "Thông báo thay đổi Chính sách quyền riêng tư",
+    "pl": "Zmiana polityki prywatności",
+    "nl": "Wijziging privacybeleid"
+   },
+   "body": {
+    "ko": "12월 24일부터 개인정보처리방침이 바뀌어요.\n게임을 더 좋게 고치려고 레벨·퀘스트 진행, 보스 싸움 결과, 광고를 본 횟수 같은 플레이 기록을 숫자로만 서버에 보내요.\n이름·닉네임은 보내지 않고, 180일 뒤 지워요.\n자세히: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "en": "Our Privacy Policy changes on December 24.\nTo improve the game, the app will send play records made of numbers only, such as level and quest progress, boss fight results and how many ads you watched.\nNo name or nickname is sent, and records are deleted after 180 days.\nDetails: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "ja": "12月24日からプライバシーポリシーが変わります。\nゲームをより良くするため、レベル・クエストの進行、ボス戦の結果、広告を見た回数などのプレイ記録を数字だけでサーバーに送ります。\n名前・ニックネームは送らず、180日後に削除します。\n詳しくは: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "zh-TW": "隱私權政策將於12月24日起變更。\n為了改善遊戲，我們會把等級與任務進度、首領戰結果、觀看廣告次數等遊玩紀錄，只以數字傳送到伺服器。\n不會傳送名字或暱稱，並於180天後刪除。\n詳情：habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "zh-HK": "私隱政策將於12月24日起變更。\n為了改善遊戲，我們會把等級與任務進度、首領戰結果、觀看廣告次數等遊玩紀錄，只以數字傳送到伺服器。\n不會傳送名字或暱稱，並於180天後刪除。\n詳情：habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "es": "Nuestra Política de privacidad cambia el 24 de diciembre.\nPara mejorar el juego, la app enviará registros de juego solo con números, como el progreso de nivel y misiones, los resultados contra jefes y cuántos anuncios viste.\nNo se envía ningún nombre ni apodo, y los registros se borran a los 180 días.\nDetalles: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "pt": "Nossa Política de Privacidade muda em 24 de dezembro.\nPara melhorar o jogo, o app enviará registros de jogo só com números, como progresso de nível e missões, resultados contra chefes e quantos anúncios você assistiu.\nNenhum nome ou apelido é enviado, e os registros são apagados após 180 dias.\nDetalhes: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "de": "Unsere Datenschutzerklärung ändert sich am 24. Dezember.\nUm das Spiel zu verbessern, sendet die App Spielaufzeichnungen nur als Zahlen, etwa Level- und Questfortschritt, Ergebnisse von Bosskämpfen und wie viele Werbungen du angesehen hast.\nEs werden kein Name und kein Spitzname gesendet, und die Daten werden nach 180 Tagen gelöscht.\nDetails: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "fr": "Notre politique de confidentialité change le 24 décembre.\nPour améliorer le jeu, l’app enverra des données de jeu composées uniquement de chiffres, comme la progression des niveaux et des quêtes, les résultats contre les boss et le nombre de pubs regardées.\nAucun nom ni pseudo n’est envoyé, et les données sont supprimées après 180 jours.\nDétails : habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "it": "La nostra informativa sulla privacy cambia il 24 dicembre.\nPer migliorare il gioco, l’app invierà dati di gioco fatti solo di numeri, come i progressi di livello e missioni, i risultati contro i boss e quante pubblicità hai guardato.\nNon vengono inviati nomi o soprannomi e i dati vengono cancellati dopo 180 giorni.\nDettagli: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "ru": "С 24 декабря меняется наша политика конфиденциальности.\nЧтобы улучшить игру, приложение будет отправлять игровые записи только в виде чисел: прогресс уровней и заданий, итоги боёв с боссами, сколько рекламы вы посмотрели.\nИмя и ник не отправляются, записи удаляются через 180 дней.\nПодробнее: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "tr": "Gizlilik Politikamız 24 Aralık’ta değişiyor.\nOyunu geliştirmek için uygulama, seviye ve görev ilerlemesi, boss savaşı sonuçları ve kaç reklam izlediğin gibi yalnızca sayılardan oluşan oyun kayıtlarını gönderecek.\nAd veya takma ad gönderilmez, kayıtlar 180 gün sonra silinir.\nAyrıntılar: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "id": "Kebijakan Privasi kami berubah pada 24 Desember.\nUntuk memperbaiki game, aplikasi akan mengirim catatan bermain berupa angka saja, seperti kemajuan level dan misi, hasil melawan bos, dan berapa iklan yang kamu tonton.\nNama atau nama panggilan tidak dikirim, dan catatan dihapus setelah 180 hari.\nDetail: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "th": "นโยบายความเป็นส่วนตัวจะเปลี่ยนตั้งแต่วันที่ 24 ธันวาคม\nเพื่อปรับปรุงเกม แอปจะส่งบันทึกการเล่นที่เป็นตัวเลขเท่านั้น เช่น ความคืบหน้าเลเวลและเควสต์ ผลการต่อสู้กับบอส และจำนวนโฆษณาที่ดู\nไม่มีการส่งชื่อหรือชื่อเล่น และจะลบบันทึกหลัง 180 วัน\nรายละเอียด: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "vi": "Chính sách quyền riêng tư sẽ thay đổi từ ngày 24/12.\nĐể cải thiện game, ứng dụng sẽ gửi dữ liệu chơi chỉ gồm các con số, như tiến độ cấp độ và nhiệm vụ, kết quả đánh trùm và số quảng cáo bạn đã xem.\nKhông gửi tên hay biệt danh, và dữ liệu sẽ bị xóa sau 180 ngày.\nChi tiết: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "pl": "Nasza polityka prywatności zmienia się 24 grudnia.\nAby ulepszyć grę, aplikacja będzie wysyłać zapisy gry złożone wyłącznie z liczb, np. postęp poziomów i zadań, wyniki walk z bossami i liczbę obejrzanych reklam.\nNie wysyłamy imienia ani pseudonimu, a zapisy usuwamy po 180 dniach.\nSzczegóły: habitmonster-app.github.io/pixel-adventure/privacy.html",
+    "nl": "Ons privacybeleid verandert op 24 december.\nOm de game te verbeteren, stuurt de app speelgegevens die alleen uit getallen bestaan, zoals voortgang in levels en quests, resultaten tegen bazen en hoeveel advertenties je hebt bekeken.\nEr wordt geen naam of bijnaam verstuurd en de gegevens worden na 180 dagen verwijderd.\nDetails: habitmonster-app.github.io/pixel-adventure/privacy.html"
+   }
+  },
+  {
    "id": "weekly-2026-12-03",
    "date": "2026-12-03",
    "until": "2026-12-09",
