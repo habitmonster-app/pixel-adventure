@@ -1,0 +1,1857 @@
+[
+{
+"id": "D1664",
+"ko": "오염된 숲의 수호자를 쓰러뜨렸어요!",
+"en": "Defeated the Tainted Forest Guardian!"
+},
+{
+"id": "D1665",
+"ko": "첫 처치 보상!",
+"en": "First-kill reward!"
+},
+{
+"id": "D1666",
+"ko": "꿈뿌리 고목 첫 처치! 고목의 정수·재료·500골드를 얻었어요",
+"en": "Dreamroot Elder first kill! Got Elder Tree Essence, materials, and 500 gold"
+},
+{
+"id": "D1667",
+"ko": "꿈뿌리 고목에게서 고목의 정수를 얻었어요",
+"en": "Got Elder Tree Essence from the Dreamroot Elder"
+},
+{
+"id": "D1668",
+"ko": "거미줄!",
+"en": "Webbed!"
+},
+{
+"id": "D1669",
+"ko": "으르렁",
+"en": "Grrr"
+},
+{
+"id": "D1670",
+"ko": "뿌리 공격!",
+"en": "Root attack!"
+},
+{
+"id": "D1671",
+"ko": "독 웅덩이!",
+"en": "Poison pool!"
+},
+{
+"id": "D1672",
+"ko": "안개숲 가장 깊은 곳에서 꿈뿌리 고목이 깨어났어요…",
+"en": "The Dreamroot Elder has awoken deep in Mistwood…"
+},
+{
+"id": "D1673",
+"ko": "분노!",
+"en": "Enraged!"
+},
+{
+"id": "D1674",
+"ko": "꿈뿌리 고목이 분노했어요! 공격이 더 빨라져요",
+"en": "The Dreamroot Elder is enraged! Its attacks get faster"
+},
+{
+"id": "D1675",
+"ko": "뿌리 내려치기!",
+"en": "Root Slam!"
+},
+{
+"id": "D1676",
+"ko": "뿌리 찌르기!",
+"en": "Root Stab!"
+},
+{
+"id": "D1677",
+"ko": "뿌리 속박!",
+"en": "Root Bind!"
+},
+{
+"id": "D1678",
+"ko": "속박!",
+"en": "Bound!"
+},
+{
+"id": "D1679",
+"ko": "뿌리에 묶였어요! (구르기로 미리 피할 수 있어요)",
+"en": "Bound by roots! (You can roll to avoid it in advance)"
+},
+{
+"id": "D1680",
+"ko": "뿌리 속박 준비…",
+"en": "Root bind incoming…"
+},
+{
+"id": "D1681",
+"ko": "독 포자!",
+"en": "Poison Spores!"
+},
+{
+"id": "D1682",
+"ko": "안개숲은 Lv.10부터 들어갈 수 있어요",
+"en": "Mistwood opens from Lv.10"
+},
+{
+"id": "D1683",
+"ko": "4장 '가시왕의 둥지'는 준비 중이에요",
+"en": "Ch.4 'Thorn King's Nest' is in preparation"
+},
+{
+"id": "D1684",
+"ko": "꿈뿌리 고목을 쓰러뜨려야 가시덤불 길이 열려요",
+"en": "Defeat the Dreamroot Elder to open the bramble path"
+},
+{
+"id": "D1685",
+"ko": "봉인된 공터예요. 3장 마지막 퀘스트 '꿈뿌리의 심장'을 받으면 들어갈 수 있어요",
+"en": "A sealed clearing. You can enter after accepting Ch.3's last quest 'Heart of the Dreamroot'"
+},
+{
+"id": "D1686",
+"ko": "3장 '안개의 속삭임'을 끝냈어요!",
+"en": "You finished Ch.3 'Whispers of the Mist'!"
+},
+{
+"id": "D1687",
+"ko": "숨겨진 공터",
+"en": "Hidden Clearing"
+},
+{
+"id": "D1688",
+"ko": "이끼 숲길",
+"en": "Moss Trail"
+},
+{
+"id": "D1689",
+"ko": "그늘진 숲",
+"en": "Shaded Woods"
+},
+{
+"id": "D1690",
+"ko": "오염된 숲",
+"en": "Tainted Woods"
+},
+{
+"id": "D1691",
+"ko": "꿈뿌리 고목의 심장",
+"en": "Heart of the Dreamroot Elder"
+},
+{
+"id": "D1692",
+"ko": "짙은 안개와 어두운 나무, 빛나는 버섯이 떠도는 숲이에요. 안쪽으로 갈수록 보랏빛 마기에 물들어 있어요.",
+"en": "A forest of thick mist, dark trees, and glowing mushrooms. Deeper in, it's stained with violet demon energy."
+},
+{
+"id": "D1693",
+"ko": "숲 가장 깊은 곳 · 꿈뿌리 고목의 심장 (3장 마지막 퀘스트)",
+"en": "Deepest part of the forest · Heart of the Dreamroot Elder (Ch.3 final quest)"
+},
+{
+"id": "D1694",
+"ko": "안개숲 입구 · 수색대 야영지 Lv11",
+"en": "Mistwood Entrance · Search Camp Lv11"
+},
+{
+"id": "D1695",
+"ko": "이끼 숲길 Lv11~12",
+"en": "Moss Trail Lv11~12"
+},
+{
+"id": "D1696",
+"ko": "그늘진 숲 Lv12~13",
+"en": "Shaded Woods Lv12~13"
+},
+{
+"id": "D1697",
+"ko": "오염된 숲 Lv13~15",
+"en": "Tainted Woods Lv13~15"
+},
+{
+"id": "D1698",
+"ko": "꿈뿌리 고목의 심장 Lv15",
+"en": "Heart of the Dreamroot Elder Lv15"
+},
+{
+"id": "D1699",
+"ko": "고목의 심장",
+"en": "Elder's Heart"
+},
+{
+"id": "D1700",
+"ko": "수색대장 베른",
+"en": "Search Captain Bern"
+},
+{
+"id": "D1701",
+"ko": "안개 속에선 등불 하나가 목숨을 살려.",
+"en": "In the mist, a single lamp can save your life."
+},
+{
+"id": "D1702",
+"ko": "길에서 벗어나면 나무가 시야를 가려. 공터를 따라 움직여.",
+"en": "Stray from the path and the trees block your view. Move along the clearings."
+},
+{
+"id": "D1703",
+"ko": "안개 속에선 등불 하나가 목숨을 살려. 필요한 걸 만들어 가.",
+"en": "In the mist, a single lamp can save your life. Make what you need."
+},
+{
+"id": "D1704",
+"ko": "안개숲 제작 (안개등·물약·고목 장비)",
+"en": "Mistwood Crafting (Mist Lamp, potions, Elderwood gear)"
+},
+{
+"id": "D1705",
+"ko": "야영지에서 쉬기",
+"en": "Rest at camp"
+},
+{
+"id": "D1706",
+"ko": "길을 삼킨 안개",
+"en": "The Mist That Swallowed the Path"
+},
+{
+"id": "D1707",
+"ko": "원정대원, 큰일이야. 여명초원 너머 안개숲으로 간 수색대와 연락이 끊겼어.",
+"en": "Adventurer, we have trouble. We lost contact with the search party that went into Mistwood beyond the Dawn Meadow."
+},
+{
+"id": "D1708",
+"ko": "붉은 새벽의 마기가 숲까지 번진 것 같아. 기록에 따르면 그 숲 깊은 곳에 아주 오래된 나무가 있다고 해.",
+"en": "It seems the Red Dawn's demon energy has spread to the forest. The records say a very old tree stands deep inside."
+},
+{
+"id": "D1709",
+"ko": "여명초원 동쪽 끝, 안개숲 입구 야영지의 수색대장 베른을 찾아가 줘.",
+"en": "Find Search Captain Bern at the Mistwood entrance camp, at the eastern end of the Dawn Meadow."
+},
+{
+"id": "D1710",
+"ko": "리아가 보냈다고? 살았다…!",
+"en": "Ria sent you? We're saved…!"
+},
+{
+"id": "D1711",
+"ko": "대원 셋이 안쪽에서 길을 잃었어. 안개가 너무 짙어서 나무랑 길이 구분이 안 돼.",
+"en": "Three of my people got lost inside. The mist is so thick you can't tell trees from paths."
+},
+{
+"id": "D1712",
+"ko": "숲을 메운 그림자",
+"en": "Shadows Filling the Forest"
+},
+{
+"id": "D1713",
+"ko": "이끼 숲길에 안개버섯 괴물들이 길을 막고 있어. 포자를 맞으면 독에 걸리니 조심해.",
+"en": "Mist Mushroom Monsters are blocking the Moss Trail. Their spores poison you, so be careful."
+},
+{
+"id": "D1714",
+"ko": "6마리만 쫓아내 줘. 그래야 대원들을 찾으러 들어갈 수 있어.",
+"en": "Drive off just 6 of them so we can go in and find my people."
+},
+{
+"id": "D1715",
+"ko": "고마워. 길이 좀 트였어.",
+"en": "Thanks. The path is a bit clearer."
+},
+{
+"id": "D1716",
+"ko": "그런데 안개가 더 짙어지고 있어. 등불이 있어야 안쪽으로 갈 수 있겠어.",
+"en": "But the mist is getting thicker. We'll need a lamp to go deeper."
+},
+{
+"id": "D1717",
+"ko": "버섯과 수액",
+"en": "Mushrooms and Sap"
+},
+{
+"id": "D1718",
+"ko": "안개버섯은 빛을 머금고, 고목 수액은 오래 타. 둘을 섞으면 안개를 밀어내는 등불을 만들 수 있지.",
+"en": "Mist mushrooms hold light, and old tree sap burns long. Mix them and you can make a lamp that pushes back the mist."
+},
+{
+"id": "D1719",
+"ko": "숲에서 안개버섯 3개와 고목 수액 2개를 채집해 와. (빛나는 자리에서 '채집')",
+"en": "Gather 3 Mist Mushrooms and 2 Old Tree Sap in the forest. ('Gather' at glowing spots)"
+},
+{
+"id": "D1720",
+"ko": "좋아, 이 정도면 충분해.",
+"en": "Good, that's enough."
+},
+{
+"id": "D1721",
+"ko": "(이제 베른의 '안개숲 제작'에서 안개등을 만들 수 있어요. 독초·이끼로 독저항 물약도 만들 수 있어요)",
+"en": "(You can now make a Mist Lamp in Bern's 'Mistwood Crafting'. You can also make Poison Resist Potions from poison weed and moss)"
+},
+{
+"id": "D1722",
+"ko": "등불을 켜라",
+"en": "Light the Lamp"
+},
+{
+"id": "D1723",
+"ko": "나한테 말을 걸고 '안개숲 제작'에서 안개등을 만들어 봐.",
+"en": "Talk to me and make a Mist Lamp in 'Mistwood Crafting'."
+},
+{
+"id": "D1724",
+"ko": "안개버섯 2, 오래된 목재 1, 고목 수액 2가 필요해. 목재는 쓰러진 나무 근처에서 구할 수 있어.",
+"en": "You need 2 Mist Mushrooms, 1 Old Timber, and 2 Old Tree Sap. Timber can be found near fallen trees."
+},
+{
+"id": "D1725",
+"ko": "오, 빛이 안개를 밀어내는군!",
+"en": "Oh, the light pushes back the mist!"
+},
+{
+"id": "D1726",
+"ko": "등불을 들고 다니면 안개가 옅어지고, 숨겨진 길의 발자국 빛도 보일 거야.",
+"en": "Carry the lamp and the mist will thin, and you'll see footprint lights on hidden paths."
+},
+{
+"id": "D1727",
+"ko": "뿌리 밑의 기록",
+"en": "Records Beneath the Roots"
+},
+{
+"id": "D1728",
+"ko": "대원 하나를 찾았어. 오염된 숲 뿌리 밑에서 이상한 돌 조각을 봤대.",
+"en": "We found one of them. He saw strange stone pieces under the roots in the Tainted Woods."
+},
+{
+"id": "D1729",
+"ko": "보랏빛으로 물든 공터 세 곳에 봉인석 파편이 있을 거야. 3개를 모아서 기록관 리아에게 가져가 줘.",
+"en": "There should be Seal Stone Shards in three violet-stained clearings. Collect 3 and bring them to Archivist Ria."
+},
+{
+"id": "D1730",
+"ko": "이건… 봉인석 파편이야! 300년 전 마계문을 봉인할 때 쓴 돌이야.",
+"en": "This is… a seal stone shard! The stone used to seal the Demon Gates 300 years ago."
+},
+{
+"id": "D1731",
+"ko": "누군가 일부러 깨뜨렸어. 숲의 오염은 이 봉인이 깨진 탓이야.",
+"en": "Someone broke it on purpose. The forest's corruption is because this seal was broken."
+},
+{
+"id": "D1732",
+"ko": "일곱 개의 자리",
+"en": "The Seven Seats"
+},
+{
+"id": "D1733",
+"ko": "기록에 '일곱 개의 자리'라는 말이 있어. 마계문마다 봉인을 지키는 자리가 있었대.",
+"en": "The records mention 'the seven seats'. Each Demon Gate had a seat that guarded its seal."
+},
+{
+"id": "D1734",
+"ko": "안개숲의 자리는 꿈뿌리 고목이야. 그런데 고목에게 가는 길을 오염된 숲의 수호자가 막고 있대.",
+"en": "Mistwood's seat is the Dreamroot Elder. But the Tainted Forest Guardian blocks the way to it."
+},
+{
+"id": "D1735",
+"ko": "오염된 숲에서 수호자를 쓰러뜨리고 베른에게 알려 줘. 뿌리 공격과 독 웅덩이를 조심해!",
+"en": "Defeat the guardian in the Tainted Woods and tell Bern. Watch out for root attacks and poison pools!"
+},
+{
+"id": "D1736",
+"ko": "수호자를 쓰러뜨렸다고? 대단해!",
+"en": "You defeated the guardian? Amazing!"
+},
+{
+"id": "D1737",
+"ko": "이제 고목의 심장으로 가는 봉인이 약해졌어. 준비되면 말해.",
+"en": "The seal on the way to the Elder's Heart has weakened. Tell me when you're ready."
+},
+{
+"id": "D1738",
+"ko": "꿈뿌리의 심장",
+"en": "Heart of the Dreamroot"
+},
+{
+"id": "D1739",
+"ko": "꿈뿌리 고목은 오염에 먹혀 미쳐 버렸어. 뿌리가 땅을 뚫고 올라와.",
+"en": "The Dreamroot Elder was consumed by corruption and went mad. Its roots burst through the ground."
+},
+{
+"id": "D1740",
+"ko": "바닥에 빨간 표시가 보이면 바로 피해. 노란 표시는 뿌리 속박이야, 구르기로 빠져나와!",
+"en": "Dodge right away when you see red marks on the ground. Yellow marks are root binds — roll out of them!"
+},
+{
+"id": "D1741",
+"ko": "초록 포자 웅덩이엔 오래 서 있지 마. 체력이 줄면 고목이 분노해서 더 빨라져.",
+"en": "Don't stand long in green spore pools. When its HP drops, the Elder becomes enraged and faster."
+},
+{
+"id": "D1742",
+"ko": "해냈구나…! 고목의 오염이 걷히고 있어.",
+"en": "You did it…! The Elder's corruption is lifting."
+},
+{
+"id": "D1743",
+"ko": "고목의 정수가 남았네. 이걸로 고목 장비를 만들 수 있을 거야.",
+"en": "It left Elder Tree Essence. You can make Elderwood gear with this."
+},
+{
+"id": "D1744",
+"ko": "동쪽 가시덤불 너머가 가시왕의 둥지야. — 3장 '안개의 속삭임' 끝. 4장 '가시왕의 포효'로 이어져요 —",
+"en": "Beyond the eastern brambles is the Thorn King's Nest. — End of Ch.3 'Whispers of the Mist'. Continues in Ch.4 'Roar of the Thorn King' —"
+},
+{
+"id": "D1745",
+"ko": "버섯 연구",
+"en": "Mushroom Research"
+},
+{
+"id": "D1746",
+"ko": "그늘진 숲 어딘가에 분홍빛 희귀 버섯이 자라. 리아가 연구에 쓰고 싶대.",
+"en": "Pink rare mushrooms grow somewhere in the Shaded Woods. Ria wants them for research."
+},
+{
+"id": "D1747",
+"ko": "2개만 캐다 줘.",
+"en": "Just bring me 2."
+},
+{
+"id": "D1748",
+"ko": "이 빛깔 봐! 리아가 좋아하겠어.",
+"en": "Look at that color! Ria will love it."
+},
+{
+"id": "D1749",
+"ko": "늪의 등불",
+"en": "Swamp Lights"
+},
+{
+"id": "D1750",
+"ko": "안개등을 들고 그늘진 숲 북쪽을 걸어 봐. 나무 사이로 발자국 빛이 보일 거야.",
+"en": "Walk the north of the Shaded Woods with the Mist Lamp. You'll see footprint lights between the trees."
+},
+{
+"id": "D1751",
+"ko": "그 길 끝 숨겨진 공터에 빛나는 표식이 있대. 조사해 줘. (안개등이 있어야 보여요)",
+"en": "At the end of that path, in a hidden clearing, there's a glowing mark. Inspect it. (Needs the Mist Lamp to see)"
+},
+{
+"id": "D1752",
+"ko": "정말 길이 있었구나! 옛 수색대가 남긴 표식이야.",
+"en": "There really was a path! It's a mark left by the old search party."
+},
+{
+"id": "D1753",
+"ko": "돌아오지 못한 대원의 일기가 그늘진 숲 남쪽 막다른 길에 떨어져 있대.",
+"en": "The diary of a searcher who never returned lies at a dead end in the south of the Shaded Woods."
+},
+{
+"id": "D1754",
+"ko": "찾아서 가져다줘. 가족에게 전해 주고 싶어.",
+"en": "Please find it and bring it to me. I want to give it to his family."
+},
+{
+"id": "D1755",
+"ko": "…고마워. 이 일기는 꼭 전해 줄게.",
+"en": "…Thank you. I'll make sure this diary gets delivered."
+},
+{
+"id": "D1756",
+"ko": "안개숲 수색대 야영지",
+"en": "Mistwood Search Camp"
+},
+{
+"id": "D1757",
+"ko": "안개숲 입구 · Lv.11",
+"en": "Mistwood Entrance · Lv.11"
+},
+{
+"id": "D1758",
+"ko": "꿈뿌리 고목의 심장 · Lv.15",
+"en": "Heart of the Dreamroot Elder · Lv.15"
+},
+{
+"id": "D1759",
+"ko": "가시왕의 둥지 · 4장 (준비 중)",
+"en": "Thorn King's Nest · Ch.4 (in preparation)"
+},
+{
+"id": "D1760",
+"ko": "가시덤불 · 고목을 쓰러뜨리면 열려요",
+"en": "Brambles · opens after defeating the Elder"
+},
+{
+"id": "D1761",
+"ko": "꿈뿌리 고목 Lv.15",
+"en": "Dreamroot Elder Lv.15"
+},
+{
+"id": "D1762",
+"ko": "· 분노",
+"en": "· Enraged"
+},
+{
+"id": "D1763",
+"ko": "끄기",
+"en": "Off"
+},
+{
+"id": "D1764",
+"ko": "약하게",
+"en": "Low"
+},
+{
+"id": "D1765",
+"ko": "보통",
+"en": "Normal"
+},
+{
+"id": "D1766",
+"ko": "🌫 안개 효과:",
+"en": "🌫 Mist effect:"
+},
+{
+"id": "D1767",
+"ko": "(누르면 바꿔요)",
+"en": "(tap to change)"
+},
+{
+"id": "D1768",
+"ko": "안개 효과:",
+"en": "Mist effect:"
+},
+{
+"id": "D1769",
+"ko": "지도를 불러오지 못했어요. 잠시 뒤 다시 걸어 보세요",
+"en": "Couldn't load the map. Try walking again in a moment"
+},
+{
+"id": "D1770",
+"ko": "뒤엉킨 가시길",
+"en": "Tangled Thorn Path"
+},
+{
+"id": "D1771",
+"ko": "버려진 사냥꾼 야영지",
+"en": "Abandoned Hunters' Camp"
+},
+{
+"id": "D1772",
+"ko": "독가시 늪지",
+"en": "Poison Thorn Marsh"
+},
+{
+"id": "D1773",
+"ko": "고대 가시 제단",
+"en": "Ancient Thorn Altar"
+},
+{
+"id": "D1774",
+"ko": "붉은 약초",
+"en": "Red Herb"
+},
+{
+"id": "D1775",
+"ko": "질긴 목재",
+"en": "Tough Timber"
+},
+{
+"id": "D1776",
+"ko": "가시덩굴",
+"en": "Thorn Vine"
+},
+{
+"id": "D1777",
+"ko": "독버섯",
+"en": "Poison Mushroom"
+},
+{
+"id": "D1778",
+"ko": "독가시",
+"en": "Poison Thorn"
+},
+{
+"id": "D1779",
+"ko": "멧돼지 엄니",
+"en": "Boar Tusk"
+},
+{
+"id": "D1780",
+"ko": "늑대 가죽",
+"en": "Wolf Pelt"
+},
+{
+"id": "D1781",
+"ko": "늑대 발톱",
+"en": "Wolf Claw"
+},
+{
+"id": "D1782",
+"ko": "숲의 정수",
+"en": "Forest Essence"
+},
+{
+"id": "D1783",
+"ko": "가시 심장",
+"en": "Thorn Heart"
+},
+{
+"id": "D1784",
+"ko": "가시왕 가죽",
+"en": "Thorn King Hide"
+},
+{
+"id": "D1785",
+"ko": "가시왕 설계도",
+"en": "Thorn King Blueprint"
+},
+{
+"id": "D1786",
+"ko": "사냥꾼의 기록",
+"en": "Hunter's Record"
+},
+{
+"id": "D1787",
+"ko": "고대 룬 조각",
+"en": "Ancient Rune Fragment"
+},
+{
+"id": "D1788",
+"ko": "마지막 쪽지",
+"en": "Last Note"
+},
+{
+"id": "D1789",
+"ko": "덩굴을 잘랐어요!",
+"en": "Cut the vines!"
+},
+{
+"id": "D1790",
+"ko": "손도끼로 덩굴을 잘라 냈어요. 숨은 길이 열렸어요!",
+"en": "Chopped through the vines with the hatchet. A hidden path opened!"
+},
+{
+"id": "D1791",
+"ko": "덩굴을 베어 냈어요. 숨은 길이 열렸어요!",
+"en": "Cut through the vines. A hidden path opened!"
+},
+{
+"id": "D1792",
+"ko": "서걱",
+"en": "Slash"
+},
+{
+"id": "D1793",
+"ko": "가시덩굴이에요. 몇 번 더 베면 잘려요 (사냥꾼 손도끼가 있으면 한 번에)",
+"en": "Thorn vines. A few more hits will cut them (one hit with the hunter's hatchet)"
+},
+{
+"id": "D1794",
+"ko": "천막 안에서 찢어진 사냥 일지를 찾았어요",
+"en": "Found a torn hunting journal inside the tent"
+},
+{
+"id": "D1795",
+"ko": "모닥불 옆 상자 밑에서 사냥꾼의 기록을 찾았어요",
+"en": "Found a hunter's record under the box by the campfire"
+},
+{
+"id": "D1796",
+"ko": "부서진 상자 안에서 피 묻은 기록을 찾았어요",
+"en": "Found a bloodstained record inside a broken box"
+},
+{
+"id": "D1797",
+"ko": "제단 틈에서 붉게 빛나는 룬 조각을 찾았어요",
+"en": "Found a red-glowing rune fragment in a crack in the altar"
+},
+{
+"id": "D1798",
+"ko": "막다른 길 덤불 속에서 사냥꾼의 마지막 쪽지를 찾았어요",
+"en": "Found the hunter's last note in the bushes at a dead end"
+},
+{
+"id": "D1799",
+"ko": "모닥불 곁에서 쉬었어요",
+"en": "Rested by the campfire"
+},
+{
+"id": "D1800",
+"ko": "체력·마나가 모두 찼고 독이 풀렸어요. 저장했어요.",
+"en": "HP and MP full and poison cured. Saved."
+},
+{
+"id": "D1801",
+"ko": "가시덩굴이 길을 막고 있어요. 공격해서 베어 내요 (사냥꾼 손도끼가 있으면 '자르기'로 한 번에)",
+"en": "Thorn vines block the way. Attack to cut them (with the hunter's hatchet, 'Cut' does it at once)"
+},
+{
+"id": "D1802",
+"ko": "멈췄어요",
+"en": "Stopped"
+},
+{
+"id": "D1803",
+"ko": "강화주문서 2",
+"en": "Enhance Scroll 2"
+},
+{
+"id": "D1804",
+"ko": "고급 회복약 3",
+"en": "Fine Healing Potion 3"
+},
+{
+"id": "D1805",
+"ko": "400 골드",
+"en": "400 gold"
+},
+{
+"id": "D1806",
+"ko": "200 골드",
+"en": "200 gold"
+},
+{
+"id": "D1807",
+"ko": "희귀! 가시왕 설계도를 얻었어요",
+"en": "Rare! Got a Thorn King Blueprint"
+},
+{
+"id": "D1808",
+"ko": "가시왕의 보물 상자!",
+"en": "Thorn King's treasure chest!"
+},
+{
+"id": "D1809",
+"ko": "보물 상자:",
+"en": "Treasure chest:"
+},
+{
+"id": "D1810",
+"ko": "고급 회복약",
+"en": "Fine Healing Potion"
+},
+{
+"id": "D1811",
+"ko": "가시 덫",
+"en": "Thorn Trap"
+},
+{
+"id": "D1812",
+"ko": "가시 덫이 없어요. 가시왕숲 제작에서 만들 수 있어요.",
+"en": "No Thorn Traps. Craft them in Thorn King Forest crafting."
+},
+{
+"id": "D1813",
+"ko": "가시 덫 설치",
+"en": "Place Thorn Trap"
+},
+{
+"id": "D1814",
+"ko": "발밑에 가시 덫을 놓았어요 (30초 · 밟은 몬스터는 큰 피해 + 2초 묶임)",
+"en": "Placed a thorn trap at your feet (30s · monsters that step on it take big damage + 2s root)"
+},
+{
+"id": "D1815",
+"ko": "가시왕 장검",
+"en": "Thorn King Longsword"
+},
+{
+"id": "D1816",
+"ko": "가시왕 단검",
+"en": "Thorn King Dagger"
+},
+{
+"id": "D1817",
+"ko": "가시왕 장궁",
+"en": "Thorn King Longbow"
+},
+{
+"id": "D1818",
+"ko": "가시왕 지팡이",
+"en": "Thorn King Staff"
+},
+{
+"id": "D1819",
+"ko": "가시 방호 갑옷",
+"en": "Thorn Guard Armor"
+},
+{
+"id": "D1820",
+"ko": "가시왕 가죽 갑옷",
+"en": "Thorn King Leather Armor"
+},
+{
+"id": "D1821",
+"ko": "독가시 거미",
+"en": "Poison Thorn Spider"
+},
+{
+"id": "D1822",
+"ko": "덩굴 괴물",
+"en": "Vine Monster"
+},
+{
+"id": "D1823",
+"ko": "가시 숲늑대",
+"en": "Thorn Forest Wolf"
+},
+{
+"id": "D1824",
+"ko": "가시 수호자",
+"en": "Thorn Guardian"
+},
+{
+"id": "D1825",
+"ko": "가시 수호자를 쓰러뜨렸어요! 가시 심장을 얻었어요.",
+"en": "Defeated the Thorn Guardian! Got a Thorn Heart."
+},
+{
+"id": "D1826",
+"ko": "가시왕 멧돼지 첫 처치! 가시왕 송곳니·가시왕 가죽·800골드를 얻었어요",
+"en": "Thorn King Boar first kill! Got Thorn King Fang, Thorn King Hide, and 800 gold"
+},
+{
+"id": "D1827",
+"ko": "가시왕 멧돼지를 쓰러뜨렸어요. 둥지 한가운데에 보물 상자가 나타났어요",
+"en": "Defeated the Thorn King Boar. A treasure chest appeared in the middle of the nest"
+},
+{
+"id": "D1828",
+"ko": "빈틈!",
+"en": "Opening!"
+},
+{
+"id": "D1829",
+"ko": "들이받힘!",
+"en": "Rammed!"
+},
+{
+"id": "D1830",
+"ko": "휘청",
+"en": "Stagger"
+},
+{
+"id": "D1831",
+"ko": "돌진!",
+"en": "Charge!"
+},
+{
+"id": "D1832",
+"ko": "뿌리!",
+"en": "Roots!"
+},
+{
+"id": "D1833",
+"ko": "뿌리에 묶임!",
+"en": "Bound by roots!"
+},
+{
+"id": "D1834",
+"ko": "독가시 소환!",
+"en": "Summon poison thorns!"
+},
+{
+"id": "D1835",
+"ko": "덩굴 내려치기!",
+"en": "Vine Slam!"
+},
+{
+"id": "D1836",
+"ko": "돌진 준비!",
+"en": "Preparing to charge!"
+},
+{
+"id": "D1837",
+"ko": "쾅! 기절!",
+"en": "Crash! Stunned!"
+},
+{
+"id": "D1838",
+"ko": "둥지 깊은 곳에서 가시왕 멧돼지가 울부짖어요…",
+"en": "The Thorn King Boar roars from deep in the nest…"
+},
+{
+"id": "D1839",
+"ko": "광폭화!",
+"en": "Berserk!"
+},
+{
+"id": "D1840",
+"ko": "가시왕 멧돼지가 광폭화했어요! 더 빠르고, 돌진을 두 번 해요",
+"en": "The Thorn King Boar went berserk! Faster, and it charges twice"
+},
+{
+"id": "D1841",
+"ko": "가시 발사!",
+"en": "Thorn Shot!"
+},
+{
+"id": "D1842",
+"ko": "땅 구르기!",
+"en": "Ground Slam!"
+},
+{
+"id": "D1843",
+"ko": "가시 소환!",
+"en": "Summon Thorns!"
+},
+{
+"id": "D1844",
+"ko": "가시 함정!",
+"en": "Thorn Trap!"
+},
+{
+"id": "D1845",
+"ko": "덫!",
+"en": "Trap!"
+},
+{
+"id": "D1846",
+"ko": "나무 뒤에 숨은 좁은 통로를 찾았어요!",
+"en": "Found a narrow passage hidden behind the trees!"
+},
+{
+"id": "D1847",
+"ko": "가시왕의 둥지예요. 4장 마지막 퀘스트 '왕의 돌진'을 받으면 들어갈 수 있어요",
+"en": "The Thorn King's Nest. You can enter after accepting Ch.4's last quest 'The King's Charge'"
+},
+{
+"id": "D1848",
+"ko": "4장 '가시왕의 포효'를 끝냈어요! 5장 '고블린 던전'으로 가는 단서를 얻었어요",
+"en": "You finished Ch.4 'Roar of the Thorn King'! Found a clue leading to Ch.5 'Goblin Dungeon'"
+},
+{
+"id": "D1849",
+"ko": "가시왕숲 · 4장 Lv.16~20 →",
+"en": "Thorn King Forest · Ch.4 Lv.16~20 →"
+},
+{
+"id": "D1850",
+"ko": "가시왕숲 · 4장 Lv.16~20",
+"en": "Thorn King Forest · Ch.4 Lv.16~20"
+},
+{
+"id": "D1851",
+"ko": "숲지기 초소",
+"en": "Forester's Post"
+},
+{
+"id": "D1852",
+"ko": "버려진 사냥꾼 야영지 · 쉼터",
+"en": "Abandoned Hunters' Camp · Rest Spot"
+},
+{
+"id": "D1853",
+"ko": "고대 가시 제단 · Lv.19",
+"en": "Ancient Thorn Altar · Lv.19"
+},
+{
+"id": "D1854",
+"ko": "가시왕의 둥지 · Lv.20",
+"en": "Thorn King's Nest · Lv.20"
+},
+{
+"id": "D1855",
+"ko": "가시덩굴 · 베어서 열기",
+"en": "Thorn Vines · cut to open"
+},
+{
+"id": "D1856",
+"ko": "가시왕 멧돼지 Lv.20",
+"en": "Thorn King Boar Lv.20"
+},
+{
+"id": "D1857",
+"ko": "· 광폭화",
+"en": "· Berserk"
+},
+{
+"id": "D1858",
+"ko": "· 기절!",
+"en": "· Stunned!"
+},
+{
+"id": "D1859",
+"ko": "가시덤불과 쓰러진 나무가 뒤엉킨 오래된 숲이에요. 버려진 사냥꾼 야영지와 독가시 늪지를 지나면, 붉은 가시가 돋은 가시왕의 둥지가 있어요.",
+"en": "An old forest tangled with brambles and fallen trees. Past the abandoned hunters' camp and the poison thorn marsh lies the Thorn King's Nest, bristling with red thorns."
+},
+{
+"id": "D1860",
+"ko": "가시왕의 둥지 · 4장 마지막 퀘스트 '왕의 돌진'",
+"en": "Thorn King's Nest · Ch.4 final quest 'The King's Charge'"
+},
+{
+"id": "D1861",
+"ko": "가시왕숲 입구 · 숲지기 초소 Lv16",
+"en": "Thorn King Forest Entrance · Forester's Post Lv16"
+},
+{
+"id": "D1862",
+"ko": "숲 입구",
+"en": "Forest Entrance"
+},
+{
+"id": "D1863",
+"ko": "뒤엉킨 가시길 Lv16~17",
+"en": "Tangled Thorn Path Lv16~17"
+},
+{
+"id": "D1864",
+"ko": "가시길",
+"en": "Thorn Path"
+},
+{
+"id": "D1865",
+"ko": "사냥꾼 야영지",
+"en": "Hunters' Camp"
+},
+{
+"id": "D1866",
+"ko": "독가시 늪지 Lv17~19",
+"en": "Poison Thorn Marsh Lv17~19"
+},
+{
+"id": "D1867",
+"ko": "고대 가시 제단 Lv19",
+"en": "Ancient Thorn Altar Lv19"
+},
+{
+"id": "D1868",
+"ko": "가시 제단",
+"en": "Thorn Altar"
+},
+{
+"id": "D1869",
+"ko": "가시왕의 둥지 Lv20",
+"en": "Thorn King's Nest Lv20"
+},
+{
+"id": "D1870",
+"ko": "숲지기 로안",
+"en": "Forester Roan"
+},
+{
+"id": "D1871",
+"ko": "가시덤불은 벽이나 다름없어. 덩굴은 베면 길이 열리지.",
+"en": "Brambles are as good as walls. Cut the vines and a path opens."
+},
+{
+"id": "D1872",
+"ko": "바닥이 붉게 깜빡이면 바로 비켜. 가시 함정이야.",
+"en": "If the ground flashes red, move away at once. It's a thorn trap."
+},
+{
+"id": "D1873",
+"ko": "가시덤불은 벽이나 다름없어. 필요한 걸 만들어 가.",
+"en": "Brambles are as good as walls. Make what you need."
+},
+{
+"id": "D1874",
+"ko": "가시왕숲 제작 (물약·가시 덫·가시왕 장비)",
+"en": "Thorn King Forest Crafting (potions, thorn traps, Thorn King gear)"
+},
+{
+"id": "D1875",
+"ko": "초소에서 쉬기",
+"en": "Rest at the post"
+},
+{
+"id": "D1876",
+"ko": "가시왕숲으로",
+"en": "To Thorn King Forest"
+},
+{
+"id": "D1877",
+"ko": "고목이 쓰러지고 안개가 걷히니 숲이 조용해졌어. 그런데 동쪽에서 짐승 울음소리가 들려.",
+"en": "With the Elder fallen and the mist lifted, the forest has gone quiet. But I hear beasts howling to the east."
+},
+{
+"id": "D1878",
+"ko": "고목 공터 동쪽 가시덤불 길 너머가 가시왕숲이야. 숲지기 로안이 입구 초소를 지키고 있어.",
+"en": "Beyond the bramble path east of the Elder's clearing is Thorn King Forest. Forester Roan guards the entrance post."
+},
+{
+"id": "D1879",
+"ko": "로안을 찾아가 줘. 사냥꾼들이 돌아오지 않는대.",
+"en": "Please go see Roan. The hunters haven't returned."
+},
+{
+"id": "D1880",
+"ko": "베른이 보냈구나. 마침 잘 왔어.",
+"en": "Bern sent you. Good timing."
+},
+{
+"id": "D1881",
+"ko": "며칠 전 사냥꾼 셋이 가시왕을 쫓아 들어갔는데 아무도 안 돌아왔어.",
+"en": "A few days ago three hunters went in chasing the Thorn King, and none came back."
+},
+{
+"id": "D1882",
+"ko": "사라진 사냥꾼",
+"en": "The Missing Hunters"
+},
+{
+"id": "D1883",
+"ko": "사냥꾼들은 가시길 너머 북쪽 공터에 야영지를 쳤어.",
+"en": "The hunters set up camp in the clearing north past the thorn path."
+},
+{
+"id": "D1884",
+"ko": "야영지에 가서 무슨 일이 있었는지 흔적을 찾아 줘. 천막과 상자를 '조사'하면 기록이 나올 거야.",
+"en": "Go to the camp and look for traces of what happened. 'Inspect' the tents and boxes to find records."
+},
+{
+"id": "D1885",
+"ko": "가는 길에 덩굴이 막고 있으면 베어 내. 바닥이 붉게 깜빡이면 가시 함정이니 비키고.",
+"en": "If vines block the way, cut them. If the ground flashes red, it's a thorn trap — move aside."
+},
+{
+"id": "D1886",
+"ko": "…이 일지 좀 봐. '멧돼지들이 미쳤다. 눈이 붉게 빛난다. 가시왕이 우리를 몰고 있다.'",
+"en": "…Look at this journal. 'The boars have gone mad. Their eyes glow red. The Thorn King is driving us.'"
+},
+{
+"id": "D1887",
+"ko": "짐승들이 변하고 있어. 그냥 사나워진 게 아니야.",
+"en": "The beasts are changing. They're not just more aggressive."
+},
+{
+"id": "D1888",
+"ko": "(사냥꾼 손도끼를 받았어요: 덩굴 앞에서 '자르기'로 한 번에 벨 수 있어요)",
+"en": "(You got the Hunter's Hatchet: use 'Cut' at vines to cut them in one go)"
+},
+{
+"id": "D1889",
+"ko": "미쳐 버린 짐승들",
+"en": "Maddened Beasts"
+},
+{
+"id": "D1890",
+"ko": "가시길의 가시멧돼지들이 길을 순찰하듯 돌아다녀. 땅을 긁으면 곧 돌진해 오니 옆으로 피해.",
+"en": "Thorn Boars patrol the thorn path. When they paw the ground they'll charge soon, so dodge sideways."
+},
+{
+"id": "D1891",
+"ko": "6마리를 쓰러뜨려 줘. 몸에 무엇이 있는지 확인해야겠어.",
+"en": "Defeat 6 of them. I need to check what's in their bodies."
+},
+{
+"id": "D1892",
+"ko": "멧돼지 몸에 붉은 가시가 박혀 있어… 살 속에서 자라난 거야.",
+"en": "Red thorns are embedded in the boars… they grew from inside their flesh."
+},
+{
+"id": "D1893",
+"ko": "독가시 늪의 거미",
+"en": "Spiders of the Poison Marsh"
+},
+{
+"id": "D1894",
+"ko": "남쪽 독가시 늪지의 거미들도 몸집이 두 배는 커졌대.",
+"en": "They say the spiders in the southern poison thorn marsh have doubled in size too."
+},
+{
+"id": "D1895",
+"ko": "독가시 거미 5마리를 쓰러뜨려 줘. 독 웅덩이(초록 거품)엔 오래 서 있지 말고, 거미줄을 밟으면 느려져.",
+"en": "Defeat 5 Poison Thorn Spiders. Don't stand long in poison pools (green bubbles), and webs slow you down."
+},
+{
+"id": "D1896",
+"ko": "역시… 거미 독에도 붉은 가루가 섞여 있어.",
+"en": "I knew it… the spider venom is mixed with red powder too."
+},
+{
+"id": "D1897",
+"ko": "독을 이기는 약",
+"en": "Medicine Against Poison"
+},
+{
+"id": "D1898",
+"ko": "둥지로 가려면 독을 버틸 준비가 필요해.",
+"en": "To reach the nest, you need to be ready to withstand poison."
+},
+{
+"id": "D1899",
+"ko": "붉은 약초 3개, 독버섯 2개, 가시덩굴 3개를 모아 와. 약초는 숲 곳곳에, 독버섯은 늪지에, 덩굴은 베면 나와.",
+"en": "Bring 3 Red Herbs, 2 Poison Mushrooms, and 3 Thorn Vines. Herbs grow all over, mushrooms in the marsh, and vines come from cutting them."
+},
+{
+"id": "D1900",
+"ko": "(가시왕숲 제작에서 고급 회복약·가시 덫·독저항 물약을 만들 수 있어요)",
+"en": "(You can make Fine Healing Potions, Thorn Traps, and Poison Resist Potions in Thorn King Forest crafting)"
+},
+{
+"id": "D1901",
+"ko": "좋아, 이걸로 해독 고약을 만들 수 있겠어.",
+"en": "Good, I can make an antidote salve with this."
+},
+{
+"id": "D1902",
+"ko": "가시왕의 먹이",
+"en": "The Thorn King's Prey"
+},
+{
+"id": "D1903",
+"ko": "사냥꾼 일지 마지막 장에 '붉은 뿌리의 제단'이 나와. 큰길 북쪽 오르막 끝, 붉은 나무 사이에 있대.",
+"en": "The last page of the hunter's journal mentions 'the altar of red roots'. It's at the top of the slope north of the main road, between red trees."
+},
+{
+"id": "D1904",
+"ko": "제단을 조사해서 룬 조각을 찾고, 제단을 지키는 가시 수호자를 쓰러뜨려 가시 심장을 가져와 줘.",
+"en": "Inspect the altar to find the rune fragment, then defeat the Thorn Guardian protecting it and bring back the Thorn Heart."
+},
+{
+"id": "D1905",
+"ko": "수호자는 가시를 불러내고 주변을 내려쳐. 바닥 표시를 보면 바로 피해!",
+"en": "The guardian summons thorns and slams the area. Dodge as soon as you see ground markers!"
+},
+{
+"id": "D1906",
+"ko": "이 룬… 마계문의 문양이야. 그리고 이 가루—",
+"en": "This rune… it's a Demon Gate glyph. And this powder—"
+},
+{
+"id": "D1907",
+"ko": "누군가 제단에 '변이 가루'를 뿌려 숲의 수호자였던 가시왕을 미치게 만든 거야.",
+"en": "Someone scattered 'mutation powder' on the altar and drove the Thorn King, once this forest's guardian, mad."
+},
+{
+"id": "D1908",
+"ko": "가시 심장이 있으면 둥지의 결계를 지날 수 있어. 준비되면 말해.",
+"en": "With the Thorn Heart you can pass the nest's barrier. Tell me when you're ready."
+},
+{
+"id": "D1909",
+"ko": "왕의 돌진",
+"en": "The King's Charge"
+},
+{
+"id": "D1910",
+"ko": "가시왕은 원래 이 숲을 지키던 큰 멧돼지였어. 마계문의 마기가 그를 괴물로 바꿨지.",
+"en": "The Thorn King was a great boar that once guarded this forest. The Demon Gate's energy turned him into a monster."
+},
+{
+"id": "D1911",
+"ko": "바닥에 긴 붉은 줄이 보이면 돌진이야. 옆으로 비켜서 벽에 부딪히게 만들면 잠깐 기절해. 그때가 기회야!",
+"en": "A long red line on the ground means a charge. Step aside and make him hit a wall and he'll be stunned briefly. That's your chance!"
+},
+{
+"id": "D1912",
+"ko": "노란 원은 땅 구르기, 부채꼴 줄은 가시 발사. 체력이 30% 아래면 광폭화해서 돌진을 두 번 해.",
+"en": "A yellow circle is a ground slam, a fan of lines is a thorn shot. Below 30% HP he goes berserk and charges twice."
+},
+{
+"id": "D1913",
+"ko": "해냈구나…! 가시왕이 쓰러지면서 눈빛이 원래대로 돌아왔어.",
+"en": "You did it…! As the Thorn King fell, his eyes returned to normal."
+},
+{
+"id": "D1914",
+"ko": "그런데 둥지에서 이걸 찾았어. 고블린 화약 냄새가 나는 자루… '변이 가루'를 나른 건 고블린들이야.",
+"en": "But I found this in the nest. A sack smelling of goblin gunpowder… it was the goblins who carried the 'mutation powder'."
+},
+{
+"id": "D1915",
+"ko": "고블린 던전으로 이어지는 길을 찾아야 해. — 4장 '가시왕의 포효' 끝. 5장 '지하의 거래'로 이어져요 —",
+"en": "We need to find the road to the Goblin Dungeon. — End of Ch.4 'Roar of the Thorn King'. Continues in Ch.5 'Underground Deals' —"
+},
+{
+"id": "D1916",
+"ko": "사냥꾼 손도끼를 받았어요! 덩굴 앞에서 '자르기'",
+"en": "Got the Hunter's Hatchet! At vines: 'Cut'"
+},
+{
+"id": "D1917",
+"ko": "가시덫 수집가",
+"en": "Thorn Trap Collector"
+},
+{
+"id": "D1918",
+"ko": "좋은 덫엔 좋은 가시가 필요해. 늪지와 제단 쪽 독가시 덤불에서 독가시 4개를 캐다 줘.",
+"en": "Good traps need good thorns. Gather 4 Poison Thorns from the poison thorn bushes near the marsh and altar."
+},
+{
+"id": "D1919",
+"ko": "이 정도면 덫 열 개는 만들겠어. 하나 줄게.",
+"en": "That's enough for ten traps. Here's one for you."
+},
+{
+"id": "D1920",
+"ko": "늪의 독버섯",
+"en": "Marsh Poison Mushrooms"
+},
+{
+"id": "D1921",
+"ko": "독버섯은 독이지만 잘 다루면 약이 돼. 늪지에서 4개만 따다 줘.",
+"en": "Poison mushrooms are poison, but handled well they become medicine. Pick just 4 in the marsh."
+},
+{
+"id": "D1922",
+"ko": "고마워. 해독 고약을 넉넉히 만들 수 있겠어.",
+"en": "Thanks. I can make plenty of antidote salve."
+},
+{
+"id": "D1923",
+"ko": "사냥꾼의 마지막 쪽지",
+"en": "The Hunter's Last Note"
+},
+{
+"id": "D1924",
+"ko": "돌아오지 못한 사냥꾼 하나는 늪지 서쪽 막다른 길로 갔대.",
+"en": "One of the hunters who never returned went to the dead end west of the marsh."
+},
+{
+"id": "D1925",
+"ko": "그가 남긴 게 있으면 찾아 줘.",
+"en": "If he left anything behind, please find it."
+},
+{
+"id": "D1926",
+"ko": "…'붉은 가루를 든 작은 그림자들을 봤다.' 고블린인가…",
+"en": "…'I saw small shadows carrying red powder.' Goblins…?"
+},
+{
+"id": "D1927",
+"ko": "고마워. 가족에게 꼭 전할게.",
+"en": "Thank you. I'll be sure to give it to his family."
+},
+{
+"id": "D1928",
+"ko": "지금은 순간이동할 곳이 없어요",
+"en": "Nowhere to teleport right now"
+},
+{
+"id": "D1929",
+"ko": "골드가 모자라요 (",
+"en": "Not enough gold ("
+},
+{
+"id": "D1930",
+"ko": "목적지 근처에 설 자리가 없어요",
+"en": "No place to stand near the destination"
+},
+{
+"id": "D1931",
+"ko": "목적지",
+"en": "Destination"
+},
+{
+"id": "D1932",
+"ko": "근처로 순간이동 (-",
+"en": "Teleport nearby (-"
+},
+{
+"id": "D1933",
+"ko": "한 번 더 누르면 이동 ·",
+"en": "Tap again to move ·"
+},
+{
+"id": "D1934",
+"ko": "⚡ 순간이동",
+"en": "⚡ Teleport"
+},
+{
+"id": "D1935",
+"ko": "· 지금 쓸 수 있어요",
+"en": "· usable now"
+},
+{
+"id": "D1936",
+"ko": "· 지금은 못 써요",
+"en": "· not usable now"
+},
+{
+"id": "D1937",
+"ko": "패시브 스킬은 칸에 넣지 않아도 늘 적용돼요",
+"en": "Passive skills always apply even without a slot"
+},
+{
+"id": "D1938",
+"ko": "배운 뒤에 칸에 넣을 수 있어요",
+"en": "You can slot it after learning"
+},
+{
+"id": "D1939",
+"ko": "번 칸에 있어요 · 다른 칸을 누르면 옮겨요, 같은 칸을 누르면 빼요",
+"en": "is in slot · tap another slot to move it, the same slot to remove it"
+},
+{
+"id": "D1940",
+"ko": "’을(를) 넣을 칸을 누르세요",
+"en": "’ — tap the slot to put it in"
+},
+{
+"id": "D1941",
+"ko": "비어 있음",
+"en": "Empty"
+},
+{
+"id": "D1942",
+"ko": "공격 버튼 둘레 (둥근 칸)",
+"en": "Around the attack button (round slots)"
+},
+{
+"id": "D1943",
+"ko": "아래 줄 (네모 칸)",
+"en": "Bottom row (square slots)"
+},
+{
+"id": "D1944",
+"ko": "근접 공격",
+"en": "Melee attack"
+},
+{
+"id": "D1945",
+"ko": "쉬움",
+"en": "Easy"
+},
+{
+"id": "D1946",
+"ko": "단검과 활",
+"en": "Dagger and bow"
+},
+{
+"id": "D1947",
+"ko": "빠른 기동력",
+"en": "Fast mobility"
+},
+{
+"id": "D1948",
+"ko": "연속 공격·궁술",
+"en": "Combos · Archery"
+},
+{
+"id": "D1949",
+"ko": "화염·냉기·비전 마법",
+"en": "Fire · Frost · Arcane magic"
+},
+{
+"id": "D1950",
+"ko": "원거리",
+"en": "Ranged"
+},
+{
+"id": "D1951",
+"ko": "어려움",
+"en": "Hard"
+},
+{
+"id": "D1952",
+"ko": "더 보기",
+"en": "More"
+},
+{
+"id": "D1953",
+"ko": "빈 슬롯",
+"en": "Empty Slot"
+},
+{
+"id": "D1954",
+"ko": "새 캐릭터",
+"en": "New Character"
+},
+{
+"id": "D1955",
+"ko": "캐릭터 삭제",
+"en": "Delete Character"
+},
+{
+"id": "D1956",
+"ko": "정말 지울까요?",
+"en": "Really delete?"
+},
+{
+"id": "D1957",
+"ko": "지우면 되돌릴 수 없어요.",
+"en": "This can't be undone."
+},
+{
+"id": "D1958",
+"ko": "취소",
+"en": "Cancel"
+},
+{
+"id": "D1959",
+"ko": "삭제",
+"en": "Delete"
+},
+{
+"id": "D1960",
+"ko": "난이도",
+"en": "Difficulty"
+},
+{
+"id": "D1961",
+"ko": "이름 (8자까지)",
+"en": "Name (up to 8)"
+},
+{
+"id": "D1962",
+"ko": "이름",
+"en": "Name"
+},
+{
+"id": "D1963",
+"ko": "<input type=\"text\" id=\"nm\" maxlength=\"8\" placeholder=\"이름 (8자까지)\" value=\"",
+"en": "<input type=\"text\" id=\"nm\" maxlength=\"8\" placeholder=\"Name (up to 8)\" value=\""
+},
+{
+"id": "D1964",
+"ko": "외형 초기화",
+"en": "Reset Look"
+},
+{
+"id": "D1965",
+"ko": "랜덤 외형",
+"en": "Random Look"
+},
+{
+"id": "D1966",
+"ko": "이전",
+"en": "Prev"
+},
+{
+"id": "D1967",
+"ko": "초기화",
+"en": "Reset"
+},
+{
+"id": "D1968",
+"ko": "랜덤",
+"en": "Random"
+},
+{
+"id": "D1969",
+"ko": "머리 모양",
+"en": "Hair Style"
+},
+{
+"id": "D1970",
+"ko": "머리 색",
+"en": "Hair Color"
+},
+{
+"id": "D1971",
+"ko": "피부",
+"en": "Skin"
+},
+{
+"id": "D1972",
+"ko": "수염",
+"en": "Beard"
+},
+{
+"id": "D1973",
+"ko": "외형 바꾸기",
+"en": "Change Look"
+},
+{
+"id": "D1974",
+"ko": "이름과 외형",
+"en": "Name and Look"
+},
+{
+"id": "D1975",
+"ko": "속도",
+"en": "SPD"
+},
+{
+"id": "D1976",
+"ko": "캐릭터 생성",
+"en": "Create Character"
+},
+{
+"id": "D1977",
+"ko": "이름을 적어 주세요.",
+"en": "Please enter a name."
+},
+{
+"id": "D1978",
+"ko": "님, 어서 오세요. 마을 사람들에게 말을 걸어 보세요.",
+"en": ", welcome. Try talking to the villagers."
+},
+{
+"id": "D1979",
+"ko": "근접",
+"en": "Melee"
+},
+{
+"id": "D1980",
+"ko": "생존",
+"en": "Survival"
+},
+{
+"id": "D1981",
+"ko": "기동",
+"en": "Mobility"
+},
+{
+"id": "D1982",
+"ko": "연속공격",
+"en": "Combo"
+},
+{
+"id": "D1983",
+"ko": "광역",
+"en": "AoE"
+},
+{
+"id": "D1984",
+"ko": "제어",
+"en": "Control"
+},
+{
+"id": "D1985",
+"ko": "\" aria-label=\"색",
+"en": "\" aria-label=\"Color"
+},
+{
+"id": "D1986",
+"ko": "aria-label=\"색",
+"en": "aria-label=\"Color"
+},
+{
+"id": "D1987",
+"ko": "모양",
+"en": "Style"
+},
+{
+"id": "D1988",
+"ko": "색",
+"en": "Color"
+},
+{
+"id": "D1989",
+"ko": "<input type=\"text\" id=\"nm\" class=\"nm47\" maxlength=\"8\" placeholder=\"이름 (8자까지)\" value=\"",
+"en": "<input type=\"text\" id=\"nm\" class=\"nm47\" maxlength=\"8\" placeholder=\"Name (up to 8)\" value=\""
+},
+{
+"id": "D1990",
+"ko": "/* 직업 카드: 네모 아이콘 + 직업 특징 3개, 금색 모서리 장식 */",
+"en": "/* class cards */"
+},
+{
+"id": "D1991",
+"ko": "/* 외형 패널 */",
+"en": "/* look panel */"
+},
+{
+"id": "D1992",
+"ko": "/* v48: 외형 패널 — 스크롤 없이 한 화면, 왼쪽 작은 이름표 + 오른쪽 고르기 */",
+"en": "/* v48 look panel */"
+},
+{
+"id": "D1993",
+"ko": "보랏빛으로 물든 오염된 숲 곳곳(네 곳)에 봉인석 파편이 있을 거야. 보랏빛 빛기둥을 찾아 3개를 모아서 기록관 리아에게 가져가 줘.",
+"en": "There should be Seal Stone Shards in four spots across the violet-stained Tainted Woods. Find the violet light pillars, collect 3, and bring them to Archivist Ria."
+},
+{
+"id": "D1994",
+"ko": "봉인석",
+"en": "Seal Stone"
+},
+{
+"id": "D1995",
+"ko": "지하 1층",
+"en": "B1"
+},
+{
+"id": "D1996",
+"ko": "지하 2층",
+"en": "B2"
+},
+{
+"id": "D1997",
+"ko": "지하 3층",
+"en": "B3"
+},
+{
+"id": "D1998",
+"ko": "검은 수정 조각",
+"en": "Black Crystal Shard"
+},
+{
+"id": "D1999",
+"ko": "고블린 기계 부품",
+"en": "Goblin Machine Part"
+},
+{
+"id": "D2000",
+"ko": "단단한 동굴석",
+"en": "Hard Cave Stone"
+},
+{
+"id": "D2001",
+"ko": "화약 재료",
+"en": "Gunpowder Material"
+},
+{
+"id": "D2002",
+"ko": "고블린 장비 파편",
+"en": "Goblin Gear Scrap"
+},
+{
+"id": "D2003",
+"ko": "희귀 광석",
+"en": "Rare Ore"
+},
+{
+"id": "D2004",
+"ko": "특수 장비 설계도 조각",
+"en": "Special Gear Blueprint Fragment"
+},
+{
+"id": "D2005",
+"ko": "보물고 열쇠",
+"en": "Treasury Key"
+},
+{
+"id": "D2006",
+"ko": "고블린의 흔적",
+"en": "Goblin Traces"
+},
+{
+"id": "D2007",
+"ko": "포로의 증언",
+"en": "Prisoner's Testimony"
+},
+{
+"id": "D2008",
+"ko": "이상한 광석",
+"en": "Strange Ore"
+},
+{
+"id": "D2009",
+"ko": "거래 장부",
+"en": "Trade Ledger"
+},
+{
+"id": "D2010",
+"ko": "두룬의 기계핵",
+"en": "Durun's Machine Core"
+},
+{
+"id": "D2011",
+"ko": "고블린 대장 인장",
+"en": "Goblin Chief Seal"
+},
+{
+"id": "D2012",
+"ko": "왕국 설계도",
+"en": "Kingdom Blueprint"
+},
+{
+"id": "D2013",
+"ko": "고급 채광 도구",
+"en": "Fine Mining Tools"
+},
+{
+"id": "D2014",
+"ko": "기계 장치 수리 도구",
+"en": "Machine Repair Tools"
+},
+{
+"id": "D2015",
+"ko": "고블린 기계검",
+"en": "Goblin Machine Sword"
+},
+{
+"id": "D2016",
+"ko": "고블린 강화 단검",
+"en": "Goblin Reinforced Dagger"
+},
+{
+"id": "D2017",
+"ko": "고블린 기계활",
+"en": "Goblin Machine Bow"
+},
+{
+"id": "D2018",
+"ko": "고블린 수정 지팡이",
+"en": "Goblin Crystal Staff"
+},
+{
+"id": "D2019",
+"ko": "광부의 투구",
+"en": "Miner's Helm"
+},
+{
+"id": "D2020",
+"ko": "두룬의 기계 갑옷",
+"en": "Durun's Machine Armor"
+},
+{
+"id": "D2021",
+"ko": "광석을 더 빨리, 하나 더 캐요.",
+"en": "Mine ore faster, and one extra."
+},
+{
+"id": "D2022",
+"ko": "기계를 빨리 멈추고, 부서진 다리를 고칠 수 있어요.",
+"en": "Stop machines faster and repair broken bridges."
+},
+{
+"id": "D2023",
+"ko": "채광이 빨라지고 광석을 하나 더 캐요 (한 번 만들면 계속)",
+"en": "Faster mining and one extra ore (permanent once crafted)"
+},
+{
+"id": "D2024",
+"ko": "기계 멈추기가 빨라지고, 지하 2층 부서진 다리를 고칠 수 있어요",
+"en": "Stop machines faster and repair the broken bridge in B2"
+},
+{
+"id": "D2025",
+"ko": "고블린 경비병",
+"en": "Goblin Guard"
+},
+{
+"id": "D2026",
+"ko": "고블린 기술병",
+"en": "Goblin Engineer"
+},
+{
+"id": "D2027",
+"ko": "고블린 망꾼",
+"en": "Goblin Lookout"
+},
+{
+"id": "D2028",
+"ko": "고블린 감독관",
+"en": "Goblin Overseer"
+},
+{
+"id": "D2029",
+"ko": "동굴 입구는 고블린 초소를 돌파한 뒤에 들어갈 수 있어요 (5장 '초소 돌파')",
+"en": "You can enter the cave after breaking through the goblin outpost (Ch.5 'Breaking the Outpost')"
+},
+{
+"id": "D2030",
+"ko": "버려진 전초기지 (지상)",
+"en": "Abandoned Outpost (surface)"
+},
+{
+"id": "D2031",
+"ko": "지하 2층 · 비밀 채굴장",
+"en": "B2 · Secret Mine"
+},
+{
+"id": "D2032",
+"ko": "지하 1층 · 고블린 거주 구역",
+"en": "B1 · Goblin Quarters"
+},
+{
+"id": "D2033",
+"ko": "지하 3층 · 무기 제작소",
+"en": "B3 · Weapon Workshop"
+},
+{
+"id": "D2034",
+"ko": "보스 철문이 잠겨 있어요. 지하 3층 기계 3대를 멈추면 열려요 (",
+"en": "The boss iron gate is locked. It opens when you stop the 3 machines on B3 ("
+}
+]

@@ -1,0 +1,2587 @@
+[
+{
+"id": "D4338",
+"ko": "· 직접 제작",
+"en": "· direct crafting"
+},
+{
+"id": "D4339",
+"ko": "제작)",
+"en": "craft)"
+},
+{
+"id": "D4340",
+"ko": "첫 장비 제작용 장비 가루",
+"en": "Gear Dust for your first gear craft"
+},
+{
+"id": "D4341",
+"ko": "개를 받았어요",
+"en": "received"
+},
+{
+"id": "D4342",
+"ko": "대장장이: 첫 장비는 이 장비 가루로 만들어 봐. (장비 가루 +",
+"en": "Blacksmith: Make your first gear with this Gear Dust. (Gear Dust +"
+},
+{
+"id": "D4343",
+"ko": "강한 독",
+"en": "Strong Poison"
+},
+{
+"id": "D4344",
+"ko": "강한 중독!",
+"en": "Strongly poisoned!"
+},
+{
+"id": "D4345",
+"ko": "중독!",
+"en": "Poisoned!"
+},
+{
+"id": "D4346",
+"ko": "에 걸렸어요!",
+"en": "— you're afflicted!"
+},
+{
+"id": "D4347",
+"ko": "해독제(AUTO)를 써요.",
+"en": "Using an Antidote (AUTO)."
+},
+{
+"id": "D4348",
+"ko": "해독제 칸을 누르면 풀려요.",
+"en": "Tap the Antidote slot to cure it."
+},
+{
+"id": "D4349",
+"ko": "신속! (AUTO)",
+"en": "Swift! (AUTO)"
+},
+{
+"id": "D4350",
+"ko": "· 자동",
+"en": "· auto"
+},
+{
+"id": "D4351",
+"ko": "해독! (AUTO)",
+"en": "Cured! (AUTO)"
+},
+{
+"id": "D4352",
+"ko": "해독제를 마셨어요 (독이 풀리고",
+"en": "Drank an Antidote (poison cured, immune for"
+},
+{
+"id": "D4353",
+"ko": "초 동안 다시 안 걸려요)",
+"en": "s)"
+},
+{
+"id": "D4354",
+"ko": "해독제가 없어요",
+"en": "No Antidotes"
+},
+{
+"id": "D4355",
+"ko": "자동 사용",
+"en": "Auto-use"
+},
+{
+"id": "D4356",
+"ko": "켬 (AUTO)",
+"en": "ON (AUTO)"
+},
+{
+"id": "D4357",
+"ko": "끔 (수동)",
+"en": "OFF (manual)"
+},
+{
+"id": "D4358",
+"ko": "수동",
+"en": "Manual"
+},
+{
+"id": "D4359",
+"ko": "· 길게 누르면 자동 사용 켬/끔",
+"en": "· long-press to toggle auto-use"
+},
+{
+"id": "D4360",
+"ko": "☠ 강한 독",
+"en": "☠ Strong Poison"
+},
+{
+"id": "D4361",
+"ko": "아이템을 누르면 정보·착용·사용 버튼이 나와요",
+"en": "Tap an item for info, equip, and use buttons"
+},
+{
+"id": "D4362",
+"ko": "능력치는 캐릭터 화면에서 볼 수 있어요. 강화주문서는 잡화점·방어구점·대장간에서 사요.",
+"en": "Stats are on the character screen. Enhance Scrolls are sold at the General Store, Armor Shop, and Smithy."
+},
+{
+"id": "D4363",
+"ko": "강화주문서 사기 (",
+"en": "Buy Enhance Scroll ("
+},
+{
+"id": "D4364",
+"ko": "G · 가진 것",
+"en": "G · have"
+},
+{
+"id": "D4365",
+"ko": "장)",
+"en": ")"
+},
+{
+"id": "D4366",
+"ko": "G 필요)",
+"en": "G needed)"
+},
+{
+"id": "D4367",
+"ko": "모든 장비 강화에 1장 (성공·실패 모두 사용)",
+"en": "1 per enhance on any gear (used on success or failure)"
+},
+{
+"id": "D4368",
+"ko": "촌장",
+"en": "Elder"
+},
+{
+"id": "D4369",
+"ko": "약초사",
+"en": "Herbalist"
+},
+{
+"id": "D4370",
+"ko": "기록관",
+"en": "Archivist"
+},
+{
+"id": "D4371",
+"ko": "광고를 끝까지 봐야 보상을 받아요",
+"en": "Watch the whole ad to get the reward"
+},
+{
+"id": "D4372",
+"ko": "지금은 광고를 불러올 수 없어요. 잠시 뒤 다시 해 주세요",
+"en": "Can't load an ad right now. Please try again later"
+},
+{
+"id": "D4373",
+"ko": "구매가 끝났어요. 고마워요!",
+"en": "Purchase complete. Thank you!"
+},
+{
+"id": "D4374",
+"ko": "구매를 마치지 못했어요",
+"en": "Couldn't complete the purchase"
+},
+{
+"id": "D4375",
+"ko": "광고 제거가 적용됐어요",
+"en": "Ad removal applied"
+},
+{
+"id": "D4376",
+"ko": "부활권",
+"en": "Revive Ticket"
+},
+{
+"id": "D4377",
+"ko": "을 받았어요",
+"en": "received"
+},
+{
+"id": "D4378",
+"ko": "구매한",
+"en": "Purchased"
+},
+{
+"id": "D4379",
+"ko": "쓰러졌어요…",
+"en": "You fell…"
+},
+{
+"id": "D4380",
+"ko": "어떻게 할까요?",
+"en": "What will you do?"
+},
+{
+"id": "D4381",
+"ko": "초 뒤 자동으로",
+"en": "s until auto"
+},
+{
+"id": "D4382",
+"ko": "에서 일어나요",
+"en": "— get up there"
+},
+{
+"id": "D4383",
+"ko": "보스와의 싸움은 처음부터 다시 해요.",
+"en": "The boss fight restarts from the beginning."
+},
+{
+"id": "D4384",
+"ko": "바로 부활",
+"en": "Revive now"
+},
+{
+"id": "D4385",
+"ko": "광고 보고 바로 부활",
+"en": "Watch an ad to revive now"
+},
+{
+"id": "D4386",
+"ko": "부활권 쓰고 바로 부활 (",
+"en": "Use a Revive Ticket to revive now ("
+},
+{
+"id": "D4387",
+"ko": "부활권 1장 사기 (💎",
+"en": "Buy 1 Revive Ticket (💎"
+},
+{
+"id": "D4388",
+"ko": "쉼터에서 일어나기",
+"en": "Get up at the refuge"
+},
+{
+"id": "D4389",
+"ko": "마을에서 일어나기",
+"en": "Get up in the village"
+},
+{
+"id": "D4390",
+"ko": "마을",
+"en": "Village"
+},
+{
+"id": "D4391",
+"ko": "그 자리에서 다시 일어났어요 (",
+"en": "Got back up on the spot ("
+},
+{
+"id": "D4392",
+"ko": "초 동안 보호)",
+"en": "s protection)"
+},
+{
+"id": "D4393",
+"ko": "강화주문서 1장 (광고)",
+"en": "Enhance Scroll ×1 (ad)"
+},
+{
+"id": "D4394",
+"ko": "광고를 보면 무료로 받아요 · 오늘",
+"en": "Watch an ad to get it free · today"
+},
+{
+"id": "D4395",
+"ko": "번 남음",
+"en": "left"
+},
+{
+"id": "D4396",
+"ko": "받기",
+"en": "Get"
+},
+{
+"id": "D4397",
+"ko": "광고 보기",
+"en": "Watch ad"
+},
+{
+"id": "D4398",
+"ko": "내일 다시",
+"en": "Again tomorrow"
+},
+{
+"id": "D4399",
+"ko": "강화주문서 1장을 받았어요.",
+"en": "Received 1 Enhance Scroll."
+},
+{
+"id": "D4400",
+"ko": "다이아로 사요 · 사지 않아도 게임 안에서 다 얻을 수 있어요",
+"en": "Buy with Diamonds · everything can also be earned in-game without buying"
+},
+{
+"id": "D4401",
+"ko": "상점·저장",
+"en": "Shop · Save"
+},
+{
+"id": "D4402",
+"ko": "장 · 쓰러졌을 때 그 자리에서 일어나요",
+"en": "· revive on the spot when you fall"
+},
+{
+"id": "D4403",
+"ko": "6장 사기 (💎",
+"en": "Buy 6 (💎"
+},
+{
+"id": "D4404",
+"ko": "광고 제거됨 · 광고 보상은 광고 없이 바로 받아요",
+"en": "Ads removed · ad rewards are given instantly without ads"
+},
+{
+"id": "D4405",
+"ko": "광고 제거 (",
+"en": "Remove Ads ("
+},
+{
+"id": "D4406",
+"ko": "클라우드에 저장 올리기",
+"en": "Upload save to cloud"
+},
+{
+"id": "D4407",
+"ko": "클라우드에서 받기",
+"en": "Download from cloud"
+},
+{
+"id": "D4408",
+"ko": "클라우드에서 받으면 이 기기의 저장이 바뀌고 게임이 다시 켜져요.",
+"en": "Downloading from the cloud replaces this device's save and restarts the game."
+},
+{
+"id": "D4409",
+"ko": "올리지 못했어요",
+"en": "Couldn't upload"
+},
+{
+"id": "D4410",
+"ko": "클라우드에 저장을 올렸어요",
+"en": "Save uploaded to the cloud"
+},
+{
+"id": "D4411",
+"ko": "한 번 더 누르면 받아요",
+"en": "Tap once more to download"
+},
+{
+"id": "D4412",
+"ko": "받지 못했어요",
+"en": "Couldn't download"
+},
+{
+"id": "D4413",
+"ko": "성능",
+"en": "Performance"
+},
+{
+"id": "D4414",
+"ko": "게임이 끊기면 그래픽 '가볍게'나 화면 속도 30을 골라 보세요.",
+"en": "If the game stutters, try graphics 'Light' or frame rate 30."
+},
+{
+"id": "D4415",
+"ko": "그래픽",
+"en": "Graphics"
+},
+{
+"id": "D4416",
+"ko": "선명",
+"en": "Sharp"
+},
+{
+"id": "D4417",
+"ko": "가볍게",
+"en": "Light"
+},
+{
+"id": "D4418",
+"ko": "화면 속도",
+"en": "Frame Rate"
+},
+{
+"id": "D4419",
+"ko": "30 (배터리 절약)",
+"en": "30 (battery saver)"
+},
+{
+"id": "D4420",
+"ko": "FPS 보기",
+"en": "Show FPS"
+},
+{
+"id": "D4421",
+"ko": "다이아 상점",
+"en": "Diamond Shop"
+},
+{
+"id": "D4422",
+"ko": "광고 제거",
+"en": "Remove Ads"
+},
+{
+"id": "D4423",
+"ko": "광고 보상을 광고 없이 바로 받아요 (한 번 사면 계속)",
+"en": "Get ad rewards instantly without ads (buy once, keep forever)"
+},
+{
+"id": "D4424",
+"ko": "강화주문서 10장",
+"en": "10 Enhance Scrolls"
+},
+{
+"id": "D4425",
+"ko": "지금 캐릭터에게 바로 들어가요",
+"en": "Goes straight to your current character"
+},
+{
+"id": "D4426",
+"ko": "강화주문서 30장",
+"en": "30 Enhance Scrolls"
+},
+{
+"id": "D4427",
+"ko": "부활권 3장",
+"en": "3 Revive Tickets"
+},
+{
+"id": "D4428",
+"ko": "쓰러졌을 때 그 자리에서 일어나요",
+"en": "Revive on the spot when you fall"
+},
+{
+"id": "D4429",
+"ko": "💎 현금 상점",
+"en": "💎 Cash Shop"
+},
+{
+"id": "D4430",
+"ko": "가진 것: 강화주문서",
+"en": "Owned: Enhance Scrolls"
+},
+{
+"id": "D4431",
+"ko": "장 · 부활권",
+"en": "· Revive Tickets"
+},
+{
+"id": "D4432",
+"ko": "사지 않아도 게임 안에서 다 얻을 수 있어요.",
+"en": "Everything can also be earned in-game without buying."
+},
+{
+"id": "D4433",
+"ko": "· 광고 제거됨",
+"en": "· Ads removed"
+},
+{
+"id": "D4434",
+"ko": "구매함",
+"en": "Purchased"
+},
+{
+"id": "D4435",
+"ko": "구매 복원",
+"en": "Restore Purchases"
+},
+{
+"id": "D4436",
+"ko": "구매 내역을 다시 불러왔어요",
+"en": "Purchases restored"
+},
+{
+"id": "D4437",
+"ko": "복원하지 못했어요",
+"en": "Couldn't restore"
+},
+{
+"id": "D4438",
+"ko": "⇅ 부위별 정렬",
+"en": "⇅ Sort by slot"
+},
+{
+"id": "D4439",
+"ko": "저장하기",
+"en": "Save"
+},
+{
+"id": "D4440",
+"ko": "저장하지 못했어요. 저장 공간을 확인해 주세요",
+"en": "Couldn't save. Please check your storage"
+},
+{
+"id": "D4441",
+"ko": "저장했어요 (",
+"en": "Saved ("
+},
+{
+"id": "D4442",
+"ko": "스킬 엘릭서",
+"en": "Skill Elixir"
+},
+{
+"id": "D4443",
+"ko": "모든 보스를 쓰러뜨리면 1% 확률 · 다시 싸워도 나와요",
+"en": "1% chance from any boss · also on rematches"
+},
+{
+"id": "D4444",
+"ko": "+스킬 엘릭서",
+"en": "+Skill Elixir"
+},
+{
+"id": "D4445",
+"ko": "스킬 엘릭서를 얻었어요! 가방 → 퀘스트 칸에서 마실 수 있어요",
+"en": "Got a Skill Elixir! Drink it from Bag → Quest tab"
+},
+{
+"id": "D4446",
+"ko": "✨ 스킬 엘릭서를 얻었어요!",
+"en": "✨ Got a Skill Elixir!"
+},
+{
+"id": "D4447",
+"ko": "스킬 엘릭서가 없어요",
+"en": "No Skill Elixirs"
+},
+{
+"id": "D4448",
+"ko": "스킬 엘릭서를 마셨어요. 스킬 포인트 +1 (엘릭서로 얻은 포인트",
+"en": "Drank a Skill Elixir. Skill Points +1 (points from elixirs:"
+},
+{
+"id": "D4449",
+"ko": "스킬 포인트 +1!",
+"en": "Skill Point +1!"
+},
+{
+"id": "D4450",
+"ko": "스킬 포인트 +1! 스킬 창에서 쓸 수 있어요.",
+"en": "Skill Point +1! Use it in the skill window."
+},
+{
+"id": "D4451",
+"ko": "쓰면 스킬 포인트 +1 (영구)",
+"en": "Use for Skill Point +1 (permanent)"
+},
+{
+"id": "D4452",
+"ko": "지금까지 마신 수",
+"en": "Drunk so far"
+},
+{
+"id": "D4453",
+"ko": "특별 물약",
+"en": "Special Potion"
+},
+{
+"id": "D4454",
+"ko": ">마시기 (스킬 포인트 +1)",
+"en": ">Drink (Skill Point +1)"
+},
+{
+"id": "D4455",
+"ko": "마시기 (스킬 포인트 +1)",
+"en": "Drink (Skill Point +1)"
+},
+{
+"id": "D4456",
+"ko": "이(가) 떨어졌어요!",
+"en": "dropped!"
+},
+{
+"id": "D4457",
+"ko": "$1 · 체력 +",
+"en": "$1 · HP +"
+},
+{
+"id": "D4458",
+"ko": "품질",
+"en": "Quality"
+},
+{
+"id": "D4459",
+"ko": "능력치 범위",
+"en": "Stat Range"
+},
+{
+"id": "D4460",
+"ko": "만들 때 최대값의",
+"en": "Set between"
+},
+{
+"id": "D4461",
+"ko": "~100% 사이로 정해져요",
+"en": "~100% of the max when made"
+},
+{
+"id": "D4462",
+"ko": "왼쪽 동그라미를 끌어서 걸어 보세요.",
+"en": "Drag the left circle to walk."
+},
+{
+"id": "D4463",
+"ko": "할 일은 여기 나와요. 누르면 가야 할 곳까지 알아서 걸어가요.",
+"en": "Your tasks show here. Tap to walk there automatically."
+},
+{
+"id": "D4464",
+"ko": "머리 위에 ! 가 있는 사람 곁에서 '말걸기'를 누르면 이야기를 나눠요.",
+"en": "Press 'Talk' next to someone with a ! above their head to chat."
+},
+{
+"id": "D4465",
+"ko": "풀이나 샘물 같은 채집 자리 곁에서 이 버튼을 누르면 재료를 모아요.",
+"en": "Press this button next to a gathering spot like grass or a spring to collect materials."
+},
+{
+"id": "D4466",
+"ko": "만들 것을 골라 '만들기'를 눌러요. 재료와 골드가 있으면 바로 만들어져요.",
+"en": "Choose what to make and press 'Make'. If you have the materials and gold, it's made right away."
+},
+{
+"id": "D4467",
+"ko": "메뉴 → 제작에서 물약과 장비를 만들 수 있어요.",
+"en": "Make potions and gear in Menu → Craft."
+},
+{
+"id": "D4468",
+"ko": "몬스터가 가까이 있어요! 칼 버튼을 누르면 공격해요.",
+"en": "A monster is near! Press the sword button to attack."
+},
+{
+"id": "D4469",
+"ko": "AUTO를 누르면 근처 몬스터를 알아서 사냥해요. 다시 누르면 멈춰요.",
+"en": "Press AUTO to hunt nearby monsters automatically. Press again to stop."
+},
+{
+"id": "D4470",
+"ko": "물약이 생겼어요! 이 칸을 누르면 체력을 채워요.",
+"en": "You got a potion! Tap this slot to restore HP."
+},
+{
+"id": "D4471",
+"ko": "배울 스킬을 누르고 '배우기'를 눌러요.",
+"en": "Tap a skill to learn and press 'Learn'."
+},
+{
+"id": "D4472",
+"ko": "스킬 포인트가 생겼어요! 메뉴 → 스킬에서 배워 보세요.",
+"en": "You have a skill point! Learn something in Menu → Skills."
+},
+{
+"id": "D4473",
+"ko": "스킬 창을 닫고, 오른쪽 + 칸을 눌러 배운 스킬을 넣어요.",
+"en": "Close the skill window and tap the + slot on the right to place a learned skill."
+},
+{
+"id": "D4474",
+"ko": "오른쪽 + 칸을 누르면 배운 스킬을 넣을 수 있어요. 넣은 뒤 누르면 스킬을 써요.",
+"en": "Tap the + slot on the right to place a learned skill. Once placed, tap it to use the skill."
+},
+{
+"id": "D4475",
+"ko": "장비를 누르면 정보가 나와요. '장착'을 누르면 바로 껴요.",
+"en": "Tap gear for info. Press 'Equip' to wear it right away."
+},
+{
+"id": "D4476",
+"ko": "새 장비를 주웠어요! 메뉴 → 가방에서 장비를 누르고 '장착'해 보세요.",
+"en": "You picked up new gear! Tap it in Menu → Bag and 'Equip' it."
+},
+{
+"id": "D4477",
+"ko": "장비를 누르고 '강화'를 눌러요. 주문서로 강화해요(+6부터는 2장). 실패해도 장비는 사라지지 않아요.",
+"en": "Tap gear and press 'Enhance'. It uses scrolls (2 from +6). Gear never disappears on failure."
+},
+{
+"id": "D4478",
+"ko": "강화주문서가 생겼어요! 메뉴 → 가방에서 장비를 강화할 수 있어요.",
+"en": "You got an Enhance Scroll! Enhance gear from Menu → Bag."
+},
+{
+"id": "D4479",
+"ko": "가 본 지역을 누르면 골드를 내고 순간이동해요.",
+"en": "Tap a visited area to pay gold and teleport."
+},
+{
+"id": "D4480",
+"ko": "지도에서 다른 지역을 보고, 가 본 곳으로 순간이동할 수 있어요.",
+"en": "View other areas on the map and teleport to places you've been."
+},
+{
+"id": "D4481",
+"ko": "튜토리얼 끄기",
+"en": "Turn off tutorial"
+},
+{
+"id": "D4482",
+"ko": "알겠어요",
+"en": "Got it"
+},
+{
+"id": "D4483",
+"ko": "튜토리얼을 껐어요. 메뉴 → 튜토리얼에서 다시 켤 수 있어요.",
+"en": "Tutorial turned off. You can turn it back on in Menu → Tutorial."
+},
+{
+"id": "D4484",
+"ko": "안내",
+"en": "Guide"
+},
+{
+"id": "D4485",
+"ko": "건너뛰기",
+"en": "Skip"
+},
+{
+"id": "D4486",
+"ko": "튜토리얼",
+"en": "Tutorial"
+},
+{
+"id": "D4487",
+"ko": "튜토리얼을 다시 켰어요. 이미 지난 단계는 할 일이 생길 때 다시 안내해요.",
+"en": "Tutorial turned back on. Steps you've passed will be shown again when they come up."
+},
+{
+"id": "D4488",
+"ko": "새벽",
+"en": "Dawn"
+},
+{
+"id": "D4489",
+"ko": "가시왕",
+"en": "Thorn King"
+},
+{
+"id": "D4490",
+"ko": "강화주문서가 모자라요. (+",
+"en": "Not enough Enhance Scrolls. (+"
+},
+{
+"id": "D4491",
+"ko": "강화는",
+"en": "enhance needs"
+},
+{
+"id": "D4492",
+"ko": "장 필요)",
+"en": ")"
+},
+{
+"id": "D4493",
+"ko": "새벽 세트",
+"en": "Dawn Set"
+},
+{
+"id": "D4494",
+"ko": "최대 체력 +3%",
+"en": "Max HP +3%"
+},
+{
+"id": "D4495",
+"ko": "방어 +3%",
+"en": "DEF +3%"
+},
+{
+"id": "D4496",
+"ko": "공격 +3%",
+"en": "ATK +3%"
+},
+{
+"id": "D4497",
+"ko": "경험치 +5%",
+"en": "EXP +5%"
+},
+{
+"id": "D4498",
+"ko": "광산 세트",
+"en": "Mine Set"
+},
+{
+"id": "D4499",
+"ko": "최대 체력 +4%",
+"en": "Max HP +4%"
+},
+{
+"id": "D4500",
+"ko": "방어 +4%",
+"en": "DEF +4%"
+},
+{
+"id": "D4501",
+"ko": "공격 +5% · 채집·채광 시간 -10%",
+"en": "ATK +5% · gathering & mining time -10%"
+},
+{
+"id": "D4502",
+"ko": "왕성 기사단 세트",
+"en": "Castle Knights Set"
+},
+{
+"id": "D4503",
+"ko": "방어 +5%",
+"en": "DEF +5%"
+},
+{
+"id": "D4504",
+"ko": "공격 +6% · 맞을 때 5% 확률로 3초 보호막",
+"en": "ATK +6% · 5% chance on hit for a 3s shield"
+},
+{
+"id": "D4505",
+"ko": "봉인 세트",
+"en": "Seal Set"
+},
+{
+"id": "D4506",
+"ko": "방어 +6%",
+"en": "DEF +6%"
+},
+{
+"id": "D4507",
+"ko": "공격 +7% · 스킬 쿨타임 -5%",
+"en": "ATK +7% · skill cooldown -5%"
+},
+{
+"id": "D4508",
+"ko": "균열 경계 세트",
+"en": "Rift Border Set"
+},
+{
+"id": "D4509",
+"ko": "최대 체력 +6%",
+"en": "Max HP +6%"
+},
+{
+"id": "D4510",
+"ko": "공격 +8% · 치명타 +5% · 마족에게 주는 피해 +8%",
+"en": "ATK +8% · Crit +5% · damage to demons +8%"
+},
+{
+"id": "D4511",
+"ko": "샘빛 들판",
+"en": "Springlight Fields"
+},
+{
+"id": "D4512",
+"ko": "📖 도감 등록:",
+"en": "📖 Bestiary entry:"
+},
+{
+"id": "D4513",
+"ko": "달성! 강화주문서",
+"en": "achieved! Enhance Scroll"
+},
+{
+"id": "D4514",
+"ko": "장 ·",
+"en": "·"
+},
+{
+"id": "D4515",
+"ko": "도감",
+"en": "Bestiary"
+},
+{
+"id": "D4516",
+"ko": ": 강화주문서",
+"en": ": Enhance Scroll"
+},
+{
+"id": "D4517",
+"ko": "장을 받았어요",
+"en": "received"
+},
+{
+"id": "D4518",
+"ko": "장 도감 완성!",
+"en": "bestiary complete!"
+},
+{
+"id": "D4519",
+"ko": "도감 완성:",
+"en": "Bestiary complete:"
+},
+{
+"id": "D4520",
+"ko": "🎉 도감",
+"en": "🎉 Bestiary"
+},
+{
+"id": "D4521",
+"ko": "종 등록!",
+"en": "species registered!"
+},
+{
+"id": "D4522",
+"ko": "님, 벌써 몬스터",
+"en": ", you've already met"
+},
+{
+"id": "D4523",
+"ko": "종을 만났어요.",
+"en": "monster species."
+},
+{
+"id": "D4524",
+"ko": "종까지",
+"en": "more until"
+},
+{
+"id": "D4525",
+"ko": "종 남았어요.",
+"en": "species left."
+},
+{
+"id": "D4526",
+"ko": "도감을 모두 채웠어요!",
+"en": "You've completed the bestiary!"
+},
+{
+"id": "D4527",
+"ko": "🛡 보호막 3초",
+"en": "🛡 3s Shield"
+},
+{
+"id": "D4528",
+"ko": "몬스터 도감",
+"en": "Monster Bestiary"
+},
+{
+"id": "D4529",
+"ko": "영웅 2%",
+"en": "Epic 2%"
+},
+{
+"id": "D4530",
+"ko": "전설 1%",
+"en": "Legendary 1%"
+},
+{
+"id": "D4531",
+"ko": "· 주문서 10%",
+"en": "· Scroll 10%"
+},
+{
+"id": "D4532",
+"ko": "희귀 2%",
+"en": "Rare 2%"
+},
+{
+"id": "D4533",
+"ko": "영웅 1%",
+"en": "Epic 1%"
+},
+{
+"id": "D4534",
+"ko": "전설 0.5%",
+"en": "Legendary 0.5%"
+},
+{
+"id": "D4535",
+"ko": "· 주문서 5%",
+"en": "· Scroll 5%"
+},
+{
+"id": "D4536",
+"ko": "희귀 1%",
+"en": "Rare 1%"
+},
+{
+"id": "D4537",
+"ko": "영웅 0.5%",
+"en": "Epic 0.5%"
+},
+{
+"id": "D4538",
+"ko": "일반 7% ·",
+"en": "Common 7% ·"
+},
+{
+"id": "D4539",
+"ko": "고급 2%",
+"en": "Uncommon 2%"
+},
+{
+"id": "D4540",
+"ko": "· 주문서 4%",
+"en": "· Scroll 4%"
+},
+{
+"id": "D4541",
+"ko": "종",
+"en": "species"
+},
+{
+"id": "D4542",
+"ko": "은 아직 가 보지 않았어요. 가면 몬스터가 하나씩 보여요.",
+"en": "— not visited yet. Monsters appear one by one as you go."
+},
+{
+"id": "D4543",
+"ko": "정예",
+"en": "Elite"
+},
+{
+"id": "D4544",
+"ko": "나오는 곳",
+"en": "Found in"
+},
+{
+"id": "D4545",
+"ko": "잡은 수",
+"en": "Defeated"
+},
+{
+"id": "D4546",
+"ko": "장 완성",
+"en": "complete"
+},
+{
+"id": "D4547",
+"ko": "마리",
+"en": "kills"
+},
+{
+"id": "D4548",
+"ko": "떨구는 것",
+"en": "Drops"
+},
+{
+"id": "D4549",
+"ko": "정보",
+"en": "Info"
+},
+{
+"id": "D4550",
+"ko": "한 번 잡으면 열려요",
+"en": "Unlocks after one kill"
+},
+{
+"id": "D4551",
+"ko": "· 칭호 「봉인의 사냥꾼」",
+"en": "· Title 'Hunter of the Seal'"
+},
+{
+"id": "D4552",
+"ko": "(받음)",
+"en": "(received)"
+},
+{
+"id": "D4553",
+"ko": "(모두 ★1 이상이면)",
+"en": "(if all are ★1 or more)"
+},
+{
+"id": "D4554",
+"ko": "세트:",
+"en": "Set:"
+},
+{
+"id": "D4555",
+"ko": "📺 광고 보고 포인트 되돌리기",
+"en": "📺 Watch an ad to reset points"
+},
+{
+"id": "D4556",
+"ko": "되돌릴 스킬 포인트가 없어요",
+"en": "No skill points to reset"
+},
+{
+"id": "D4557",
+"ko": "광고를 봐서 스킬 포인트를 모두 되돌렸어요",
+"en": "Watched an ad and reset all skill points"
+},
+{
+"id": "D4558",
+"ko": "[v106] 장비",
+"en": "[v106] Gear"
+},
+{
+"id": "D4559",
+"ko": "개 원래 레벨로",
+"en": "restored to original level"
+},
+{
+"id": "D4560",
+"ko": "흑철",
+"en": "Black Iron"
+},
+{
+"id": "D4561",
+"ko": "은빛",
+"en": "Silver"
+},
+{
+"id": "D4562",
+"ko": "청옥",
+"en": "Sapphire"
+},
+{
+"id": "D4563",
+"ko": "마계",
+"en": "Demonic"
+},
+{
+"id": "D4564",
+"ko": "장비 가방이 가득 찼어요 (",
+"en": "Gear bag is full ("
+},
+{
+"id": "D4565",
+"ko": ") · 팔거나 분해하거나, 다이아 상점에서 칸을 늘려요",
+"en": ") · sell or dismantle, or expand slots in the Diamond Shop"
+},
+{
+"id": "D4566",
+"ko": "장비 가방이 가득 찼어요. (",
+"en": "Gear bag is full. ("
+},
+{
+"id": "D4567",
+"ko": "3,300원",
+"en": "₩3,300"
+},
+{
+"id": "D4568",
+"ko": "5,500원",
+"en": "₩5,500"
+},
+{
+"id": "D4569",
+"ko": "11,000원",
+"en": "₩11,000"
+},
+{
+"id": "D4570",
+"ko": "33,000원",
+"en": "₩33,000"
+},
+{
+"id": "D4571",
+"ko": "바로 들어가요",
+"en": "Goes in right away"
+},
+{
+"id": "D4572",
+"ko": "1장씩 사는 것보다 싸요",
+"en": "Cheaper than buying one at a time"
+},
+{
+"id": "D4573",
+"ko": "부활권 1장",
+"en": "1 Revive Ticket"
+},
+{
+"id": "D4574",
+"ko": "그 자리에서 일어나요",
+"en": "Revive on the spot"
+},
+{
+"id": "D4575",
+"ko": "장비 가방 +5칸",
+"en": "Gear Bag +5 slots"
+},
+{
+"id": "D4576",
+"ko": "이 캐릭터 영구 · 최대 80칸",
+"en": "Permanent for this character · max 80 slots"
+},
+{
+"id": "D4577",
+"ko": "가방은 80칸이 최대예요",
+"en": "80 slots is the bag maximum"
+},
+{
+"id": "D4578",
+"ko": "장비 가방",
+"en": "Gear Bag"
+},
+{
+"id": "D4579",
+"ko": "골드 상자",
+"en": "Gold Box"
+},
+{
+"id": "D4580",
+"ko": "레벨×80~200 골드",
+"en": "Level × 80~200 gold"
+},
+{
+"id": "D4581",
+"ko": "주문서 상자",
+"en": "Scroll Box"
+},
+{
+"id": "D4582",
+"ko": "강화주문서 1~3장",
+"en": "1~3 Enhance Scrolls"
+},
+{
+"id": "D4583",
+"ko": "장비 상자",
+"en": "Gear Box"
+},
+{
+"id": "D4584",
+"ko": "내 레벨 장비 1개",
+"en": "1 gear of your level"
+},
+{
+"id": "D4585",
+"ko": "고급 60 · 희귀 32 · 영웅 8%",
+"en": "Uncommon 60 · Rare 32 · Epic 8%"
+},
+{
+"id": "D4586",
+"ko": "장비 가방이 가득 찼어요",
+"en": "Gear bag is full"
+},
+{
+"id": "D4587",
+"ko": "다이아가 모자라요 (💎",
+"en": "Not enough Diamonds (💎"
+},
+{
+"id": "D4588",
+"ko": "필요)",
+"en": "needed)"
+},
+{
+"id": "D4589",
+"ko": "오늘은 다 샀어요. 내일 다시 살 수 있어요",
+"en": "Sold out for today. Buy again tomorrow"
+},
+{
+"id": "D4590",
+"ko": "받았어요",
+"en": "received"
+},
+{
+"id": "D4591",
+"ko": "다이아 상점:",
+"en": "Diamond Shop:"
+},
+{
+"id": "D4592",
+"ko": "💎 다이아",
+"en": "💎 Diamonds"
+},
+{
+"id": "D4593",
+"ko": "(첫 구매 2배)",
+"en": "(2× on first purchase)"
+},
+{
+"id": "D4594",
+"ko": "다이아",
+"en": "Diamonds"
+},
+{
+"id": "D4595",
+"ko": "첫 구매 2배",
+"en": "2× First"
+},
+{
+"id": "D4596",
+"ko": "묶음마다 처음 한 번만 2배",
+"en": "2× only on the first purchase of each bundle"
+},
+{
+"id": "D4597",
+"ko": "· 광고 보상을 광고 없이 바로 받아요 (한 번 사면 계속)",
+"en": "· Get ad rewards instantly without ads (buy once, keep forever)"
+},
+{
+"id": "D4598",
+"ko": "다이아는 이 기기의 모든 캐릭터가 같이 써요. 다이아로 사는 것은 모두 게임 안에서도 얻을 수 있어요.",
+"en": "Diamonds are shared by all characters on this device. Everything bought with Diamonds can also be earned in-game."
+},
+{
+"id": "D4599",
+"ko": "(웹에서는 다이아를 살 수 없어요 · 앱에서만)",
+"en": "(Diamonds can't be bought on the web · app only)"
+},
+{
+"id": "D4600",
+"ko": "지금",
+"en": "Now"
+},
+{
+"id": "D4601",
+"ko": "가진 것",
+"en": "Owned"
+},
+{
+"id": "D4602",
+"ko": "매일",
+"en": "Daily"
+},
+{
+"id": "D4603",
+"ko": "10% 할인",
+"en": "10% off"
+},
+{
+"id": "D4604",
+"ko": "오늘 끝",
+"en": "Done today"
+},
+{
+"id": "D4605",
+"ko": "한 번 더 누르면 사요",
+"en": "Tap once more to buy"
+},
+{
+"id": "D4606",
+"ko": "상자는 매일 살 수 있는 횟수가 정해져 있어요 (밤 12시에 다시 채워져요).",
+"en": "Boxes have a daily purchase limit (refills at midnight)."
+},
+{
+"id": "D4607",
+"ko": "산 것은 지금 캐릭터에게 바로 들어가요.",
+"en": "Purchases go straight to your current character."
+},
+{
+"id": "D4608",
+"ko": "💎 다이아 상점",
+"en": "💎 Diamond Shop"
+},
+{
+"id": "D4609",
+"ko": "🎁 상자",
+"en": "🎁 Boxes"
+},
+{
+"id": "D4610",
+"ko": "📦 아이템",
+"en": "📦 Items"
+},
+{
+"id": "D4611",
+"ko": "9,900원",
+"en": "₩9,900"
+},
+{
+"id": "D4612",
+"ko": "99,000원",
+"en": "₩99,000"
+},
+{
+"id": "D4613",
+"ko": "고급 60 · 희귀 31 · 영웅 8 · 전설 1%",
+"en": "Uncommon 60 · Rare 31 · Epic 8 · Legendary 1%"
+},
+{
+"id": "D4614",
+"ko": "부활권 6장",
+"en": "6 Revive Tickets"
+},
+{
+"id": "D4615",
+"ko": "/* 정보 창 버튼: 가로 화면은 6개(장착·비교·강화·잠금·분해·제작 정보)가 안 들어가면 두 줄로, 세로는 한 줄에 작게 */",
+"en": "/* info buttons */"
+},
+{
+"id": "D4616",
+"ko": "/* 낮은 가로 화면: 가방·캐릭터 창을 화면 높이 가득, 위 거르기 줄은 한 줄(옆으로 밀기) */",
+"en": "/* low landscape */"
+},
+{
+"id": "D4617",
+"ko": "목록 넓게 ◀",
+"en": "Wider list ◀"
+},
+{
+"id": "D4618",
+"ko": "가방 정보 ▶",
+"en": "Bag info ▶"
+},
+{
+"id": "D4619",
+"ko": "📘 장비 도감 등록:",
+"en": "📘 Gear catalog entry:"
+},
+{
+"id": "D4620",
+"ko": "채집 도감",
+"en": "Gathering Log"
+},
+{
+"id": "D4621",
+"ko": "📗 채집 도감: 그동안 모은 재료로 강화주문서",
+"en": "📗 Gathering Log: from the materials you've collected, Enhance Scroll"
+},
+{
+"id": "D4622",
+"ko": "채집 도감 보상: 강화주문서",
+"en": "Gathering Log reward: Enhance Scroll"
+},
+{
+"id": "D4623",
+"ko": "📗 채집 도감 등록:",
+"en": "📗 Gathering Log entry:"
+},
+{
+"id": "D4624",
+"ko": "장비 도감",
+"en": "Gear Catalog"
+},
+{
+"id": "D4625",
+"ko": "부위",
+"en": "Slot"
+},
+{
+"id": "D4626",
+"ko": "등급별 능력치 (최저 ~ 최대, 품질 70~100%)",
+"en": "Stats by grade (min ~ max, quality 70~100%)"
+},
+{
+"id": "D4627",
+"ko": "강화 전 기준이에요. 처음 얻으면(드랍·제작·상점·상자) ✔ 표시가 붙어요.",
+"en": "Before enhancement. Gear gets a ✔ when first obtained (drop, craft, shop, box)."
+},
+{
+"id": "D4628",
+"ko": "얻은 적 있음 ✔",
+"en": "Obtained ✔"
+},
+{
+"id": "D4629",
+"ko": "아직 못 얻음",
+"en": "Not obtained yet"
+},
+{
+"id": "D4630",
+"ko": "모은 수",
+"en": "Collected"
+},
+{
+"id": "D4631",
+"ko": "가진 수",
+"en": "Owned"
+},
+{
+"id": "D4632",
+"ko": "채집하거나 몬스터에게서 얻으면 모은 수가 올라가요. 써도 모은 수는 줄지 않아요.",
+"en": "The collected count rises when you gather or get it from monsters. Using it doesn't lower the count."
+},
+{
+"id": "D4633",
+"ko": "자세히",
+"en": "Details"
+},
+{
+"id": "D4634",
+"ko": "주문서 1장",
+"en": "1 Scroll"
+},
+{
+"id": "D4635",
+"ko": "장비 가방 +1칸",
+"en": "Gear Bag +1 slot"
+},
+{
+"id": "D4636",
+"ko": "강화주문서 3장",
+"en": "3 Enhance Scrolls"
+},
+{
+"id": "D4637",
+"ko": "오늘은 다 받았어요. 밤 12시에 다시 채워져요",
+"en": "All received today. Refills at midnight"
+},
+{
+"id": "D4638",
+"ko": "광고",
+"en": "Ad"
+},
+{
+"id": "D4639",
+"ko": "번 더 보면",
+"en": "more to watch"
+},
+{
+"id": "D4640",
+"ko": "📺 광고",
+"en": "📺 Ad"
+},
+{
+"id": "D4641",
+"ko": "앱에서만",
+"en": "App only"
+},
+{
+"id": "D4642",
+"ko": "최대예요",
+"en": "Maxed"
+},
+{
+"id": "D4643",
+"ko": "바로 받기",
+"en": "Get now"
+},
+{
+"id": "D4644",
+"ko": "📺 광고 보기 (",
+"en": "📺 Watch ad ("
+},
+{
+"id": "D4645",
+"ko": "📺 광고 보기",
+"en": "📺 Watch ad"
+},
+{
+"id": "D4646",
+"ko": "광고를 끝까지 보면 보상을 받아요.",
+"en": "Watch the whole ad to get the reward."
+},
+{
+"id": "D4647",
+"ko": "광고 제거를 사셔서 광고 없이 바로 받아요.",
+"en": "You bought Remove Ads, so you get it instantly without ads."
+},
+{
+"id": "D4648",
+"ko": "(웹에서는 광고가 없어요 · 앱에서만)",
+"en": "(No ads on the web · app only)"
+},
+{
+"id": "D4649",
+"ko": "은 반지",
+"en": "Silver Ring"
+},
+{
+"id": "D4650",
+"ko": "에메랄드 반지",
+"en": "Emerald Ring"
+},
+{
+"id": "D4651",
+"ko": "황금 물방울 반지",
+"en": "Golden Drop Ring"
+},
+{
+"id": "D4652",
+"ko": "황금 스파르타 방패",
+"en": "Golden Spartan Shield"
+},
+{
+"id": "D4653",
+"ko": ": 활·석궁·새총을 들어야 쓸 수 있어요",
+"en": ": requires a bow, crossbow, or sling"
+},
+{
+"id": "D4654",
+"ko": ": 근접 무기(단검·레이피어 등)를 들어야 쓸 수 있어요",
+"en": ": requires a melee weapon (dagger, rapier, etc.)"
+},
+{
+"id": "D4655",
+"ko": ": 방패를 빼야 쓸 수 있어요",
+"en": ": requires no shield"
+},
+{
+"id": "D4656",
+"ko": "맹세의 장검",
+"en": "Oath Longsword"
+},
+{
+"id": "D4657",
+"ko": "맹세의 단검",
+"en": "Oath Dagger"
+},
+{
+"id": "D4658",
+"ko": "맹세의 장궁",
+"en": "Oath Longbow"
+},
+{
+"id": "D4659",
+"ko": "맹세의 지팡이",
+"en": "Oath Staff"
+},
+{
+"id": "D4660",
+"ko": "맹세의 투구",
+"en": "Oath Helm"
+},
+{
+"id": "D4661",
+"ko": "맹세의 갑옷",
+"en": "Oath Armor"
+},
+{
+"id": "D4662",
+"ko": "맹세의 목걸이",
+"en": "Oath Necklace"
+},
+{
+"id": "D4663",
+"ko": "맹세의 반지",
+"en": "Oath Ring"
+},
+{
+"id": "D4664",
+"ko": "맹세 세트",
+"en": "Oath Set"
+},
+{
+"id": "D4665",
+"ko": "공격 +5% · 경험치 +5%",
+"en": "ATK +5% · EXP +5%"
+},
+{
+"id": "D4666",
+"ko": "오늘 출석 보상은 이미 받았어요",
+"en": "You already got today's check-in reward"
+},
+{
+"id": "D4667",
+"ko": "출석",
+"en": "Check-in"
+},
+{
+"id": "D4668",
+"ko": "일째:",
+"en": "— day:"
+},
+{
+"id": "D4669",
+"ko": "(맹세 세트)",
+"en": "(Oath Set)"
+},
+{
+"id": "D4670",
+"ko": "일째: 강화주문서 1장",
+"en": "— day: 1 Enhance Scroll"
+},
+{
+"id": "D4671",
+"ko": "기사단 출석부",
+"en": "Knights' Check-in"
+},
+{
+"id": "D4672",
+"ko": "오늘 받기",
+"en": "Claim today"
+},
+{
+"id": "D4673",
+"ko": "맹세의",
+"en": "Oath"
+},
+{
+"id": "D4674",
+"ko": "/35일",
+"en": "/35 days"
+},
+{
+"id": "D4675",
+"ko": "바퀴째",
+"en": "— lap"
+},
+{
+"id": "D4676",
+"ko": "7·14·21·28·35일째에",
+"en": "On days 7·14·21·28·35 you get"
+},
+{
+"id": "D4677",
+"ko": "(Lv30 희귀) 부위를 하나씩 받아요. 2세트 체력 +4% · 3세트 방어 +4% · 5세트 공격 +5%·경험치 +5%",
+"en": "(Lv30 Rare) pieces one at a time. 2-set HP +4% · 3-set DEF +4% · 5-set ATK +5% & EXP +5%"
+},
+{
+"id": "D4678",
+"ko": "두 번째 바퀴부터는 매일 강화주문서 1장을 받아요.",
+"en": "From the second lap, you get 1 Enhance Scroll every day."
+},
+{
+"id": "D4679",
+"ko": "오늘은 받았어요. 내일 또 와요!",
+"en": "Claimed today. Come back tomorrow!"
+},
+{
+"id": "D4680",
+"ko": "오늘 보상:",
+"en": "Today's reward:"
+},
+{
+"id": "D4681",
+"ko": "쓰러뜨려요",
+"en": "— defeat"
+},
+{
+"id": "D4682",
+"ko": "마리 잡아요",
+"en": "— defeat"
+},
+{
+"id": "D4683",
+"ko": "개 모아요",
+"en": "— collect"
+},
+{
+"id": "D4684",
+"ko": "대장간에서 장비를 만들어요",
+"en": "Make gear at the smithy"
+},
+{
+"id": "D4685",
+"ko": "물건",
+"en": "Item"
+},
+{
+"id": "D4686",
+"ko": "개 만들어요",
+"en": "— make"
+},
+{
+"id": "D4687",
+"ko": "에게 가서 말을 걸어요",
+"en": "— go talk to them"
+},
+{
+"id": "D4688",
+"ko": "사냥해서 레벨",
+"en": "Hunt to reach level"
+},
+{
+"id": "D4689",
+"ko": "재료를 모아요:",
+"en": "Collect materials:"
+},
+{
+"id": "D4690",
+"ko": "할 일",
+"en": "To do"
+},
+{
+"id": "D4691",
+"ko": "가지 · 먼저:",
+"en": "items · first:"
+},
+{
+"id": "D4692",
+"ko": "할 일:",
+"en": "To do:"
+},
+{
+"id": "D4693",
+"ko": "👉 왼쪽 위 알림판을 누르면",
+"en": "👉 Tap the notice board at top left to"
+},
+{
+"id": "D4694",
+"ko": "에게 바로 걸어가요",
+"en": "— walk straight to them"
+},
+{
+"id": "D4695",
+"ko": "내보내지 못했어요",
+"en": "Couldn't export"
+},
+{
+"id": "D4696",
+"ko": "저장을 읽지 못했어요.",
+"en": "Couldn't read your save."
+},
+{
+"id": "D4697",
+"ko": "원래 저장은 지우지 않고 따로 보관했어요. 아래 버튼으로 파일을 꺼내 두고, 문의할 때 보내 주세요.",
+"en": "The original save wasn't deleted; it's kept separately. Export the file with the button below and send it when contacting us."
+},
+{
+"id": "D4698",
+"ko": "원래 저장 파일 꺼내기",
+"en": "Export original save file"
+},
+{
+"id": "D4699",
+"ko": "내보내기에도 실패했어요",
+"en": "Export failed too"
+},
+{
+"id": "D4700",
+"ko": "기기 날짜가 마지막 출석 날짜보다 빨라요. 날짜를 확인해 주세요",
+"en": "The device date is earlier than your last check-in. Please check the date"
+},
+{
+"id": "D4701",
+"ko": "능력치 자세히 ▶",
+"en": "Stat details ▶"
+},
+{
+"id": "D4702",
+"ko": "최고 단계예요",
+"en": "Max level"
+},
+{
+"id": "D4703",
+"ko": "1번에",
+"en": "Each time"
+},
+{
+"id": "D4704",
+"ko": "채집 시간 -",
+"en": "Gathering time -"
+},
+{
+"id": "D4705",
+"ko": "개 · 채집 시간",
+"en": "· gathering time"
+},
+{
+"id": "D4706",
+"ko": "그대로",
+"en": "unchanged"
+},
+{
+"id": "D4707",
+"ko": "(버려진 광산 안은 따로 계산)",
+"en": "(calculated separately inside the Abandoned Mine)"
+},
+{
+"id": "D4708",
+"ko": "직접 제작",
+"en": "Direct crafting"
+},
+{
+"id": "D4709",
+"ko": "까지 · 실패 없음 · 대성공 1%",
+"en": "up to · no failures · 1% great success"
+},
+{
+"id": "D4710",
+"ko": "이 숙련도는 아직 효과가 없어요 (만드는 데는 지장 없어요)",
+"en": "This proficiency has no effect yet (crafting isn't affected)"
+},
+{
+"id": "D4711",
+"ko": "봉인 기사단 : 마계문 전쟁",
+"en": "Seal Knights: Demon Gate War"
+},
+{
+"id": "D4712",
+"ko": "장검",
+"en": "Longsword"
+},
+{
+"id": "D4713",
+"ko": "일반·고급 일괄 분해",
+"en": "Dismantle all Common/Uncommon"
+},
+{
+"id": "D4714",
+"ko": "견갑",
+"en": "Pauldrons"
+},
+{
+"id": "D4715",
+"ko": "흑철 견갑",
+"en": "Black Iron Pauldrons"
+},
+{
+"id": "D4716",
+"ko": "은빛 견갑",
+"en": "Silver Pauldrons"
+},
+{
+"id": "D4717",
+"ko": "청옥 견갑",
+"en": "Sapphire Pauldrons"
+},
+{
+"id": "D4718",
+"ko": "마계 견갑",
+"en": "Demonic Pauldrons"
+},
+{
+"id": "D4719",
+"ko": "범위 안에서 모두 같은 확률",
+"en": "Every amount in the range is equally likely"
+},
+{
+"id": "D4720",
+"ko": "1장 60 · 2장 30 · 3장 10%",
+"en": "1 scroll 60 · 2 scrolls 30 · 3 scrolls 10%"
+},
+{
+"id": "D4721",
+"ko": "박쥐·광산 박쥐·들벌·꼬마 지렁이·풀뱀·큰 굴지렁이·수정 벌레·떠도는 눈·안개 유령·식인꽃·호박 도깨비·작은 슬라임·공명 슬라임·그림자 늑대·혼돈 사냥개: 이 게임에서 직접 그린 그림(v130).",
+"en": "Bat, mine bat, wild bee, little worm, grass snake, big cave worm, crystal worm, floating eye, mist ghost, man-eating flower, pumpkin goblin, small slime, resonance slime, shadow wolf, chaos hound: original art drawn for this game (v130)."
+},
+{
+"id": "D4722",
+"ko": "울타리·부두: Sharm LPC 다리 판자 조각.",
+"en": "Fences and docks: Sharm LPC bridge plank pieces."
+},
+{
+"id": "D4723",
+"ko": "9장 균열의 경계: 흙·풀·바위·절벽(LPC 지형 타일 색 바꿈 조합), 마족 척후병·균열 주술사·전초기지 부대장·병사(Universal LPC 마족 몸·뿔·옷·판금·무기 조합) — 작가 목록은 아래 '전체 목록' 주소. 정예 결계 파괴자·균열 수문장은 사용자가 만든 그림. 결계 기둥·작업대·등불·보급 상자·소균열·결계 장치·균열 포식자는 LPC 색감으로 직접 그림.",
+"en": "Ch.9 Rift Border: dirt, grass, rocks, cliffs (recolored LPC terrain tiles), demon scout, rift shaman, outpost captain, soldiers (Universal LPC demon body, horns, clothes, plate, weapons) — artists in the 'full list' link below. Elite barrier breaker and rift gatekeeper are art made by the developer. Barrier pillars, workbenches, lanterns, supply crates, small rifts, barrier devices, and rift devourer drawn by hand in the LPC palette."
+},
+{
+"id": "D4724",
+"ko": "6장 버려진 광산: 동굴 바닥·물·횃불·상자(LPC 타일 모음, 색만 바꿈), 오염된 광부 고블린(Universal LPC 고블린·옷 조합) — 작가 목록은 아래 '전체 목록' 주소. 레일 정거장·수정·장치·봉인 철문·공명 골렘·진동핵 거상은 LPC 색감으로 직접 그림.",
+"en": "Ch.6 Abandoned Mine: cave floor, water, torches, crates (LPC tile sets, recolored), corrupted goblin miner (Universal LPC goblin and clothes) — artists in the 'full list' link below. Rail station, crystals, devices, sealed iron gate, resonance golem, and quake core colossus drawn by hand in the LPC palette."
+},
+{
+"id": "D4725",
+"ko": "북문 야영지",
+"en": "North Gate Camp"
+},
+{
+"id": "D4726",
+"ko": "서리길",
+"en": "Frost Road"
+},
+{
+"id": "D4727",
+"ko": "서리뿔의 길목",
+"en": "Frosthorn Pass"
+},
+{
+"id": "D4728",
+"ko": "서리항 입구 야영지",
+"en": "Frosthaven Entrance Camp"
+},
+{
+"id": "D4729",
+"ko": "서리항 마을",
+"en": "Frosthaven Village"
+},
+{
+"id": "D4730",
+"ko": "얼어붙은 부두 · 빙판",
+"en": "Frozen Docks · Ice Sheet"
+},
+{
+"id": "D4731",
+"ko": "닻 내린 얼음터",
+"en": "Anchored Ice Field"
+},
+{
+"id": "D4732",
+"ko": "은백림 어귀 야영지",
+"en": "Silverwhite Wood Edge Camp"
+},
+{
+"id": "D4733",
+"ko": "북쪽 은빛 숲길",
+"en": "North Silver Trail"
+},
+{
+"id": "D4734",
+"ko": "남쪽 은빛 숲길",
+"en": "South Silver Trail"
+},
+{
+"id": "D4735",
+"ko": "두 세계의 비석 터",
+"en": "Stele of Two Worlds"
+},
+{
+"id": "D4736",
+"ko": "서리뿌리 빈터",
+"en": "Frostroot Clearing"
+},
+{
+"id": "D4737",
+"ko": "성채 앞마당",
+"en": "Citadel Forecourt"
+},
+{
+"id": "D4738",
+"ko": "중앙 홀",
+"en": "Central Hall"
+},
+{
+"id": "D4739",
+"ko": "북쪽 포대",
+"en": "North Battery"
+},
+{
+"id": "D4740",
+"ko": "남쪽 포대",
+"en": "South Battery"
+},
+{
+"id": "D4741",
+"ko": "동쪽 동력실",
+"en": "East Engine Room"
+},
+{
+"id": "D4742",
+"ko": "기사장의 문",
+"en": "Knight Captain's Gate"
+},
+{
+"id": "D4743",
+"ko": "마지막 설원 야영지",
+"en": "Last Snowfield Camp"
+},
+{
+"id": "D4744",
+"ko": "빙월 제단 · 두 번째 마계문",
+"en": "Icemoon Altar · Second Demon Gate"
+},
+{
+"id": "D4745",
+"ko": "왕성 북문 · 서리길",
+"en": "Castle North Gate · Frost Road"
+},
+{
+"id": "D4746",
+"ko": "서리항",
+"en": "Frosthaven"
+},
+{
+"id": "D4747",
+"ko": "은백림",
+"en": "Silverwhite Wood"
+},
+{
+"id": "D4748",
+"ko": "빙정성채",
+"en": "Icecrystal Citadel"
+},
+{
+"id": "D4749",
+"ko": "빙월협곡 · 두 번째 마계문",
+"en": "Icemoon Gorge · Second Demon Gate"
+},
+{
+"id": "D4750",
+"ko": "최고 레벨 ",
+"en": "Max level "
+},
+{
+"id": "D4751",
+"ko": "에 닿았어요! 제작·강화·숙련도·보스 다시 잡기는 계속할 수 있어요",
+"en": " reached! You can still craft, enhance, train proficiency, and re-fight bosses"
+},
+{
+"id": "D4752",
+"ko": "얼어붙은 맹세",
+"en": "The Frozen Oath"
+},
+{
+"id": "D4753",
+"ko": "설빙초",
+"en": "Snowbloom"
+},
+{
+"id": "D4754",
+"ko": "빙철광",
+"en": "Ice Iron Ore"
+},
+{
+"id": "D4755",
+"ko": "서리나무",
+"en": "Frostwood"
+},
+{
+"id": "D4756",
+"ko": "오로라 결정",
+"en": "Aurora Crystal"
+},
+{
+"id": "D4757",
+"ko": "세르카의 빙월핵",
+"en": "Serka's Icemoon Core"
+},
+{
+"id": "D4758",
+"ko": "눈 속에서 자라는 약초 · 서리길·서리항·은백림에서 채집",
+"en": "An herb that grows in the snow · Gathered on the Frost Road, in Frosthaven, and in Silverwhite Wood"
+},
+{
+"id": "D4759",
+"ko": "얼음이 밴 쇠 · 서리항·은백림·빙정성채에서 채광",
+"en": "Iron steeped in ice · Mined in Frosthaven, Silverwhite Wood, and the Icecrystal Citadel"
+},
+{
+"id": "D4760",
+"ko": "얼어도 부러지지 않는 나무 · 서리길·은백림에서 벌목",
+"en": "Wood that won't snap even when frozen · Cut on the Frost Road and in Silverwhite Wood"
+},
+{
+"id": "D4761",
+"ko": "얼음 속에 갇힌 빛 · 빙정성채·빙월협곡에서 채집 · 정예와 보스가 떨어뜨려요",
+"en": "Light trapped in ice · Gathered in the Icecrystal Citadel and Icemoon Gorge · Dropped by elites and bosses"
+},
+{
+"id": "D4762",
+"ko": "세르카를 봉인한 뒤 남은 힘 (빙월 장신구 제작)",
+"en": "Power left behind after sealing Serka (for crafting Icemoon accessories)"
+},
+{
+"id": "D4763",
+"ko": "서리쥐",
+"en": "Frost Rat"
+},
+{
+"id": "D4764",
+"ko": "얼음까마귀",
+"en": "Ice Crow"
+},
+{
+"id": "D4765",
+"ko": "설원 늑대",
+"en": "Snowfield Wolf"
+},
+{
+"id": "D4766",
+"ko": "서리뿔 우두머리",
+"en": "Frosthorn Alpha"
+},
+{
+"id": "D4767",
+"ko": "서리 집게게",
+"en": "Frost Pincer Crab"
+},
+{
+"id": "D4768",
+"ko": "빙결 해파리",
+"en": "Freezing Jellyfish"
+},
+{
+"id": "D4769",
+"ko": "빙결 항만장 브라크",
+"en": "Harbormaster Brak the Frozen"
+},
+{
+"id": "D4770",
+"ko": "빙정거미",
+"en": "Icecrystal Spider"
+},
+{
+"id": "D4771",
+"ko": "서리버섯",
+"en": "Frost Mushroom"
+},
+{
+"id": "D4772",
+"ko": "눈그림자 늑대",
+"en": "Snowshadow Wolf"
+},
+{
+"id": "D4773",
+"ko": "얼음나방",
+"en": "Ice Moth"
+},
+{
+"id": "D4774",
+"ko": "서리뿌리 고목 아르보스",
+"en": "Arbos the Frostroot Elder"
+},
+{
+"id": "D4775",
+"ko": "빙정 병사",
+"en": "Icecrystal Soldier"
+},
+{
+"id": "D4776",
+"ko": "서리 궁수",
+"en": "Frost Archer"
+},
+{
+"id": "D4777",
+"ko": "얼음 골렘",
+"en": "Ice Golem"
+},
+{
+"id": "D4778",
+"ko": "빙정 기사장 레오른",
+"en": "Knight Captain Leorn of Icecrystal"
+},
+{
+"id": "D4779",
+"ko": "마계 설표",
+"en": "Demon Snow Leopard"
+},
+{
+"id": "D4780",
+"ko": "빙월 기사",
+"en": "Icemoon Knight"
+},
+{
+"id": "D4781",
+"ko": "서리 주술사",
+"en": "Frost Shaman"
+},
+{
+"id": "D4782",
+"ko": "얼음 파편체",
+"en": "Ice Shardling"
+},
+{
+"id": "D4783",
+"ko": "빙월사도 세르카",
+"en": "Icemoon Apostle Serka"
+},
+{
+"id": "D4784",
+"ko": "빙월의 그림자",
+"en": "Shadow of the Icemoon"
+},
+{
+"id": "D4785",
+"ko": "빙철 장검",
+"en": "Ice Iron Longsword"
+},
+{
+"id": "D4786",
+"ko": "빙철 단검",
+"en": "Ice Iron Dagger"
+},
+{
+"id": "D4787",
+"ko": "서리나무 장궁",
+"en": "Frostwood Longbow"
+},
+{
+"id": "D4788",
+"ko": "오로라 지팡이",
+"en": "Aurora Staff"
+},
+{
+"id": "D4789",
+"ko": "빙월 투구",
+"en": "Icemoon Helm"
+},
+{
+"id": "D4790",
+"ko": "빙월 갑옷",
+"en": "Icemoon Armor"
+},
+{
+"id": "D4791",
+"ko": "빙월 다리갑",
+"en": "Icemoon Greaves"
+},
+{
+"id": "D4792",
+"ko": "빙월 장화",
+"en": "Icemoon Boots"
+},
+{
+"id": "D4793",
+"ko": "빙월 장갑",
+"en": "Icemoon Gauntlets"
+},
+{
+"id": "D4794",
+"ko": "빙월핵 목걸이",
+"en": "Icemoon Core Necklace"
+},
+{
+"id": "D4795",
+"ko": "빙월핵 귀걸이",
+"en": "Icemoon Core Earring"
+},
+{
+"id": "D4796",
+"ko": "빙월 세트",
+"en": "Icemoon Set"
+},
+{
+"id": "D4797",
+"ko": "두 번째 봉인구",
+"en": "Second Seal Orb"
+},
+{
+"id": "D4798",
+"ko": "설빙초·서리나무는 서리길과 은백림에서, 빙철광은 서리항과 빙정성채에서, 오로라 결정은 빙정성채·빙월협곡과 정예·보스에게서 얻어요. 빙철 장비는 서리항 대장장이 브룸의 보급품을 되찾으면 열려요. 세르카의 빙월핵은 두 번째 문을 봉인하면 받고, 빙월핵 장신구에 써요. 새 화폐나 새 주문서는 없어요 — 강화는 지금 쓰는 공용 주문서 그대로예요.",
+"en": "Snowbloom and Frostwood come from the Frost Road and Silverwhite Wood, Ice Iron Ore from Frosthaven and the Icecrystal Citadel, and Aurora Crystals from the Icecrystal Citadel, Icemoon Gorge, elites, and bosses. Ice Iron gear unlocks once you recover Brum's supplies in Frosthaven. Serka's Icemoon Core is earned by sealing the second gate and is used for Icemoon Core accessories. There are no new currencies or scrolls — enhancement uses the same shared scrolls."
+},
+{
+"id": "D4799",
+"ko": "두 번째 봉인구를 만들었어요!",
+"en": "You made the Second Seal Orb!"
+},
+{
+"id": "D4800",
+"ko": "얼음의 역류를 견디는 봉인구 · 빙월 제단 가운데에 꽂아 두 번째 문을 닫아요 (이야기 물건 · 한 번만 만들어요)",
+"en": "A seal orb that withstands the backlash of ice · Plant it in the center of the Icemoon Altar to close the second gate (story item · made only once)"
+},
+{
+"id": "D4801",
+"ko": "먼저 왕성 광장 분수 곁의 리아를 만나요",
+"en": "First, meet Ria by the fountain in the Castle square"
+},
+{
+"id": "D4802",
+"ko": "북문은 첫 번째 마계문을 봉인한 뒤에 열려요",
+"en": "The North Gate opens after you seal the First Demon Gate"
+},
+{
+"id": "D4803",
+"ko": "왕성 중앙 광장 · 북서쪽 뒷길",
+"en": "Castle Central Square · Northwest Back Alley"
+},
+{
+"id": "D4804",
+"ko": "서리항으로 가는 길은 서리뿔 우두머리가 막고 있어요",
+"en": "The Frosthorn Alpha is blocking the road to Frosthaven"
+},
+{
+"id": "D4805",
+"ko": "은백림으로 가는 길은 얼어붙어 있어요. 서리항의 일을 먼저 끝내요",
+"en": "The road to Silverwhite Wood is frozen. Finish the work in Frosthaven first"
+},
+{
+"id": "D4806",
+"ko": "빙정성채로 가는 길은 서리뿌리 고목이 막고 있어요",
+"en": "The Frostroot Elder is blocking the road to the Icecrystal Citadel"
+},
+{
+"id": "D4807",
+"ko": "빙월협곡",
+"en": "Icemoon Gorge"
+},
+{
+"id": "D4808",
+"ko": "성채 안쪽 문은 빙정 기사장이 지키고 있어요",
+"en": "The Icecrystal Knight Captain guards the citadel's inner gate"
+},
+{
+"id": "D4809",
+"ko": "왕성 북서쪽 뒷길 (",
+"en": "Castle northwest back alley ("
+},
+{
+"id": "D4810",
+"ko": "불 곁이라 괜찮아요",
+"en": "Safe by the fire"
+},
+{
+"id": "D4811",
+"ko": "❄ 얼어붙음",
+"en": "❄ Frozen"
+},
+{
+"id": "D4812",
+"ko": "빙결 지대가 얼어붙어요!",
+"en": "The frozen zone is freezing over!"
+},
+{
+"id": "D4813",
+"ko": "빙결",
+"en": "Frozen"
+},
+{
+"id": "D4814",
+"ko": "마른 장작",
+"en": "Dry Firewood"
+},
+{
+"id": "D4815",
+"ko": "등대 기름",
+"en": "Lighthouse Oil"
+},
+{
+"id": "D4816",
+"ko": "감옥 열쇠",
+"en": "Prison Key"
+},
+{
+"id": "D4817",
+"ko": "수정 톱니",
+"en": "Crystal Gear"
+},
+{
+"id": "D4818",
+"ko": "마리를 모두 쓰러뜨렸어요!",
+"en": " all defeated!"
+},
+{
+"id": "D4819",
+"ko": "빙월의 그림자를 쓰러뜨렸어요 (5분 뒤 다시 나타나요)",
+"en": "You defeated the Shadow of the Icemoon (it returns in 5 minutes)"
+},
+{
+"id": "D4820",
+"ko": "봉인의 기억: 세르카를 다시 이겼어요! 3000골드 · 오로라 결정 2",
+"en": "Memory of the Seal: You beat Serka again! 3000 gold · 2 Aurora Crystals"
+},
+{
+"id": "D4821",
+"ko": "서리뿔 우두머리를 쓰러뜨렸어요! 서리항으로 가는 길이 열렸어요",
+"en": "You defeated the Frosthorn Alpha! The road to Frosthaven is open"
+},
+{
+"id": "D4822",
+"ko": "(거대한 흰 짐승이 얼음 뿔을 낮춰요. 땅이 울려요!)",
+"en": "(A huge white beast lowers its icy horns. The ground shakes!)"
+},
+{
+"id": "D4823",
+"ko": "(뿔을 낮추면 돌진, 앞발을 들면 땅 구르기예요. 바닥 표시를 보고 피해요)",
+"en": "(Lowered horns mean a charge; raised forelegs mean a stomp. Watch the floor markers and dodge)"
+},
+{
+"id": "D4824",
+"ko": "빙결 항만장 브라크를 쓰러뜨렸어요! 항구의 얼음이 녹기 시작해요",
+"en": "You defeated Harbormaster Brak the Frozen! The harbor ice begins to melt"
+},
+{
+"id": "D4825",
+"ko": "항구는 빙월의 것이다. 닻이 내려진 이상, 배도 사람도 떠나지 못한다!",
+"en": "The harbor belongs to the Icemoon. Once the anchor drops, no ship and no soul may leave!"
+},
+{
+"id": "D4826",
+"ko": "(푸른 표시는 바닥을 얼리는 공격이에요. 맞으면 잠깐 느려져요)",
+"en": "(Blue markers are attacks that freeze the ground. If hit, you slow down for a moment)"
+},
+{
+"id": "D4827",
+"ko": "서리뿌리 고목 아르보스가 잠들었어요. 숲의 눈보라가 잦아들어요",
+"en": "Arbos the Frostroot Elder has fallen asleep. The forest blizzard is dying down"
+},
+{
+"id": "D4828",
+"ko": "(얼음에 갇힌 고목이 뿌리 팔을 들어 올려요)",
+"en": "(The ice-bound elder raises its root arms)"
+},
+{
+"id": "D4829",
+"ko": "…지켜야… 한다… 봉인을…",
+"en": "…Must… protect… the seal…"
+},
+{
+"id": "D4830",
+"ko": "빙정 기사장 레오른이 무릎을 꿇었어요! 빙월협곡으로 가는 문이 열렸어요",
+"en": "Knight Captain Leorn kneels! The gate to Icemoon Gorge is open"
+},
+{
+"id": "D4831",
+"ko": "나는 이 문을 지키라는 명령만 기억한다.",
+"en": "I remember only the order to guard this gate."
+},
+{
+"id": "D4832",
+"ko": "그 명령이 틀렸다면, 검으로 증명해라.",
+"en": "If that order was wrong, prove it with your sword."
+},
+{
+"id": "D4833",
+"ko": "…세르카는 문을 열기 전에 봉인 기록을 찾고 있었다.",
+"en": "…Before Serka opened the gate, she was searching for the seal records."
+},
+{
+"id": "D4834",
+"ko": "그녀는 누군가가 봉인의 힘을 훔치고 있다고 말했다.",
+"en": "She said someone was stealing the power of the seals."
+},
+{
+"id": "D4835",
+"ko": "싸움터를 벗어나 보스가 제자리로 돌아갔어요",
+"en": "You left the battlefield, so the boss returned to its place"
+},
+{
+"id": "D4836",
+"ko": "크게 휘둘러요!",
+"en": "A big swing!"
+},
+{
+"id": "D4837",
+"ko": "뿔을 낮춰요! 옆으로 피해요",
+"en": "Horns lowered! Dodge sideways"
+},
+{
+"id": "D4838",
+"ko": "앞발을 들어요! 멀리!",
+"en": "Forelegs raised! Get away!"
+},
+{
+"id": "D4839",
+"ko": "멀리!",
+"en": "Get away!"
+},
+{
+"id": "D4840",
+"ko": "바닥이 얼어요!",
+"en": "The floor is freezing!"
+},
+{
+"id": "D4841",
+"ko": "뿌리가 솟아요!",
+"en": "Roots are rising!"
+},
+{
+"id": "D4842",
+"ko": "서리 폭풍! 멀리 피해요",
+"en": "Frost storm! Get far away"
+},
+{
+"id": "D4843",
+"ko": "방패를 들어요! 잠깐 공격을 멈춰요",
+"en": "Shield raised! Hold your attacks for a moment"
+},
+{
+"id": "D4844",
+"ko": "창 찌르기!",
+"en": "Spear thrust!"
+},
+{
+"id": "D4845",
+"ko": "창을 넓게 휘둘러요!",
+"en": "Wide spear sweep!"
+},
+{
+"id": "D4846",
+"ko": "얼음 파도!",
+"en": "Ice wave!"
+},
+{
+"id": "D4847",
+"ko": "강한 얼음창! 크게 비켜요",
+"en": "Mighty ice spear! Dodge wide"
+},
+{
+"id": "D4848",
+"ko": "강한 창",
+"en": "Mighty Spear"
+},
+{
+"id": "D4849",
+"ko": "빈틈! 지금 공격해요",
+"en": "An opening! Attack now"
+},
+{
+"id": "D4850",
+"ko": "빙월이여, 나를 비춰라.",
+"en": "Icemoon, shine upon me."
+},
+{
+"id": "D4851",
+"ko": "(얼음 거울 두 개가 솟고, 세르카가 셋으로 나뉘어요. 진짜는 발밑에 초승달이 빛나요)",
+"en": "(Two ice mirrors rise, and Serka splits into three. The real one has a crescent moon glowing at her feet)"
+},
+{
+"id": "D4852",
+"ko": "세르카의 분신",
+"en": "Serka's Clone"
+},
+{
+"id": "D4853",
+"ko": "…얼어붙어라. 불도, 맹세도.",
+"en": "…Freeze. Fire and oath alike."
+},
+{
+"id": "D4854",
+"ko": "(세르카가 얼음 보호막을 둘렀어요. 제단 둘레 화로 세 개가 꺼졌어요. 화로를 다시 켜면 보호막이 깨져요!)",
+"en": "(Serka wrapped herself in an ice shield. The three braziers around the altar went out. Relight them to break the shield!)"
+}
+]

@@ -1,0 +1,1835 @@
+[
+{
+"id": "D5133",
+"ko": "(성채 동쪽 끝으로 나가 빙월협곡의 마지막 설원 야영지로 가요)",
+"en": "(Go out the citadel's east end to the Last Snowfield Camp in Icemoon Gorge)"
+},
+{
+"id": "D5134",
+"ko": "(카이렌·리아·루미아와 이야기해요)",
+"en": "(Talk with Kairen, Ria, and Lumia)"
+},
+{
+"id": "D5135",
+"ko": "준비가 됐으면 제단 쪽 길이 열린다.",
+"en": "When you're ready, the road to the altar will open."
+},
+{
+"id": "D5136",
+"ko": "세 개의 서리 봉인석",
+"en": "The Three Frost Seal Stones"
+},
+{
+"id": "D5137",
+"ko": "봉인석 셋이 문을 붙잡고 있어요.",
+"en": "Three seal stones are holding the gate."
+},
+{
+"id": "D5138",
+"ko": "얼음을 녹이고 문양을 다시 이어 주세요.",
+"en": "Melt the ice and reconnect the glyphs."
+},
+{
+"id": "D5139",
+"ko": "(제단 둘레 서리 봉인석 3개를 되살리고, 마계 설표 6마리를 쓰러뜨려요)",
+"en": "(Restore the 3 frost seal stones around the altar and defeat 6 Demon Snow Leopards)"
+},
+{
+"id": "D5140",
+"ko": "세 봉인석이 다시 숨을 쉬어요.",
+"en": "The three seal stones are breathing again."
+},
+{
+"id": "D5141",
+"ko": "빙월 친위대",
+"en": "The Icemoon Guard"
+},
+{
+"id": "D5142",
+"ko": "친위대가 제단 앞을 막고 있어요.",
+"en": "The guard is blocking the way to the altar."
+},
+{
+"id": "D5143",
+"ko": "이들을 넘으면 세르카가 있어요.",
+"en": "Serka is beyond them."
+},
+{
+"id": "D5144",
+"ko": "(빙월 기사 8마리와 서리 주술사 4마리를 쓰러뜨려요)",
+"en": "(Defeat 8 Icemoon Knights and 4 Frost Shamans)"
+},
+{
+"id": "D5145",
+"ko": "친위대가 물러났어요. 이제 봉인구만 있으면 돼요.",
+"en": "The guard has retreated. Now all we need is the seal orb."
+},
+{
+"id": "D5146",
+"ko": "이번 봉인구는 얼음의 역류를 견뎌야 해요.",
+"en": "This seal orb must withstand the backlash of ice."
+},
+{
+"id": "D5147",
+"ko": "세 재료를 모아 조립대에서 만들어 주세요.",
+"en": "Gather the three materials and make it at the assembly table."
+},
+{
+"id": "D5148",
+"ko": "(야영지 조립대(빙월 작업대)에서 두 번째 봉인구를 만들어요: 설빙초 3 · 빙철광 2 · 오로라 결정 2 · 150골드)",
+"en": "(Make the Second Seal Orb at the camp's assembly table (Icemoon Workbench): 3 Snowbloom · 2 Ice Iron Ore · 2 Aurora Crystals · 150 gold)"
+},
+{
+"id": "D5149",
+"ko": "완성이에요. 제단 한가운데로 가면… 세르카가 기다리고 있을 거예요.",
+"en": "It's finished. Go to the center of the altar… Serka will be waiting."
+},
+{
+"id": "D5150",
+"ko": "빙월사도의 제안",
+"en": "The Icemoon Apostle's Offer"
+},
+{
+"id": "D5151",
+"ko": "(빙월 제단 한가운데로 가요. 세르카가 나타나면 그 말을 듣고 답을 골라요)",
+"en": "(Go to the center of the Icemoon Altar. When Serka appears, hear her out and choose your answer)"
+},
+{
+"id": "D5152",
+"ko": "(세르카에게 답했어요. 이제 싸움뿐이에요)",
+"en": "(You answered Serka. Now there's only the fight)"
+},
+{
+"id": "D5153",
+"ko": "두 번째 봉인",
+"en": "The Second Seal"
+},
+{
+"id": "D5154",
+"ko": "(빙월사도 세르카를 제압하고, 가운데 제단에 두 번째 봉인구를 꽂아요)",
+"en": "(Subdue Icemoon Apostle Serka and plant the Second Seal Orb in the center altar)"
+},
+{
+"id": "D5155",
+"ko": "(1단계: 창 찌르기·휘두르기·얼음 파도 · 2단계: 거울 광선과 분신, 진짜는 발밑에 초승달 · 3단계: 보호막이 생기면 꺼진 화로 셋을 다시 켜요)",
+"en": "(Phase 1: spear thrust, sweep, ice wave · Phase 2: mirror beams and clones; the real one has a crescent at her feet · Phase 3: when she shields, relight the three dead braziers)"
+},
+{
+"id": "D5156",
+"ko": ": 문이 닫혔어요. 두 세계의 이름도 다시 나란히요.",
+"en": ": The gate is closed. And the names of the two worlds stand side by side again."
+},
+{
+"id": "D5157",
+"ko": "리아에게 편지 받기",
+"en": "Get the letter from Ria"
+},
+{
+"id": "D5158",
+"ko": "북문 밖 서리길",
+"en": "Frost Road outside the North Gate"
+},
+{
+"id": "D5159",
+"ko": "화로 1",
+"en": "Brazier 1"
+},
+{
+"id": "D5160",
+"ko": "화로 2",
+"en": "Brazier 2"
+},
+{
+"id": "D5161",
+"ko": "정찰병 1",
+"en": "Scout 1"
+},
+{
+"id": "D5162",
+"ko": "정찰병 2",
+"en": "Scout 2"
+},
+{
+"id": "D5163",
+"ko": "정찰병 3",
+"en": "Scout 3"
+},
+{
+"id": "D5164",
+"ko": "서리항 도착",
+"en": "Arrive at Frosthaven"
+},
+{
+"id": "D5165",
+"ko": "노아와 이야기",
+"en": "Talk with Noah"
+},
+{
+"id": "D5166",
+"ko": "봉화 1",
+"en": "Beacon 1"
+},
+{
+"id": "D5167",
+"ko": "봉화 2",
+"en": "Beacon 2"
+},
+{
+"id": "D5168",
+"ko": "봉화 3",
+"en": "Beacon 3"
+},
+{
+"id": "D5169",
+"ko": "은백림 도착",
+"en": "Arrive at Silverwhite Wood"
+},
+{
+"id": "D5170",
+"ko": "깃발 1",
+"en": "Flag 1"
+},
+{
+"id": "D5171",
+"ko": "깃발 2",
+"en": "Flag 2"
+},
+{
+"id": "D5172",
+"ko": "깃발 3",
+"en": "Flag 3"
+},
+{
+"id": "D5173",
+"ko": "깃발 4",
+"en": "Flag 4"
+},
+{
+"id": "D5174",
+"ko": "흰사슴 1",
+"en": "White Stag 1"
+},
+{
+"id": "D5175",
+"ko": "흰사슴 2",
+"en": "White Stag 2"
+},
+{
+"id": "D5176",
+"ko": "흰사슴 3",
+"en": "White Stag 3"
+},
+{
+"id": "D5177",
+"ko": "비석 1",
+"en": "Stele 1"
+},
+{
+"id": "D5178",
+"ko": "비석 2",
+"en": "Stele 2"
+},
+{
+"id": "D5179",
+"ko": "비석 3",
+"en": "Stele 3"
+},
+{
+"id": "D5180",
+"ko": "빙정성채 도착",
+"en": "Arrive at the Icecrystal Citadel"
+},
+{
+"id": "D5181",
+"ko": "북쪽 대포",
+"en": "North Cannon"
+},
+{
+"id": "D5182",
+"ko": "남쪽 대포",
+"en": "South Cannon"
+},
+{
+"id": "D5183",
+"ko": "동쪽 대포",
+"en": "East Cannon"
+},
+{
+"id": "D5184",
+"ko": "포로 1",
+"en": "Prisoner 1"
+},
+{
+"id": "D5185",
+"ko": "포로 2",
+"en": "Prisoner 2"
+},
+{
+"id": "D5186",
+"ko": "포로 3",
+"en": "Prisoner 3"
+},
+{
+"id": "D5187",
+"ko": "포로 4",
+"en": "Prisoner 4"
+},
+{
+"id": "D5188",
+"ko": "룬 기둥 1",
+"en": "Rune Pillar 1"
+},
+{
+"id": "D5189",
+"ko": "룬 기둥 2",
+"en": "Rune Pillar 2"
+},
+{
+"id": "D5190",
+"ko": "룬 기둥 3",
+"en": "Rune Pillar 3"
+},
+{
+"id": "D5191",
+"ko": "리아",
+"en": "Ria"
+},
+{
+"id": "D5192",
+"ko": "루미아",
+"en": "Lumia"
+},
+{
+"id": "D5193",
+"ko": "두 번째 봉인구 만들기",
+"en": "Make the Second Seal Orb"
+},
+{
+"id": "D5194",
+"ko": "세르카의 말에 답하기",
+"en": "Answer Serka"
+},
+{
+"id": "D5195",
+"ko": "세르카 제압",
+"en": "Subdue Serka"
+},
+{
+"id": "D5196",
+"ko": "봉인구 꽂기",
+"en": "Plant the Seal Orb"
+},
+{
+"id": "D5197",
+"ko": "결말",
+"en": "Ending"
+},
+{
+"id": "D5198",
+"ko": "북쪽에서 온 얼음 전령",
+"en": "The Ice Messenger from the North"
+},
+{
+"id": "D5199",
+"ko": "얼어붙은 항구",
+"en": "The Frozen Harbor"
+},
+{
+"id": "D5200",
+"ko": "백설 고목숲",
+"en": "The Snow-White Elder Wood"
+},
+{
+"id": "D5201",
+"ko": "빙정 요새",
+"en": "The Icecrystal Fortress"
+},
+{
+"id": "D5202",
+"ko": "두 번째 마계문",
+"en": "The Second Demon Gate"
+},
+{
+"id": "D5203",
+"ko": "빙월 작업대에 빙철 장비가 열렸어요",
+"en": "Ice Iron gear is now available at the Icemoon Workbench"
+},
+{
+"id": "D5204",
+"ko": "서리길 · 서리쥐",
+"en": "Frost Road · Frost Rat"
+},
+{
+"id": "D5205",
+"ko": "서리길 · 얼음까마귀",
+"en": "Frost Road · Ice Crow"
+},
+{
+"id": "D5206",
+"ko": "길목 화로 1",
+"en": "Roadside Brazier 1"
+},
+{
+"id": "D5207",
+"ko": "길목 화로 2",
+"en": "Roadside Brazier 2"
+},
+{
+"id": "D5208",
+"ko": "눈더미 1",
+"en": "Snowdrift 1"
+},
+{
+"id": "D5209",
+"ko": "눈더미 2",
+"en": "Snowdrift 2"
+},
+{
+"id": "D5210",
+"ko": "눈더미 3",
+"en": "Snowdrift 3"
+},
+{
+"id": "D5211",
+"ko": "서리길 · 설원 늑대",
+"en": "Frost Road · Snowfield Wolf"
+},
+{
+"id": "D5212",
+"ko": "서리항 마을 · 얼음 고블린",
+"en": "Frosthaven Village · Ice Goblin"
+},
+{
+"id": "D5213",
+"ko": "깃발 자리 1",
+"en": "Flag Spot 1"
+},
+{
+"id": "D5214",
+"ko": "깃발 자리 2",
+"en": "Flag Spot 2"
+},
+{
+"id": "D5215",
+"ko": "깃발 자리 3",
+"en": "Flag Spot 3"
+},
+{
+"id": "D5216",
+"ko": "깃발 자리 4",
+"en": "Flag Spot 4"
+},
+{
+"id": "D5217",
+"ko": "남쪽 은빛 숲길 · 서리버섯",
+"en": "South Silver Trail · Frost Mushroom"
+},
+{
+"id": "D5218",
+"ko": "북쪽 은빛 숲길 · 빙정거미",
+"en": "North Silver Trail · Icecrystal Spider"
+},
+{
+"id": "D5219",
+"ko": "옛 봉인 비석 1",
+"en": "Old Seal Stele 1"
+},
+{
+"id": "D5220",
+"ko": "옛 봉인 비석 2",
+"en": "Old Seal Stele 2"
+},
+{
+"id": "D5221",
+"ko": "옛 봉인 비석 3",
+"en": "Old Seal Stele 3"
+},
+{
+"id": "D5222",
+"ko": "중앙 홀 · 빙정 병사",
+"en": "Central Hall · Icecrystal Soldier"
+},
+{
+"id": "D5223",
+"ko": "동쪽 동력실 대포",
+"en": "East Engine Room Cannon"
+},
+{
+"id": "D5224",
+"ko": "중앙 홀 · 감옥 열쇠 (병사·궁수)",
+"en": "Central Hall · Prison Key (soldiers & archers)"
+},
+{
+"id": "D5225",
+"ko": "북쪽 포대 · 수정 톱니 (골렘·감시구)",
+"en": "North Battery · Crystal Gear (golems & sentries)"
+},
+{
+"id": "D5226",
+"ko": "서리 봉인석 1",
+"en": "Frost Seal Stone 1"
+},
+{
+"id": "D5227",
+"ko": "서리 봉인석 2",
+"en": "Frost Seal Stone 2"
+},
+{
+"id": "D5228",
+"ko": "서리 봉인석 3",
+"en": "Frost Seal Stone 3"
+},
+{
+"id": "D5229",
+"ko": "빙월 제단 · 마계 설표",
+"en": "Icemoon Altar · Demon Snow Leopard"
+},
+{
+"id": "D5230",
+"ko": "빙월 제단 · 빙월 기사",
+"en": "Icemoon Altar · Icemoon Knight"
+},
+{
+"id": "D5231",
+"ko": "빙월 제단 · 서리 주술사",
+"en": "Icemoon Altar · Frost Shaman"
+},
+{
+"id": "D5232",
+"ko": "봉인구 조립대",
+"en": "Seal Orb Assembly Table"
+},
+{
+"id": "D5233",
+"ko": "빙월 제단 한가운데",
+"en": "Center of the Icemoon Altar"
+},
+{
+"id": "D5234",
+"ko": "빙월 제단 · 세르카",
+"en": "Icemoon Altar · Serka"
+},
+{
+"id": "D5235",
+"ko": "가운데 제단",
+"en": "Center Altar"
+},
+{
+"id": "D5236",
+"ko": "(왕성 중앙 광장 분수 곁에서 리아가 북부에서 온 얼어붙은 편지를 들고 기다려요 — 시즌 2 「얼어붙은 맹세」)",
+"en": "(Ria is waiting by the fountain in the Castle Central Square with a frozen letter from the north — Season 2 \"The Frozen Oath\")"
+},
+{
+"id": "D5237",
+"ko": "북문 야영지 · 카이렌·에일린",
+"en": "North Gate Camp · Kairen & Eileen"
+},
+{
+"id": "D5238",
+"ko": "서리길 Lv51",
+"en": "Frost Road Lv51"
+},
+{
+"id": "D5239",
+"ko": "서리뿔의 길목 (보스)",
+"en": "Frosthorn Pass (Boss)"
+},
+{
+"id": "D5240",
+"ko": "서리뿔",
+"en": "Frosthorn"
+},
+{
+"id": "D5241",
+"ko": "서리항 입구 야영지 · 노아·세나·브룸",
+"en": "Frosthaven Entrance Camp · Noah, Sena & Brum"
+},
+{
+"id": "D5242",
+"ko": "서리항 야영지",
+"en": "Frosthaven Camp"
+},
+{
+"id": "D5243",
+"ko": "서리항 마을 Lv52",
+"en": "Frosthaven Village Lv52"
+},
+{
+"id": "D5244",
+"ko": "빙판",
+"en": "Ice Sheet"
+},
+{
+"id": "D5245",
+"ko": "닻 내린 얼음터 (보스)",
+"en": "Anchored Ice Field (Boss)"
+},
+{
+"id": "D5246",
+"ko": "얼음터",
+"en": "Ice Field"
+},
+{
+"id": "D5247",
+"ko": "은백림 어귀 야영지 · 루미아",
+"en": "Silverwhite Wood Edge Camp · Lumia"
+},
+{
+"id": "D5248",
+"ko": "은백림 야영지",
+"en": "Silverwhite Wood Camp"
+},
+{
+"id": "D5249",
+"ko": "두 세계의 비석 터 Lv53",
+"en": "Stele of Two Worlds Lv53"
+},
+{
+"id": "D5250",
+"ko": "비석 터",
+"en": "Stele Site"
+},
+{
+"id": "D5251",
+"ko": "서리뿌리 빈터 (보스)",
+"en": "Frostroot Clearing (Boss)"
+},
+{
+"id": "D5252",
+"ko": "서리뿌리",
+"en": "Frostroot"
+},
+{
+"id": "D5253",
+"ko": "성채 앞마당 · 카이렌·세나·브룸",
+"en": "Citadel Forecourt · Kairen, Sena & Brum"
+},
+{
+"id": "D5254",
+"ko": "중앙 홀 Lv54",
+"en": "Central Hall Lv54"
+},
+{
+"id": "D5255",
+"ko": "기사장의 문 (보스)",
+"en": "Knight Captain's Gate (Boss)"
+},
+{
+"id": "D5256",
+"ko": "기사장",
+"en": "Knight Captain"
+},
+{
+"id": "D5257",
+"ko": "설원 야영지",
+"en": "Snowfield Camp"
+},
+{
+"id": "D5258",
+"ko": "빙월 제단 · 두 번째 마계문 Lv55",
+"en": "Icemoon Altar · Second Demon Gate Lv55"
+},
+{
+"id": "D5259",
+"ko": " · 불 곁",
+"en": " · By the fire"
+},
+{
+"id": "D5260",
+"ko": "야영지 모닥불 곁에서 다시 일어났어요 · 켠 화로와 장치, 구한 사람들은 그대로예요",
+"en": "You got back up by the camp bonfire · Lit braziers, mechanisms, and rescued people stay as they are"
+},
+{
+"id": "D5261",
+"ko": "왕성 북문 · 시즌 2 「얼어붙은 맹세」 Lv.51~55",
+"en": "Castle North Gate · Season 2 \"The Frozen Oath\" Lv.51–55"
+},
+{
+"id": "D5262",
+"ko": "<b>📜 시즌 2 「얼어붙은 맹세」 완료</b><span>빙월 제단에서 회고전과 결말 다시 보기 · 왕성으로 돌아가 제작과 탐험을 이어갈 수 있어요</span>",
+"en": "<b>📜 Season 2 \"The Frozen Oath\" Complete</b><span>Rematch and rewatch the ending at the Icemoon Altar · Return to the Castle to keep crafting and exploring</span>"
+},
+{
+"id": "D5263",
+"ko": "<h4><span class=\"q9tg\">메인</span>15장 '두 번째 마계문' 끝</h4><div class=\"q9bd\">시즌 2 「얼어붙은 맹세」 완료 · 두 번째 마계문은 닫힌 그대로예요. 빙월 제단에서 세르카 회고전과 결말 다시 보기를 할 수 있어요. 다음 시즌 예고: 「독뿌리의 세 번째 문」</div>",
+"en": "<h4><span class=\"q9tg\">Main</span>End of Chapter 15 'The Second Demon Gate'</h4><div class=\"q9bd\">Season 2 \"The Frozen Oath\" complete · The Second Demon Gate stays closed. You can rematch Serka and rewatch the ending at the Icemoon Altar. Next season: \"The Third Gate of Poisonroot\"</div>"
+},
+{
+"id": "D5264",
+"ko": "왕성 북문·서리길",
+"en": "Castle North Gate · Frost Road"
+},
+{
+"id": "D5265",
+"ko": "평화롭던 왕성 북쪽에 갑자기 눈보라가 몰아쳐요. 꺼진 길목 화로와 실종된 정찰대가 있어요.",
+"en": "A blizzard suddenly sweeps over the once-peaceful north of the Castle. The roadside braziers are out and the scouts are missing."
+},
+{
+"id": "D5266",
+"ko": "서리길 동쪽 길목 · 11장 마지막 퀘스트",
+"en": "East pass of the Frost Road · Chapter 11 final quest"
+},
+{
+"id": "D5267",
+"ko": "배와 건물이 얼음에 갇힌 북부 항구예요. 바다가 통째로 얼어 빙판이 됐어요.",
+"en": "A northern harbor where ships and buildings are trapped in ice. The whole sea froze into an ice sheet."
+},
+{
+"id": "D5268",
+"ko": "닻 내린 얼음터 · 12장 마지막 퀘스트",
+"en": "Anchored Ice Field · Chapter 12 final quest"
+},
+{
+"id": "D5269",
+"ko": "은빛 나무와 얼어붙은 버섯이 가득한 눈숲이에요. 길이 갑자기 얼어붙어요.",
+"en": "A snowy forest full of silver trees and frozen mushrooms. The paths freeze without warning."
+},
+{
+"id": "D5270",
+"ko": "서리뿌리 빈터 · 13장 마지막 퀘스트",
+"en": "Frostroot Clearing · Chapter 13 final quest"
+},
+{
+"id": "D5271",
+"ko": "거대한 얼음 성벽과 봉인 장치가 있는 군사 요새예요. 빙결 대포가 항구를 겨누고 있어요.",
+"en": "A military fortress with huge ice walls and sealing machinery. Frost cannons are aimed at the harbor."
+},
+{
+"id": "D5272",
+"ko": "기사장의 문 · 14장 마지막 퀘스트",
+"en": "Knight Captain's Gate · Chapter 14 final quest"
+},
+{
+"id": "D5273",
+"ko": "달빛 아래 거대한 얼음 마계문이 서 있는 협곡이에요.",
+"en": "A gorge where a giant icy Demon Gate stands under the moonlight."
+},
+{
+"id": "D5274",
+"ko": "빙월 제단 · 시즌 2 최종 보스",
+"en": "Icemoon Altar · Season 2 final boss"
+},
+{
+"id": "D5275",
+"ko": "잠김 · 10장(첫 번째 마계문)을 끝내면 열려요",
+"en": "Locked · Opens after Chapter 10 (First Demon Gate)"
+},
+{
+"id": "D5276",
+"ko": "첫 번째 마계문을 봉인하면 왕성 북문으로 시즌 2가 시작돼요.",
+"en": "Seal the First Demon Gate and Season 2 begins at the Castle North Gate."
+},
+{
+"id": "D5277",
+"ko": "<small>15장 · 두 번째 마계문</small><b>시즌 2 「얼어붙은 맹세」 완료</b><span>두 번째 마계문은 닫힌 그대로예요. 빙월 제단에서 세르카 회고전과 결말 다시 보기를 할 수 있어요. 은백림 깊은 곳에는 숨겨진 정예가 나타나요. 빙월 작업대에 빙월핵 장신구가 열렸어요. 다음 시즌 예고: 시즌 3 「독뿌리의 세 번째 문」</span>",
+"en": "<small>Ch.15 · The Second Demon Gate</small><b>Season 2 \"The Frozen Oath\" Complete</b><span>The Second Demon Gate stays closed. You can rematch Serka and rewatch the ending at the Icemoon Altar. A hidden elite appears deep in Silverwhite Wood. Icemoon Core accessories are unlocked at the Icemoon Workbench. Next season: Season 3 \"The Third Gate of Poisonroot\"</span>"
+},
+{
+"id": "D5278",
+"ko": "시작하기",
+"en": "Start"
+},
+{
+"id": "D5279",
+"ko": "묶음",
+"en": "Bundles"
+},
+{
+"id": "D5280",
+"ko": "견습 기사 묶음",
+"en": "Squire Bundle"
+},
+{
+"id": "D5281",
+"ko": "정예 기사 묶음",
+"en": "Elite Knight Bundle"
+},
+{
+"id": "D5282",
+"ko": "인기",
+"en": "Popular"
+},
+{
+"id": "D5283",
+"ko": "봉인 기사 묶음",
+"en": "Seal Knight Bundle"
+},
+{
+"id": "D5284",
+"ko": "가장 이득",
+"en": "Best Value"
+},
+{
+"id": "D5285",
+"ko": "📜 시즌 2 「얼어붙은 맹세」 완료",
+"en": "📜 Season 2 \"The Frozen Oath\" Complete"
+},
+{
+"id": "D5286",
+"ko": "빙월 제단에서 회고전과 결말 다시 보기 · 왕성으로 돌아가 제작과 탐험을 이어갈 수 있어요",
+"en": "Rematch and rewatch the ending at the Icemoon Altar · Return to the Castle to keep crafting and exploring"
+},
+{
+"id": "D5287",
+"ko": "시즌 2 「얼어붙은 맹세」 완료",
+"en": "Season 2 \"The Frozen Oath\" Complete"
+},
+{
+"id": "D5288",
+"ko": "두 번째 마계문은 닫힌 그대로예요. 빙월 제단에서 세르카 회고전과 결말 다시 보기를 할 수 있어요. 은백림 깊은 곳에는 숨겨진 정예가 나타나요. 빙월 작업대에 빙월핵 장신구가 열렸어요. 다음 시즌 예고: 시즌 3 「독뿌리의 세 번째 문」",
+"en": "The Second Demon Gate stays closed. You can rematch Serka and rewatch the ending at the Icemoon Altar. A hidden elite appears deep in Silverwhite Wood. Icemoon Core accessories are unlocked at the Icemoon Workbench. Next season: Season 3 \"The Third Gate of Poisonroot\""
+},
+{
+"id": "D5289",
+"ko": "시즌 2 · 얼어붙은 맹세",
+"en": "Season 2 · The Frozen Oath"
+},
+{
+"id": "D5290",
+"ko": "15장 · 두 번째 마계문",
+"en": "Ch.15 · The Second Demon Gate"
+},
+{
+"id": "D5291",
+"ko": "15장 '두 번째 마계문' 끝",
+"en": "End of Chapter 15 'The Second Demon Gate'"
+},
+{
+"id": "D5292",
+"ko": "시즌 2 「얼어붙은 맹세」 완료 · 두 번째 마계문은 닫힌 그대로예요. 빙월 제단에서 세르카 회고전과 결말 다시 보기를 할 수 있어요. 다음 시즌 예고: 「독뿌리의 세 번째 문」",
+"en": "Season 2 \"The Frozen Oath\" complete · The Second Demon Gate stays closed. You can rematch Serka and rewatch the ending at the Icemoon Altar. Next season: \"The Third Gate of Poisonroot\""
+},
+{
+"id": "D5293",
+"ko": "시즌 2",
+"en": "Season 2"
+},
+{
+"id": "D5294",
+"ko": "시즌 3",
+"en": "Season 3"
+},
+{
+"id": "D5295",
+"ko": "정찰병",
+"en": "Scout"
+},
+{
+"id": "D5296",
+"ko": "비석",
+"en": "Stele"
+},
+{
+"id": "D5297",
+"ko": "북문 밖 서리길로 가요. 에일린 대장과 카이렌 단장님이 기다려요.",
+"en": "Head to the Frost Road outside the North Gate. Captain Eileen and Commander Kairen are waiting."
+},
+{
+"id": "D5298",
+"ko": "세나 선생님이 얼음 감옥을 깰 사람을 찾고 있어요!",
+"en": "Dr. Sena is looking for someone to break the ice prisons!"
+},
+{
+"id": "D5299",
+"ko": "레오른은 인간 기사였다. 얼어붙은 채로 명령만 지켰군.",
+"en": "Leorn was a human knight. Frozen, he kept following orders."
+},
+{
+"id": "D5300",
+"ko": "문이 닫혔어요. 두 세계의 이름도 다시 나란히요.",
+"en": "The gate is closed. And the names of the two worlds stand side by side again."
+},
+{
+"id": "D5301",
+"ko": "에일린",
+"en": "Eileen"
+},
+{
+"id": "D5302",
+"ko": "노아",
+"en": "Noah"
+},
+{
+"id": "D5303",
+"ko": "세나",
+"en": "Sena"
+},
+{
+"id": "D5304",
+"ko": "브룸",
+"en": "Brum"
+},
+{
+"id": "D5305",
+"ko": "레오른",
+"en": "Leorn"
+},
+{
+"id": "D5306",
+"ko": "세르카",
+"en": "Serka"
+},
+{
+"id": "D5307",
+"ko": "(알림): — 15장 '두 번째 마계문' 끝 · 시즌 2 「얼어붙은 맹세」 완료 —",
+"en": "(Notice): — End of Chapter 15 'The Second Demon Gate' · Season 2 \"The Frozen Oath\" Complete —"
+},
+{
+"id": "D5308",
+"ko": "2장 · 변해버린 초원",
+"en": "Ch.2 · The Changed Meadow"
+},
+{
+"id": "D5309",
+"ko": "사냥·채집 가능",
+"en": "Hunting & gathering available"
+},
+{
+"id": "D5310",
+"ko": "앞 장을 끝내면 이어져요",
+"en": "After previous chapter"
+},
+{
+"id": "D5311",
+"ko": "광고를 불러오는 중…",
+"en": "Loading ad…"
+},
+{
+"id": "D5312",
+"ko": "지금은 볼 수 있는 광고가 없어요. 잠시 뒤 다시 해 주세요",
+"en": "No ad is available right now. Please try again later"
+},
+{
+"id": "D5313",
+"ko": "개인정보처리방침",
+"en": "Privacy Policy"
+},
+{
+"id": "D5314",
+"ko": "열어 보기",
+"en": "Open"
+},
+{
+"id": "D5315",
+"ko": "문의: kimdeyer001@gmail.com",
+"en": "Contact: kimdeyer001@gmail.com"
+},
+{
+"id": "D5316",
+"ko": "들판의 발자국",
+"en": "Footprints in the Field"
+},
+{
+"id": "D5317",
+"ko": "오염된 수원",
+"en": "The Tainted Spring"
+},
+{
+"id": "D5318",
+"ko": "거품 밑의 붉은 문양",
+"en": "Red Marks Beneath the Foam"
+},
+{
+"id": "D5319",
+"ko": "탁류의 근원",
+"en": "Source of the Murky Water"
+},
+{
+"id": "D5320",
+"ko": "다친 사람들은 이제 괜찮아. 고마워, 원정대원.",
+"en": "The injured are fine now. Thank you, adventurer."
+},
+{
+"id": "D5321",
+"ko": "그런데 이상해… 여명초원에서 길어 온 물로 약을 달이면 자꾸 보랏빛으로 변해.",
+"en": "But it's strange… whenever I brew medicine with water from Dawn Meadow, it turns purple."
+},
+{
+"id": "D5322",
+"ko": "여명 개울 여울을 지키는 경비병 소진에게 가서 초원 사정을 물어봐 줘.",
+"en": "Please go to Sojin, the guard at the Dawn Creek ford, and ask what's happening in the meadow."
+},
+{
+"id": "D5323",
+"ko": "유나가 보냈다고? 마침 잘 왔어.",
+"en": "Yuna sent you? Good timing."
+},
+{
+"id": "D5324",
+"ko": "붉은 새벽 뒤로 초원이 변했어. 순하던 짐승들까지 사나워졌지.",
+"en": "The meadow changed after the Red Dawn. Even the gentle beasts turned wild."
+},
+{
+"id": "D5325",
+"ko": "초원 고블린들이 개울 건너 길목을 막고 있어. 녀석들 발에 보랏빛 진흙이 묻어 있더라고.",
+"en": "Meadow Goblins are blocking the path across the creek. Their feet were covered in purple mud."
+},
+{
+"id": "D5326",
+"ko": "초원 고블린 8마리를 쫓아내 줘. 그 진흙이 어디서 왔는지 알아봐야 해.",
+"en": "Drive off 8 Meadow Goblins. We need to find out where that mud came from."
+},
+{
+"id": "D5327",
+"ko": "고마워! 진흙 냄새를 맡아 봤는데… 이건 썩은 물 냄새야.",
+"en": "Thanks! I smelled the mud… it smells like rotten water."
+},
+{
+"id": "D5328",
+"ko": "초원 동쪽, 땅이 보랏빛으로 물든 곳에서 온 게 분명해.",
+"en": "It must have come from the east of the meadow, where the ground is stained purple."
+},
+{
+"id": "D5329",
+"ko": "동쪽 오염된 들판의 웅덩이마다 슬라임이 들끓고 있어.",
+"en": "Slimes are swarming in every pool of the tainted field to the east."
+},
+{
+"id": "D5330",
+"ko": "오염된 슬라임 6마리를 처치해 줘. 웅덩이가 조금이라도 맑아지는지 보자.",
+"en": "Defeat 6 Tainted Slimes. Let's see if the pools clear up even a little."
+},
+{
+"id": "D5331",
+"ko": "슬라임이 사라지니 물빛이 조금 돌아왔어.",
+"en": "With the slimes gone, the water looks a bit clearer."
+},
+{
+"id": "D5332",
+"ko": "그런데 오염이 멈추진 않았어. 더 깊은 곳에 원인이 있나 봐.",
+"en": "But the taint hasn't stopped. The cause must be somewhere deeper."
+},
+{
+"id": "D5333",
+"ko": "오염된 들짐승들이 들판 한가운데를 맴돌고 있어. 뭔가를 지키는 것처럼.",
+"en": "Tainted Beasts are circling the middle of the field, as if guarding something."
+},
+{
+"id": "D5334",
+"ko": "오염된 들짐승 6마리를 물리치고 그 자리를 살펴봐 줘.",
+"en": "Defeat 6 Tainted Beasts and search that spot."
+},
+{
+"id": "D5335",
+"ko": "들짐승들이 지키던 웅덩이 밑에… 붉은 문양이 새겨져 있었다고?",
+"en": "Under the pool the beasts were guarding… there was a red mark carved there?"
+},
+{
+"id": "D5336",
+"ko": "척후대장이 떨어뜨린 마계표식이랑 똑같은 모양이야!",
+"en": "It's the same shape as the demon sigil the Scout Captain dropped!"
+},
+{
+"id": "D5337",
+"ko": "문양 근처에 마기 도마뱀들이 모여들고 있어. 문양에서 마기를 빨아들이는 것 같아.",
+"en": "Demon Lizards are gathering near the mark. They seem to be drinking the demonic energy from it."
+},
+{
+"id": "D5338",
+"ko": "마기 도마뱀 5마리를 쓰러뜨리면 문양의 힘이 약해질 거야.",
+"en": "Defeat 5 Demon Lizards and the mark's power will weaken."
+},
+{
+"id": "D5339",
+"ko": "그다음 마을의 기록관 리아에게 알려 줘. 리아라면 문양을 읽을 수 있을 거야.",
+"en": "Then tell Ria, the archivist in the village. She should be able to read the mark."
+},
+{
+"id": "D5340",
+"ko": "붉은 문양이 초원의 물을 더럽히고 있었다고…?",
+"en": "The red mark was tainting the meadow's water…?"
+},
+{
+"id": "D5341",
+"ko": "이건 마계문과 이어진 표식이야. 문이 열리면서 마기가 땅을 타고 번지고 있어.",
+"en": "This mark is linked to a Demon Gate. Since the gate opened, its energy has been spreading through the ground."
+},
+{
+"id": "D5342",
+"ko": "— 2장 '여명초원' 끝. 3장 '안개의 속삭임'으로 이어져요 —",
+"en": "— End of Ch.2 'Dawn Meadow'. Continues in Ch.3 'Whispers of the Mist' —"
+},
+{
+"id": "D5343",
+"ko": "— 1장 '붉은 새벽' 끝. 2장 '여명초원'으로 이어져요 —",
+"en": "— End of Ch.1 'Red Dawn'. Continues in Ch.2 'Dawn Meadow' —"
+},
+{
+"id": "E5344",
+"ko": "오늘은 다 받았어요. 밤 12시에 다시 채워져요",
+"en": "All done for today. Resets at midnight."
+},
+{
+"id": "E5345",
+"ko": "💎 다이아 {0}개를 받았어요",
+"en": "💎 You got {0} Diamonds"
+},
+{
+"id": "E5346",
+"ko": "다이아 받기",
+"en": "Free Diamonds"
+},
+{
+"id": "E5347",
+"ko": "매일",
+"en": "Daily"
+},
+{
+"id": "E5348",
+"ko": "광고 1번",
+"en": "1 Ad"
+},
+{
+"id": "E5349",
+"ko": "다이아",
+"en": "Diamonds"
+},
+{
+"id": "E5350",
+"ko": "광고를 끝까지 보면 받아요",
+"en": "Watch a full ad to get them"
+},
+{
+"id": "E5351",
+"ko": "가진 다이아",
+"en": "You have"
+},
+{
+"id": "E5352",
+"ko": "앱에서만",
+"en": "App only"
+},
+{
+"id": "E5353",
+"ko": "오늘 끝",
+"en": "Done today"
+},
+{
+"id": "E5354",
+"ko": "광고 보기",
+"en": "Watch Ad"
+},
+{
+"id": "E5355",
+"ko": "다이아는 이 기기의 모든 캐릭터가 같이 써요. 광고는 하루 {0}번까지 볼 수 있어요 (밤 12시에 다시 채워져요). 모은 다이아로 상자·아이템을 사요.",
+"en": "Diamonds are shared by all characters on this device. Up to {0} ads a day (resets at midnight). Spend them on boxes and items."
+},
+{
+"id": "E5356",
+"ko": "화면을 누르면 다음",
+"en": "Tap to continue"
+},
+{
+"id": "E5357",
+"ko": "건너뛰기 ▸▸",
+"en": "Skip ▸▸"
+},
+{
+"id": "E5358",
+"ko": "마지막 기사",
+"en": "Last played"
+},
+{
+"id": "E5359",
+"ko": "봉인 기사단",
+"en": "SEAL KNIGHTS"
+},
+{
+"id": "E5360",
+"ko": "마계문 전쟁",
+"en": "DEMON GATE WAR"
+},
+{
+"id": "E5361",
+"ko": "열린 마계문을 닫아라",
+"en": "Close the open Demon Gates"
+},
+{
+"id": "E5362",
+"ko": "이어하기",
+"en": "CONTINUE"
+},
+{
+"id": "E5363",
+"ko": "시작하기",
+"en": "START"
+},
+{
+"id": "E5364",
+"ko": "캐릭터 선택",
+"en": "Characters"
+},
+{
+"id": "E5365",
+"ko": "이야기 보기",
+"en": "Prologue"
+},
+{
+"id": "E5366",
+"ko": "다이아가 모자라요 (💎{0} 필요)",
+"en": "Not enough Diamonds (need 💎{0})"
+},
+{
+"id": "E5367",
+"ko": "장비 가방 빈칸이 {0}칸 필요해요",
+"en": "Need {0} free gear bag slots"
+},
+{
+"id": "E5368",
+"ko": "{0} → 강화주문서 {1}장 · 부활권 {2}장 · {3}",
+"en": "{0} → {1} Scrolls · {2} Revives · {3}"
+},
+{
+"id": "E5369",
+"ko": "{0}을 샀어요",
+"en": "Bought {0}"
+},
+{
+"id": "E5370",
+"ko": "다이아 상점: ",
+"en": "Diamond Shop: "
+},
+{
+"id": "E5371",
+"ko": "묶음",
+"en": "Bundles"
+},
+{
+"id": "E5372",
+"ko": "강화주문서 {0} · 부활권 {1}<br>장비 상자 {2}개",
+"en": "Scroll ×{0} · Revive ×{1}<br>Gear Box ×{2}"
+},
+{
+"id": "E5373",
+"ko": "가방 빈칸 부족",
+"en": "Bag is full"
+},
+{
+"id": "E5374",
+"ko": "한 번 더 누르면 사요",
+"en": "Tap again to buy"
+},
+{
+"id": "E5375",
+"ko": "묶음은 광고로 모은 다이아로 사요. 따로 사는 것보다 싸요. 장비 상자는 내 레벨 장비 1개 (고급 60 · 희귀 31 · 영웅 8 · 전설 1%). 산 것은 지금 캐릭터에게 바로 들어가요.",
+"en": "Bundles are bought with Diamonds from ads, cheaper than buying each item. Gear Box = 1 gear for your level (Fine 60 · Rare 31 · Epic 8 · Legendary 1%). Items go to your current character."
+},
+{
+"id": "E5376",
+"ko": "오늘 하루 챕터 광고가 꺼졌어요 (밤 12시까지)",
+"en": "Chapter ads are off for today (until midnight)"
+},
+{
+"id": "E5377",
+"ko": "챕터 광고가 귀찮다면? 보상형 광고 1번 보면 <b style=\"color:#ffd34a\">오늘 하루</b> 챕터 광고가 안 나와요",
+"en": "Tired of chapter ads? Watch 1 reward ad to turn them off <b style=\"color:#ffd34a\">for today</b>"
+},
+{
+"id": "E5378",
+"ko": "오늘은 꺼짐",
+"en": "Off today"
+},
+{
+"id": "E5379",
+"ko": "오늘은 이미 꺼져 있어요",
+"en": "Already off for today"
+},
+{
+"id": "E5380",
+"ko": "광고",
+"en": "Ads"
+},
+{
+"id": "E5381",
+"ko": "챕터 광고",
+"en": "Chapter ads"
+},
+{
+"id": "E5382",
+"ko": "광고 1번 보고 오늘 끄기",
+"en": "Watch 1 ad · off today"
+},
+{
+"id": "E5383",
+"ko": "챕터(장) 지역을 옮길 때 광고가 나와요 (5분에 한 번까지, 1장에서는 안 나와요). 보상형 광고를 1번 끝까지 보면 그날 밤 12시까지 안 나와요.",
+"en": "An ad may show when you move to another chapter area (at most once every 5 minutes, never in Chapter 1). Watch any reward ad once and they stop until midnight."
+},
+{
+"id": "E5384",
+"ko": "광고 동의 설정",
+"en": "Ad consent"
+},
+{
+"id": "E5385",
+"ko": "바꾸기",
+"en": "Change"
+},
+{
+"id": "E5386",
+"ko": "지금은 열 수 없어요. 잠시 뒤 다시 해 주세요",
+"en": "Can't open it right now. Please try again later"
+},
+{
+"id": "E5387",
+"ko": "우편함 선물을 받았어요",
+"en": "Mail gift received"
+},
+{
+"id": "E5388",
+"ko": "우편함: ",
+"en": "Mailbox: "
+},
+{
+"id": "E5389",
+"ko": "우편함",
+"en": "Mailbox"
+},
+{
+"id": "E5390",
+"ko": "받았어요",
+"en": "Received"
+},
+{
+"id": "E5391",
+"ko": "선물",
+"en": "Gift"
+},
+{
+"id": "E5392",
+"ko": "아직 편지가 없어요",
+"en": "No mail yet"
+},
+{
+"id": "E5393",
+"ko": "목록",
+"en": "Back"
+},
+{
+"id": "E5394",
+"ko": "받기",
+"en": "Claim"
+},
+{
+"id": "E5423",
+"ko": "장비를 +6 이상 강화하면 무기가 빛나요",
+"en": "Weapons glow at +6 and above"
+},
+{
+"id": "E5424",
+"ko": "광고를 보면 다이아 5개, 하루 10번까지",
+"en": "Watch an ad for 5 Diamonds, up to 10 a day"
+},
+{
+"id": "E5425",
+"ko": "쓰러지면 부활권으로 그 자리에서 일어나요",
+"en": "Use a Revive to get up right where you fell"
+},
+{
+"id": "E5426",
+"ko": "다이아 상점의 묶음은 따로 사는 것보다 싸요",
+"en": "Diamond Shop bundles cost less than single items"
+},
+{
+"id": "E5427",
+"ko": "마을 사람들에게 말을 걸면 퀘스트를 받아요",
+"en": "Talk to villagers to get quests"
+},
+{
+"id": "E5428",
+"ko": "보스는 공격 전에 붉은 표시를 보여 줘요",
+"en": "Bosses show a red warning before they strike"
+},
+{
+"id": "E5429",
+"ko": "(뎅… 뎅… 샘빛 마을의 종이 무겁게 울려요)",
+"en": "(Dong… dong… The bell of Springlight Village tolls heavily)"
+},
+{
+"id": "E5430",
+"ko": "새벽하늘이 붉게 물들더니, 닫혀 있던 마계문이 다시 열렸어요.",
+"en": "The dawn sky turned red, and the sealed Demon Gate opened again."
+},
+{
+"id": "E5431",
+"ko": "문 너머에서 마물들이 쏟아져 나와 마을로 다가와요.",
+"en": "Monsters pour out of the gate and close in on the village."
+},
+{
+"id": "E5432",
+"ko": "열린 문을 닫을 수 있는 건 봉인 기사단뿐이에요.",
+"en": "Only the Seal Knights can close an open gate."
+},
+{
+"id": "E5433",
+"ko": "새로운 기사여, 이제 당신의 차례예요.",
+"en": "New knight, now it is your turn."
+},
+{
+"id": "E5434",
+"ko": "전사",
+"en": "Warrior"
+},
+{
+"id": "E5435",
+"ko": "도적",
+"en": "Rogue"
+},
+{
+"id": "E5436",
+"ko": "마법사",
+"en": "Mage"
+},
+{
+"id": "E5437",
+"ko": "견습 기사 묶음",
+"en": "Squire Bundle"
+},
+{
+"id": "E5438",
+"ko": "정예 기사 묶음",
+"en": "Elite Knight Bundle"
+},
+{
+"id": "E5439",
+"ko": "인기",
+"en": "Popular"
+},
+{
+"id": "E5440",
+"ko": "봉인 기사 묶음",
+"en": "Seal Knight Bundle"
+},
+{
+"id": "E5441",
+"ko": "가장 이득",
+"en": "Best Value"
+},
+{
+"id": "E5442",
+"ko": "강화주문서",
+"en": "Scrolls"
+},
+{
+"id": "E5443",
+"ko": "부활권",
+"en": "Revives"
+},
+{
+"id": "E5444",
+"ko": "골드",
+"en": "Gold"
+},
+{
+"id": "E5445",
+"ko": "장비 상자",
+"en": "Gear Box"
+},
+{
+"id": "T0",
+"ko": "가진 것 (\\d+)장",
+"en": "Owned: $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T1",
+"ko": "‘(.+?)’ → (\\d+)번 칸에 있어요 · 다른 칸을 누르면 옮겨요, 같은 칸을 누르면 빼요",
+"en": "‘$1’ is in slot $2 · tap another slot to move it, the same slot to remove it",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T2",
+"ko": "(\\d+(?:\\.\\d+)?)초 동안 (.+?) \\+(\\d+)%",
+"en": "$2 +$3% for $1s",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T3",
+"ko": "장비 가루 (\\d+)개 · 필요 없는 장비는 팔거나 분해할 수 있어요\\.",
+"en": "Gear Dust $1 · Sell or dismantle gear you don't need.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T4",
+"ko": "장비 (\\d+)/(\\d+)칸",
+"en": "Gear $1/$2 slots",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T5",
+"ko": "일반·고급 일괄 분해 \\((\\d+)\\)",
+"en": "Dismantle all Common/Uncommon ($1)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T6",
+"ko": "(.+?)(?:을|를) 쓰러뜨려요",
+"en": "Defeat $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T7",
+"ko": "(.+?)(?:을|를) (\\d+)마리 잡아요",
+"en": "Defeat $2 × $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T8",
+"ko": "(.+?)(?:을|를) (\\d+)개 모아요",
+"en": "Gather $2 × $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T9",
+"ko": "(.+?)(?:을|를) (\\d+)개 만들어요",
+"en": "Craft $2 × $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T10",
+"ko": "(.+?)에게 가서 말을 걸어요",
+"en": "Go talk to $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T11",
+"ko": "사냥해서 레벨 (\\d+)까지 올려요",
+"en": "Hunt until you reach Lv.$1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T12",
+"ko": "재료를 모아요: (.+)",
+"en": "Gather materials: $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T13",
+"ko": "할 일 (\\d+)가지 · 먼저: (.+)",
+"en": "$1 tasks · First: $2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T14",
+"ko": "할 일: (.+)",
+"en": "To do: $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T15",
+"ko": "([▶✔]?\\s*)(.+?)에게 말 걸기",
+"en": "$1Talk to $2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T16",
+"ko": "([▶✔]?\\s*)(.+?)에게 보고하기",
+"en": "$1Report to $2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T17",
+"ko": "([▶✔]?\\s*)(.+?)에게 가기(.*)",
+"en": "$1Go see $2$3",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T18",
+"ko": "([▶✔]?\\s*)레벨 (\\d+)이 되면 (.+?)에게",
+"en": "$1At Lv.$2, see $3",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T19",
+"ko": "(\\d+)장 필요 · (\\d+)장 있음",
+"en": "Need $1 · Have $2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T20",
+"ko": "레벨 (\\d+)부터 배울 수 있어요",
+"en": "Learnable from Lv.$1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T21",
+"ko": "(.+?)을\\(를\\) 주웠어요",
+"en": "Picked up $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T22",
+"ko": "(.+?)을\\(를\\) 샀어요\\. 가방에서 껴 보세요\\.",
+"en": "Bought $1. Equip it from your bag.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T23",
+"ko": "(.+?)을\\(를\\) 만들었어요!\\s*(.*)",
+"en": "Crafted $1! $2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T24",
+"ko": "(.+?)을\\(를\\) 마셨어요 \\((.+)",
+"en": "Drank $1 ($2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T25",
+"ko": "(.+?)을\\(를\\) 먹었어요 \\((.+)",
+"en": "Ate $1 ($2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T26",
+"ko": "(.+?)에 도착했어요",
+"en": "Arrived at $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T27",
+"ko": "(.+?)이 없어요\\. 잡화점에서 살 수 있어요\\.",
+"en": "Out of $1. You can buy them at the General Store.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T28",
+"ko": "(.+?)이 없어요\\. 잡화점에서 사거나 만들 수 있어요\\.",
+"en": "Out of $1. Buy at the General Store or craft it.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T29",
+"ko": "(.+?)이 없어요\\. (.+?) 제작에서 만들 수 있어요\\.",
+"en": "Out of $1. Craft it in $2 crafting.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T30",
+"ko": "레벨 (\\d+)이 되었어요!",
+"en": "Reached level $1!",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T31",
+"ko": "퀘스트 완료! (.+?)에게 돌아가요",
+"en": "Quest complete! Return to $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T32",
+"ko": "서브 퀘스트 완료! (.+?)에게 가요",
+"en": "Side quest complete! Go see $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T33",
+"ko": "(.+?)이\\(가\\) 무사히 마을에 왔어요 \\((.+)",
+"en": "$1 made it safely to the village ($2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T34",
+"ko": "(.+?) 숙련도가 (.+?)이 되었어요",
+"en": "$1 proficiency is now $2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T35",
+"ko": "(.+?)은\\(는\\) (.+?)이라 (.+?)는 낄 수 없어요\\.",
+"en": "$1 is $2 — a $3 can't wear it.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T36",
+"ko": "(.+) 입구로 걸어가기",
+"en": "Walk to the $1 entrance",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T37",
+"ko": "(.+)\\(으\\)로 걸어가기",
+"en": "Walk to $1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T38",
+"ko": "최고 레벨 (\\d+)에 닿았어요! 제작·강화·숙련도·보스 다시 잡기는 계속할 수 있어요",
+"en": "Max level $1 reached! You can still craft, enhance, train proficiency, and re-fight bosses",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T39",
+"ko": "방어전 (\\d+)/(\\d+)",
+"en": "Defense wave $1/$2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T40",
+"ko": "마른 장작이 (\\d+)개 필요해요 \\(지금 (\\d+)개\\) · 서리길 곳곳에 쌓여 있어요",
+"en": "Need $1 dry firewood (have $2) · Piled up all over the Frost Road",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T41",
+"ko": "먼저 중앙 홀의 빙정 병사를 쓰러뜨려요 \\((\\d+)/8\\)",
+"en": "First defeat the Icecrystal Soldiers in the Central Hall ($1/8)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T42",
+"ko": "감옥 열쇠 3개가 필요해요 \\(지금 (\\d+)개\\) · 빙정 병사와 서리 궁수가 갖고 있어요",
+"en": "Need 3 prison keys (have $1) · Icecrystal Soldiers and Frost Archers carry them",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T43",
+"ko": "수정 톱니 5개가 필요해요 \\(지금 (\\d+)개\\) · 얼음 골렘과 룬 감시구가 갖고 있어요",
+"en": "Need 5 crystal gears (have $1) · Ice Golems and Rune Sentries carry them",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T44",
+"ko": "화로를 다시 켰어요 \\((\\d+)/3\\)",
+"en": "Brazier relit ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T45",
+"ko": "(.+)에 불이 붙었어요 \\((\\d+)/(\\d+)\\) · 불 곁에서는 얼어붙지 않아요",
+"en": "$1 is lit ($2/$3) · You won't freeze near the fire",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T46",
+"ko": "실종 정찰병을 찾았어요 \\((\\d+)/3\\)",
+"en": "Found a missing scout ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T47",
+"ko": "주민을 구했어요 \\((\\d+)/3\\)",
+"en": "Rescued a villager ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T48",
+"ko": "보급 상자를 되찾았어요 \\((\\d+)/3\\) · 빙철광 1",
+"en": "Recovered a supply crate ($1/3) · Ice Iron Ore 1",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T49",
+"ko": "길잡이 깃발을 세웠어요 \\((\\d+)/4\\) · 깃발 등불 곁은 얼어붙지 않아요",
+"en": "Planted a guide flag ($1/4) · You won't freeze near a flag lantern",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T50",
+"ko": "흰사슴을 풀어 줬어요 \\((\\d+)/3\\)",
+"en": "Freed a white stag ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T51",
+"ko": "옛 봉인 비석을 살펴봤어요 \\((\\d+)/3\\)",
+"en": "Examined an old seal stele ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T52",
+"ko": "빙결 대포를 부쉈어요 \\((\\d+)/3\\)",
+"en": "Destroyed a frost cannon ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T53",
+"ko": "포로를 구했어요 \\((\\d+)/4\\)",
+"en": "Rescued a prisoner ($1/4)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T54",
+"ko": "룬 기둥이 깨어났어요 \\((\\d+)/3\\) · 기사장의 문이 열렸어요",
+"en": "Rune pillar awakened ($1/3) · The Knight Captain's Gate is open",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T55",
+"ko": "룬 기둥이 깨어났어요 \\((\\d+)/3\\)",
+"en": "Rune pillar awakened ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T56",
+"ko": "서리 봉인석의 문양을 다시 이었어요 \\((\\d+)/3\\)",
+"en": "Reconnected a frost seal stone's glyphs ($1/3)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T57",
+"ko": "지금은 '(.+)'이에요\\. 퀘스트 창의 '목적지로 가기'를 누르면 내가 길을 알려 줄게요\\.",
+"en": "Right now it's '$1'. Tap 'Go to destination' in the quest window and I'll show you the way.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T58",
+"ko": "(\\d+)/4 얼음 감옥 · 주민 (\\d+)/3 구출",
+"en": "$1/4 ice prisons · $2/3 villagers rescued",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T59",
+"ko": "(1[1-5])장 '(.+)'을 끝냈어요!",
+"en": "You finished Ch.$1 '$2'!",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T60",
+"ko": "(.+) · 불 곁",
+"en": "$1 · By the fire",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T61",
+"ko": "(.+) · 안전",
+"en": "$1 · Safe",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T62",
+"ko": "잠김 · (\\d+)장 보스를 쓰러뜨리면 열려요",
+"en": "Locked · Opens after you defeat the Ch.$1 boss",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T63",
+"ko": "(\\d+)장 '(.+)'의 보스를 쓰러뜨리면 길이 열려요\\.",
+"en": "Defeat the boss of Ch.$1 '$2' to open the road.",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T64",
+"ko": "왕성 북서쪽 뒷길 \\((.+) 쪽\\)",
+"en": "Castle northwest back alley (toward $1)",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T65",
+"ko": "(.+) (\\d+)마리를 모두 쓰러뜨렸어요!",
+"en": "All $2 $1 defeated!",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T66",
+"ko": "(1[1-5])장 · (.+)",
+"en": "Ch.$1 · $2",
+"note": "regex template: keep $1 $2 placeholders"
+},
+{
+"id": "T67",
+"ko": "(기사단장\\ 카이렌|왕실\\ 기록관\\ 리아|문양\\ 해독자\\ 네리아|북부\\ 정찰대장\\ 에일린|등대지기\\ 노아|북부\\ 치료사\\ 세나|북부\\ 대장장이\\ 브룸|마족\\ 문양\\ 해독자\\ 루미아|빙월사도\\ 세르카|빙정\\ 기사장\\ 레오른|세르카|브룸|카이렌|리아|루미아|에일린|노아|세나|레오른|정찰병\\ 다른|정찰병\\ 미르|정찰병\\ 하스|어부\\ 토마|빵집\\ 아이\\ 루루|늙은\\ 선장\\ 오스|포로\\ 기사\\ 한스|서리항\\ 어부\\ 벤|정찰병\\ 로와|북부\\ 상인\\ 미카): (.+)",
+"en": "$1: $2",
+"note": "regex template: keep $1 $2 placeholders"
+}
+]

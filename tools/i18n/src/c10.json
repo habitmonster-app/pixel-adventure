@@ -1,0 +1,1392 @@
+[
+{
+"id": "D3663",
+"ko": "(이긴 뒤 수문장의 봉인쇄를 카이렌에게 보여 줘요)",
+"en": "(After winning, show the Gatekeeper's Seal to Kairen)"
+},
+{
+"id": "D3664",
+"ko": "…자네 덕에 첫 번째 문 앞까지 왔다.",
+"en": "…Thanks to you, we've reached the first gate."
+},
+{
+"id": "D3665",
+"ko": "사도 베르샤르는 문 안쪽에 있다. 카르벤의 일도, 그자의 일도 이제 끝을 봐야겠지.",
+"en": "Apostle Bershar is inside the gate. Karben's scheme and his — it's time to see them end."
+},
+{
+"id": "D3666",
+"ko": "— 9장 '균열의 경계' 끝. 10장 '첫 번째 마계문' 길이 해금됐어요 (지역은 준비 중) —",
+"en": "— End of Ch.9 'Rift Border'. The road to Ch.10 'The First Demon Gate' is unlocked (area in preparation) —"
+},
+{
+"id": "D3667",
+"ko": "전초기지 도착",
+"en": "Arrive at the outpost"
+},
+{
+"id": "D3668",
+"ko": "부대장",
+"en": "Captain"
+},
+{
+"id": "D3669",
+"ko": "보급 상자 1",
+"en": "Supply crate 1"
+},
+{
+"id": "D3670",
+"ko": "보급 상자 2",
+"en": "Supply crate 2"
+},
+{
+"id": "D3671",
+"ko": "보급 상자 3",
+"en": "Supply crate 3"
+},
+{
+"id": "D3672",
+"ko": "수리 부품 만들기",
+"en": "Make repair part"
+},
+{
+"id": "D3673",
+"ko": "작은 균열 1 봉쇄",
+"en": "Seal small rift 1"
+},
+{
+"id": "D3674",
+"ko": "잔해 지대",
+"en": "Debris zone"
+},
+{
+"id": "D3675",
+"ko": "기울어진 감시탑",
+"en": "Leaning watchtower"
+},
+{
+"id": "D3676",
+"ko": "부서진 성문 장치",
+"en": "Broken gate device"
+},
+{
+"id": "D3677",
+"ko": "검은 수정 벽",
+"en": "Black crystal wall"
+},
+{
+"id": "D3678",
+"ko": "작은 균열 2 봉쇄",
+"en": "Seal small rift 2"
+},
+{
+"id": "D3679",
+"ko": "결계 파괴자",
+"en": "Barrier Breaker"
+},
+{
+"id": "D3680",
+"ko": "제어석 고치기 (부품 2)",
+"en": "Repair control stone (2 parts)"
+},
+{
+"id": "D3681",
+"ko": "결계선 방어",
+"en": "Barrier line defense"
+},
+{
+"id": "D3682",
+"ko": "안정화만 남음",
+"en": "Only stabilizing left"
+},
+{
+"id": "D3683",
+"ko": "차 습격 · 제어석",
+"en": "wave · control stone"
+},
+{
+"id": "D3684",
+"ko": "9장 ·",
+"en": "Ch.9 ·"
+},
+{
+"id": "D3685",
+"ko": "9장",
+"en": "Ch.9"
+},
+{
+"id": "D3686",
+"ko": "부대장 로웬",
+"en": "Captain Rowen"
+},
+{
+"id": "D3687",
+"ko": "현장 작업대 · 수리 부품 만들기",
+"en": "Field workbench · make repair parts"
+},
+{
+"id": "D3688",
+"ko": "작업대 · 수리 부품 만들기",
+"en": "Workbench · make repair parts"
+},
+{
+"id": "D3689",
+"ko": "꺼진 결계 장치",
+"en": "Dead barrier device"
+},
+{
+"id": "D3690",
+"ko": "보급 상자",
+"en": "Supply crate"
+},
+{
+"id": "D3691",
+"ko": "부서진 작업대",
+"en": "Broken workbench"
+},
+{
+"id": "D3692",
+"ko": "작은 균열 2",
+"en": "Small Rift 2"
+},
+{
+"id": "D3693",
+"ko": "마지막 결계선 · 정예 결계 파괴자",
+"en": "Last Barrier Line · Elite Barrier Breaker"
+},
+{
+"id": "D3694",
+"ko": "결계 제어석 · 방어",
+"en": "Barrier Control Stone · defense"
+},
+{
+"id": "D3695",
+"ko": "전초기지 · 부대장·카이렌·쉬기",
+"en": "Outpost · captain, Kairen, rest"
+},
+{
+"id": "D3696",
+"ko": "↑ 왕성 지하 1층",
+"en": "↑ Undercroft B1"
+},
+{
+"id": "D3697",
+"ko": "↑ 왕성 지하",
+"en": "↑ Undercroft"
+},
+{
+"id": "D3698",
+"ko": "갈라진 황무지 Lv41~42",
+"en": "Cracked Wasteland Lv41~42"
+},
+{
+"id": "D3699",
+"ko": "황무지",
+"en": "Wasteland"
+},
+{
+"id": "D3700",
+"ko": "북쪽 보급로 (복구 뒤 열림)",
+"en": "North Supply Road (opens after restoration)"
+},
+{
+"id": "D3701",
+"ko": "보급로",
+"en": "Supply Road"
+},
+{
+"id": "D3702",
+"ko": "남쪽 폐허길 Lv42 (분출 주의)",
+"en": "South Ruin Road Lv42 (watch eruptions)"
+},
+{
+"id": "D3703",
+"ko": "폐허길",
+"en": "Ruin Road"
+},
+{
+"id": "D3704",
+"ko": "부서진 마차 (선택)",
+"en": "Broken Wagon (optional)"
+},
+{
+"id": "D3705",
+"ko": "마차",
+"en": "Wagon"
+},
+{
+"id": "D3706",
+"ko": "균열 1",
+"en": "Rift 1"
+},
+{
+"id": "D3707",
+"ko": "→ 뒤틀린 잔해 지대",
+"en": "→ Twisted Debris Zone"
+},
+{
+"id": "D3708",
+"ko": "→ 잔해 지대",
+"en": "→ Debris Zone"
+},
+{
+"id": "D3709",
+"ko": "잔해 지대 입구 (쉬기)",
+"en": "Debris Zone Entrance (rest)"
+},
+{
+"id": "D3710",
+"ko": "← 갈라진 황무지",
+"en": "← Cracked Wasteland"
+},
+{
+"id": "D3711",
+"ko": "← 황무지",
+"en": "← Wasteland"
+},
+{
+"id": "D3712",
+"ko": "기울어진 감시탑 (단서)",
+"en": "Leaning Watchtower (clue)"
+},
+{
+"id": "D3713",
+"ko": "감시탑",
+"en": "Watchtower"
+},
+{
+"id": "D3714",
+"ko": "부서진 성문 장치 (단서)",
+"en": "Broken Gate Device (clue)"
+},
+{
+"id": "D3715",
+"ko": "성문 장치",
+"en": "Gate Device"
+},
+{
+"id": "D3716",
+"ko": "검은 수정 벽 (단서)",
+"en": "Black Crystal Wall (clue)"
+},
+{
+"id": "D3717",
+"ko": "수정 벽",
+"en": "Crystal Wall"
+},
+{
+"id": "D3718",
+"ko": "작은 균열 2 Lv43",
+"en": "Small Rift 2 Lv43"
+},
+{
+"id": "D3719",
+"ko": "균열 2",
+"en": "Rift 2"
+},
+{
+"id": "D3720",
+"ko": "균열 웅덩이 (반복)",
+"en": "Rift Pool (repeatable)"
+},
+{
+"id": "D3721",
+"ko": "웅덩이",
+"en": "Pool"
+},
+{
+"id": "D3722",
+"ko": "숨은 보급고 (선택)",
+"en": "Hidden Supply Cache (optional)"
+},
+{
+"id": "D3723",
+"ko": "보급고",
+"en": "Cache"
+},
+{
+"id": "D3724",
+"ko": "마지막 결계선 · 제어석 Lv44",
+"en": "Last Barrier Line · Control Stone Lv44"
+},
+{
+"id": "D3725",
+"ko": "결계선",
+"en": "Barrier Line"
+},
+{
+"id": "D3726",
+"ko": "→ 균열 수문장의 대좌",
+"en": "→ Rift Gatekeeper's Pedestal"
+},
+{
+"id": "D3727",
+"ko": "→ 대좌",
+"en": "→ Pedestal"
+},
+{
+"id": "D3728",
+"ko": "대좌 앞 쉼터 (체크포인트)",
+"en": "Pedestal Rest Area (checkpoint)"
+},
+{
+"id": "D3729",
+"ko": "균열 수문장 Lv45",
+"en": "Rift Gatekeeper Lv45"
+},
+{
+"id": "D3730",
+"ko": "수문장",
+"en": "Gatekeeper"
+},
+{
+"id": "D3731",
+"ko": "첫 번째 마계문 가는 길 (10장)",
+"en": "Road to the First Demon Gate (Ch.10)"
+},
+{
+"id": "D3732",
+"ko": "10장 →",
+"en": "Ch.10 →"
+},
+{
+"id": "D3733",
+"ko": "무너진 전초기지 + 갈라진 황무지 · 뒤틀린 잔해 지대 + 마지막 결계선 · 균열 수문장의 대좌",
+"en": "Ruined Outpost + Cracked Wasteland · Twisted Debris Zone + Last Barrier Line · Rift Gatekeeper's Pedestal"
+},
+{
+"id": "D3734",
+"ko": "왕국 동쪽 끝 붉은 황무지예요. 갈라진 땅마다 마기가 새어 나오고, 무너진 결계선 너머로 첫 번째 마계문이 숨을 쉬고 있어요.",
+"en": "A red wasteland at the kingdom's eastern edge. Demon energy leaks from every crack, and beyond the fallen barrier line the First Demon Gate breathes."
+},
+{
+"id": "D3735",
+"ko": "균열 수문장의 대좌 (9장 마지막 전투)",
+"en": "Rift Gatekeeper's Pedestal (Ch.9 final battle)"
+},
+{
+"id": "D3736",
+"ko": "· 안전",
+"en": "· Safe"
+},
+{
+"id": "D3737",
+"ko": "대좌 앞 쉼터에서 다시 일어났어요. 수문장과의 싸움은 처음부터 · 되살린 결계는 그대로예요",
+"en": "You got up at the pedestal rest area. The Gatekeeper fight restarts · the restored barrier stays as it is"
+},
+{
+"id": "D3738",
+"ko": "여기가 균열의 경계… 왕국의 동쪽 끝이다.",
+"en": "This is the Rift Border… the eastern edge of the kingdom."
+},
+{
+"id": "D3739",
+"ko": "공기가 무겁군. 땅 틈마다 마기가 새어 나오고 있어.",
+"en": "The air is heavy. Demon energy is leaking from every crack in the ground."
+},
+{
+"id": "D3740",
+"ko": "저기 전초기지가 보인다. 부대장을 먼저 만나 보세.",
+"en": "I can see the outpost over there. Let's meet the captain first."
+},
+{
+"id": "D3741",
+"ko": "갈라진 황무지예요. 큰 낭떠러지를 북쪽 보급로나 남쪽 폐허길로 돌아가요",
+"en": "The cracked wasteland. Go around the great cliff via the north supply road or the south ruin road"
+},
+{
+"id": "D3742",
+"ko": "⬇ 균열의 경계 · 9장 Lv.41~45",
+"en": "⬇ Rift Border · Ch.9 Lv.41~45"
+},
+{
+"id": "D3743",
+"ko": "🔒 북문 바리케이드 (전초기지를 복구하면 열려요)",
+"en": "🔒 North Gate Barricade (opens when the outpost is restored)"
+},
+{
+"id": "D3744",
+"ko": "🔒 마기 결정 벽 · 작은 균열을 봉쇄해요",
+"en": "🔒 Demon Crystal Wall · seal the small rift"
+},
+{
+"id": "D3745",
+"ko": "결계 장치 (켜짐)",
+"en": "Barrier Device (on)"
+},
+{
+"id": "D3746",
+"ko": "결계 장치 (꺼짐)",
+"en": "Barrier Device (off)"
+},
+{
+"id": "D3747",
+"ko": "🔒 마기 결정 벽 · 결계를 되살려요",
+"en": "🔒 Demon Crystal Wall · restore the barrier"
+},
+{
+"id": "D3748",
+"ko": "마지막 결계선 (되살림)",
+"en": "Last Barrier Line (restored)"
+},
+{
+"id": "D3749",
+"ko": "결계 제어석 (고침)",
+"en": "Barrier Control Stone (repaired)"
+},
+{
+"id": "D3750",
+"ko": "결계 제어석 (부서짐)",
+"en": "Barrier Control Stone (broken)"
+},
+{
+"id": "D3751",
+"ko": "현장 작업대 (부서짐)",
+"en": "Field Workbench (broken)"
+},
+{
+"id": "D3752",
+"ko": "균열 웅덩이 (닫힘",
+"en": "Rift Pool (closed"
+},
+{
+"id": "D3753",
+"ko": "대좌 앞 쉼터 · 체크포인트",
+"en": "Pedestal Rest Area · Checkpoint"
+},
+{
+"id": "D3754",
+"ko": "첫 번째 마계문 → (10장)",
+"en": "First Demon Gate → (Ch.10)"
+},
+{
+"id": "D3755",
+"ko": "🔒 철문 · 수문장을 쓰러뜨려요",
+"en": "🔒 Iron Gate · defeat the Gatekeeper"
+},
+{
+"id": "D3756",
+"ko": "수문장 (쉬는 중",
+"en": "Gatekeeper (resting"
+},
+{
+"id": "D3757",
+"ko": "수문장 · 다시 도전",
+"en": "Gatekeeper · try again"
+},
+{
+"id": "D3758",
+"ko": "균열 봉쇄 · 안정화 장치를 꽂아요",
+"en": "Rift sealing · plant the stabilizer"
+},
+{
+"id": "D3759",
+"ko": "균열 봉쇄 ·",
+"en": "Rift sealing ·"
+},
+{
+"id": "D3760",
+"ko": "/2차 · 남은 적",
+"en": "/2 waves · enemies left"
+},
+{
+"id": "D3761",
+"ko": "🔧 안정화 장치",
+"en": "🔧 Stabilizer"
+},
+{
+"id": "D3762",
+"ko": "결계 방어 · 제어석에서 안정화해요",
+"en": "Barrier defense · stabilize at the control stone"
+},
+{
+"id": "D3763",
+"ko": "결계 방어 ·",
+"en": "Barrier defense ·"
+},
+{
+"id": "D3764",
+"ko": "· 제어석",
+"en": "· control stone"
+},
+{
+"id": "D3765",
+"ko": "균열 수문장 Lv.45 ·",
+"en": "Rift Gatekeeper Lv.45 ·"
+},
+{
+"id": "D3766",
+"ko": "문 가장자리 파편",
+"en": "Gate Edge Fragment"
+},
+{
+"id": "D3767",
+"ko": "순수 봉인초",
+"en": "Pure Sealgrass"
+},
+{
+"id": "D3768",
+"ko": "타버린 기둥목",
+"en": "Burnt Pillar Wood"
+},
+{
+"id": "D3769",
+"ko": "사도 피막",
+"en": "Apostle Membrane"
+},
+{
+"id": "D3770",
+"ko": "역전류 결정",
+"en": "Reverse-flow Crystal"
+},
+{
+"id": "D3771",
+"ko": "베르샤르의 잔재",
+"en": "Bershar's Remnant"
+},
+{
+"id": "D3772",
+"ko": "고대 봉인 기록 (마지막 장)",
+"en": "Ancient Seal Record (last chapter)"
+},
+{
+"id": "D3773",
+"ko": "봉인 문양을 맑게 이어 줘요 · 외곽 의식장 봉인초 숲·퀘스트 보상",
+"en": "Keeps the seal glyphs connected clearly · Sealgrass Wood in the Outer Ritual Ground · quest rewards"
+},
+{
+"id": "D3774",
+"ko": "봉인구의 단단한 틀이 돼요 · 관문 아래 광장의 탄 기둥·퀘스트 보상",
+"en": "Becomes the orb's sturdy frame · burnt pillars in the Square Below the Gate · quest rewards"
+},
+{
+"id": "D3775",
+"ko": "새는 마기를 가두는 막이 돼요 · 피막마수·사도 수하·친위대·퀘스트 보상",
+"en": "Becomes a film that traps leaking demon energy · membrane beasts, apostle's minions, guards · quest rewards"
+},
+{
+"id": "D3776",
+"ko": "역류를 거꾸로 돌려 각인에 힘을 넣어요 · 역류의 길",
+"en": "Reverses the backflow to power the engraving · Backflow Path"
+},
+{
+"id": "D3777",
+"ko": "베르샤르를 봉인한 뒤 남은 힘 (선택 제작 전용)",
+"en": "Power left after sealing Bershar (optional crafting only)"
+},
+{
+"id": "D3778",
+"ko": "관문 가장자리에서 떨어진 돌 · 팔거나 모아 둬요",
+"en": "Stone fallen from the gate's edge · sell it or keep it"
+},
+{
+"id": "D3779",
+"ko": "최종 봉인구",
+"en": "Final Seal Orb"
+},
+{
+"id": "D3780",
+"ko": "마계문 각인 반지",
+"en": "Demon Gate Engraved Ring"
+},
+{
+"id": "D3781",
+"ko": "최종 봉인구를 만들었어요! 써도 사라지지 않고, 쓰러져도 잃지 않아요",
+"en": "Made the Final Seal Orb! It doesn't disappear when used, and you won't lose it if you fall"
+},
+{
+"id": "D3782",
+"ko": "마계문을 닫는 봉인구 · 중앙 봉인 제단에서 써요 (모든 직업 · 써도 안 사라져요 · 팔기·분해·버리기 안 돼요)",
+"en": "A seal orb that closes the Demon Gate · use it at the Central Seal Altar (all classes · not consumed · can't be sold, dismantled, or discarded)"
+},
+{
+"id": "D3783",
+"ko": "베르샤르 친위대",
+"en": "Bershar's Guard"
+},
+{
+"id": "D3784",
+"ko": "가시!",
+"en": "Thorns!"
+},
+{
+"id": "D3785",
+"ko": "힘 모으기!",
+"en": "Gathering power!"
+},
+{
+"id": "D3786",
+"ko": "독",
+"en": "Poison"
+},
+{
+"id": "D3787",
+"ko": "방패 들기",
+"en": "Shield Up"
+},
+{
+"id": "D3788",
+"ko": "찌르기! (방향 고정)",
+"en": "Thrust! (direction locked)"
+},
+{
+"id": "D3789",
+"ko": "베르샤르 친위대를 쓰러뜨렸어요! 전당 끝 쉼터로 가요",
+"en": "Defeated Bershar's Guard! Head to the refuge at the end of the hall"
+},
+{
+"id": "D3790",
+"ko": "첫 번째 마계문 가는 길은 균열 수문장을 쓰러뜨리면 열려요",
+"en": "The road to the First Demon Gate opens after defeating the Rift Gatekeeper"
+},
+{
+"id": "D3791",
+"ko": "균열 수문장의 대좌 · 동쪽 길",
+"en": "Rift Gatekeeper's Pedestal · East Road"
+},
+{
+"id": "D3792",
+"ko": "외곽 의식장",
+"en": "Outer Ritual Ground"
+},
+{
+"id": "D3793",
+"ko": "첫 번째 마계문 앞 · 동쪽 길",
+"en": "Before the First Demon Gate · East Road"
+},
+{
+"id": "D3794",
+"ko": "관문 안쪽은 외곽 의식장의 봉인석 3개를 모두 되살려야 열려요 (",
+"en": "The inner gate opens only after restoring all 3 seal stones in the Outer Ritual Ground ("
+},
+{
+"id": "D3795",
+"ko": "싸움 중에는 제단 밖으로 나갈 수 없어요",
+"en": "You can't leave the altar during a fight"
+},
+{
+"id": "D3796",
+"ko": "결전 앞 쉼터 · 결전의 문",
+"en": "Pre-battle Refuge · Gate of the Final Battle"
+},
+{
+"id": "D3797",
+"ko": "결전의 문은 쉼터에서 '마지막 결전 시작'을 고르면 열려요",
+"en": "The Gate of the Final Battle opens when you choose 'Start the final battle' at the refuge"
+},
+{
+"id": "D3798",
+"ko": "첫 번째 마계문은 9장 '균열의 경계'를 끝내면 열려요",
+"en": "The First Demon Gate opens after finishing Ch.9 'Rift Border'"
+},
+{
+"id": "D3799",
+"ko": "첫 번째 마계문 가는 길 (",
+"en": "Road to the First Demon Gate ("
+},
+{
+"id": "D3800",
+"ko": "균열 수문장의 대좌 쪽 길",
+"en": "Road toward the Rift Gatekeeper's Pedestal"
+},
+{
+"id": "D3801",
+"ko": "사도의 전당은 봉인석 3개를 모두 되살려야 열려요 (",
+"en": "The Hall of the Apostle opens only after restoring all 3 seal stones ("
+},
+{
+"id": "D3802",
+"ko": "봉인 조립대",
+"en": "Seal Assembly Table"
+},
+{
+"id": "D3803",
+"ko": "관문 몸체 살펴보기",
+"en": "Examine the gate body"
+},
+{
+"id": "D3804",
+"ko": "파괴 장치 멈추기",
+"en": "Stop breaker device"
+},
+{
+"id": "D3805",
+"ko": "봉인석 되살리기",
+"en": "Restore seal stone"
+},
+{
+"id": "D3806",
+"ko": "역류 안정화 시작",
+"en": "Start backflow stabilization"
+},
+{
+"id": "D3807",
+"ko": "고대 기록 읽기",
+"en": "Read ancient record"
+},
+{
+"id": "D3808",
+"ko": "오염원 정화",
+"en": "Purify corruption source"
+},
+{
+"id": "D3809",
+"ko": "오염원을 지키는 친위대와 파괴자를 먼저 쓰러뜨려요",
+"en": "Defeat the guards and breakers protecting the corruption source first"
+},
+{
+"id": "D3810",
+"ko": ": 쓰러지면 여기서 다시 일어나요",
+"en": ": if you fall, you get back up here"
+},
+{
+"id": "D3811",
+"ko": "🏰 왕성으로 귀환",
+"en": "🏰 Return to Castle"
+},
+{
+"id": "D3812",
+"ko": "마지막 결전 시작",
+"en": "Start the final battle"
+},
+{
+"id": "D3813",
+"ko": "최종 봉인구 사용",
+"en": "Use the Final Seal Orb"
+},
+{
+"id": "D3814",
+"ko": "봉인의 기억 (회고전)",
+"en": "Memories of the Seal (rematch)"
+},
+{
+"id": "D3815",
+"ko": "봉인 연결 끊기",
+"en": "Sever the seal link"
+},
+{
+"id": "D3816",
+"ko": "봉인석 되살리기 (지금!)",
+"en": "Restore seal stone (now!)"
+},
+{
+"id": "D3817",
+"ko": "습격을 막아요…",
+"en": "Hold off the attack…"
+},
+{
+"id": "D3818",
+"ko": "안정화 (",
+"en": "Stabilizing ("
+},
+{
+"id": "D3819",
+"ko": "/3) · 지금 눌러요",
+"en": "/3) · tap now"
+},
+{
+"id": "D3820",
+"ko": "역류를 피해요…",
+"en": "Dodge the backflow…"
+},
+{
+"id": "D3821",
+"ko": "봉인석 (오염원부터 정화)",
+"en": "Seal stone (purify the corruption source first)"
+},
+{
+"id": "D3822",
+"ko": "(하늘까지 닿을 듯한 두 기둥 사이로, 검보라 소용돌이가 천천히 돌고 있어요)",
+"en": "(Between two pillars that seem to reach the sky, a dark purple vortex slowly turns)"
+},
+{
+"id": "D3823",
+"ko": "(기둥 금테 곳곳이 끊겨 있고, 끊긴 자리마다 마족 문양이 덧새겨져 있어요)",
+"en": "(The gold bands on the pillars are broken in places, and demon glyphs are carved over each break)"
+},
+{
+"id": "D3824",
+"ko": "(문 가장자리에서 떨어진 돌 조각을 주웠어요. 리아라면 이 문양을 읽을 수 있을 거예요)",
+"en": "(You picked up a stone fragment fallen from the gate's edge. Ria could read these glyphs)"
+},
+{
+"id": "D3825",
+"ko": "관문 몸체를 살펴봤어요 · 봉인 조립대에 '최종 봉인구' 만드는 법이 생겼어요",
+"en": "Examined the gate body · the recipe for the 'Final Seal Orb' appeared at the seal assembly table"
+},
+{
+"id": "D3826",
+"ko": "파괴 장치를 멈췄어요 (",
+"en": "Stopped a breaker device ("
+},
+{
+"id": "D3827",
+"ko": "· 이제 봉인석을 되살릴 수 있어요",
+"en": "· now you can restore the seal stone"
+},
+{
+"id": "D3828",
+"ko": "봉인석을 깎는 파괴 장치 2개를 먼저 멈춰요 (",
+"en": "First stop the 2 breaker devices grinding down the seal stone ("
+},
+{
+"id": "D3829",
+"ko": "역류 안정화를 먼저 끝내요",
+"en": "Finish the backflow stabilization first"
+},
+{
+"id": "D3830",
+"ko": "봉인석 1 습격을 먼저 막아요",
+"en": "Hold off the attack on Seal Stone 1 first"
+},
+{
+"id": "D3831",
+"ko": "봉인석이 오염돼 있어요. 숲 서쪽 고대 기록을 먼저 읽어 봐요",
+"en": "The seal stone is corrupted. Read the ancient record west of the woods first"
+},
+{
+"id": "D3832",
+"ko": "봉인석이 오염돼 있어요. 동쪽 오염원을 먼저 정화해요",
+"en": "The seal stone is corrupted. Purify the corruption source to the east first"
+},
+{
+"id": "D3833",
+"ko": "봉인석이 흔들리자 사도의 수하들이 몰려와요! 두 차례 막으면 마무리할 수 있어요",
+"en": "As the seal stone stirs, the apostle's minions swarm in! Hold off two waves to finish"
+},
+{
+"id": "D3834",
+"ko": "안정화",
+"en": "Stabilize"
+},
+{
+"id": "D3835",
+"ko": "역류 안정화 시작! 봉인석에서 역류가 솟아요 · 줄을 피한 뒤 빛날 때 조사 버튼 (3번)",
+"en": "Backflow stabilization start! Backflow surges from the seal stone · dodge the lines, then press inspect when it glows (3 times)"
+},
+{
+"id": "D3836",
+"ko": "· 봉인석 1은 언제든 다시 할 수 있어요 (잃은 것 없음 · 멈춘 장치는 그대로)",
+"en": "· You can redo Seal Stone 1 anytime (nothing lost · stopped devices stay stopped)"
+},
+{
+"id": "D3837",
+"ko": "의식장을 벗어났어요",
+"en": "You left the ritual ground"
+},
+{
+"id": "D3838",
+"ko": "봉인석에서 너무 멀어졌어요",
+"en": "You moved too far from the seal stone"
+},
+{
+"id": "D3839",
+"ko": "습격을 모두 막았어요! 봉인석을 되살려요",
+"en": "Held off all the attacks! Restore the seal stone"
+},
+{
+"id": "D3840",
+"ko": "봉인석에서 멀어져 안정화가 멈췄어요 · 다시 시작할 수 있어요",
+"en": "You moved away from the seal stone and stabilization stopped · you can start again"
+},
+{
+"id": "D3841",
+"ko": "놓쳤어요 · 다음 역류 뒤에 다시 빛나요",
+"en": "Missed · it glows again after the next backflow"
+},
+{
+"id": "D3842",
+"ko": "역류",
+"en": "Backflow"
+},
+{
+"id": "D3843",
+"ko": "지금 안정화!",
+"en": "Stabilize now!"
+},
+{
+"id": "D3844",
+"ko": "(돌 받침 위에 오래된 기록판이 놓여 있어요. 왕실 문장과 마계 문양이 함께 새겨져 있어요)",
+"en": "(An old record tablet lies on a stone stand. The royal crest and demon glyphs are carved together)"
+},
+{
+"id": "D3845",
+"ko": "'일곱 문을 닫은 맹세의 기록 — 그 마지막 장. 봉인구는 세 갈래 빛을 한곳에 모아야 완성된다.'",
+"en": "'The record of the oath that closed the seven gates — its last chapter. The seal orb is complete only when three strands of light are gathered in one place.'"
+},
+{
+"id": "D3846",
+"ko": "일곱 문을 닫은 맹세의 기록 — 그 마지막 장. 봉인구는 세 갈래 빛을 한곳에 모아야 완성된다.'",
+"en": "The record of the oath that closed the seven gates — its last chapter. The seal orb is complete only when three strands of light are gathered in one place.'"
+},
+{
+"id": "D3847",
+"ko": "(읽을 수 없는 문장이 많아요. 기록을 챙겨서 리아에게 보여 줘요)",
+"en": "(Much of the writing is unreadable. Take the record and show it to Ria)"
+},
+{
+"id": "D3848",
+"ko": "고대 봉인 기록 (마지막 장)을 얻었어요 · 준비 거점의 리아가 읽을 수 있어요",
+"en": "Got the Ancient Seal Record (last chapter) · Ria at the staging camp can read it"
+},
+{
+"id": "D3849",
+"ko": "오염원을 지키는 베르샤르 친위대가 나타났어요! (정예)",
+"en": "Bershar's Guard appeared to protect the corruption source! (elite)"
+},
+{
+"id": "D3850",
+"ko": "오염원을 지키던 적을 모두 쓰러뜨렸어요! 오염원을 정화해요",
+"en": "Defeated all the enemies guarding the corruption source! Purify it"
+},
+{
+"id": "D3851",
+"ko": "(정화하자 검보라 덩어리가 부서지고, 그 자리에 하얀 봉인초가 피어났어요)",
+"en": "(As you purify it, the dark purple mass shatters and white sealgrass blooms in its place)"
+},
+{
+"id": "D3852",
+"ko": "(순수 봉인초 1개를 챙겼어요. 이제 봉인석을 되살릴 수 있어요)",
+"en": "(You took 1 Pure Sealgrass. Now you can restore the seal stone)"
+},
+{
+"id": "D3853",
+"ko": "오염원을 정화했어요 · 순수 봉인초 +1",
+"en": "Purified the corruption source · Pure Sealgrass +1"
+},
+{
+"id": "D3854",
+"ko": "(파괴 장치가 멈춘 봉인석에 손을 얹자, 금 간 틈이 푸른빛으로 메워져요)",
+"en": "(As you place your hand on the seal stone freed from the breaker, its cracks fill with blue light)"
+},
+{
+"id": "D3855",
+"ko": "(역류가 거꾸로 돌아 봉인석 안으로 스며들어요. 봉인석이 고르게 빛나요)",
+"en": "(The backflow reverses and seeps into the seal stone. It glows evenly)"
+},
+{
+"id": "D3856",
+"ko": "(정화된 봉인초 향이 번지고, 마지막 봉인석이 금빛으로 깨어나요)",
+"en": "(The scent of purified sealgrass spreads, and the last seal stone wakes in gold)"
+},
+{
+"id": "D3857",
+"ko": "(봉인석의 빛이 가운데 의식 원으로 이어져요 · 가까운 지름길 쇠살문이 열렸어요)",
+"en": "(The seal stone's light extends to the central ritual circle · a nearby shortcut portcullis opened)"
+},
+{
+"id": "D3858",
+"ko": "— 세 봉인석이 모두 깨어났어요! 관문 안쪽 길이 열렸어요",
+"en": "— All three seal stones are awake! The way inside the gate is open"
+},
+{
+"id": "D3859",
+"ko": "을 되살렸어요 (",
+"en": "restored ("
+},
+{
+"id": "D3860",
+"ko": "/3) · 지름길이 열렸어요",
+"en": "/3) · a shortcut opened"
+},
+{
+"id": "D3861",
+"ko": "문양 해독자 네리아",
+"en": "Glyph Reader Neria"
+},
+{
+"id": "D3862",
+"ko": "왕실 기록관 리아",
+"en": "Royal Archivist Ria"
+},
+{
+"id": "D3863",
+"ko": "네리아:",
+"en": "Neria:"
+},
+{
+"id": "D3864",
+"ko": "문이 닫혔어요… 마계 쪽 바람이 처음으로 잠잠해요.",
+"en": "The gate is closed… the wind from the demon realm is calm for the first time."
+},
+{
+"id": "D3865",
+"ko": "세 봉인석의 빛을 한곳에 모으면 돼요. 제가 문양을 붙잡고 있을게요.",
+"en": "Just gather the three seal stones' light in one place. I'll hold the glyphs."
+},
+{
+"id": "D3866",
+"ko": "…당신이 수문장을 쓰러뜨린 사람이군요. 저는 마계 쪽 사람이에요. 베르샤르를 막고 싶어요.",
+"en": "…You're the one who defeated the Gatekeeper. I'm from the demon side. I want to stop Bershar."
+},
+{
+"id": "D3867",
+"ko": "봉인 원리 듣기",
+"en": "Hear how the seal works"
+},
+{
+"id": "D3868",
+"ko": "저는 문 건너편, 베르샤르에게 쫓겨난 일족의 문양 해독자예요.",
+"en": "I'm a glyph reader from across the gate, of a clan driven out by Bershar."
+},
+{
+"id": "D3869",
+"ko": "이 문은 일곱 봉인 중 첫 번째예요. 바깥 의식장의 봉인석 셋이 문을 붙잡는 손이고, 가운데 제단이 자물쇠예요.",
+"en": "This gate is the first of seven seals. The three seal stones in the outer ritual ground are hands holding the gate, and the central altar is the lock."
+},
+{
+"id": "D3870",
+"ko": "베르샤르는 봉인석을 깨서 문을 끝까지 열려고 해요. 봉인석을 다시 깨우면, 제가 그 빛을 제단까지 이어 붙일게요.",
+"en": "Bershar is breaking the seal stones to open the gate all the way. If you wake the seal stones again, I'll link their light to the altar."
+},
+{
+"id": "D3871",
+"ko": "두 세계가 함께 닫아야 하는 문이에요. 도와주세요.",
+"en": "It's a gate both worlds must close together. Please help."
+},
+{
+"id": "D3872",
+"ko": "일곱 봉인 가운데 하나가 닫혔어요. 나머지 여섯은… 아직 어딘가에서 울리고 있어요.",
+"en": "One of the seven seals is closed. The other six… are still ringing somewhere."
+},
+{
+"id": "D3873",
+"ko": "언젠가 그 문들도 함께 닫아요. 오늘은 쉬어요.",
+"en": "Someday we'll close those gates together too. Rest today."
+},
+{
+"id": "D3874",
+"ko": "베르샤르는 진짜 몸 발밑에 금빛 봉인 문양이 늘 남아요. 분신은 문양이 흔들리고, 그림자 방향도 틀려요.",
+"en": "The real Bershar always has a golden seal glyph at his feet. Clones have a wavering glyph and a wrong shadow direction."
+},
+{
+"id": "D3875",
+"ko": "쓰러진 척하는 순간이 오면, 제단에 봉인구를 꽂아요. 그때가 문을 닫을 때예요.",
+"en": "When he pretends to fall, plant the seal orb in the altar. That's when the gate closes."
+},
+{
+"id": "D3876",
+"ko": "리아가 챙겨 줬어요:",
+"en": "Ria gave you:"
+},
+{
+"id": "D3877",
+"ko": "리아:",
+"en": "Ria:"
+},
+{
+"id": "D3878",
+"ko": "첫 번째 봉인 기록을 마무리했어요. 왕성에도 소식을 보냈어요.",
+"en": "I've finished the record of the first seal. I sent word to the castle too."
+},
+{
+"id": "D3879",
+"ko": "봉인구는 봉인 조립대에서 만들 수 있어요. 재료는 꼭 구할 수 있게 표시해 뒀어요.",
+"en": "You can make the seal orb at the seal assembly table. I've marked where to get all the materials."
+},
+{
+"id": "D3880",
+"ko": "왕실 기록관 리아예요. 카이렌 단장님의 전령을 받고 왕성 지하 기록을 싸 들고 왔어요.",
+"en": "I'm Ria, royal archivist. I got Commander Kairen's messenger and brought the undercroft records."
+},
+{
+"id": "D3881",
+"ko": "인사하기",
+"en": "Greet"
+},
+{
+"id": "D3882",
+"ko": "수문장의 봉인쇄를 봤어요. 정말 문 앞까지 오셨네요.",
+"en": "I saw the Gatekeeper's Seal. You really made it to the gate."
+},
+{
+"id": "D3883",
+"ko": "저 위 관문 몸체를 먼저 살펴봐 주세요. 문양을 읽으면 마지막 봉인구 만드는 법을 찾을 수 있을 거예요.",
+"en": "Please examine the gate body up there first. Reading its glyphs should reveal how to make the final seal orb."
+},
+{
+"id": "D3884",
+"ko": "저는 여기서 기록을 펼쳐 두고 있을게요. 네리아 님은 마계 문양을, 저는 왕국 기록을 읽어요.",
+"en": "I'll keep the records spread out here. Neria reads the demon glyphs, I read the kingdom records."
+},
+{
+"id": "D3885",
+"ko": "📜 고대 봉인 기록 보여 주기",
+"en": "📜 Show the Ancient Seal Record"
+},
+{
+"id": "D3886",
+"ko": "이건… 고대 봉인 기록의 마지막 장이에요! 지하 기록실에서 찢겨 나간 바로 그 장이에요.",
+"en": "This is… the last chapter of the Ancient Seal Record! The very chapter torn out of the undercroft archive."
+},
+{
+"id": "D3887",
+"ko": "'봉인구는 순수 봉인초 셋, 타버린 기둥목 둘, 사도의 피막 셋으로 엮는다. 봉인초는 문양을, 기둥목은 틀을, 피막은 새는 마기를 가둔다.'",
+"en": "'The seal orb is woven from three Pure Sealgrass, two Burnt Pillar Wood, and three Apostle Membranes. Sealgrass holds the glyphs, pillar wood the frame, and membrane traps leaking demon energy.'"
+},
+{
+"id": "D3888",
+"ko": "봉인구는 순수 봉인초 셋, 타버린 기둥목 둘, 사도의 피막 셋으로 엮는다. 봉인초는 문양을, 기둥목은 틀을, 피막은 새는 마기를 가둔다.'",
+"en": "The seal orb is woven from three Pure Sealgrass, two Burnt Pillar Wood, and three Apostle Membranes. Sealgrass holds the glyphs, pillar wood the frame, and membrane traps leaking demon energy.'"
+},
+{
+"id": "D3889",
+"ko": "'사도가 무릎 꿇는 순간, 제단에 봉인구를 꽂아라. 세 봉인석의 빛이 모여 문을 닫으리라.'",
+"en": "'The moment the apostle kneels, plant the seal orb in the altar. The light of the three seal stones will gather and close the gate.'"
+},
+{
+"id": "D3890",
+"ko": "사도가 무릎 꿇는 순간, 제단에 봉인구를 꽂아라. 세 봉인석의 빛이 모여 문을 닫으리라.'",
+"en": "The moment the apostle kneels, plant the seal orb in the altar. The light of the three seal stones will gather and close the gate.'"
+},
+{
+"id": "D3891",
+"ko": "봉인구는 써도 사라지지 않아요. 한 번 만들어 두면 돼요. 쓰러져도 잃지 않고요.",
+"en": "The seal orb isn't used up. Make it once and you're set. You won't lose it if you fall, either."
+},
+{
+"id": "D3892",
+"ko": "🎬 엔딩 다시 보기",
+"en": "🎬 Replay ending"
+},
+{
+"id": "D3893",
+"ko": "💬 베르샤르와의 대화 다시 보기",
+"en": "💬 Replay the talk with Bershar"
+},
+{
+"id": "D3894",
+"ko": "📜 시즌 1 기록 보기",
+"en": "📜 View Season 1 record"
+},
+{
+"id": "D3895",
+"ko": "봉인 조립대 쓰기",
+"en": "Use seal assembly table"
+},
+{
+"id": "D3896",
+"ko": "소식이 왕성에 닿았대요. 광장에서 종이 울렸다고 해요.",
+"en": "Word reached the castle. They say the bell rang in the square."
+},
+{
+"id": "D3897",
+"ko": "카르벤 의정관은 증거를 모두 확보했고, 왕실 조사가 시작됐어요. 재판은 왕국 법대로 할 거예요.",
+"en": "All evidence against Councilor Karben has been secured, and a royal investigation has begun. The trial will follow kingdom law."
+},
+{
+"id": "D3898",
+"ko": "기록판의 나머지 여섯 봉인 문양이… 가끔 저절로 빛나요. 다음 이야기는 거기서 시작될 거예요.",
+"en": "The other six seal glyphs on the record tablet… sometimes glow on their own. The next story will start there."
+},
+{
+"id": "D3899",
+"ko": "카르벤 의정관이 보낸 검은 수정과 왕국 장치 — 9장에서 찾은 증거는 왕성으로 보냈어요.",
+"en": "The black crystal Councilor Karben sent and the kingdom devices — the evidence found in Ch.9 has been sent to the castle."
+},
+{
+"id": "D3900",
+"ko": "봉인구 재료는 셋이에요. 봉인초는 의식장 숲에, 기둥목은 관문 아래 탄 기둥에, 피막은 피막마수에게서 나와요. 퀘스트 보상으로도 꼭 받아요.",
+"en": "There are three seal orb materials. Sealgrass in the ritual ground woods, pillar wood from burnt pillars below the gate, and membrane from membrane beasts. You'll get them from quest rewards too."
+},
+{
+"id": "D3901",
+"ko": "문이 닫혔다. …자네와 함께여서 다행이었다.",
+"en": "The gate is closed. …I'm glad it was with you."
+},
+{
+"id": "D3902",
+"ko": "뒤는 내가 지킨다. 제단의 일은 자네 몫이다.",
+"en": "I'll guard the rear. The altar is your job."
+},
+{
+"id": "D3903",
+"ko": "자네가 앞장서라. 나는 뒤를 맡겠다.",
+"en": "You lead. I'll take the rear."
+},
+{
+"id": "D3904",
+"ko": "뒤를 맡아 달라고 하기",
+"en": "Ask him to guard the rear"
+},
+{
+"id": "D3905",
+"ko": "좋다. 전당 끝 쉼터에서 결전의 문을 지키겠다. 사도의 졸개는 한 놈도 뒤로 넘기지 않겠다.",
+"en": "Good. I'll guard the gate of the final battle at the refuge at the end of the hall. Not one of the apostle's lackeys will get past me."
+},
+{
+"id": "D3906",
+"ko": "하지만 사도는 자네가 쓰러뜨려야 한다. 봉인구를 꽂을 수 있는 건 자네뿐이니.",
+"en": "But you must defeat the apostle. Only you can plant the seal orb."
+},
+{
+"id": "D3907",
+"ko": "카르벤은 왕성 감옥에서 조사를 받고 있다. 검은 수정 운송장과 왕국 장치가 증거다.",
+"en": "Karben is under investigation in the castle prison. The black crystal shipping notes and kingdom devices are the evidence."
+},
+{
+"id": "D3908",
+"ko": "왕국은 이제 이 문을 지키는 초소를 세울 거다. 자네는… 잠시 쉬어도 된다.",
+"en": "The kingdom will now build a post to guard this gate. You… can rest for a while."
+},
+{
+"id": "D3909",
+"ko": "베르샤르는 검은 창을 쓴다. 찌르기는 시작 전에 방향이 정해진다. 그 줄만 피하면 된다.",
+"en": "Bershar uses a black spear. His thrust's direction is set before it starts. Just dodge that line."
+},
+{
+"id": "D3910",
+"ko": "분신이 나오면 발밑 금빛 문양을 보게. 진짜는 하나다.",
+"en": "When clones appear, look for the golden glyph at the feet. Only one is real."
+},
+{
+"id": "D3911",
+"ko": "첫 번째 마계문으로 (10장)",
+"en": "To the First Demon Gate (Ch.10)"
+},
+{
+"id": "D3912",
+"ko": "부대장 로웬: 첫 번째 마계문이 닫혔다는 전령이 왔소! 황무지의 균열들도 잠잠해지고 있소. 고맙소, 영웅.",
+"en": "Captain Rowen: A messenger came saying the First Demon Gate is closed! The rifts in the wasteland are calming too. Thank you, hero."
+},
+{
+"id": "D3913",
+"ko": "첫 번째 마계문이 닫혔다는 소식이 이 작은 마을까지 왔다네. 장하구나, 젊은이.",
+"en": "News that the First Demon Gate closed reached even this little village. Well done, young one."
+},
+{
+"id": "D3914",
+"ko": "동쪽 하늘의 붉은 빛이 사라졌어! 오늘은 보초 서는 게 하나도 안 무섭네.",
+"en": "The red light in the eastern sky is gone! Standing guard isn't scary at all today."
+},
+{
+"id": "D3915",
+"ko": "형아가 마계문을 닫았다며? 나도 크면 꼭 봉인 기사가 될 거야!",
+"en": "You closed the Demon Gate? When I grow up I'm going to be a Seal Knight too!"
+},
+{
+"id": "D3916",
+"ko": "오늘은 국밥 한 그릇 공짜야! 문을 닫은 영웅한테 돈을 받을 순 없지.",
+"en": "Stew is free today! I can't take money from the hero who closed the gate."
+},
+{
+"id": "D3917",
+"ko": "왕성에 종이 울렸소. 첫 번째 마계문이 닫혔다고! 자네 이름이 성문마다 붙었소.",
+"en": "The bell rang at the castle. The First Demon Gate is closed! Your name is posted at every gate."
+},
+{
+"id": "D3918",
+"ko": "광장에서 잔치가 열렸어요! 마계문을 닫은 모험가 이야기로 떠들썩해요.",
+"en": "There's a feast in the square! Everyone's buzzing about the adventurer who closed the Demon Gate."
+},
+{
+"id": "D3919",
+"ko": "의정관 댁 검은 천 이야기 기억나? 그 사람, 지금 왕실 조사를 받는대.",
+"en": "Remember the black cloth at the Councilor's house? He's under royal investigation now."
+},
+{
+"id": "D3920",
+"ko": "부대장님이 오늘은 모두 푹 쉬래요. 결계도, 등불도 다 멀쩡해요!",
+"en": "The captain says everyone should rest well today. The barrier and the lanterns are all fine!"
+},
+{
+"id": "D3921",
+"ko": "(제단 위 공기가 일그러지고, 검보라 판금을 두른 마족이 검은 창을 짚고 내려서요)",
+"en": "(The air above the altar warps, and a demon in dark purple plate descends, leaning on a black spear)"
+},
+{
+"id": "D3922",
+"ko": "베르샤르: …수문장을 넘고, 봉인석까지 깨웠군. 인간의 문지기여.",
+"en": "Bershar: …You passed the Gatekeeper and even woke the seal stones. Human gatekeeper."
+},
+{
+"id": "D3923",
+"ko": "베르샤르: 하나만 알려 주지. 이 봉인을 먼저 탐낸 건 너희 인간의 왕들이다. 봉인의 힘을 나눠 쓰려고 문을 조금씩 열어 둔 자들이 누구였을까.",
+"en": "Bershar: Let me tell you one thing. It was your human kings who coveted this seal first. Who do you think left the gate open bit by bit to share its power?"
+},
+{
+"id": "D3924",
+"ko": "베르샤르: 카르벤 같은 자가 그 장부를 물려받아 문을 열어 주었지. 나는 그 문으로 걸어 들어왔을 뿐이다.",
+"en": "Bershar: Men like Karben inherited that ledger and opened the gate for me. I merely walked through it."
+},
+{
+"id": "D3925",
+"ko": "베르샤르: 봉인구를 내려놓아라. 그러면 너희 왕국만은 마지막에 삼켜 주마.",
+"en": "Bershar: Put down the seal orb. Then I'll swallow your kingdom last."
+},
+{
+"id": "D3926",
+"ko": "(봉인구를 꽉 쥐어요) — 거절한다. 누가 열었든, 문을 넘어 쳐들어오는 건 너다.",
+"en": "(You grip the seal orb tightly) — I refuse. Whoever opened it, you're the one invading through the gate."
+},
+{
+"id": "D3927",
+"ko": "베르샤르: 하하… 좋다. 문 앞에서 쓰러져라.",
+"en": "Bershar: Haha… very well. Fall before the gate."
+},
+{
+"id": "D3928",
+"ko": "베르샤르: 하지만 기억해라. 일곱 문 가운데 하나가 닫혀도, 나머지 여섯이 너를 부를 것이다.",
+"en": "Bershar: But remember. Even if one of the seven gates closes, the other six will call to you."
+},
+{
+"id": "D3929",
+"ko": "왕들이 무엇을 탐냈다는 거지? 진실을 말해.",
+"en": "What did the kings covet? Tell me the truth."
+},
+{
+"id": "D3930",
+"ko": "베르샤르: 봉인의 힘이다. 백 년 전 '맹세의 왕'이 세운 일곱 봉인 — 그 후손들은 지키는 대신 나눠 쓰려 했지. 고대 기록의 찢긴 장이 그 증거다.",
+"en": "Bershar: The seal's power. The seven seals raised by the 'Oath King' a hundred years ago — his descendants tried to share in them instead of guarding them. The torn chapter of the ancient record is the proof."
+},
+{
+"id": "D3931",
+"ko": "베르샤르: 그래도 착각하지 마라. 이 땅을 원하는 건 마계의 군세다. 문을 넘는 칼끝은 나다.",
+"en": "Bershar: But don't be mistaken. It's the demon legions that want this land. And the spearhead crossing the gate is me."
+},
+{
+"id": "D3932",
+"ko": "베르샤르: 진실이 궁금하면 살아남아라. 남은 여섯 봉인이 답을 알고 있을 테니.",
+"en": "Bershar: If you want the truth, survive. The remaining six seals will know the answer."
+},
+{
+"id": "D3933",
+"ko": "…또 왔나. 이번엔 끝을 보자.",
+"en": "…Back again? This time, let's finish it."
+},
+{
+"id": "D3934",
+"ko": "마계 사도 베르샤르의 제안",
+"en": "Demon Apostle Bershar's Offer"
+},
+{
+"id": "D3935",
+"ko": "봉인구를 내려놓으라는 제안 — 어떻게 할까요? (어느 쪽이든 싸움으로 이어지고, 결말은 같아요)",
+"en": "An offer to put down the seal orb — what will you do? (Either way leads to battle, and the ending is the same)"
+},
+{
+"id": "D3936",
+"ko": "① 제안을 거절한다",
+"en": "① Refuse the offer"
+},
+{
+"id": "D3937",
+"ko": "② 왕들이 탐낸 진실을 묻는다",
+"en": "② Ask about the truth the kings coveted"
+},
+{
+"id": "D3938",
+"ko": "마계 사도 베르샤르 (다시 보기)",
+"en": "Demon Apostle Bershar (replay)"
+},
+{
+"id": "D3939",
+"ko": "봉인의 기억: 베르샤르와 다시 겨뤄요 (세계는 그대로예요)",
+"en": "Memories of the Seal: fight Bershar again (the world stays as it is)"
+},
+{
+"id": "D3940",
+"ko": "마계 사도 베르샤르와의 결전! 결전의 문이 닫혔어요",
+"en": "The final battle with Demon Apostle Bershar! The gate of the final battle closed"
+}
+]

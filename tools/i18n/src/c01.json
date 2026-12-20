@@ -1,0 +1,3282 @@
+[
+{
+"id": "D0",
+"ko": "11~15장 시즌 2 「얼어붙은 맹세」: 눈길·얼음·바위 바닥과 지도 장식(LPC 지형 타일·나무·소품 색 바꿈 조합(Lanea Zimmerman(Sharm) 외, CC-BY-SA 3.0) + 직접 그린 눈·얼음 타일), 서리쥐·얼음 고블린·빙결 항만장 브라크·빙정 병사·서리 궁수·빙정 기사장 레오른·빙월 기사·서리 주술사·빙월사도 세르카·빙월의 그림자(앞 장의 Universal LPC 몸·머리·옷·갑옷·무기 조합 그림을 얼음빛으로 다시 칠함) — 작가 목록은 아래 '전체 목록' 주소. 서리뿌리 고목 아르보스: LPC 나무(Lanea Zimmerman(Sharm), CC-BY-SA 3.0)로 만든 꿈뿌리 고목을 다시 칠함. 얼음까마귀·설원 늑대·마계 설표·눈그림자 늑대·빙결 해파리·룬 감시구·얼음 파편체·서리 집게게·빙정거미·서리버섯·얼음나방·서리뿔 우두머리·얼음 골렘은 이 게임에서 직접 그린 그림을 다시 칠함. 보스 걷기·공격 그림, 에일린·노아·브룸·세나·루미아, 보스 공격 효과는 이 게임을 위해 새로 만든 그림(LPC 아님).",
+"en": "Ch.11–15 Season 2 \"The Frozen Oath\": snow, ice and rock ground and map decorations (recolored LPC terrain tiles, trees and props by Lanea Zimmerman (Sharm) and others, CC-BY-SA 3.0, plus hand-drawn snow and ice tiles), Frost Rat, Ice Goblin, Harbormaster Brak the Frozen, Icecrystal Soldier, Frost Archer, Knight Captain Leorn of Icecrystal, Icemoon Knight, Frost Shaman, Icemoon Apostle Serka, Shadow of the Icemoon (earlier Universal LPC body, head, clothes, armor and weapon combinations recolored in ice tones) — artists in the 'full list' link below. Arbos the Frostroot Elder: the Dreamroot Elder made from LPC trees (Lanea Zimmerman (Sharm), CC-BY-SA 3.0), recolored. Ice Crow, Snowfield Wolf, Demon Snow Leopard, Snowshadow Wolf, Freezing Jellyfish, Rune Watch-orb, Ice Shardling, Frost Pincer Crab, Icecrystal Spider, Frost Mushroom, Ice Moth, Frosthorn Alpha and Ice Golem: this game's own hand-drawn art, recolored. Boss walking and attack art, Eileen, Noah, Brum, Sena, Lumia, and boss attack effects: new art made for this game (not LPC)."
+},
+{
+"id": "D1",
+"ko": "· 방어구점",
+"en": "· Armor Shop"
+},
+{
+"id": "D2",
+"ko": "· 팔 ·",
+"en": "· Arms ·"
+},
+{
+"id": "D3",
+"ko": "전",
+"en": "W"
+},
+{
+"id": "D4",
+"ko": "도",
+"en": "R"
+},
+{
+"id": "D5",
+"ko": "마",
+"en": "M"
+},
+{
+"id": "D6",
+"ko": "· 랜덤 옵션 1개 · 필요 숙련 대장기술 1 (지금 1)",
+"en": "· random options 1 · requires Smithing 1 (now 1)"
+},
+{
+"id": "D7",
+"ko": "대성공 확률 1% (제작 1번마다) →",
+"en": "Great success 1% (every 1 craft) →"
+},
+{
+"id": "D8",
+"ko": "6장 사기 (💎50)",
+"en": "Buy 6 (💎50)"
+},
+{
+"id": "D9",
+"ko": "봉인 기사단",
+"en": "Seal Knights"
+},
+{
+"id": "D10",
+"ko": "가방",
+"en": "Bag"
+},
+{
+"id": "D11",
+"ko": "캐릭터",
+"en": "Character"
+},
+{
+"id": "D12",
+"ko": "스킬",
+"en": "Skills"
+},
+{
+"id": "D13",
+"ko": "지도",
+"en": "Map"
+},
+{
+"id": "D14",
+"ko": "메뉴",
+"en": "Menu"
+},
+{
+"id": "D15",
+"ko": "지도 ▸",
+"en": "Map ▸"
+},
+{
+"id": "D16",
+"ko": "축소 (-)",
+"en": "Zoom out (-)"
+},
+{
+"id": "D17",
+"ko": "확대 (+)",
+"en": "Zoom in (+)"
+},
+{
+"id": "D18",
+"ko": "말걸기",
+"en": "Talk"
+},
+{
+"id": "D19",
+"ko": "자동 사냥 (T)",
+"en": "Auto Hunt (T)"
+},
+{
+"id": "D20",
+"ko": "빨간 물약 (R)",
+"en": "Red Potion (R)"
+},
+{
+"id": "D21",
+"ko": "파란 물약 (F)",
+"en": "Blue Potion (F)"
+},
+{
+"id": "D22",
+"ko": "공격 (스페이스)",
+"en": "Attack (Space)"
+},
+{
+"id": "D23",
+"ko": "눌러서 계속 ▶",
+"en": "Tap to continue ▶"
+},
+{
+"id": "D24",
+"ko": "장비",
+"en": "Gear"
+},
+{
+"id": "D25",
+"ko": "능력치",
+"en": "Stats"
+},
+{
+"id": "D26",
+"ko": "강화",
+"en": "Enhance"
+},
+{
+"id": "D27",
+"ko": "장비 · 가방",
+"en": "Gear · Bag"
+},
+{
+"id": "D28",
+"ko": "닫기",
+"en": "Close"
+},
+{
+"id": "D29",
+"ko": "캐릭터 정보",
+"en": "Character Info"
+},
+{
+"id": "D30",
+"ko": "상점",
+"en": "Shop"
+},
+{
+"id": "D31",
+"ko": "사기",
+"en": "Buy"
+},
+{
+"id": "D32",
+"ko": "팔기",
+"en": "Sell"
+},
+{
+"id": "D33",
+"ko": "세계 지도",
+"en": "World Map"
+},
+{
+"id": "D34",
+"ko": "이 지역",
+"en": "This Area"
+},
+{
+"id": "D35",
+"ko": "포인트 되돌리기",
+"en": "Reset Points"
+},
+{
+"id": "D36",
+"ko": "제작",
+"en": "Craft"
+},
+{
+"id": "D37",
+"ko": "물약",
+"en": "Potions"
+},
+{
+"id": "D38",
+"ko": "새벽 장비",
+"en": "Dawn Gear"
+},
+{
+"id": "D39",
+"ko": "요리",
+"en": "Cooking"
+},
+{
+"id": "D40",
+"ko": "안개숲",
+"en": "Mistwood"
+},
+{
+"id": "D41",
+"ko": "가시왕숲",
+"en": "Thorn King Forest"
+},
+{
+"id": "D42",
+"ko": "고블린 던전",
+"en": "Goblin Dungeon"
+},
+{
+"id": "D43",
+"ko": "광산",
+"en": "Mine"
+},
+{
+"id": "D44",
+"ko": "왕성",
+"en": "Castle"
+},
+{
+"id": "D45",
+"ko": "지하",
+"en": "Undercroft"
+},
+{
+"id": "D46",
+"ko": "균열",
+"en": "Rift"
+},
+{
+"id": "D47",
+"ko": "봉인",
+"en": "Seal"
+},
+{
+"id": "D48",
+"ko": "화면",
+"en": "Display"
+},
+{
+"id": "D49",
+"ko": "캐릭터 선택",
+"en": "Select Character"
+},
+{
+"id": "D50",
+"ko": "도움말",
+"en": "Help"
+},
+{
+"id": "D51",
+"ko": "마계문 전쟁",
+"en": "Demon Gate War"
+},
+{
+"id": "D52",
+"ko": "직업",
+"en": "Class"
+},
+{
+"id": "D53",
+"ko": "이름·외형",
+"en": "Name · Look"
+},
+{
+"id": "D54",
+"ko": "왼쪽으로 돌리기",
+"en": "Rotate left"
+},
+{
+"id": "D55",
+"ko": "오른쪽으로 돌리기",
+"en": "Rotate right"
+},
+{
+"id": "D56",
+"ko": "대기",
+"en": "Idle"
+},
+{
+"id": "D57",
+"ko": "걷기",
+"en": "Walk"
+},
+{
+"id": "D58",
+"ko": "달리기",
+"en": "Run"
+},
+{
+"id": "D59",
+"ko": "공격",
+"en": "ATK"
+},
+{
+"id": "D60",
+"ko": "게임 시작",
+"en": "Start Game"
+},
+{
+"id": "D61",
+"ko": "휴대폰을 가로로 돌려 주세요 ↻",
+"en": "Please rotate your phone sideways ↻"
+},
+{
+"id": "D62",
+"ko": "단정한 머리",
+"en": "Neat Hair"
+},
+{
+"id": "D63",
+"ko": "짧은 머리",
+"en": "Short Hair"
+},
+{
+"id": "D64",
+"ko": "가르마",
+"en": "Side Part"
+},
+{
+"id": "D65",
+"ko": "삐죽 머리",
+"en": "Spiky Hair"
+},
+{
+"id": "D66",
+"ko": "덥수룩 머리",
+"en": "Shaggy Hair"
+},
+{
+"id": "D67",
+"ko": "빡빡 머리",
+"en": "Buzz Cut"
+},
+{
+"id": "D68",
+"ko": "곱슬 머리",
+"en": "Curly Hair"
+},
+{
+"id": "D69",
+"ko": "옆으로 넘긴 머리",
+"en": "Swept Hair"
+},
+{
+"id": "D70",
+"ko": "앞머리 가르마",
+"en": "Parted Bangs"
+},
+{
+"id": "D71",
+"ko": "단발",
+"en": "Bob"
+},
+{
+"id": "D72",
+"ko": "긴 머리",
+"en": "Long Hair"
+},
+{
+"id": "D73",
+"ko": "긴 생머리",
+"en": "Long Straight"
+},
+{
+"id": "D74",
+"ko": "높이 묶은 머리",
+"en": "High Ponytail"
+},
+{
+"id": "D75",
+"ko": "땋은 머리",
+"en": "Braid"
+},
+{
+"id": "D76",
+"ko": "올림머리",
+"en": "Bun"
+},
+{
+"id": "D77",
+"ko": "뽀글 머리",
+"en": "Afro"
+},
+{
+"id": "D78",
+"ko": "레게 머리",
+"en": "Dreadlocks"
+},
+{
+"id": "D79",
+"ko": "아주 긴 머리",
+"en": "Very Long Hair"
+},
+{
+"id": "D80",
+"ko": "대머리 직전",
+"en": "Balding"
+},
+{
+"id": "D81",
+"ko": "짧은 수염",
+"en": "Short Beard"
+},
+{
+"id": "D82",
+"ko": "덥수룩 수염",
+"en": "Bushy Beard"
+},
+{
+"id": "D83",
+"ko": "긴 수염",
+"en": "Long Beard"
+},
+{
+"id": "D84",
+"ko": "팔자 콧수염",
+"en": "Chevron Mustache"
+},
+{
+"id": "D85",
+"ko": "말린 콧수염",
+"en": "Handlebar Mustache"
+},
+{
+"id": "D86",
+"ko": "바다코끼리 콧수염",
+"en": "Walrus Mustache"
+},
+{
+"id": "D87",
+"ko": "판금 다리",
+"en": "Plate Legs"
+},
+{
+"id": "D88",
+"ko": "천 치마",
+"en": "Cloth Skirt"
+},
+{
+"id": "D89",
+"ko": "트임 치마",
+"en": "Slit Skirt"
+},
+{
+"id": "D90",
+"ko": "군단 치마",
+"en": "Legion Skirt"
+},
+{
+"id": "D91",
+"ko": "정장 바지",
+"en": "Formal Pants"
+},
+{
+"id": "D92",
+"ko": "바지",
+"en": "Pants"
+},
+{
+"id": "D93",
+"ko": "접은 바지",
+"en": "Cuffed Pants"
+},
+{
+"id": "D94",
+"ko": "줄무늬 바지",
+"en": "Striped Pants"
+},
+{
+"id": "D95",
+"ko": "판탈롱",
+"en": "Pantaloons"
+},
+{
+"id": "D96",
+"ko": "긴 바지",
+"en": "Long Pants"
+},
+{
+"id": "D97",
+"ko": "반바지",
+"en": "Shorts"
+},
+{
+"id": "D98",
+"ko": "짧은 반바지",
+"en": "Short Shorts"
+},
+{
+"id": "D99",
+"ko": "레깅스",
+"en": "Leggings"
+},
+{
+"id": "D100",
+"ko": "레깅스 2",
+"en": "Leggings 2"
+},
+{
+"id": "D101",
+"ko": "타이츠",
+"en": "Hose"
+},
+{
+"id": "D102",
+"ko": "복면",
+"en": "Mask"
+},
+{
+"id": "D103",
+"ko": "물방울 귀걸이",
+"en": "Drop Earrings"
+},
+{
+"id": "D104",
+"ko": "네모 보석 귀걸이",
+"en": "Square Gem Earrings"
+},
+{
+"id": "D105",
+"ko": "달 귀걸이",
+"en": "Moon Earrings"
+},
+{
+"id": "D106",
+"ko": "에메랄드 귀걸이",
+"en": "Emerald Earrings"
+},
+{
+"id": "D107",
+"ko": "작은 귀걸이",
+"en": "Stud Earrings"
+},
+{
+"id": "D108",
+"ko": "망토 고리",
+"en": "Cape Clip"
+},
+{
+"id": "D109",
+"ko": "쇠사슬 목걸이",
+"en": "Chain Necklace"
+},
+{
+"id": "D110",
+"ko": "나비넥타이",
+"en": "Bowtie"
+},
+{
+"id": "D111",
+"ko": "목걸이",
+"en": "Necklace"
+},
+{
+"id": "D112",
+"ko": "레이스 목장식",
+"en": "Lace Collar"
+},
+{
+"id": "D113",
+"ko": "작은 구슬 목걸이",
+"en": "Small Bead Necklace"
+},
+{
+"id": "D114",
+"ko": "목도리 타이",
+"en": "Cravat"
+},
+{
+"id": "D115",
+"ko": "큰 구슬 목걸이",
+"en": "Large Bead Necklace"
+},
+{
+"id": "D116",
+"ko": "망토 끈",
+"en": "Cape Tie"
+},
+{
+"id": "D117",
+"ko": "제독 이각모(세로)",
+"en": "Admiral Bicorne"
+},
+{
+"id": "D118",
+"ko": "이각모(세로)",
+"en": "Bicorne"
+},
+{
+"id": "D119",
+"ko": "장군 모자 장식",
+"en": "General's Plume"
+},
+{
+"id": "D120",
+"ko": "선장 이각모",
+"en": "Captain Bicorne"
+},
+{
+"id": "D121",
+"ko": "장군 이각모",
+"en": "General Bicorne"
+},
+{
+"id": "D122",
+"ko": "제독 이각모",
+"en": "Commodore Bicorne"
+},
+{
+"id": "D123",
+"ko": "이각모",
+"en": "Bicorne"
+},
+{
+"id": "D124",
+"ko": "별 마법 모자",
+"en": "Star Wizard Hat"
+},
+{
+"id": "D125",
+"ko": "달 마법 모자",
+"en": "Moon Wizard Hat"
+},
+{
+"id": "D126",
+"ko": "산타 모자",
+"en": "Santa Hat"
+},
+{
+"id": "D127",
+"ko": "기사 모자",
+"en": "Cavalier Hat"
+},
+{
+"id": "D128",
+"ko": "가죽 모자 깃털",
+"en": "Feathered Leather Cap"
+},
+{
+"id": "D129",
+"ko": "기운 베레모",
+"en": "Tilted Beret"
+},
+{
+"id": "D130",
+"ko": "베레모",
+"en": "Beret"
+},
+{
+"id": "D131",
+"ko": "기사 모자 깃털",
+"en": "Feathered Cavalier Hat"
+},
+{
+"id": "D132",
+"ko": "베레모 깃털",
+"en": "Feathered Beret"
+},
+{
+"id": "D133",
+"ko": "가죽 모자",
+"en": "Leather Cap"
+},
+{
+"id": "D134",
+"ko": "부관 삼각모",
+"en": "Lieutenant Tricorne"
+},
+{
+"id": "D135",
+"ko": "선장 삼각모",
+"en": "Captain Tricorne"
+},
+{
+"id": "D136",
+"ko": "삼각모",
+"en": "Tricorne"
+},
+{
+"id": "D137",
+"ko": "반다나",
+"en": "Bandana"
+},
+{
+"id": "D138",
+"ko": "테두리 반다나",
+"en": "Bordered Bandana"
+},
+{
+"id": "D139",
+"ko": "머릿수건",
+"en": "Headscarf"
+},
+{
+"id": "D140",
+"ko": "천 두건",
+"en": "Cloth Hood"
+},
+{
+"id": "D141",
+"ko": "자루 두건",
+"en": "Sack Hood"
+},
+{
+"id": "D142",
+"ko": "묶은 머리띠",
+"en": "Tied Headband"
+},
+{
+"id": "D143",
+"ko": "두건 수건",
+"en": "Kerchief"
+},
+{
+"id": "D144",
+"ko": "두꺼운 머리띠",
+"en": "Thick Headband"
+},
+{
+"id": "D145",
+"ko": "투구 날개",
+"en": "Helm Wings"
+},
+{
+"id": "D146",
+"ko": "위로 솟은 뿔",
+"en": "Upward Horns"
+},
+{
+"id": "D147",
+"ko": "군단 깃털",
+"en": "Legion Plume"
+},
+{
+"id": "D148",
+"ko": "아래로 굽은 뿔",
+"en": "Downward Horns"
+},
+{
+"id": "D149",
+"ko": "짧은 뿔",
+"en": "Short Horns"
+},
+{
+"id": "D150",
+"ko": "투구 깃털",
+"en": "Helm Plume"
+},
+{
+"id": "D151",
+"ko": "백인대장 볏",
+"en": "Centurion Crest"
+},
+{
+"id": "D152",
+"ko": "투구 볏",
+"en": "Helm Crest"
+},
+{
+"id": "D153",
+"ko": "백인대장 깃털",
+"en": "Centurion Plume"
+},
+{
+"id": "D154",
+"ko": "좁은 격자 면갑",
+"en": "Narrow Grated Visor"
+},
+{
+"id": "D155",
+"ko": "틈 면갑",
+"en": "Slit Visor"
+},
+{
+"id": "D156",
+"ko": "격자 면갑",
+"en": "Grated Visor"
+},
+{
+"id": "D157",
+"ko": "둥근 면갑",
+"en": "Round Visor"
+},
+{
+"id": "D158",
+"ko": "올린 돼지코 면갑",
+"en": "Raised Pigface Visor"
+},
+{
+"id": "D159",
+"ko": "올린 둥근 면갑",
+"en": "Raised Round Visor"
+},
+{
+"id": "D160",
+"ko": "좁은 틈 면갑",
+"en": "Narrow Slit Visor"
+},
+{
+"id": "D161",
+"ko": "돼지코 면갑",
+"en": "Pigface Visor"
+},
+{
+"id": "D162",
+"ko": "제온 투구",
+"en": "Xeon Helm"
+},
+{
+"id": "D163",
+"ko": "아멧",
+"en": "Armet"
+},
+{
+"id": "D164",
+"ko": "모리온",
+"en": "Morion"
+},
+{
+"id": "D165",
+"ko": "바시넷",
+"en": "Bascinet"
+},
+{
+"id": "D166",
+"ko": "노르만 투구",
+"en": "Norman Helm"
+},
+{
+"id": "D167",
+"ko": "챙 철모",
+"en": "Kettle Hat"
+},
+{
+"id": "D168",
+"ko": "둥근 철모",
+"en": "Spangenhelm"
+},
+{
+"id": "D169",
+"ko": "바이킹 투구",
+"en": "Viking Helm"
+},
+{
+"id": "D170",
+"ko": "바이킹 철모",
+"en": "Viking Spangenhelm"
+},
+{
+"id": "D171",
+"ko": "단순 바르부타",
+"en": "Simple Barbuta"
+},
+{
+"id": "D172",
+"ko": "코가리개 야만 투구",
+"en": "Nasal Barbarian Helm"
+},
+{
+"id": "D173",
+"ko": "뾰족 투구",
+"en": "Pointed Helm"
+},
+{
+"id": "D174",
+"ko": "코가리개 투구",
+"en": "Nasal Helm"
+},
+{
+"id": "D175",
+"ko": "검투사 투구",
+"en": "Gladiator Helm"
+},
+{
+"id": "D176",
+"ko": "야만 투구",
+"en": "Barbarian Helm"
+},
+{
+"id": "D177",
+"ko": "평면 투구",
+"en": "Flat-top Helm"
+},
+{
+"id": "D178",
+"ko": "바르부타",
+"en": "Barbuta"
+},
+{
+"id": "D179",
+"ko": "단순 아멧",
+"en": "Simple Armet"
+},
+{
+"id": "D180",
+"ko": "닫힌 투구",
+"en": "Close Helm"
+},
+{
+"id": "D181",
+"ko": "단순 원통 투구",
+"en": "Simple Sugarloaf"
+},
+{
+"id": "D182",
+"ko": "군단 투구",
+"en": "Legion Helm"
+},
+{
+"id": "D183",
+"ko": "사슬 두건",
+"en": "Mail Coif"
+},
+{
+"id": "D184",
+"ko": "원통 투구",
+"en": "Sugarloaf Helm"
+},
+{
+"id": "D185",
+"ko": "그레이트헬름",
+"en": "Great Helm"
+},
+{
+"id": "D186",
+"ko": "둥근 바시넷",
+"en": "Round Bascinet"
+},
+{
+"id": "D187",
+"ko": "스파르타 방패",
+"en": "Spartan Shield"
+},
+{
+"id": "D188",
+"ko": "둥근 방패",
+"en": "Round Shield"
+},
+{
+"id": "D189",
+"ko": "십자군 방패",
+"en": "Crusader Shield"
+},
+{
+"id": "D190",
+"ko": "십자 방패",
+"en": "Cross Shield"
+},
+{
+"id": "D191",
+"ko": "물결 방패",
+"en": "Wave Shield"
+},
+{
+"id": "D192",
+"ko": "나무 방패",
+"en": "Wooden Shield"
+},
+{
+"id": "D193",
+"ko": "새 나무 방패",
+"en": "New Wooden Shield"
+},
+{
+"id": "D194",
+"ko": "로마 방패",
+"en": "Scutum"
+},
+{
+"id": "D195",
+"ko": "사슬 갑옷",
+"en": "Chainmail"
+},
+{
+"id": "D196",
+"ko": "망토",
+"en": "Cape"
+},
+{
+"id": "D197",
+"ko": "낡은 망토",
+"en": "Tattered Cape"
+},
+{
+"id": "D198",
+"ko": "단추 긴소매",
+"en": "Buttoned Longsleeve"
+},
+{
+"id": "D199",
+"ko": "브이넥 긴소매",
+"en": "V-neck Longsleeve"
+},
+{
+"id": "D200",
+"ko": "가디건",
+"en": "Cardigan"
+},
+{
+"id": "D201",
+"ko": "긴소매 옷 2",
+"en": "Longsleeve 2"
+},
+{
+"id": "D202",
+"ko": "파인 긴소매",
+"en": "Scoop Longsleeve"
+},
+{
+"id": "D203",
+"ko": "긴소매 옷",
+"en": "Longsleeve"
+},
+{
+"id": "D204",
+"ko": "긴소매 폴로",
+"en": "Longsleeve Polo"
+},
+{
+"id": "D205",
+"ko": "파인 옷",
+"en": "Scoop Shirt"
+},
+{
+"id": "D206",
+"ko": "파인 민소매",
+"en": "Scoop Sleeveless"
+},
+{
+"id": "D207",
+"ko": "브이넥 민소매",
+"en": "V-neck Sleeveless"
+},
+{
+"id": "D208",
+"ko": "민소매 가디건",
+"en": "Sleeveless Cardigan"
+},
+{
+"id": "D209",
+"ko": "민소매",
+"en": "Sleeveless"
+},
+{
+"id": "D210",
+"ko": "옛 민소매",
+"en": "Old Sleeveless"
+},
+{
+"id": "D211",
+"ko": "단추 민소매",
+"en": "Buttoned Sleeveless"
+},
+{
+"id": "D212",
+"ko": "끈 민소매",
+"en": "Laced Sleeveless"
+},
+{
+"id": "D213",
+"ko": "줄무늬 민소매",
+"en": "Striped Sleeveless"
+},
+{
+"id": "D214",
+"ko": "민소매 2",
+"en": "Sleeveless 2"
+},
+{
+"id": "D215",
+"ko": "민소매 폴로",
+"en": "Sleeveless Polo"
+},
+{
+"id": "D216",
+"ko": "반소매 폴로",
+"en": "Shortsleeve Polo"
+},
+{
+"id": "D217",
+"ko": "반소매 가디건",
+"en": "Shortsleeve Cardigan"
+},
+{
+"id": "D218",
+"ko": "반소매 옷",
+"en": "Shortsleeve"
+},
+{
+"id": "D219",
+"ko": "파인 티셔츠",
+"en": "Scoop T-shirt"
+},
+{
+"id": "D220",
+"ko": "브이넥 티셔츠",
+"en": "V-neck T-shirt"
+},
+{
+"id": "D221",
+"ko": "티셔츠",
+"en": "T-shirt"
+},
+{
+"id": "D222",
+"ko": "단추 티셔츠",
+"en": "Buttoned T-shirt"
+},
+{
+"id": "D223",
+"ko": "멜빵",
+"en": "Suspenders"
+},
+{
+"id": "D224",
+"ko": "작업복",
+"en": "Overalls"
+},
+{
+"id": "D225",
+"ko": "앞치마",
+"en": "Apron"
+},
+{
+"id": "D226",
+"ko": "가죽 갑옷",
+"en": "Leather Armor"
+},
+{
+"id": "D227",
+"ko": "군단 갑옷",
+"en": "Legion Armor"
+},
+{
+"id": "D228",
+"ko": "판금 갑옷",
+"en": "Plate Armor"
+},
+{
+"id": "D229",
+"ko": "화살통",
+"en": "Quiver"
+},
+{
+"id": "D230",
+"ko": "등바구니",
+"en": "Basket Pack"
+},
+{
+"id": "D231",
+"ko": "휘장 겉옷",
+"en": "Tabard"
+},
+{
+"id": "D232",
+"ko": "산타 옷",
+"en": "Santa Coat"
+},
+{
+"id": "D233",
+"ko": "두 줄 벨트",
+"en": "Double Belt"
+},
+{
+"id": "D234",
+"ko": "좁은 띠",
+"en": "Narrow Sash"
+},
+{
+"id": "D235",
+"ko": "느슨한 벨트",
+"en": "Loose Belt"
+},
+{
+"id": "D236",
+"ko": "배 벨트",
+"en": "Belly Belt"
+},
+{
+"id": "D237",
+"ko": "가죽 벨트",
+"en": "Leather Belt"
+},
+{
+"id": "D238",
+"ko": "로브 끈",
+"en": "Robe Cord"
+},
+{
+"id": "D239",
+"ko": "가죽 벨트 2",
+"en": "Leather Belt 2"
+},
+{
+"id": "D240",
+"ko": "허리띠",
+"en": "Sash"
+},
+{
+"id": "D241",
+"ko": "넓은 허리띠",
+"en": "Wide Sash"
+},
+{
+"id": "D242",
+"ko": "가죽 어깨",
+"en": "Leather Pauldron"
+},
+{
+"id": "D243",
+"ko": "판금 팔",
+"en": "Plate Arms"
+},
+{
+"id": "D244",
+"ko": "장갑",
+"en": "Gloves"
+},
+{
+"id": "D245",
+"ko": "군단 어깨",
+"en": "Legion Shoulders"
+},
+{
+"id": "D246",
+"ko": "견장",
+"en": "Epaulets"
+},
+{
+"id": "D247",
+"ko": "털 어깨",
+"en": "Fur Mantle"
+},
+{
+"id": "D248",
+"ko": "강철 견갑",
+"en": "Steel Pauldrons"
+},
+{
+"id": "D249",
+"ko": "소매 끝동",
+"en": "Cuffs"
+},
+{
+"id": "D250",
+"ko": "팔찌",
+"en": "Bracers"
+},
+{
+"id": "D251",
+"ko": "레이스 끝동",
+"en": "Lace Cuffs"
+},
+{
+"id": "D252",
+"ko": "샌들",
+"en": "Sandals"
+},
+{
+"id": "D253",
+"ko": "판금 신발",
+"en": "Plate Boots"
+},
+{
+"id": "D254",
+"ko": "장화",
+"en": "Boots"
+},
+{
+"id": "D255",
+"ko": "테 장화",
+"en": "Rimmed Boots"
+},
+{
+"id": "D256",
+"ko": "접은 장화",
+"en": "Folded Boots"
+},
+{
+"id": "D257",
+"ko": "새 장화",
+"en": "New Boots"
+},
+{
+"id": "D258",
+"ko": "새 신발",
+"en": "New Shoes"
+},
+{
+"id": "D259",
+"ko": "신발",
+"en": "Shoes"
+},
+{
+"id": "D260",
+"ko": "단화",
+"en": "Flats"
+},
+{
+"id": "D261",
+"ko": "금 그레이트헬름",
+"en": "Gold Great Helm"
+},
+{
+"id": "D262",
+"ko": "금 판금 갑옷",
+"en": "Gold Plate Armor"
+},
+{
+"id": "D263",
+"ko": "금 판금 팔",
+"en": "Gold Plate Arms"
+},
+{
+"id": "D264",
+"ko": "금 견갑",
+"en": "Gold Pauldrons"
+},
+{
+"id": "D265",
+"ko": "금 판금 다리",
+"en": "Gold Plate Legs"
+},
+{
+"id": "D266",
+"ko": "금 판금 신발",
+"en": "Gold Plate Boots"
+},
+{
+"id": "D267",
+"ko": "붉은 망토",
+"en": "Red Cape"
+},
+{
+"id": "D268",
+"ko": "파란 망토",
+"en": "Blue Cape"
+},
+{
+"id": "D269",
+"ko": "초록 망토",
+"en": "Green Cape"
+},
+{
+"id": "D270",
+"ko": "보라 망토",
+"en": "Purple Cape"
+},
+{
+"id": "D271",
+"ko": "붉은 휘장",
+"en": "Red Tabard"
+},
+{
+"id": "D272",
+"ko": "초록 휘장",
+"en": "Green Tabard"
+},
+{
+"id": "D273",
+"ko": "흰 휘장",
+"en": "White Tabard"
+},
+{
+"id": "D274",
+"ko": "갈색 옷",
+"en": "Brown Shirt"
+},
+{
+"id": "D275",
+"ko": "파랑 옷",
+"en": "Blue Shirt"
+},
+{
+"id": "D276",
+"ko": "보라 옷",
+"en": "Purple Shirt"
+},
+{
+"id": "D277",
+"ko": "초록 옷",
+"en": "Green Shirt"
+},
+{
+"id": "D278",
+"ko": "빨강 옷",
+"en": "Red Shirt"
+},
+{
+"id": "D279",
+"ko": "갈색 바지",
+"en": "Brown Pants"
+},
+{
+"id": "D280",
+"ko": "파랑 바지",
+"en": "Blue Pants"
+},
+{
+"id": "D281",
+"ko": "보라 바지",
+"en": "Purple Pants"
+},
+{
+"id": "D282",
+"ko": "초록 레깅스",
+"en": "Green Leggings"
+},
+{
+"id": "D283",
+"ko": "보라 두건",
+"en": "Purple Hood"
+},
+{
+"id": "D284",
+"ko": "가죽 장화",
+"en": "Leather Boots"
+},
+{
+"id": "D285",
+"ko": "붉은 띠",
+"en": "Red Sash"
+},
+{
+"id": "D286",
+"ko": "별 목걸이",
+"en": "Star Amulet"
+},
+{
+"id": "D287",
+"ko": "단검",
+"en": "Dagger"
+},
+{
+"id": "D288",
+"ko": "새총",
+"en": "Sling"
+},
+{
+"id": "D289",
+"ko": "마법봉",
+"en": "Wand"
+},
+{
+"id": "D290",
+"ko": "한손검",
+"en": "Arming Sword"
+},
+{
+"id": "D291",
+"ko": "마법 지팡이",
+"en": "Magic Staff"
+},
+{
+"id": "D292",
+"ko": "활",
+"en": "Bow"
+},
+{
+"id": "D293",
+"ko": "레이피어",
+"en": "Rapier"
+},
+{
+"id": "D294",
+"ko": "나무 지팡이",
+"en": "Gnarled Staff"
+},
+{
+"id": "D295",
+"ko": "철퇴",
+"en": "Mace"
+},
+{
+"id": "D296",
+"ko": "카타나",
+"en": "Katana"
+},
+{
+"id": "D297",
+"ko": "곡도",
+"en": "Scimitar"
+},
+{
+"id": "D298",
+"ko": "수정 지팡이",
+"en": "Crystal Staff"
+},
+{
+"id": "D299",
+"ko": "석궁",
+"en": "Crossbow"
+},
+{
+"id": "D300",
+"ko": "고리 지팡이",
+"en": "Loop Staff"
+},
+{
+"id": "D301",
+"ko": "긴 칼",
+"en": "Longsword"
+},
+{
+"id": "D302",
+"ko": "뱀 지팡이",
+"en": "Serpent Staff"
+},
+{
+"id": "D303",
+"ko": "검은 활",
+"en": "Black Bow"
+},
+{
+"id": "D304",
+"ko": "빛나는 검",
+"en": "Glowing Sword"
+},
+{
+"id": "D305",
+"ko": "핏빛 지팡이",
+"en": "Blood Staff"
+},
+{
+"id": "D306",
+"ko": "붉은 보석 지팡이",
+"en": "Ruby Staff"
+},
+{
+"id": "D307",
+"ko": "붉은 빛의 검",
+"en": "Crimson Blade"
+},
+{
+"id": "D308",
+"ko": "버려진 전초기지",
+"en": "Abandoned Outpost"
+},
+{
+"id": "D309",
+"ko": "보급 공터",
+"en": "Supply Clearing"
+},
+{
+"id": "D310",
+"ko": "숨은 동굴 입구",
+"en": "Hidden Cave Entrance"
+},
+{
+"id": "D311",
+"ko": "승강기 터",
+"en": "Lift Site"
+},
+{
+"id": "D312",
+"ko": "가시덤불 골짜기",
+"en": "Bramble Gorge"
+},
+{
+"id": "D313",
+"ko": "입구 굴",
+"en": "Entrance Tunnel"
+},
+{
+"id": "D314",
+"ko": "망보기 초소",
+"en": "Lookout Post"
+},
+{
+"id": "D315",
+"ko": "식당·모닥불",
+"en": "Mess Hall · Campfire"
+},
+{
+"id": "D316",
+"ko": "식량 창고",
+"en": "Food Store"
+},
+{
+"id": "D317",
+"ko": "잠자리",
+"en": "Sleeping Quarters"
+},
+{
+"id": "D318",
+"ko": "무기 창고",
+"en": "Armory"
+},
+{
+"id": "D319",
+"ko": "큰 동굴",
+"en": "Great Cave"
+},
+{
+"id": "D320",
+"ko": "감옥",
+"en": "Prison"
+},
+{
+"id": "D321",
+"ko": "보물고",
+"en": "Treasury"
+},
+{
+"id": "D322",
+"ko": "아래층 계단",
+"en": "Stairs Down"
+},
+{
+"id": "D323",
+"ko": "입구",
+"en": "Entrance"
+},
+{
+"id": "D324",
+"ko": "큰 갱도",
+"en": "Main Shaft"
+},
+{
+"id": "D325",
+"ko": "용광로 방",
+"en": "Furnace Room"
+},
+{
+"id": "D326",
+"ko": "낭떠러지 동굴",
+"en": "Cliff Cave"
+},
+{
+"id": "D327",
+"ko": "광차 선로",
+"en": "Minecart Track"
+},
+{
+"id": "D328",
+"ko": "동쪽 갱도",
+"en": "East Shaft"
+},
+{
+"id": "D329",
+"ko": "무너진 갱도",
+"en": "Collapsed Shaft"
+},
+{
+"id": "D330",
+"ko": "숨은 광석 방",
+"en": "Hidden Ore Room"
+},
+{
+"id": "D331",
+"ko": "큰 제작소",
+"en": "Great Workshop"
+},
+{
+"id": "D332",
+"ko": "북쪽 기계실",
+"en": "North Machine Room"
+},
+{
+"id": "D333",
+"ko": "남쪽 기계실",
+"en": "South Machine Room"
+},
+{
+"id": "D334",
+"ko": "실험실",
+"en": "Laboratory"
+},
+{
+"id": "D335",
+"ko": "북동 기계실",
+"en": "Northeast Machine Room"
+},
+{
+"id": "D336",
+"ko": "대장실",
+"en": "Captain's Room"
+},
+{
+"id": "D337",
+"ko": "무기 보관소",
+"en": "Weapon Store"
+},
+{
+"id": "D338",
+"ko": "검은 수정 저장고",
+"en": "Black Crystal Vault"
+},
+{
+"id": "D339",
+"ko": "철문 복도",
+"en": "Iron Gate Hall"
+},
+{
+"id": "D340",
+"ko": "굴지기 두룬의 방",
+"en": "Durun the Delver's Chamber"
+},
+{
+"id": "D341",
+"ko": "폐광 마당",
+"en": "Mine Yard"
+},
+{
+"id": "D342",
+"ko": "광산 입구",
+"en": "Mine Entrance"
+},
+{
+"id": "D343",
+"ko": "광부 막사",
+"en": "Miners' Barracks"
+},
+{
+"id": "D344",
+"ko": "버력 더미",
+"en": "Spoil Heap"
+},
+{
+"id": "D345",
+"ko": "광산 가는 산길",
+"en": "Mountain Path to the Mine"
+},
+{
+"id": "D346",
+"ko": "큰 레일 갱도",
+"en": "Great Rail Shaft"
+},
+{
+"id": "D347",
+"ko": "광석 저장고",
+"en": "Ore Store"
+},
+{
+"id": "D348",
+"ko": "광부 휴게 공간",
+"en": "Miners' Rest Area"
+},
+{
+"id": "D349",
+"ko": "북동 채굴 막장",
+"en": "Northeast Dig Face"
+},
+{
+"id": "D350",
+"ko": "옛 막장",
+"en": "Old Dig Face"
+},
+{
+"id": "D351",
+"ko": "숨은 보물창고",
+"en": "Hidden Treasure Vault"
+},
+{
+"id": "D352",
+"ko": "낭떠러지 레일 다리",
+"en": "Cliff Rail Bridge"
+},
+{
+"id": "D353",
+"ko": "동쪽 정거장",
+"en": "East Station"
+},
+{
+"id": "D354",
+"ko": "큰 수정 동굴",
+"en": "Great Crystal Cave"
+},
+{
+"id": "D355",
+"ko": "서쪽 수정 굴",
+"en": "West Crystal Tunnel"
+},
+{
+"id": "D356",
+"ko": "희귀 광맥 방",
+"en": "Rare Vein Room"
+},
+{
+"id": "D357",
+"ko": "공명 철문 복도",
+"en": "Resonance Gate Hall"
+},
+{
+"id": "D358",
+"ko": "무너진 방",
+"en": "Collapsed Room"
+},
+{
+"id": "D359",
+"ko": "버팀목 방",
+"en": "Shored Room"
+},
+{
+"id": "D360",
+"ko": "구덩이와 나무다리",
+"en": "Pit and Plank Bridge"
+},
+{
+"id": "D361",
+"ko": "건너편 갱도",
+"en": "Far Shaft"
+},
+{
+"id": "D362",
+"ko": "무너진 광차 터",
+"en": "Wrecked Cart Site"
+},
+{
+"id": "D363",
+"ko": "큰 심부 동굴",
+"en": "Great Deep Cave"
+},
+{
+"id": "D364",
+"ko": "버려진 감독 막사",
+"en": "Abandoned Overseer's Hut"
+},
+{
+"id": "D365",
+"ko": "봉인된 거대 철문",
+"en": "Sealed Giant Gate"
+},
+{
+"id": "D366",
+"ko": "진동핵 거상의 방",
+"en": "Quake Core Colossus Chamber"
+},
+{
+"id": "D367",
+"ko": "승강기 굴",
+"en": "Lift Tunnel"
+},
+{
+"id": "D368",
+"ko": "성문 앞 광장",
+"en": "Gate Square"
+},
+{
+"id": "D369",
+"ko": "왕성 정문",
+"en": "Castle Main Gate"
+},
+{
+"id": "D370",
+"ko": "상인 행렬",
+"en": "Merchant Caravan"
+},
+{
+"id": "D371",
+"ko": "왕성 가는 길",
+"en": "Road to the Castle"
+},
+{
+"id": "D372",
+"ko": "성 밖 꽃밭",
+"en": "Flower Field"
+},
+{
+"id": "D373",
+"ko": "중앙 광장 · 분수",
+"en": "Central Square · Fountain"
+},
+{
+"id": "D374",
+"ko": "무기·방어구 거리",
+"en": "Arms & Armor Street"
+},
+{
+"id": "D375",
+"ko": "잡화·연금술 거리",
+"en": "General & Alchemy Street"
+},
+{
+"id": "D376",
+"ko": "대장간·강화소",
+"en": "Smithy · Enhancer"
+},
+{
+"id": "D377",
+"ko": "요리·창고 거리",
+"en": "Kitchen & Storage Street"
+},
+{
+"id": "D378",
+"ko": "여관·길드 거리",
+"en": "Inn & Guild Street"
+},
+{
+"id": "D379",
+"ko": "남쪽 주택가",
+"en": "South Residences"
+},
+{
+"id": "D380",
+"ko": "기사단 막사",
+"en": "Knights' Barracks"
+},
+{
+"id": "D381",
+"ko": "훈련 광장",
+"en": "Training Square"
+},
+{
+"id": "D382",
+"ko": "궁술 과녁",
+"en": "Archery Range"
+},
+{
+"id": "D383",
+"ko": "회피 훈련 원",
+"en": "Dodge Training Ring"
+},
+{
+"id": "D384",
+"ko": "모의 전투장",
+"en": "Mock Battle Ground"
+},
+{
+"id": "D385",
+"ko": "왕궁 앞 광장",
+"en": "Palace Square"
+},
+{
+"id": "D386",
+"ko": "귀족 저택",
+"en": "Noble Mansion"
+},
+{
+"id": "D387",
+"ko": "서쪽 왕궁 정원",
+"en": "West Palace Garden"
+},
+{
+"id": "D388",
+"ko": "동쪽 왕궁 정원",
+"en": "East Palace Garden"
+},
+{
+"id": "D389",
+"ko": "귀족 거리",
+"en": "Noble Street"
+},
+{
+"id": "D390",
+"ko": "정원 산책로",
+"en": "Garden Walk"
+},
+{
+"id": "D391",
+"ko": "골목 입구",
+"en": "Alley Entrance"
+},
+{
+"id": "D392",
+"ko": "좁은 골목",
+"en": "Narrow Alley"
+},
+{
+"id": "D393",
+"ko": "정보상의 마당",
+"en": "Informant's Yard"
+},
+{
+"id": "D394",
+"ko": "밀수 창고 마당",
+"en": "Smugglers' Yard"
+},
+{
+"id": "D395",
+"ko": "낡은 창고",
+"en": "Old Warehouse"
+},
+{
+"id": "D396",
+"ko": "검은 수정 보관소",
+"en": "Black Crystal Store"
+},
+{
+"id": "D397",
+"ko": "지하 밀수 창고",
+"en": "Underground Smuggling Den"
+},
+{
+"id": "D398",
+"ko": "왕궁 현관",
+"en": "Palace Entrance"
+},
+{
+"id": "D399",
+"ko": "큰 회랑",
+"en": "Great Hall"
+},
+{
+"id": "D400",
+"ko": "왕좌의 방",
+"en": "Throne Room"
+},
+{
+"id": "D401",
+"ko": "왕실 서고",
+"en": "Royal Library"
+},
+{
+"id": "D402",
+"ko": "기사단장 집무실",
+"en": "Knight Commander's Office"
+},
+{
+"id": "D403",
+"ko": "숨은 비밀 회랑",
+"en": "Hidden Secret Corridor"
+},
+{
+"id": "D404",
+"ko": "결투의 방",
+"en": "Dueling Chamber"
+},
+{
+"id": "D405",
+"ko": "지하 입구 · 준비 공간",
+"en": "Undercroft Entrance · Prep Area"
+},
+{
+"id": "D406",
+"ko": "근위대 대기실",
+"en": "Guard Waiting Room"
+},
+{
+"id": "D407",
+"ko": "봉인된 문서 보관실",
+"en": "Sealed Archive"
+},
+{
+"id": "D408",
+"ko": "깨진 기사상의 전당",
+"en": "Hall of Broken Knights"
+},
+{
+"id": "D409",
+"ko": "무너진 초소",
+"en": "Collapsed Post"
+},
+{
+"id": "D410",
+"ko": "첫 번째 중계실",
+"en": "First Relay Room"
+},
+{
+"id": "D411",
+"ko": "잊힌 회랑",
+"en": "Forgotten Corridor"
+},
+{
+"id": "D412",
+"ko": "도착 계단참",
+"en": "Arrival Landing"
+},
+{
+"id": "D413",
+"ko": "북쪽 석조 통로",
+"en": "North Stone Passage"
+},
+{
+"id": "D414",
+"ko": "중앙 봉인 수로",
+"en": "Central Seal Channel"
+},
+{
+"id": "D415",
+"ko": "남쪽 석조 통로",
+"en": "South Stone Passage"
+},
+{
+"id": "D416",
+"ko": "물에 잠긴 방",
+"en": "Flooded Room"
+},
+{
+"id": "D417",
+"ko": "수로 뒤 재료 보관실",
+"en": "Storeroom Behind the Channel"
+},
+{
+"id": "D418",
+"ko": "두 번째 중계실",
+"en": "Second Relay Room"
+},
+{
+"id": "D419",
+"ko": "도착 회랑",
+"en": "Arrival Corridor"
+},
+{
+"id": "D420",
+"ko": "금지된 기록 보관실",
+"en": "Forbidden Archive"
+},
+{
+"id": "D421",
+"ko": "벽화의 방",
+"en": "Mural Room"
+},
+{
+"id": "D422",
+"ko": "원형 제단",
+"en": "Circular Altar"
+},
+{
+"id": "D423",
+"ko": "검은 수정 상자 방",
+"en": "Black Crystal Chest Room"
+},
+{
+"id": "D424",
+"ko": "봉인감시자의 방",
+"en": "Sealwatcher's Chamber"
+},
+{
+"id": "D425",
+"ko": "숨은 서고",
+"en": "Hidden Library"
+},
+{
+"id": "D426",
+"ko": "봉인 쉼터",
+"en": "Seal Refuge"
+},
+{
+"id": "D427",
+"ko": "중앙 봉인실",
+"en": "Central Seal Chamber"
+},
+{
+"id": "D428",
+"ko": "봉인 기록 보관대",
+"en": "Seal Record Stand"
+},
+{
+"id": "D429",
+"ko": "무너진 전초기지",
+"en": "Ruined Outpost"
+},
+{
+"id": "D430",
+"ko": "북쪽 보급로",
+"en": "North Supply Road"
+},
+{
+"id": "D431",
+"ko": "갈라진 황무지",
+"en": "Cracked Wasteland"
+},
+{
+"id": "D432",
+"ko": "남쪽 폐허길",
+"en": "South Ruin Road"
+},
+{
+"id": "D433",
+"ko": "부서진 마차",
+"en": "Broken Wagon"
+},
+{
+"id": "D434",
+"ko": "균열 들판",
+"en": "Rift Field"
+},
+{
+"id": "D435",
+"ko": "동쪽 길",
+"en": "East Road"
+},
+{
+"id": "D436",
+"ko": "잔해 지대 입구",
+"en": "Debris Zone Entrance"
+},
+{
+"id": "D437",
+"ko": "뒤틀린 잔해 지대",
+"en": "Twisted Debris Zone"
+},
+{
+"id": "D438",
+"ko": "균열 웅덩이",
+"en": "Rift Pool"
+},
+{
+"id": "D439",
+"ko": "숨은 보급고",
+"en": "Hidden Supply Cache"
+},
+{
+"id": "D440",
+"ko": "무너진 결계벽",
+"en": "Fallen Barrier Wall"
+},
+{
+"id": "D441",
+"ko": "마지막 결계선",
+"en": "Last Barrier Line"
+},
+{
+"id": "D442",
+"ko": "대좌 앞 쉼터",
+"en": "Pedestal Rest Area"
+},
+{
+"id": "D443",
+"ko": "균열 수문장의 대좌",
+"en": "Rift Gatekeeper's Pedestal"
+},
+{
+"id": "D444",
+"ko": "첫 번째 마계문 가는 길",
+"en": "Road to the First Demon Gate"
+},
+{
+"id": "D445",
+"ko": "최종 준비 거점",
+"en": "Final Staging Camp"
+},
+{
+"id": "D446",
+"ko": "관문 아래 광장",
+"en": "Square Below the Gate"
+},
+{
+"id": "D447",
+"ko": "큰 돌계단",
+"en": "Great Stone Stairs"
+},
+{
+"id": "D448",
+"ko": "첫 번째 마계문 앞",
+"en": "Before the First Demon Gate"
+},
+{
+"id": "D449",
+"ko": "의식장 입구",
+"en": "Ritual Ground Entrance"
+},
+{
+"id": "D450",
+"ko": "서쪽 길",
+"en": "West Road"
+},
+{
+"id": "D451",
+"ko": "외곽 의식장 · 가운데 의식 원",
+"en": "Outer Ritual Ground · Central Circle"
+},
+{
+"id": "D452",
+"ko": "봉인석 1 · 깨진 빈터",
+"en": "Seal Stone 1 · Broken Clearing"
+},
+{
+"id": "D453",
+"ko": "봉인석 2 · 역류의 길",
+"en": "Seal Stone 2 · Backflow Path"
+},
+{
+"id": "D454",
+"ko": "봉인석 3 · 봉인초 숲",
+"en": "Seal Stone 3 · Sealgrass Wood"
+},
+{
+"id": "D455",
+"ko": "사도의 전당",
+"en": "Hall of the Apostle"
+},
+{
+"id": "D456",
+"ko": "결전 앞 쉼터",
+"en": "Pre-battle Refuge"
+},
+{
+"id": "D457",
+"ko": "중앙 봉인 제단",
+"en": "Central Seal Altar"
+},
+{
+"id": "D458",
+"ko": "샘빛 마을",
+"en": "Springlight Village"
+},
+{
+"id": "D459",
+"ko": "여명초원",
+"en": "Dawn Meadow"
+},
+{
+"id": "D460",
+"ko": "고블린 던전 지하 1층",
+"en": "Goblin Dungeon B1"
+},
+{
+"id": "D461",
+"ko": "고블린 던전 지하 2층",
+"en": "Goblin Dungeon B2"
+},
+{
+"id": "D462",
+"ko": "고블린 던전 지하 3층",
+"en": "Goblin Dungeon B3"
+},
+{
+"id": "D463",
+"ko": "폐광 입구",
+"en": "Old Mine Entrance"
+},
+{
+"id": "D464",
+"ko": "버려진 광산 중앙 갱도",
+"en": "Abandoned Mine · Central Shaft"
+},
+{
+"id": "D465",
+"ko": "버려진 광산 수정 채굴장",
+"en": "Abandoned Mine · Crystal Dig"
+},
+{
+"id": "D466",
+"ko": "버려진 광산 붕괴 갱도",
+"en": "Abandoned Mine · Collapsed Shaft"
+},
+{
+"id": "D467",
+"ko": "버려진 광산 심부 수정 광맥",
+"en": "Abandoned Mine · Deep Crystal Vein"
+},
+{
+"id": "D468",
+"ko": "왕성 외곽·성문",
+"en": "Castle Outskirts · Gate"
+},
+{
+"id": "D469",
+"ko": "왕성 중앙 광장",
+"en": "Castle Central Square"
+},
+{
+"id": "D470",
+"ko": "기사단 훈련장",
+"en": "Knights' Training Ground"
+},
+{
+"id": "D471",
+"ko": "귀족 거리·왕궁 정원",
+"en": "Noble Street · Palace Garden"
+},
+{
+"id": "D472",
+"ko": "뒷골목·밀수 창고",
+"en": "Back Alley · Smugglers' Den"
+},
+{
+"id": "D473",
+"ko": "왕궁·비밀 회랑",
+"en": "Palace · Secret Corridor"
+},
+{
+"id": "D474",
+"ko": "왕성 지하 1층 · 잊힌 회랑",
+"en": "Undercroft B1 · Forgotten Corridor"
+},
+{
+"id": "D475",
+"ko": "왕성 지하 2층 · 봉인 수로",
+"en": "Undercroft B2 · Seal Channel"
+},
+{
+"id": "D476",
+"ko": "왕성 지하 3층 · 금지된 기록실",
+"en": "Undercroft B3 · Forbidden Archive"
+},
+{
+"id": "D477",
+"ko": "균열의 경계 · 무너진 전초기지",
+"en": "Rift Border · Ruined Outpost"
+},
+{
+"id": "D478",
+"ko": "균열의 경계 · 뒤틀린 잔해 지대",
+"en": "Rift Border · Twisted Debris"
+},
+{
+"id": "D479",
+"ko": "첫 번째 마계문 · 최종 준비 거점",
+"en": "First Demon Gate · Final Camp"
+},
+{
+"id": "D480",
+"ko": "첫 번째 마계문 · 외곽 의식장",
+"en": "First Demon Gate · Outer Ritual Ground"
+},
+{
+"id": "D481",
+"ko": "사도의 전당 · 중앙 봉인 제단",
+"en": "Hall of the Apostle · Seal Altar"
+},
+{
+"id": "D482",
+"ko": "무기",
+"en": "Weapon"
+},
+{
+"id": "D483",
+"ko": "방패",
+"en": "Shield"
+},
+{
+"id": "D484",
+"ko": "머리",
+"en": "Head"
+},
+{
+"id": "D485",
+"ko": "투구 장식",
+"en": "Helm Deco"
+},
+{
+"id": "D486",
+"ko": "얼굴",
+"en": "Face"
+},
+{
+"id": "D487",
+"ko": "귀걸이",
+"en": "Earrings"
+},
+{
+"id": "D488",
+"ko": "목",
+"en": "Neck"
+},
+{
+"id": "D489",
+"ko": "반지",
+"en": "Ring"
+},
+{
+"id": "D490",
+"ko": "옷",
+"en": "Clothes"
+},
+{
+"id": "D491",
+"ko": "갑옷",
+"en": "Armor"
+},
+{
+"id": "D492",
+"ko": "어깨",
+"en": "Shoulders"
+},
+{
+"id": "D493",
+"ko": "팔",
+"en": "Arms"
+},
+{
+"id": "D494",
+"ko": "허리",
+"en": "Waist"
+},
+{
+"id": "D495",
+"ko": "다리",
+"en": "Legs"
+},
+{
+"id": "D496",
+"ko": "등",
+"en": "Back"
+},
+{
+"id": "D497",
+"ko": "공격 +",
+"en": "ATK +"
+},
+{
+"id": "D498",
+"ko": "방어 +",
+"en": "DEF +"
+},
+{
+"id": "D499",
+"ko": "체력 +",
+"en": "HP +"
+},
+{
+"id": "D500",
+"ko": "전사",
+"en": "Warrior"
+},
+{
+"id": "D501",
+"ko": "튼튼하고 힘센 근접 직업",
+"en": "A sturdy, powerful melee class"
+},
+{
+"id": "D502",
+"ko": "도적",
+"en": "Rogue"
+},
+{
+"id": "D503",
+"ko": "빠르고 날렵한 단검 직업",
+"en": "A fast, nimble dagger class"
+},
+{
+"id": "D504",
+"ko": "마법사",
+"en": "Mage"
+},
+{
+"id": "D505",
+"ko": "멀리서 마법탄을 쏘는 직업",
+"en": "A class that fires magic bolts from afar"
+},
+{
+"id": "D506",
+"ko": "전용",
+"en": "only"
+},
+{
+"id": "D507",
+"ko": "모든 직업",
+"en": "All classes"
+},
+{
+"id": "D508",
+"ko": "쥐 좀도둑",
+"en": "Rat Thief"
+},
+{
+"id": "D509",
+"ko": "꿀꿀 도둑",
+"en": "Oink Bandit"
+},
+{
+"id": "D510",
+"ko": "토끼 사냥꾼",
+"en": "Rabbit Hunter"
+},
+{
+"id": "D511",
+"ko": "고블린",
+"en": "Goblin"
+},
+{
+"id": "D512",
+"ko": "멧돼지 투사",
+"en": "Boar Brawler"
+},
+{
+"id": "D513",
+"ko": "도마뱀 전사",
+"en": "Lizard Warrior"
+},
+{
+"id": "D514",
+"ko": "해골 병사",
+"en": "Skeleton Soldier"
+},
+{
+"id": "D515",
+"ko": "오크 대장",
+"en": "Orc Chief"
+},
+{
+"id": "D516",
+"ko": "촌장 무명",
+"en": "Elder Mumyeong"
+},
+{
+"id": "D517",
+"ko": "어서 오게, 젊은이. 여기는 아직 이름도 없는 작은 터라네.",
+"en": "Welcome, young one. This is a little place that doesn't even have a name yet."
+},
+{
+"id": "D518",
+"ko": "마을 밖으로 멀리 갈수록 무서운 녀석들이 나오지. 처음엔 가까운 곳에서 쥐 좀도둑부터 잡아 보게.",
+"en": "The farther you go from the village, the scarier the creatures. Start close by with the Rat Thieves."
+},
+{
+"id": "D519",
+"ko": "경비병 철수",
+"en": "Guard Cheolsu"
+},
+{
+"id": "D520",
+"ko": "마을 안으로는 몬스터가 못 들어와. 내가 지키고 있거든!",
+"en": "Monsters can't get into the village. I'm guarding it!"
+},
+{
+"id": "D521",
+"ko": "경비병 단비",
+"en": "Guard Danbi"
+},
+{
+"id": "D522",
+"ko": "북쪽 멀리엔 해골 병사가 돌아다닌다더군. 조심해.",
+"en": "They say Skeleton Soldiers roam far to the north. Be careful."
+},
+{
+"id": "D523",
+"ko": "약초꾼 소리",
+"en": "Herbalist Sori"
+},
+{
+"id": "D524",
+"ko": "다쳤어? 이리 와 봐.",
+"en": "Hurt? Come here."
+},
+{
+"id": "D525",
+"ko": "(체력이 모두 회복됐어요)",
+"en": "(HP fully restored)"
+},
+{
+"id": "D526",
+"ko": "대장장이 무쇠",
+"en": "Blacksmith Musoe"
+},
+{
+"id": "D527",
+"ko": "몬스터가 떨어뜨린 장비는 가방에서 바로 낄 수 있어.",
+"en": "Gear dropped by monsters can be equipped right from your bag."
+},
+{
+"id": "D528",
+"ko": "더 좋은 무기는 마을에서 먼 곳에 사는 녀석들이 갖고 있지.",
+"en": "The better weapons are carried by the creatures living far from the village."
+},
+{
+"id": "D529",
+"ko": "잡화 상인 바람",
+"en": "Merchant Baram"
+},
+{
+"id": "D530",
+"ko": "드디어 가게를 열었어! 물약이랑 장신구가 있지.",
+"en": "I finally opened my shop! I've got potions and accessories."
+},
+{
+"id": "D531",
+"ko": "주막 주인 달래",
+"en": "Innkeeper Dallae"
+},
+{
+"id": "D532",
+"ko": "쉬어 가고 싶으면 언제든 와. 국밥은 곧 끓여 줄게.",
+"en": "Come rest whenever you like. The stew will be ready soon."
+},
+{
+"id": "D533",
+"ko": "마법사 새벽",
+"en": "Mage Saebyeok"
+},
+{
+"id": "D534",
+"ko": "별이 이상하게 반짝이는 밤이야… 오크 대장이 깨어난 걸까?",
+"en": "The stars are twinkling strangely tonight… has the Orc Chief awoken?"
+},
+{
+"id": "D535",
+"ko": "무기상인 매",
+"en": "Arms Dealer Mae"
+},
+{
+"id": "D536",
+"ko": "토끼 사냥꾼은 멀리서 활을 쏴. 빨리 붙어서 때려야 해.",
+"en": "Rabbit Hunters shoot arrows from afar. Close in fast and hit them."
+},
+{
+"id": "D537",
+"ko": "꼬마 콩이",
+"en": "Little Kongi"
+},
+{
+"id": "D538",
+"ko": "형아, 고블린 본 적 있어? 나도 크면 모험 갈 거야!",
+"en": "Have you ever seen a goblin? When I grow up I'm going on adventures too!"
+},
+{
+"id": "D539",
+"ko": "나그네",
+"en": "Traveler"
+},
+{
+"id": "D540",
+"ko": "동서남북 어디로 가든 끝까지 가면 아주 센 녀석이 있다더군.",
+"en": "They say no matter which way you go, at the very end there's a really strong foe."
+},
+{
+"id": "D541",
+"ko": "사제 하늘",
+"en": "Priest Haneul"
+},
+{
+"id": "D542",
+"ko": "쓰러져도 걱정 마세요. 이곳에서 다시 일어날 수 있어요.",
+"en": "Don't worry if you fall. You can get back up here."
+},
+{
+"id": "D543",
+"ko": "[픽셀원정대] 저장 실패. 탭을 닫기 전에 저장 파일을 내보내세요.",
+"en": "[Pixel Adventure] Save failed. Export your save file before closing the tab."
+},
+{
+"id": "D544",
+"ko": "+강화주문서",
+"en": "+Enhance Scroll"
+},
+{
+"id": "D545",
+"ko": "강화주문서를 주웠어요",
+"en": "Picked up an Enhance Scroll"
+},
+{
+"id": "D546",
+"ko": "+가죽",
+"en": "+Leather"
+},
+{
+"id": "D547",
+"ko": "처치: 경험치 +",
+"en": "defeated: EXP +"
+},
+{
+"id": "D548",
+"ko": "골드",
+"en": "Gold"
+},
+{
+"id": "D549",
+"ko": "레벨 업!",
+"en": "Level Up!"
+},
+{
+"id": "D550",
+"ko": "레벨",
+"en": "Level"
+},
+{
+"id": "D551",
+"ko": "이 되었어요!",
+"en": "reached!"
+},
+{
+"id": "D552",
+"ko": "회피",
+"en": "Dodge"
+},
+{
+"id": "D553",
+"ko": "쓰러졌어요… 마을에서 다시 일어나요.",
+"en": "You fell… You'll get back up in the village."
+},
+{
+"id": "D554",
+"ko": "을(를) 주웠어요",
+"en": "picked up"
+},
+{
+"id": "D555",
+"ko": "수리",
+"en": "Repair"
+},
+{
+"id": "D556",
+"ko": "사용",
+"en": "Use"
+},
+{
+"id": "D557",
+"ko": "열기",
+"en": "Open"
+},
+{
+"id": "D558",
+"ko": "쉬기",
+"en": "Rest"
+},
+{
+"id": "D559",
+"ko": "자르기",
+"en": "Cut"
+},
+{
+"id": "D560",
+"ko": "조사",
+"en": "Inspect"
+},
+{
+"id": "D561",
+"ko": "채집",
+"en": "Gather"
+},
+{
+"id": "D562",
+"ko": "서브",
+"en": "Side"
+},
+{
+"id": "D563",
+"ko": "자동 사냥 중",
+"en": "Auto-hunting"
+},
+{
+"id": "D564",
+"ko": "자동 이동 중 ·",
+"en": "Auto-moving ·"
+},
+{
+"id": "D565",
+"ko": "무기점",
+"en": "Weapon Shop"
+},
+{
+"id": "D566",
+"ko": "대장간(방어구)",
+"en": "Smithy (Armor)"
+},
+{
+"id": "D567",
+"ko": "대장간",
+"en": "Smithy"
+},
+{
+"id": "D568",
+"ko": "잡화점",
+"en": "General Store"
+},
+{
+"id": "D569",
+"ko": "주막",
+"en": "Tavern"
+},
+{
+"id": "D570",
+"ko": "광장",
+"en": "Square"
+},
+{
+"id": "D571",
+"ko": "약초꾼",
+"en": "Herbalist"
+},
+{
+"id": "D572",
+"ko": "마을 앞 들판 Lv1~2",
+"en": "Field Near Village Lv1~2"
+},
+{
+"id": "D573",
+"ko": "들판",
+"en": "Field"
+},
+{
+"id": "D574",
+"ko": "너른 들판 Lv3~5",
+"en": "Wide Field Lv3~5"
+},
+{
+"id": "D575",
+"ko": "너른 들판",
+"en": "Wide Field"
+},
+{
+"id": "D576",
+"ko": "깊은 숲 Lv5~9",
+"en": "Deep Forest Lv5~9"
+},
+{
+"id": "D577",
+"ko": "깊은 숲",
+"en": "Deep Forest"
+},
+{
+"id": "D578",
+"ko": "위험한 땅 Lv9~14",
+"en": "Dangerous Land Lv9~14"
+},
+{
+"id": "D579",
+"ko": "위험한 땅",
+"en": "Dangerous Land"
+},
+{
+"id": "D580",
+"ko": "마을 앞 들판",
+"en": "Field Near Village"
+},
+{
+"id": "D581",
+"ko": "별빛 마을",
+"en": "Starlight Village"
+},
+{
+"id": "D582",
+"ko": "이름 없는 마을",
+"en": "Nameless Village"
+},
+{
+"id": "D583",
+"ko": "거기로 가는 길을 못 찾았어요",
+"en": "Couldn't find a way there"
+},
+{
+"id": "D584",
+"ko": "(으)로 걸어가요. 움직이면 멈춰요.",
+"en": "— walking there. Move to stop."
+},
+{
+"id": "D585",
+"ko": "에 도착했어요",
+"en": "— arrived"
+},
+{
+"id": "D586",
+"ko": "나",
+"en": "Me"
+},
+{
+"id": "D587",
+"ko": "빨간 물약",
+"en": "Red Potion"
+},
+{
+"id": "D588",
+"ko": "주황 물약",
+"en": "Orange Potion"
+},
+{
+"id": "D589",
+"ko": "하얀 물약",
+"en": "White Potion"
+},
+{
+"id": "D590",
+"ko": "파란 물약",
+"en": "Blue Potion"
+},
+{
+"id": "D591",
+"ko": "물약이 없어요. 잡화점에서 살 수 있어요.",
+"en": "No potions. You can buy them at the General Store."
+},
+{
+"id": "D592",
+"ko": "체력이 가득해요",
+"en": "HP is full"
+},
+{
+"id": "D593",
+"ko": "을(를) 마셨어요 (체력 +",
+"en": "drunk (HP +"
+},
+{
+"id": "D594",
+"ko": "무기상인 매: 직업에 맞는 무기를 골라 봐!",
+"en": "Arms Dealer Mae: Pick a weapon that suits your class!"
+},
+{
+"id": "D595",
+"ko": "대장간 · 방어구",
+"en": "Smithy · Armor"
+},
+{
+"id": "D596",
+"ko": "대장장이 무쇠: 튼튼한 걸로 골라 가게.",
+"en": "Blacksmith Musoe: Pick something sturdy."
+},
+{
+"id": "D597",
+"ko": "잡화 상인 바람: 물약은 넉넉히 챙겨!",
+"en": "Merchant Baram: Stock up on potions!"
+},
+{
+"id": "D598",
+"ko": "발밑에 놓으면 밟은 몬스터에게 큰 피해 + 2초 묶음 (30초) · 2개 나와요",
+"en": "Place at your feet: big damage + 2s root to monsters that step on it (30s) · makes 2"
+},
+{
+"id": "D599",
+"ko": "안개가 옅어지고 숨겨진 길이 보여요 (한 번 만들면 계속)",
+"en": "The mist thins and hidden paths appear (permanent once crafted)"
+},
+{
+"id": "D600",
+"ko": "초 동안 독에 덜 걸리고 독 피해 절반 · 2병 나와요",
+"en": "s of poison resistance, half poison damage · makes 2"
+},
+{
+"id": "D601",
+"ko": "채집이 빨라져요 (한 번 만들면 계속)",
+"en": "Gathering gets faster (permanent once crafted)"
+},
+{
+"id": "D602",
+"ko": "공격력 +5% · 스킬도 같이 세져요 (한 번 만들면 계속)",
+"en": "ATK +5% · skills get stronger too (permanent once crafted)"
+},
+{
+"id": "D603",
+"ko": "10분 동안 최대 체력 +5% · 2개 나와요",
+"en": "Max HP +5% for 10 min · makes 2"
+},
+{
+"id": "D604",
+"ko": "체력",
+"en": "HP"
+},
+{
+"id": "D605",
+"ko": "회복 · 2병 나와요",
+"en": "restored · makes 2"
+},
+{
+"id": "D606",
+"ko": "초 동안 이동 속도 +",
+"en": "s of movement speed +"
+},
+{
+"id": "D607",
+"ko": "독을 바로 풀고 4초 동안 다시 안 걸려요",
+"en": "Cures poison instantly and prevents it for 4s"
+},
+{
+"id": "D608",
+"ko": "회복",
+"en": "restored"
+},
+{
+"id": "D609",
+"ko": "> 내 직업 것만",
+"en": "> My class only"
+},
+{
+"id": "D610",
+"ko": "내 직업 것만",
+"en": "My class only"
+},
+{
+"id": "D611",
+"ko": "낀 장비는 안 보여요",
+"en": "Equipped gear is hidden"
+},
+{
+"id": "D612",
+"ko": "팔 물건이 없어요.",
+"en": "Nothing to sell."
+},
+{
+"id": "D613",
+"ko": "골드가 모자라요. (",
+"en": "Not enough gold. ("
+},
+{
+"id": "D614",
+"ko": "골드 필요)",
+"en": "gold needed)"
+},
+{
+"id": "D615",
+"ko": "1개를 샀어요.",
+"en": "Bought 1."
+},
+{
+"id": "D616",
+"ko": "을(를) 샀어요. 가방에서 껴 보세요.",
+"en": "bought. Equip it from your bag."
+},
+{
+"id": "D617",
+"ko": "1개를",
+"en": "Sold 1"
+},
+{
+"id": "D618",
+"ko": "골드에 팔았어요.",
+"en": "gold."
+},
+{
+"id": "D619",
+"ko": "을(를)",
+"en": ":"
+},
+{
+"id": "D620",
+"ko": "은(는)",
+"en": ":"
+},
+{
+"id": "D621",
+"ko": "이라",
+"en": "—"
+},
+{
+"id": "D622",
+"ko": "는 낄 수 없어요.",
+"en": "can't wear this."
+},
+{
+"id": "D623",
+"ko": "— 벗음",
+"en": "— unequipped"
+},
+{
+"id": "D624",
+"ko": "— 착용",
+"en": "— equipped"
+},
+{
+"id": "D625",
+"ko": "돌리기",
+"en": "Rotate"
+},
+{
+"id": "D626",
+"ko": "· 방어",
+"en": "· DEF"
+},
+{
+"id": "D627",
+"ko": "칸을 누르면 벗어요. 빈 칸을 누르면 가방에서 그 칸 장비를 보여 줘요.",
+"en": "Tap a slot to unequip. Tap an empty slot to see bag gear for it."
+},
+{
+"id": "D628",
+"ko": "스킬은 아직 없어요.",
+"en": "No skills yet."
+},
+{
+"id": "D629",
+"ko": "경험치",
+"en": "EXP"
+},
+{
+"id": "D630",
+"ko": "공격력",
+"en": "ATK"
+},
+{
+"id": "D631",
+"ko": "방어력",
+"en": "DEF"
+},
+{
+"id": "D632",
+"ko": "이동 속도",
+"en": "Move Speed"
+},
+{
+"id": "D633",
+"ko": "낀 장비",
+"en": "Equipped"
+},
+{
+"id": "D634",
+"ko": "칸",
+"en": "slots"
+},
+{
+"id": "D635",
+"ko": "가방 ·",
+"en": "Bag ·"
+},
+{
+"id": "D636",
+"ko": "전체",
+"en": "All"
+},
+{
+"id": "D637",
+"ko": "내 직업이 낄 수 있는 것",
+"en": "Usable by my class"
+},
+{
+"id": "D638",
+"ko": "시험용: 모든 장비 받기",
+"en": "Test: get all gear"
+},
+{
+"id": "D639",
+"ko": "장비는 누르면 껴요(다시 누르면 벗어요). 물약은 누르면 마셔요.",
+"en": "Tap gear to equip (tap again to unequip). Tap potions to drink."
+},
+{
+"id": "D640",
+"ko": "개를 모두 받았어요",
+"en": "received"
+},
+{
+"id": "D641",
+"ko": "조작: 방향키/WASD 이동 · 스페이스 공격 · E 말걸기 · R 물약 · C 캐릭터 · I 가방 · M 지도 · Esc 창 닫기",
+"en": "Controls: Arrows/WASD move · Space attack · E talk · R potion · C character · I bag · M map · Esc close"
+},
+{
+"id": "D642",
+"ko": "지도에서 장소 이름을 누르면 거기로 걸어가요.",
+"en": "Tap a place name on the map to walk there."
+},
+{
+"id": "D643",
+"ko": "신속 물약·해독제 칸을 길게 누르면 자동 사용 켬/끔 (초록 테두리 AUTO = 자동, 기본은 수동).",
+"en": "Long-press the Swift Potion / Antidote slot to toggle auto-use (green AUTO border = auto, default manual)."
+},
+{
+"id": "D644",
+"ko": "그림 출처",
+"en": "Art Credits"
+},
+{
+"id": "D645",
+"ko": "캐릭터·몬스터·장비 그림: Liberated Pixel Cup(LPC) / Universal LPC Spritesheet Character Generator",
+"en": "Character, monster, and gear art: Liberated Pixel Cup (LPC) / Universal LPC Spritesheet Character Generator"
+},
+{
+"id": "D646",
+"ko": "(github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator). 라이선스: OGA-BY 3.0 / CC-BY 3.0·4.0 / CC-BY-SA 3.0 (부위마다 여러 라이선스 중 GPL이 아닌 것을 골라 사용, CC-BY-SA 3.0 부위가 들어간 그림은 CC-BY-SA 3.0으로 공개). 색을 바꾸고 부위를 합쳐 썼어요.",
+"en": "(github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator). License: OGA-BY 3.0 / CC-BY 3.0·4.0 / CC-BY-SA 3.0 (for each part we chose a non-GPL license from its options; art that includes CC-BY-SA 3.0 parts is released under CC-BY-SA 3.0). Colors changed and parts combined."
+},
+{
+"id": "D647",
+"ko": "땅·집·나무 타일: Lanea Zimmerman(Sharm), LPC 기본 타일 (github.com/OpenGameArt/LPC-Style-Guide). 라이선스: CC-BY-SA 3.0. 조각을 잘라 새로 배치했어요(이 배치 그림도 CC-BY-SA 3.0).",
+"en": "Ground, house, and tree tiles: Lanea Zimmerman (Sharm), LPC base tiles (github.com/OpenGameArt/LPC-Style-Guide). License: CC-BY-SA 3.0. Pieces cut and rearranged (these arrangements are also CC-BY-SA 3.0)."
+},
+{
+"id": "D648",
+"ko": "작은 슬라임: Charles Sanchez(CharlesGabriel), LPC 몬스터 (CC-BY-SA 3.0), 칸 배치만 바꿈. 울타리·부두: Sharm LPC 다리 판자 조각.",
+"en": "Small slime: Charles Sanchez (CharlesGabriel), LPC monsters (CC-BY-SA 3.0), frame layout changed only. Fences and docks: Sharm LPC bridge plank pieces."
+},
+{
+"id": "D649",
+"ko": "박쥐·들벌·꼬마 지렁이·풀뱀·큰 굴지렁이·떠도는 눈·안개 유령·식인꽃·호박 도깨비: Charles Sanchez(CharlesGabriel), LPC 기본 자료 몬스터(opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles), CC-BY-SA 3.0, 원본 그림 그대로.",
+"en": "Bat, wild bee, little worm, grass snake, big cave worm, floating eye, mist ghost, man-eating flower, pumpkin goblin: Charles Sanchez (CharlesGabriel), LPC base asset monsters (opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles), CC-BY-SA 3.0, original art unchanged."
+},
+{
+"id": "D650",
+"ko": "들쥐·꼬마 고블린·고블린 투석꾼·숲 트롤·흡혈 박쥐인간: Universal LPC 부위(몸·쥐/고블린/트롤/흡혈귀 머리·반바지·바지·가죽 갑옷·박쥐 날개·몽둥이·새총·레이피어)를 합치고 피부색만 맞춤. 부위 작가: bluecarrot16, JaidynReiman, Benjamin K. Smith(BenCreating), Evert, Eliza Wyatt(ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sjölund(wulax), Stephen Challener(Redshrike), Napsio(Vitruvian Studio), William.Thompsonj, Matthew Krohn(makrohn), AntumDeluge, Tuomo Untinen(reemax). 라이선스 OGA-BY 3.0 / CC-BY 3.0·4.0 / CC-BY-SA 3.0 (부위별 자세한 목록은 아래 '전체 목록' 주소).",
+"en": "Field rat, little goblin, goblin slinger, forest troll, vampire bat-man: Universal LPC parts (body, rat/goblin/troll/vampire heads, shorts, pants, leather armor, bat wings, club, sling, rapier) combined with skin color matched. Part artists: bluecarrot16, JaidynReiman, Benjamin K. Smith (BenCreating), Evert, Eliza Wyatt (ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sjölund (wulax), Stephen Challener (Redshrike), Napsio (Vitruvian Studio), William.Thompsonj, Matthew Krohn (makrohn), AntumDeluge, Tuomo Untinen (reemax). License OGA-BY 3.0 / CC-BY 3.0·4.0 / CC-BY-SA 3.0 (see the 'full list' link below for each part)."
+},
+{
+"id": "D651",
+"ko": "그림자 늑대: Universal LPC 늑대 머리(head/heads/wolf/male — bluecarrot16, Sander Frenken(castelonia), Benjamin K. Smith(BenCreating), William.Thompsonj, Stephen Challener(Redshrike), CC-BY-SA 3.0) + 복슬 꼬리(JaidynReiman, OGA-BY 3.0+ / CC-BY 3.0+) + 몸(ULPC body), 어두운 회색으로 색만 맞춤.",
+"en": "Shadow wolf: Universal LPC wolf head (head/heads/wolf/male — bluecarrot16, Sander Frenken (castelonia), Benjamin K. Smith (BenCreating), William.Thompsonj, Stephen Challener (Redshrike), CC-BY-SA 3.0) + fluffy tail (JaidynReiman, OGA-BY 3.0+ / CC-BY 3.0+) + body (ULPC body), recolored dark gray."
+},
+{
+"id": "D652",
+"ko": "안개숲 바닥·나무·고목·쓰러진 나무·덤불·꿈뿌리 고목: LPC 기본 자료 풀·흙·나무(Lanea Zimmerman(Sharm), CC-BY-SA 3.0)를 겹치고 색을 바꿈. 안개버섯 괴물·숲 거미·어둠나방·버섯 무리·채집 아이콘: 이 게임에서 LPC 색감으로 직접 그린 그림.",
+"en": "Mistwood ground, trees, old trees, fallen trees, bushes, dreamroot trees: LPC base grass, dirt, and trees (Lanea Zimmerman (Sharm), CC-BY-SA 3.0) layered and recolored. Mist mushroom monster, forest spider, dark moth, mushroom clusters, gathering icons: drawn for this game in the LPC palette."
+},
+{
+"id": "D653",
+"ko": "감시탑·광장 바닥돌·횃불: Daniel Armstrong(HughSpectrum), LPC 성 타일 (CC-BY-SA 3.0). 지붕·바닥 색을 바꾸고 문·횃불을 붙였어요. 분수 수반·게시판 종이·물약병·냄비는 LPC 색으로 코드로 그렸어요.",
+"en": "Watchtower, plaza paving, torches: Daniel Armstrong (HughSpectrum), LPC castle tiles (CC-BY-SA 3.0). Roof and floor recolored, doors and torches added. Fountain basin, notice papers, potion bottles, and pot drawn in code with LPC colors."
+},
+{
+"id": "D654",
+"ko": "10장 첫 번째 마계문: 바닥(LPC 지형 타일 색 바꿈 조합), 마계 가시수·사도 수하·피막마수·봉인 파괴자·베르샤르 친위대·베르샤르·네리아·리아(Universal LPC 몸·머리·뿔·판금·날개·옷·무기 조합) — 작가 목록은 아래 '전체 목록' 주소. 관문 기둥·문·봉인석·제단·석상·파괴 장치·오염원·봉인 조립대는 LPC 색감으로 직접 그림.",
+"en": "Ch.10 First Demon Gate: floor (recolored LPC terrain tiles), demon thornbeast, apostle's minion, membrane beast, seal breaker, Bershar's guard, Bershar, Neria, Ria (Universal LPC body, head, horns, plate, wings, clothes, weapons) — artists in the 'full list' link below. Gate pillars, doors, seal stones, altar, statues, breaker devices, corruption sources, and seal assembly table drawn by hand in the LPC palette."
+},
+{
+"id": "D655",
+"ko": "9장 균열의 경계: 흙·풀·바위·절벽(LPC 지형 타일 색 바꿈 조합), 마족 척후병·균열 주술사·전초기지 부대장·병사(Universal LPC 마족 몸·뿔·옷·판금·무기 조합), 혼돈 사냥개(그림자 늑대 색 바꿈) — 작가 목록은 아래 '전체 목록' 주소. 정예 결계 파괴자·균열 수문장은 사용자가 만든 그림. 결계 기둥·작업대·등불·보급 상자·소균열·결계 장치·균열 포식자는 LPC 색감으로 직접 그림.",
+"en": "Ch.9 Rift Border: dirt, grass, rocks, cliffs (recolored LPC terrain tiles), demon scout, rift shaman, outpost captain, soldiers (Universal LPC demon body, horns, clothes, plate, weapons), chaos hound (recolored shadow wolf) — artists in the 'full list' link below. Elite barrier breaker and rift gatekeeper are art made by the developer. Barrier pillars, workbenches, lanterns, supply crates, small rifts, barrier devices, and rift devourer drawn by hand in the LPC palette."
+}
+]
