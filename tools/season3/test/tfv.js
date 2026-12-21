@@ -17,6 +17,6 @@ const fs=require('fs');const {chromium}=require('playwright');
     else if(K==='brazier')s3fx.fx3('brazier',hero.x+60,hero.y+20,{T:1300,s:.75});
     else if(K==='shield'){s3fx.sh(TB);setTimeout(()=>s3fx.sh(null),1900);}
     else s3fx.atk(K,TB,100);},K);
-   for(let i=0;i<(K==='nova'?10:K==='brazier'?6:9);i++){await pg.waitForTimeout(250);await clean();}}
+   for(let i=0;i<(K==='nova'?12:K==='brazier'?6:10);i++){await pg.waitForTimeout(250);await clean();}}
  }
  console.log(JSON.stringify(marks),(Date.now()-t0)/1000);await ctx.close();await b.close();})();
