@@ -32,7 +32,7 @@
   add({k:'al20',si:'al20',r3:'D201',...at(E.altar[0],E.altar[1]+2),lb:'세 번째 봉인구 꽂기',T:1.2,on:()=>seal3()});
   add({k:'alt20',si:'alt20',r3:'D201',...at(E.altar[0],E.altar[1]+2),lb:'역병 제단',T:.3,on:()=>altar3()});}}
 function spOn3(n){if(!P||n.r3!==RGN.cur)return false;const f=g3();
- switch(n.k){case 'cam3':case 'ret3':case 'bn3':return true;
+ switch(n.k){case 'cam3':case 'ret3':case 'bn3':case 'sq3':return true;
   case 'rst':return !!(G3.mk&&G3.mk.sh&&!G3.mk.st[+n.si.slice(3)]);
   case 'al20':return !!f.sup20&&!f.seal20&&!G3.end;
   case 'alt20':return !!f.seal20&&!G3.bs&&!G3.end;

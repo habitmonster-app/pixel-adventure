@@ -49,8 +49,13 @@
 | `s3n_urban.png` | 우르반 | 새로 조합 (`tools/season3/gen_npc3.py`, 쓴 조각 `tools/season3/npc3_parts.json`) | Universal LPC 부위 조합 (작가·라이선스는 `ULPC_CREDITS.csv`, GPL만 허용인 조각 없음) |
 
 원본 그림이 LPC/Universal LPC 부위를 쓴 경우(예: 트롤·망령 기사·친위대·주술사·마계 사도·마을 인물) 작가와 라이선스는 원본 그림의 출처표를 따르고, CC-BY-SA 3.0 부위가 들어간 그림은 다시 칠한 그림도 CC-BY-SA 3.0으로 GitHub에 공개해요.
-점검(2026-11-16): 30장 가운데 18장은 이 게임에서 직접 그린 그림을 다시 칠한 것(출처 표시 의무 없음), 12장은 Universal LPC 부위 조합 그림을 다시 칠한 것(OGA-BY 3.0 / CC-BY 3.0 / CC-BY-SA 3.0 가운데 고름, GPL만 허용인 부위 없음 — ULPC_CREDITS.csv 13,915줄 확인). 지피티로 만든 그림은 시즌 3에 없어요.
+점검(2026-11-16): 30장 가운데 18장은 이 게임에서 직접 그린 그림을 다시 칠한 것(출처 표시 의무 없음), 12장은 Universal LPC 부위 조합 그림을 다시 칠한 것(OGA-BY 3.0 / CC-BY 3.0 / CC-BY-SA 3.0 가운데 고름, GPL만 허용인 부위 없음 — ULPC_CREDITS.csv 13,915줄 확인). 지피티로 만든 그림은 그때 시즌 3에 없었어요. (2026-12-21부터 보스 5명·숨은 정예 1명·공격 효과 8가지는 지피티로 만든 그림으로 바꿨어요. 원본은 tools/season3/art_src/.)
 원본이 이 게임에서 직접 그린 그림(v130에서 바꾼 몬스터 등)이면 다시 칠한 그림도 직접 그린 그림이에요.
+
+## 독뿌리 수호 방어구 겉모습 · 보스 전리품 (2026-12-21)
+
+`game/g/hat_helmet_s3.png`, `torso_armour_s3.png`, `legs_armour_s3.png`, `feet_armour_s3.png`, `arms_armour_s3.png` 는 게임에 이미 있던 Universal LPC 장비 그림(막시무스 투구, 군단 갑옷 + 휘장, 판금 다리·신발·팔)을 겹치고 옥빛·금빛으로 다시 칠한 그림이에요 (tools/season3/gen_gear3.py). 새로 내려받은 그림은 없고, 작가와 라이선스는 원본 부위의 ULPC_CREDITS.csv 줄을 그대로 따라요.
+보스 전리품 5개(허리띠·머리 장식·견갑·가면·망토)는 기존 LPC 장비 그림을 게임 안에서 색만 바꿔 써요.
 
 ## 보스 공격 표시·독안개·안전지대 빛
 
