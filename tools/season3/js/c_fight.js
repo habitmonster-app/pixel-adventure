@@ -41,7 +41,7 @@ function bsSpawn3(){if(G3.bs&&G3.bs.e&&mobs.includes(G3.bs.e)&&G3.bs.e.st!=='dea
 function bsReset3(B,e){B.on=0;e.angry=0;S2.tg.length=0;e.x=e.hx;e.y=e.hy;const f=g3();
  if(B.id==='morga'){clearDec3();G3.mk=mk0();e.hp=f.sup20&&!e.mem?Math.round(e.m.hp*.1):e.m.hp;}else e.hp=e.m.hp;e.guard=0;e.sum=0;sync3();}
 const PSNB3=()=>Math.max(1,stats().hp*.015);
-function tg3(o){if(S2.tg.length<28)S2.tg.push(Object.assign({t:o.T},o));}
+function tg3(o){if(o.fx)fxTg3(o);if(S2.tg.length<28)S2.tg.push(Object.assign({t:o.T},o));}
 function bsTick3(dt){const B=G3.bs;if(!B||!B.e)return;const e=B.e,b=BOSS3[B.id],r=R3x(RGN.cur),A=e.m.atk;
  if(e.st==='dead'||!mobs.includes(e)){G3.bs=null;G3.mk=null;clearDec3();sync3();return;}
  const ax=tx5(r.arena[0]),ay=ty5(r.arena[1]),R=(r.arena[2]+2)*TS,inA=Math.hypot(hero.x-ax,hero.y-ay)<R;
@@ -64,8 +64,8 @@ function bAtk3(k,e,A,B){const x=e.x,y=e.y,a=Math.atan2(hero.y-y,hero.x-x);e.d=di
  if(k==='line'){pop(x,y-70,'돌진!','#ffd0a0');tg3({k:'l',x,y,a,len:440,w:30,T:1.1,dmg:Math.round(A*1.45),c:'255,150,110',on:()=>{const nx=x+Math.cos(a)*200,ny=y+Math.sin(a)*200;if(e.st!=='dead'&&!blocked(e,nx,ny)){e.x=nx;e.y=ny;}}});}
  if(k==='charge'){pop(x,y-70,'몸을 낮춰요! 옆으로 피해요','#ffd0a0');e.hold=1.6;tg3({k:'l',x,y,a,len:480,w:34,T:1.3,dmg:Math.round(A*1.5),c:'255,150,110',label:'돌진',on:()=>{for(let s=260;s>0;s-=20){const nx=x+Math.cos(a)*s,ny=y+Math.sin(a)*s;if(e.st!=='dead'&&!blocked(e,nx,ny)){e.x=nx;e.y=ny;break;}}}});}
  if(k==='stomp'){pop(x,y-70,'땅을 내리쳐요! 멀리!','#ffd0a0');e.hold=1.6;tg3({k:'c',x,y,r:150,T:1.4,dmg:Math.round(A*1.3),label:'멀리!',c:'255,150,110'});}
- if(k==='spit'){pop(x,y-70,'독액을 뿜어요!','#b0f080');tg3({k:'f',x,y,a,r:175,arc:1.2,T:1.05,dmg:Math.round(A*.9),psn:1,label:'독',c:'150,230,110'});}
- if(k==='pool'){pop(x,y-70,'독웅덩이가 솟아요!','#b0f080');for(let i=0;i<3;i++)setTimeout(()=>{if(live())tg3({k:'c',x:hero.x,y:hero.y,r:54,T:1.0,dmg:Math.round(A*.8),psn:1,c:'150,230,110'});},i*520);}
+ if(k==='spit'){pop(x,y-70,'독액을 뿜어요!','#b0f080');tg3({k:'f',x,y,a,r:175,arc:1.2,T:1.05,dmg:Math.round(A*.9),psn:1,label:'독',c:'150,230,110',fx:'spit'});}
+ if(k==='pool'){pop(x,y-70,'독웅덩이가 솟아요!','#b0f080');for(let i=0;i<3;i++)setTimeout(()=>{if(live())tg3({k:'c',x:hero.x,y:hero.y,r:54,T:1.0,dmg:Math.round(A*.8),psn:1,c:'150,230,110',fx:'pool'});},i*520);}
  if(k==='spore'){pop(x,y-70,'포자가 터져요!','#e0b0ff');for(let i=0;i<5;i++){const q=Math.random()*6.283,d=rnd(20,160);tg3({k:'c',x:hero.x+Math.cos(q)*d,y:hero.y+Math.sin(q)*d*.7,r:48,T:1.1+i*.13,dmg:Math.round(A*.85),psn:1,c:'150,230,110'});}}
  if(k==='roots'){pop(x,y-70,'뿌리가 솟아요!','#d0f0d0');for(let i=0;i<6;i++){const q=Math.random()*6.283,d=rnd(30,170);tg3({k:'c',x:hero.x+Math.cos(q)*d,y:hero.y+Math.sin(q)*d*.7,r:42,T:1.1+i*.12,dmg:Math.round(A*.9),c:'190,230,190'});}}
  if(k==='nova'){pop(x,y-70,'독 폭발! 멀리 피해요','#b0f080');e.hold=1.8;tg3({k:'c',x,y,r:200,T:1.7,dmg:Math.round(A*1.4),psn:1,label:'멀리!',c:'150,230,110'});}
