@@ -14,12 +14,13 @@ SETS={'s3mic':['mic',4,100],'s3krag':['krag',4,104],'s3beld':['beld',4,104],'s3v
 def cut(a):
     """분홍 배경 지우기: 칸 가장자리에서 이어진 분홍만 지움(캐릭터 안쪽 분홍·보라는 남김)"""
     r,g,b=[a[...,i].astype(int) for i in range(3)]
-    bg=(g<np.minimum(r,b)*.45)&(abs(r-b)<70)&(r>120)&(b>120)
+    grn=a[6,6,1]>a[6,6,0]*1.5 and a[6,6,1]>a[6,6,2]*1.5  # 초록 틀(보라색 캐릭터용)
+    bg=(g>np.maximum(r,b)*1.6)&(g>120) if grn else (g<np.minimum(r,b)*.45)&(abs(r-b)<70)&(r>120)&(b>120)
     bg|=(r>215)&(g>215)&(b>215)  # 흰 칸 줄
     lab,n=ndimage.label(bg);edge=np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]]))
     out=np.dstack([a[...,:3],np.where(np.isin(lab,edge[edge>0]),0,255).astype(np.uint8)])
     # 가장자리에 남은 분홍 테두리 한 겹 깎기
-    al=out[...,3]>0;er=ndimage.binary_erosion(al);rim=al&~er;out[...,3]=np.where(rim&(g<np.minimum(r,b)*.6)&(r>150)&(b>150),0,out[...,3]);return out
+    al=out[...,3]>0;er=ndimage.binary_erosion(al);rim=al&~er;out[...,3]=np.where(rim&((g>np.maximum(r,b)*1.3)&(g>120) if grn else (g<np.minimum(r,b)*.6)&(r>150)&(b>150)),0,out[...,3]);return out
 def cells(im,rows):
     a=np.array(im.convert('RGB'));h,w=a.shape[:2];R=[]
     for r in range(rows):
