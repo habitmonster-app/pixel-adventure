@@ -27,7 +27,7 @@ for src, names in SRC.items():
     for ri, nm in enumerate(names):
         sheet = Image.new('RGBA', (CW * 8, CH)); box = None; mass = []
         for c in range(8):
-            x0, x1, y0, y1 = round(w * c / 8) + 4, round(w * (c + 1) / 8) - 4, round(h * ri / rows) + 4, round(h * (ri + 1) / rows) - 4
+            x0, x1, y0, y1 = round(w * c / 8) + 6, round(w * (c + 1) / 8) - 6, round(h * ri / rows) + 6, round(h * (ri + 1) / rows) - 7
             k = key(a[y0:y1, x0:x1])
             lab, n = ndimage.label(k[..., 3] > 0)  # 부스러기 지움
             if n:

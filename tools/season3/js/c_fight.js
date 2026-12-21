@@ -66,13 +66,13 @@ function bAtk3(k,e,A,B){const x=e.x,y=e.y,a=Math.atan2(hero.y-y,hero.x-x);e.d=di
  if(k==='stomp'){pop(x,y-70,'땅을 내리쳐요! 멀리!','#ffd0a0');e.hold=1.6;tg3({k:'c',x,y,r:150,T:1.4,dmg:Math.round(A*1.3),label:'멀리!',c:'255,150,110'});}
  if(k==='spit'){pop(x,y-70,'독액을 뿜어요!','#b0f080');tg3({k:'f',x,y,a,r:175,arc:1.2,T:1.05,dmg:Math.round(A*.9),psn:1,label:'독',c:'150,230,110',fx:'spit'});}
  if(k==='pool'){pop(x,y-70,'독웅덩이가 솟아요!','#b0f080');for(let i=0;i<3;i++)setTimeout(()=>{if(live())tg3({k:'c',x:hero.x,y:hero.y,r:54,T:1.0,dmg:Math.round(A*.8),psn:1,c:'150,230,110',fx:'pool'});},i*520);}
- if(k==='spore'){pop(x,y-70,'포자가 터져요!','#e0b0ff');for(let i=0;i<5;i++){const q=Math.random()*6.283,d=rnd(20,160);tg3({k:'c',x:hero.x+Math.cos(q)*d,y:hero.y+Math.sin(q)*d*.7,r:48,T:1.1+i*.13,dmg:Math.round(A*.85),psn:1,c:'150,230,110'});}}
- if(k==='roots'){pop(x,y-70,'뿌리가 솟아요!','#d0f0d0');for(let i=0;i<6;i++){const q=Math.random()*6.283,d=rnd(30,170);tg3({k:'c',x:hero.x+Math.cos(q)*d,y:hero.y+Math.sin(q)*d*.7,r:42,T:1.1+i*.12,dmg:Math.round(A*.9),c:'190,230,190'});}}
- if(k==='nova'){pop(x,y-70,'독 폭발! 멀리 피해요','#b0f080');e.hold=1.8;tg3({k:'c',x,y,r:200,T:1.7,dmg:Math.round(A*1.4),psn:1,label:'멀리!',c:'150,230,110'});}
+ if(k==='spore'){pop(x,y-70,'포자가 터져요!','#e0b0ff');for(let i=0;i<5;i++){const q=Math.random()*6.283,d=rnd(20,160);tg3({k:'c',x:hero.x+Math.cos(q)*d,y:hero.y+Math.sin(q)*d*.7,r:48,T:1.1+i*.13,dmg:Math.round(A*.85),psn:1,c:'150,230,110',fx:'spore'});}}
+ if(k==='roots'){pop(x,y-70,'뿌리가 솟아요!','#d0f0d0');for(let i=0;i<6;i++){const q=Math.random()*6.283,d=rnd(30,170);tg3({k:'c',x:hero.x+Math.cos(q)*d,y:hero.y+Math.sin(q)*d*.7,r:42,T:1.1+i*.12,dmg:Math.round(A*.9),c:'190,230,190',fx:'roots'});}}
+ if(k==='nova'){pop(x,y-70,'독 폭발! 멀리 피해요','#b0f080');e.hold=1.8;tg3({k:'c',x,y,r:200,T:1.7,dmg:Math.round(A*1.4),psn:1,label:'멀리!',c:'150,230,110',fx:e.m&&e.m.id==='s3varg'?'shock':'nova'});}
  if(k==='shield'){pop(x,y-70,'방패를 들어요! 잠깐 공격을 멈춰요','#ffe08a');e.guard=2.2;e.hold=2.2;setTimeout(()=>{if(G3.bs===B&&B.on&&e.st!=='dead'){e.guard=0;pop(e.x,e.y-70,'반격!','#ffd0a0');tg3({k:'f',x:e.x,y:e.y,a:Math.atan2(hero.y-e.y,hero.x-e.x),r:150,arc:2.2,T:.95,dmg:Math.round(A*(e.gHit?1.6:1.1)),c:'255,200,120'});e.gHit=0;}},2200);}
  if(k==='big'){pop(x,y-74,'봉인 파괴! 크게 비켜요','#ff9a9a');e.hold=1.6;tg3({k:'l',x,y,a,len:560,w:44,T:1.5,dmg:Math.round(A*1.9),c:'255,120,140',label:'강한 일격',on:()=>{const k=G3.mk;if(!k||e.st==='dead')return;k.open=3.5;e.hold=3.5;pop(e.x,e.y-80,'빈틈! 지금 공격해요','#ffe08a');}});}
- if(k==='orb'){pop(x,y-74,'독구슬!','#b0f080');e.hold=Math.max(e.hold||0,1.2);for(let i=0;i<6;i++){const d=60+i*58;tg3({k:'c',x:x+Math.cos(a)*d,y:y+Math.sin(a)*d,r:44,T:.9+i*.14,dmg:Math.round(A*.95),psn:1,c:'150,230,110'});}}
- if(k==='gate'){pop(x,y-74,'문을 깨우는 주문! 가장자리로!','#ff9a9a');e.hold=2.2;tg3({k:'c',x,y,r:240,T:2.0,dmg:Math.round(A*1.7),psn:1,label:'멀리!',c:'255,120,140'});}}
+ if(k==='orb'){pop(x,y-74,'독구슬!','#b0f080');e.hold=Math.max(e.hold||0,1.2);for(let i=0;i<6;i++){const d=60+i*58;tg3({k:'c',x:x+Math.cos(a)*d,y:y+Math.sin(a)*d,r:44,T:.9+i*.14,dmg:Math.round(A*.95),psn:1,c:'150,230,110',fx:'pool'});}}
+ if(k==='gate'){pop(x,y-74,'문을 깨우는 주문! 가장자리로!','#ff9a9a');e.hold=2.2;tg3({k:'c',x,y,r:240,T:2.0,dmg:Math.round(A*1.7),psn:1,label:'멀리!',c:'255,120,140',fx:'shock'});}}
 
 // ----- 모르가 4단계 -----
 // 1단계(100~70%): 독구슬 · 부채꼴 독안개 · 독뿌리

@@ -45,7 +45,7 @@ function nt3(si,nm){const n=SP5.find(n=>n.g3&&n.si===si);return {rid:n.r3,x:Math
 const near3=(pre,c,nm)=>()=>{const f=g3();let best=null,bd=1e9;for(let i=0;i<c;i++){if(f[pre+i])continue;const n=SP5.find(n=>n.g3&&n.si===pre+i);if(!n)continue;const d=n.r3===RGN.cur?Math.hypot(n.x-hero.x,n.y-hero.y):1e8+i;if(d<bd){bd=d;best=n;}}
  return best?{rid:best.r3,x:Math.floor(best.x/TS),y:Math.floor(best.y/TS),n:nm}:null;};
 function done3(si,msg){const f=g3();if(f[si])return;f[si]=1;burst(hero.x,hero.y-30,'#9ef07a',14,100,2,30);if(msg)toast(msg,'g');buildLights3();sync3();qCheck();save();refreshSide();}
-function light3(si,nm,tot){const f=g3();if(f[si])return;f[si]=1;burst(hero.x,hero.y-30,'#9ef07a',18,110,2,40);const pre=si.replace(/\d+$/,'');const n=cnt(pre,tot);
+function light3(si,nm,tot){const f=g3();if(f[si])return;f[si]=1;try{const nd=SP5.find(n=>n.g3&&n.si===si);if(nd)fx3('brazier',nd.x,nd.y-18,{T:1300,s:.75});}catch(_){}burst(hero.x,hero.y-30,'#9ef07a',18,110,2,40);const pre=si.replace(/\d+$/,'');const n=cnt(pre,tot);
  toast(nm+'에 정화의 불이 붙었어요 ('+n+'/'+tot+') · 둘레는 독안개가 닿지 않는 안전지대예요','g');buildLights3();sync3();qCheck();save();refreshSide();
  if(si.startsWith('bz')&&n>=tot){toast('늪 깊은 곳에서 무언가 움직여요… 늪지기의 웅덩이로!','w');bsSpawn3();}}
 const RS3={sc:[['정찰병 토빈','…살았다. 독덩굴이 목까지 감겨 올라왔어요. 마렌 대장님께 전해 주세요.'],['정찰병 세라','고마워요. 늪 안쪽에 커다란 악어가 있어요. 등이 초록빛으로 부풀어 있었어요!'],['정찰병 헥터','(콜록) 독안개 속에서 길을 잃었어요… 화로가 꺼지니 아무것도 안 보였어요.']],
