@@ -11,6 +11,8 @@ H0=os.path.dirname(os.path.abspath(__file__));SRC=os.path.join(H0,'art_src');OUT
 W,H,BL,HW=256,200,8,150
 # id: [원본 파일, 줄 수, 화면에서의 키(hs)]
 SETS={'s3mic':['mic',4,100],'s3krag':['krag',4,104],'s3beld':['beld',4,104],'s3varg':['varg',4,108],'morga':['morga',6,98],'s3zark':['zark',3,84]}
+PURPLE={'mic'}  # 몸이 보라·분홍인 캐릭터: 가장자리 분홍 깎기를 약하게
+SPILL=3
 def cut(a):
     """분홍 배경 지우기: 칸 가장자리에서 이어진 분홍만 지움(캐릭터 안쪽 분홍·보라는 남김)"""
     r,g,b=[a[...,i].astype(int) for i in range(3)]
@@ -19,8 +21,19 @@ def cut(a):
     bg|=(r>215)&(g>215)&(b>215)  # 흰 칸 줄
     lab,n=ndimage.label(bg);edge=np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]]))
     out=np.dstack([a[...,:3],np.where(bg if grn else (np.isin(lab,edge[edge>0])|((g<45)&(r>205)&(b>205))),0,255).astype(np.uint8)])
-    # 가장자리에 남은 분홍 테두리 한 겹 깎기
-    al=out[...,3]>0;er=ndimage.binary_erosion(al);rim=al&~er;out[...,3]=np.where(rim&((g>np.maximum(r,b)*1.3)&(g>120) if grn else (g<np.minimum(r,b)*.6)&(r>150)&(b>150)),0,out[...,3]);return out
+    # 가장자리에 남은 배경색 번짐 깎기: 바깥에서부터 SPILL겹까지, 배경색 기운이 도는 점만
+    for _ in range(SPILL):
+        al=out[...,3]>0;rim=al&~ndimage.binary_erosion(al)
+        sp=(g>np.maximum(r,b)*1.25)&(g>110) if grn else (np.minimum(r,b)>g*1.35)&(r>85)&(b>85)&(abs(r-b)<90)
+        if not (rim&sp).any():break
+        out[...,3]=np.where(rim&sp,0,out[...,3])
+    if SPILL>1:  # 안쪽에 갇힌 배경색 점은 가장 가까운 제 색으로 덮기 (몸에 그 색이 없는 캐릭터만)
+        sp=((g>np.maximum(r,b)*1.25)&(g>110) if grn else (np.minimum(r,b)>g*1.3)&(r>80)&(b>80)&(abs(r-b)<100))&(out[...,3]>0)
+        ok=(out[...,3]>0)&~sp
+        if sp.any() and ok.any():
+            idx=ndimage.distance_transform_edt(~ok,return_distances=False,return_indices=True)
+            out[...,:3]=np.where(sp[...,None],out[...,:3][idx[0],idx[1]],out[...,:3])
+    return out
 def cells(im,rows):
     a=np.array(im.convert('RGB'));h,w=a.shape[:2];R=[]
     for r in range(rows):
@@ -39,7 +52,7 @@ meta={}
 for mid,(nm,rows,hs) in SETS.items():
     p=os.path.join(SRC,nm+'.png')
     if not os.path.exists(p):continue
-    R=cells(Image.open(p),rows);walk=R[:3];A=R[3:]
+    SPILL=1 if nm in PURPLE else 14;R=cells(Image.open(p),rows);walk=R[:3];A=R[3:]
     hmax=max(f['y1']-f['y0'] for r in walk for f in r if f);s=HW/hmax
     nrow=4+len(A);sheet=Image.new('RGBA',(W*8,H*nrow),(0,0,0,0))
     def put(fr,row,flip=False):
