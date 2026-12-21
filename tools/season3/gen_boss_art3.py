@@ -11,17 +11,19 @@ H0=os.path.dirname(os.path.abspath(__file__));SRC=os.path.join(H0,'art_src');OUT
 W,H,BL,HW=256,200,8,150
 # id: [원본 파일, 줄 수, 화면에서의 키(hs)]
 SETS={'s3mic':['mic',4,100],'s3krag':['krag',4,104],'s3beld':['beld',4,104],'s3varg':['varg',4,108],'morga':['morga',6,98],'s3zark':['zark',3,84]}
-PURPLE=set()  # 몸이 보라·분홍인 캐릭터: 가장자리 분홍 깎기를 약하게
+PURPLE={'zark'}  # 몸이 보라·분홍인 캐릭터: 가장자리 분홍 깎기를 약하게
 SPILL=3
 def cut(a):
     """분홍 배경 지우기: 칸 가장자리에서 이어진 분홍만 지움(캐릭터 안쪽 분홍·보라는 남김)"""
     r,g,b=[a[...,i].astype(int) for i in range(3)]
     grn=a[6,6,1]>a[6,6,0]*1.5 and a[6,6,1]>a[6,6,2]*1.5  # 초록 틀(보라색 캐릭터용)
     bg=(g>np.maximum(r,b)*1.35)&(g>90) if grn else (g<np.minimum(r,b)*.45)&(abs(r-b)<70)&(r>120)&(b>120)
+    hot=(not grn) and abs(int(a[6,6,0])-int(a[6,6,2]))>40  # 진분홍 틀(빨강 쪽으로 치우친 분홍): 그 색과 가까운 점은 어디 있든 지움
+    if hot:bg=((r-int(a[6,6,0]))**2+(g-int(a[6,6,1]))**2+(b-int(a[6,6,2]))**2)<70**2
     col=bg.copy();bg|=(r>215)&(g>215)&(b>215)  # 흰 칸 줄
     lab,n=ndimage.label(bg);edge=np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]]))
     # 초록 틀: 초록은 어디 있든 지우고, 흰색은 칸 가장자리에서 이어진 것(칸 줄)만 지움 — 흰 머리·얼굴은 남김
-    out=np.dstack([a[...,:3],np.where((col|np.isin(lab,edge[edge>0])) if grn else (np.isin(lab,edge[edge>0])|((g<45)&(r>205)&(b>205))),0,255).astype(np.uint8)])
+    out=np.dstack([a[...,:3],np.where((col|np.isin(lab,edge[edge>0])) if (grn or hot) else (np.isin(lab,edge[edge>0])|((g<45)&(r>205)&(b>205))),0,255).astype(np.uint8)])
     # 가장자리에 남은 배경색 번짐 깎기: 바깥에서부터 SPILL겹까지, 배경색 기운이 도는 점만
     for _ in range(SPILL):
         al=out[...,3]>0;rim=al&~ndimage.binary_erosion(al)
