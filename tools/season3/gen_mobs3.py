@@ -49,10 +49,6 @@ L = [
  ('boss_vcolos', 's3m_varg', dict(hue=.77, sat=.7, val=.6)),                # 흑수정 융합체 바르곤
  ('mon_versh', 's3m_morga', dict(hue=.31, sat=.7, val=.9, keep_red=True)),  # 역병사도 모르가
  ('cre_spider', 's3m_zark', dict(hue=.78, sat=.7, val=.45, grey=.25)),      # 독뿌리 포식자 자르칸
- ('n7inf', 's3n_maren', dict(hue=.36, sat=.6, val=.85, hk=.3)),             # 마렌
- ('priest', 's3n_elia', dict(hue=.3, sat=.25, val=1.2, lift=25, hk=.3)),    # 엘리아
- ('herb', 's3n_harin', dict(hue=.25, sat=.7, val=1.0, hk=.4)),              # 하린
- ('n8tech', 's3n_urban', dict(hue=.6, sat=.15, val=1.0, lift=10, grey=.05)),  # 우르반
 ]
 for s, d, o in L: tint(s, d, **o)
 print(len(L), 'sprites')

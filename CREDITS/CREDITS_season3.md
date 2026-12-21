@@ -43,10 +43,10 @@
 | `s3m_varg.png` | 흑수정 융합체 바르곤 | `boss_vcolos.png` | 직접 그림 (CREDITS_v50.md) |
 | `s3m_morga.png` | 역병사도 모르가 | `mon_versh.png` | Universal LPC 부위 조합 (게임 안 '그림 출처' 10장 줄) |
 | `s3m_zark.png` | 독뿌리 포식자 자르칸 | `cre_spider.png` | 직접 그림 (CREDITS_v40.md) |
-| `s3n_maren.png` | 마렌 | `n7inf.png` | Universal LPC 부위 조합 |
-| `s3n_elia.png` | 엘리아 | `priest.png` | Universal LPC 부위 조합 |
-| `s3n_harin.png` | 하린 | `herb.png` | Universal LPC 부위 조합 |
-| `s3n_urban.png` | 우르반 | `n8tech.png` | Universal LPC 부위 조합 (CREDITS_v52.md) |
+| `s3n_maren.png` | 마렌 | 새로 조합 (`tools/season3/gen_npc3.py`, 쓴 조각 `tools/season3/npc3_parts.json`) | Universal LPC 부위 조합 (작가·라이선스는 `ULPC_CREDITS.csv`, GPL만 허용인 조각 없음) |
+| `s3n_elia.png` | 엘리아 | 새로 조합 (`tools/season3/gen_npc3.py`, 쓴 조각 `tools/season3/npc3_parts.json`) | Universal LPC 부위 조합 (작가·라이선스는 `ULPC_CREDITS.csv`, GPL만 허용인 조각 없음) |
+| `s3n_harin.png` | 하린 | 새로 조합 (`tools/season3/gen_npc3.py`, 쓴 조각 `tools/season3/npc3_parts.json`) | Universal LPC 부위 조합 (작가·라이선스는 `ULPC_CREDITS.csv`, GPL만 허용인 조각 없음) |
+| `s3n_urban.png` | 우르반 | 새로 조합 (`tools/season3/gen_npc3.py`, 쓴 조각 `tools/season3/npc3_parts.json`) | Universal LPC 부위 조합 (작가·라이선스는 `ULPC_CREDITS.csv`, GPL만 허용인 조각 없음) |
 
 원본 그림이 LPC/Universal LPC 부위를 쓴 경우(예: 트롤·망령 기사·친위대·주술사·마계 사도·마을 인물) 작가와 라이선스는 원본 그림의 출처표를 따르고, CC-BY-SA 3.0 부위가 들어간 그림은 다시 칠한 그림도 CC-BY-SA 3.0으로 GitHub에 공개해요.
 점검(2026-11-16): 30장 가운데 18장은 이 게임에서 직접 그린 그림을 다시 칠한 것(출처 표시 의무 없음), 12장은 Universal LPC 부위 조합 그림을 다시 칠한 것(OGA-BY 3.0 / CC-BY 3.0 / CC-BY-SA 3.0 가운데 고름, GPL만 허용인 부위 없음 — ULPC_CREDITS.csv 13,915줄 확인). 지피티로 만든 그림은 시즌 3에 없어요.
