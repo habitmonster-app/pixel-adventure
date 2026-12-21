@@ -18,7 +18,7 @@ def cut(a):
     bg=(g>np.maximum(r,b)*1.35)&(g>90) if grn else (g<np.minimum(r,b)*.45)&(abs(r-b)<70)&(r>120)&(b>120)
     bg|=(r>215)&(g>215)&(b>215)  # 흰 칸 줄
     lab,n=ndimage.label(bg);edge=np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]]))
-    out=np.dstack([a[...,:3],np.where(bg if grn else np.isin(lab,edge[edge>0]),0,255).astype(np.uint8)])
+    out=np.dstack([a[...,:3],np.where(bg if grn else (np.isin(lab,edge[edge>0])|((g<45)&(r>205)&(b>205))),0,255).astype(np.uint8)])
     # 가장자리에 남은 분홍 테두리 한 겹 깎기
     al=out[...,3]>0;er=ndimage.binary_erosion(al);rim=al&~er;out[...,3]=np.where(rim&((g>np.maximum(r,b)*1.3)&(g>120) if grn else (g<np.minimum(r,b)*.6)&(r>150)&(b>150)),0,out[...,3]);return out
 def cells(im,rows):
@@ -29,8 +29,8 @@ def cells(im,rows):
             x0,x1,y0,y1=round(w*c/8)+3,round(w*(c+1)/8)-3,round(h*r/rows)+3,round(h*(r+1)/rows)-3
             k=cut(a[y0:y1,x0:x1]);al=k[...,3]>0
             lab,n=ndimage.label(al)
-            if n>1:  # 작은 부스러기 지우기
-                sz=ndimage.sum(al,lab,range(1,n+1));k[...,3]=np.where(np.isin(lab,[i+1 for i,s in enumerate(sz) if s>=40]),255,0)
+            if n>=1:  # 작은 부스러기·칸 줄 조각 지우기
+                sz=ndimage.sum(al,lab,range(1,n+1));ob=ndimage.find_objects(lab);k[...,3]=np.where(np.isin(lab,[i+1 for i,s in enumerate(sz) if s>=40 and ob[i][0].stop-ob[i][0].start>=5 and ob[i][1].stop-ob[i][1].start>=5]),255,0)
             ys=np.where((k[...,3]>0).any(1))[0];xs=np.where((k[...,3]>0).any(0))[0]
             row.append(dict(img=k,cx=k.shape[1]/2,y0=ys[0],y1=ys[-1]+1) if len(ys) else None)
         R.append(row)
@@ -61,4 +61,6 @@ open(os.path.join(H0,'js','i_art.js'),'w',encoding='utf8').write('''// ----- 지
 // 줄: 0 위 · 1 왼쪽 · 2 아래 · 3 오른쪽 · 4~ 공격(정면). 시즌 2 s2b_* 와 같은 형식이라 그리는 코드는 그대로 써요.
 const BART3='''+json.dumps(meta)+''';
 for(const id in BART3){const b=BART3[id];if(!MOB[id])continue;IMG[b.k]=new Image();IMG[b.k].src='m/'+b.k+'.png';SMETA[b.k]={g2:1,W:b.W,H:b.H,bl:b.bl,hw:b.hw,hs:b.hs,na:b.na,a:'slash',n:8,c:64,nosh:0};MOB[id].spr=b.k;MOB[id].sc=0;MOB[id].oy=b.hs-44;}
+// 모르가 공격 그림 3줄: 0 독구슬 쏘기 · 1 큰 폭발 · 2 뿌리 보호막 (다른 보스는 공격 줄이 하나라 그대로)
+{const _ga=gaSet2,R3A={orb:0,spit:0,roots:0,spore:1,nova:1,big:1,gate:1,shield:2};gaSet2=function(e,k){const m=e&&SMETA[e.k];if(m&&m.g2&&m.na===3&&e.k==='s3b_morga'&&k in R3A){e.ga2={r:R3A[k],t0:performance.now(),d:(k==='big'||k==='shield'||k==='nova'||k==='gate')?1.3:.9};return;}return _ga(e,k);};}
 ''')
