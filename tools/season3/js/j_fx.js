@@ -16,4 +16,6 @@ function fxDraw3(){if(!FXL3.length)return;const now=performance.now();X.save();X
   X.drawImage(im,fr*A.CW,0,A.CW,A.CH,-A.ax,-A.ay,A.CW,A.CH);X.restore();}
  X.restore();}
 {const _d=drawSfx;drawSfx=function(){_d();if(P&&in3()){try{fxDraw3();}catch(e){}}else FXL3.length=0;};}
+// 전용 효과 그림이 있는 공격은 기존 공용 타격 빛(파란 빛)을 내지 않음
+{const _p=fxPick2;fxPick2=function(e){if(e&&e.fx&&FXA3[e.fx])return null;return _p(e);};}
 window.s3fx={fx3,tg:tg3,atk:(k,e,A)=>bAtk3(k,e,A||100,G3.bs||{})}; // 시험 도구(test/tf.js)용
