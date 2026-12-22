@@ -4,11 +4,13 @@ require('./h.js')(async(pg,errs)=>{
  await pg.evaluate(async()=>{try{closeAll();}catch(e){}hero.x=1300*TS;hero.y=52*TS;await rgGo('D72',{now:1,start:1});});
  await pg.waitForTimeout(2000);
  if(process.env.SHOT)await pg.evaluate(()=>{window.DRVSHOT=1;});
+ if(process.env.TP)await pg.evaluate(()=>{window.DRVTP=1;});
+ if(process.env.FIGHT)await pg.evaluate(()=>{window.DRVFIGHT=1;});
  if(process.env.REACH)await pg.evaluate(()=>{window.DRVREACH=1;});
  await pg.addScriptTag({content:fs.readFileSync('drv3.js','utf8')});
  let shot=0;const t0=Date.now();
  while(Date.now()-t0<(+process.env.MAXS||900)*1000){await pg.waitForTimeout(2500);
-  const L=await pg.evaluate(()=>DRVLOG.splice(0));for(const l of L){console.log(l);if(/SHOT/.test(l)&&shot<(+process.env.MAXSHOT||70)){await pg.waitForTimeout(500);await pg.screenshot({path:'shots/s'+String(shot++).padStart(2,'0')+'_'+l.split(' ')[0].replace(/[:]/g,'-')+'.png'});}}
+  const L=await pg.evaluate(()=>DRVLOG.splice(0));for(const l of L){console.log(l);if(/SHOT/.test(l)&&shot<(+process.env.MAXSHOT||70)){await pg.waitForTimeout(500);await pg.screenshot({path:'shots/s'+String(shot++).padStart(2,'0')+'_'+l.trim().split(' ')[0].replace(/[:]/g,'-')+'.png'});}}
   if(await pg.evaluate(()=>DRV.done))break;}
  await pg.waitForTimeout(3000);
  console.log(await pg.evaluate(()=>{save();return JSON.stringify({q:P.q,lv:P.lv,exp:P.exp,cap:LVCAP,ch:[P.ch16,P.ch17,P.ch18,P.ch19,P.ch20],s3:P.s3,gold:P.gold,mats:S3MAT.map(k=>k+':'+matN(k)),cure:(P.pot||{}).pot_cure})}));
