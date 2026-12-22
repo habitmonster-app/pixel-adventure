@@ -73,3 +73,17 @@ const sq3Mark=()=>{let m='';for(const q of SQ3L){if(q[1]!==RGN.cur)continue;cons
  for(const q of SQ3L){const o=P.g3.sq[q[0]];if(!o||(o.st!=='go'&&o.st!=='ready'))continue;const s=document.createElement('span');s.className='sq27 sq3l'+(o.st==='ready'?' rd':'');
   const i=document.createElement('i');i.className='qtag sub';i.textContent='서브';s.appendChild(i);s.appendChild(document.createTextNode(q[3]+': '+(o.st==='ready'?'의뢰 게시판에서 보상 받기':sq3Nm(q)+o.c+'/'+q[6])));
   const tp=el.querySelector('.tp3');if(tp)el.insertBefore(s,tp);else el.appendChild(s);}};}
+
+// ===== 2026-12-22 실전 점검 뒤 추가: 왕성에서 마지막 야영지로 바로 돌아가기 =====
+// 시즌 3 지역에 있는 동안 그 지역을 기억해 두고(P.g3.lastR), 왕성에 있을 때 추적창에 버튼을 보여 줘요. 값은 퀘스트 순간이동과 같은 방식(200골드 고정).
+const CAMPG3=200;
+{const _c=capSync3;capSync3=function(){_c();try{if(P&&P.g3&&in3()&&P.g3.lastR!==RGN.cur){P.g3.lastR=RGN.cur;}}catch(e){}};}
+const campBack3=()=>!!(P&&P.g3&&P.g3.lastR&&S3ID.includes(P.g3.lastR)&&RGN.cur==='D72'&&!RGN.busy&&hero.st!=='dead'&&!talk&&!riaFree3());
+{const _d=drawQT;drawQT=function(){_d();const el=$('qtrack');if(!el||!P)return;let b=el.querySelector('.tpc3');
+ if(!campBack3()){if(b)b.remove();return;}
+ const lb='⚡ 마지막 야영지로 돌아가기 · '+RN3[P.g3.lastR].split(' · ')[0]+' ('+CAMPG3+'골드)';
+ if(!b){b=document.createElement('button');b.className='tp45 tpc3';
+  b.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();if(!campBack3())return;if(P.gold<CAMPG3){toast('골드가 모자라요 ('+CAMPG3+' 골드 필요)','w');return;}
+   const id=P.g3.lastR,n=SP5.find(n=>n.g3&&n.k==='ret3'&&n.r3===id);if(!n)return;P.gold-=CAMPG3;auto=null;SQAUTO=null;toast('✨ '+RN3[id].split(' · ')[0]+' 야영지로 순간이동 (-'+CAMPG3+' 골드)','g');
+   linkGo5({rid:id,land:[Math.floor(n.x/TS)-2,Math.floor(n.y/TS)+1],n:RN3[id].split(' · ')[0]+' 야영지'});save();});}
+ if(b.textContent!==lb)b.textContent=lb;if(el.lastChild!==b)el.appendChild(b);};}

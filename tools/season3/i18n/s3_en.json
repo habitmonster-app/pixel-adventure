@@ -872,5 +872,8 @@
 "이미 끝낸 의뢰예요": "You already finished this request",
 "전리품 획득!": "Trophy obtained!",
 "서브": "Side",
-"의뢰 게시판 (서브 퀘스트): 야영지 사람들이 붙여 둔 의뢰예요. 끝낸 의뢰는 여기서 보상을 받아요.": "Request Board (Side Quests): Requests posted by the people at camp. Claim rewards here when you finish one."
+"의뢰 게시판 (서브 퀘스트): 야영지 사람들이 붙여 둔 의뢰예요. 끝낸 의뢰는 여기서 보상을 받아요.": "Request Board (Side Quests): Requests posted by the people at camp. Claim rewards here when you finish one.",
+"독 지속시간 -20% · 최대 체력 +4%": "Poison duration -20% · Max HP +4%",
+"공격 +8% · 해독 직후 6초 동안 공격 +12%": "ATK +8% · ATK +12% for 6s right after curing poison",
+"⚡ 마지막 야영지로 돌아가기": "⚡ Return to last camp"
 }

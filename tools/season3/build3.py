@@ -25,6 +25,8 @@ def rep(a,b,n=1):
     assert s.count(a)==n,(a,s.count(a))
     s=s.replace(a,b)
 rep('const LVCAP=55;','let LVCAP=55;')
+# 2026-12-22: '내일 오면 받아요' 카드가 보스전·방어전 중에는 뜨지 않게 (전에는 10장 보스만 막혀 있었어요). 싸움이 끝나면 떠요.
+rep("  if(typeof BS10!=='undefined'&&BS10&&BS10.e)return 1;}catch(e){}return 0;};","  if(typeof BS10!=='undefined'&&BS10&&BS10.e)return 1;\n  if(typeof boss!=='undefined'&&boss)return 1;if((typeof BS8!=='undefined'&&BS8.lock)||(typeof BS9!=='undefined'&&BS9.lock)||(typeof BS10!=='undefined'&&BS10.lock))return 1;\n  if(typeof S2!=='undefined'&&S2&&(S2.wave||(S2.bs&&S2.bs.on)))return 1;if(window.SS3&&SS3.bs&&SS3.bs.on)return 1;if(typeof hero!=='undefined'&&hero&&hero.st==='dead')return 1;}catch(e){}return 0;};")
 rep("craftTab==='frost'?frostRec():gearRec();","craftTab==='frost'?frostRec():craftTab==='plague'?plagueRec():gearRec();")
 rep("Object.keys(MAT).filter(k=>craftTab==='frost'?F2MAT.includes(k):","Object.keys(MAT).filter(k=>craftTab==='plague'?S3MAT.includes(k)||k==='herb':S3MAT.includes(k)?false:craftTab==='frost'?F2MAT.includes(k):")
 rep('<div class="note">${craftTab===\'frost\'?FROSTNOTE:','<div class="note">${craftTab===\'plague\'?PLAGUENOTE:craftTab===\'frost\'?FROSTNOTE:')

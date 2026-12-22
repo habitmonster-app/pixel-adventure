@@ -80,25 +80,25 @@ const BID3=['s3krag','s3mic','s3beld','s3varg','morga','s3zark'];
 for(const k of ID3.concat(BID3))MOB[k].atk0=MOB[k].atk;
 
 // ----- 장비: 정화 무기 4 · 독뿌리 수호 방어구 5부위 · 장신구 2 (기존 제작·분해·강화·랜덤 옵션 그대로) -----
-// 기준: 시즌 2 빙월 장비보다 약 13% 높아요. 능력치는 고정, 품질·랜덤 옵션만 기존 규칙.
+// 기준: 시즌 2 빙월 장비보다 약 30% 높아요 (2026-12-22 실전 점검: 13%로는 빙월 세트 효과를 잃는 만큼도 못 채워서 올림). 능력치는 고정, 품질·랜덤 옵션만 기존 규칙.
 const S3TC=['s3',220,.6,.42];
-const S3G=[['s3_sword','w_glowsword','정화대검','weapon',{atk:97},['warrior'],{s3iron:4,s3leaf:2},4200,'ch17'],
- ['s3_dagger','w_dagger','독월 단검','weapon',{atk:89,crit:10},['rogue'],{s3iron:3,s3spore:1},4200,'ch17'],
- ['s3_bow','w_bowD','늪사냥 활','weapon',{atk:93},['rogue'],{s3iron:2,s3leaf:4},4200,'ch17'],
- ['s3_staff','w_crystal','정화수정 지팡이','weapon',{atk:96},['mage'],{s3cry:3,s3leaf:2},4200,'ch18'],
- ['s3_helm','hat_helmet_close','독뿌리 수호투구','head',{def:41,hp:190},[],{s3iron:2,s3leaf:2},3600,'ch18'],
- ['s3_armor','torso_armour_plate','독뿌리 수호갑옷','armor',{def:81,hp:590},[],{s3iron:4,s3cry:1},5000,'ch18'],
- ['s3_legs','legs_armour','독뿌리 수호하의','legs',{def:34,hp:170},[],{s3iron:3,s3cry:1},3400,'ch19'],
- ['s3_boots','feet_armour','독뿌리 수호장화','feet',{def:25,hp:125},[],{s3iron:2,s3blk:1},3200,'ch19'],
- ['s3_glove','arms_armour','독뿌리 수호장갑','arm',{def:23,hp:100},[],{s3iron:2,s3leaf:2},3200,'ch19'],
- ['s3_neck','neck_necklace_beaded_large','포자 정화 목걸이','neck',{atk:13,hp:190},[],{s3spore:1,s3cry:2},4000,'ch19'],
- ['s3_ring','facial_earrings_emerald','역병핵 반지','ring',{atk:14,def:18,hp:180},[],{s3core:1,s3cry:2},4000,'end']];
+const S3G=[['s3_sword','w_glowsword','정화대검','weapon',{atk:112},['warrior'],{s3iron:4,s3leaf:2},4200,'ch17'],
+ ['s3_dagger','w_dagger','독월 단검','weapon',{atk:103,crit:10},['rogue'],{s3iron:3,s3spore:1},4200,'ch17'],
+ ['s3_bow','w_bowD','늪사냥 활','weapon',{atk:107},['rogue'],{s3iron:2,s3leaf:4},4200,'ch17'],
+ ['s3_staff','w_crystal','정화수정 지팡이','weapon',{atk:111},['mage'],{s3cry:3,s3leaf:2},4200,'ch18'],
+ ['s3_helm','hat_helmet_close','독뿌리 수호투구','head',{def:48,hp:230},[],{s3iron:2,s3leaf:2},3600,'ch18'],
+ ['s3_armor','torso_armour_plate','독뿌리 수호갑옷','armor',{def:95,hp:700},[],{s3iron:4,s3cry:1},5000,'ch18'],
+ ['s3_legs','legs_armour','독뿌리 수호하의','legs',{def:40,hp:205},[],{s3iron:3,s3cry:1},3400,'ch19'],
+ ['s3_boots','feet_armour','독뿌리 수호장화','feet',{def:30,hp:150},[],{s3iron:2,s3blk:1},3200,'ch19'],
+ ['s3_glove','arms_armour','독뿌리 수호장갑','arm',{def:27,hp:125},[],{s3iron:2,s3leaf:2},3200,'ch19'],
+ ['s3_neck','neck_necklace_beaded_large','포자 정화 목걸이','neck',{atk:15,hp:220},[],{s3spore:1,s3cry:2},4000,'ch19'],
+ ['s3_ring','facial_earrings_emerald','역병핵 반지','ring',{atk:16,def:21,hp:210},[],{s3core:1,s3cry:2},4000,'end']];
 for(const [k,src,n,s,st,cls] of S3G){const b=GEAR[src];if(!b||GEAR[k])continue;GEAR[k]=Object.assign({},b,{n,s,t:5,src,tc:S3TC,cls,d1:1,def:0,atk:0,hp:0},st);if(s==='ring'||s==='neck')GEAR[k].z=[];}
 RANGED.s3_bow='arrow';RANGED.s3_staff='magic';CW.warrior.push('s3_sword');CW.rogue.push('s3_dagger','s3_bow');CW.mage.push('s3_staff');
 // 세트: 방어구 5부위 + 포자 정화 목걸이 = 6부위 (반지는 세트 밖)
-// 2세트: 독 지속시간 -20% · 4세트: 최대 체력 +7% · 방어 +7% · 6세트: 해독 직후 6초 동안 공격 +12%
+// 2세트: 독 지속시간 -20% · 최대 체력 +4% / 4세트: 최대 체력 +7% · 방어 +7% / 6세트: 공격 +8% · 해독 직후 6초 동안 공격 +12%
 SET104.push({id:'s3',n:'독뿌리 정화 세트',g:[['s3_helm'],['s3_armor'],['s3_legs'],['s3_boots'],['s3_glove'],['s3_neck']],
- b:[[2,{psn3:20},'독 지속시간 -20%'],[4,{hp:7,def:7},'최대 체력 +7% · 방어 +7%'],[6,{cure3:12},'해독 직후 6초 동안 공격 +12%']]});
+ b:[[2,{psn3:20,hp:4},'독 지속시간 -20% · 최대 체력 +4%'],[4,{hp:7,def:7},'최대 체력 +7% · 방어 +7%'],[6,{atk:8,cure3:12},'공격 +8% · 해독 직후 6초 동안 공격 +12%']]});
 // 목걸이 기본 독 저항 15% + 세트 독 저항 · 해독 직후 공격 (기존 능력치 계산 뒤에 더해요)
 {const eqB=c=>{const L=[];if(!c||!c.eq)return L;for(const s in c.eq){const k=c.eq[s],r=(typeof INST81!=='undefined'&&INST81[k])||(c.inv&&c.inv[k]);L.push(r&&r.b?r.b:k);}return L;};
  const _so=statsOf;statsOf=function(c){const s=_so.apply(this,arguments);try{if(!s||!c)return s;const sf=setFx104(c);let p=(sf.psn3|0);if(eqB(c).includes('s3_neck'))p+=15;if(p)s.psn=(s.psn||0)+p;

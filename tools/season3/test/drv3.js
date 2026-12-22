@@ -27,7 +27,7 @@ const potN=()=>Object.keys(POT).filter(x=>POT[x].h&&P.pot&&P.pot[x]>0).reduce((a
 function bot3(F){const mx=stats().hp;F.minHp=Math.min(F.minHp,P.hp/mx);
  if(hero.st==='dead'){joy.x=joy.y=0;if(!F.wasDead){F.wasDead=1;F.dead++;lg('  (쓰러짐 '+F.dead+'번째 · '+((performance.now()-F.t)/1000|0)+'초)'+(window.DRVSHOT&&F.dead===1?' SHOT':''));}
   const b=[...document.querySelectorAll('#dead86 button')].find(b=>b.dataset.a==='town');if(b)b.click();return 0;}
- if(F.wasDead){F.wasDead=0;F.back=performance.now();lg('  (다시 일어남 @'+RGN.cur+' '+ht3()+')');}
+ if(F.wasDead){F.wasDead=0;F.back=performance.now();let buy=0;if(potN()<20&&POT.pot_s&&T.R3x(RGN.cur)){buy=Math.min(20-potN(),Math.floor(P.gold/POT.pot_s.p));P.gold-=buy*POT.pot_s.p;P.pot.pot_s=(P.pot.pot_s|0)+buy;}lg('  (다시 일어남 @'+RGN.cur+' '+ht3()+(buy?' · 야영지에서 빨간 물약 '+buy+'개 삼':'')+')');}
  if(P.hp<mx*.4&&potN()>0&&(!F.pT||performance.now()-F.pT>1200)){F.pT=performance.now();const n0=potN();drinkPot();if(potN()<n0)F.pot++;}
  if(PSN&&(P.pot.pot_cure|0)>0&&(!F.cT||performance.now()-F.cT>1500)){F.cT=performance.now();drinkEtc('pot_cure');F.cure++;}
  const dg=S2.tg.filter(e=>inTg(e,hero.x,hero.y));
