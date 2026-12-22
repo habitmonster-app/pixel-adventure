@@ -1,6 +1,13 @@
 // 페이지 안에서 도는 시즌 3 자동 플레이 (흐름 시험용: 체력은 계속 채우고, 보스 체력 깎기는 기록에 남김)
 window.DRVLOG=[];window.DRV={god:1,walk:1,t0:0,last:'',stuck:0,done:0};
 (function(){const lg=s=>{DRVLOG.push(s);};const D=window.DRV,T=window.SS3T;{const _hd=heroDamage;heroDamage=function(d){D.hits=(D.hits||0)+1;D.maxHit=Math.max(D.maxHit||0,d|0);if(!D.god)return _hd(d);};}
+// 걸어서 갈 수 있는지: 지금 서 있는 곳(방금 일을 끝낸 자리)까지 이 지역 야영지에서 길이 이어지는지 칸 단위로 확인
+function reach3(){try{if(!window.DRVREACH)return '';const r=T.R3x(RGN.cur);if(!r||!r.camp)return '';const ok=(x,y)=>!blocked(hero,x*TS+TS/2,y*TS+TS/2);
+ const near=(x,y)=>{for(let d=0;d<4;d++)for(let a=-d;a<=d;a++)for(let b=-d;b<=d;b++)if(ok(x+a,y+b))return [x+a,y+b];return null;};
+ const s=near(r.camp[0],r.camp[1]+2),g=near(Math.floor(hero.x/TS),Math.floor(hero.y/TS));if(!s||!g)return ' !!길확인 실패';
+ const seen=new Set([s[0]+','+s[1]]),Q=[s];let n=0;while(Q.length&&n++<40000){const [x,y]=Q.shift();if(x===g[0]&&y===g[1])return ' 길OK';
+  for(const [a,b] of [[1,0],[-1,0],[0,1],[0,-1]]){const k=(x+a)+','+(y+b);if(seen.has(k)||x+a<r.x0||x+a>=r.x0+r.w||y+b<0||y+b>62||!ok(x+a,y+b))continue;seen.add(k);Q.push([x+a,y+b]);}}
+ return ' !!길 없음('+g+')';}catch(e){return ' !!길확인 오류 '+e.message;}}
 const NPCF={ria16:['k3ria0','무슨 일'],maren16:['k3maren','이야기하기'],harin17:['k3harin','이야기하기'],urban19:['k3urban','이야기하기'],kai20:['k3kai','이야기하기'],ria20:['k3ria','이야기하기'],lum20:['k3lum','이야기하기'],ner20:['k3ner','이야기하기']};
 const fac=()=>$('facM').style.display==='flex';
 const clickFac=txt=>{const bs=[...document.querySelectorAll('#fmB .fm-bt button')];const b=bs.find(b=>b.textContent.includes(txt));if(b){b.click();return 1;}lg('!! 버튼 없음 "'+txt+'" 있는 것: '+bs.map(b=>b.textContent).join(' | '));return 0;};
@@ -11,7 +18,7 @@ D.step=function(){try{
  if(talk){nextLine();return;}
  if(RGN.busy||gath)return;
  const q=qCur();if(!q||!(q.ch>=16)){if(fac()){lg('  메뉴: '+$('fmT').textContent);clickFac('계속 탐험');}if(!D.done){D.done=1;lg('== 맞은 횟수 '+D.hits+' 가장 큰 공격 '+D.maxHit);lg('== 퀘스트 끝 i='+P.q.i+' lv='+P.lv+' s3='+JSON.stringify(P.s3)+' ch20='+P.ch20);}return;}
- const key=q.id+':'+P.q.st+':'+q.goal.g3.filter(T.f3flag).length;if(key!==D.last){D.last=key;D.t0=performance.now();lg(key+' @'+RGN.cur+' lv'+P.lv+' exp'+P.exp+(window.DRVSHOT?' SHOT':''));}
+ const key=q.id+':'+P.q.st+':'+q.goal.g3.filter(T.f3flag).length;if(key!==D.last){D.last=key;D.t0=performance.now();lg(key+' @'+RGN.cur+' lv'+P.lv+' exp'+P.exp+reach3()+(window.DRVSHOT?' SHOT':''));}
  if(performance.now()-D.t0>90000){lg('!! 멈춤 '+key+' cur='+RGN.cur+' hero='+(hero.x/TS).toFixed(1)+','+(hero.y/TS).toFixed(1)+' fac='+fac()+' wave='+!!S2.wave+' bs='+(T.G3.bs&&T.G3.bs.id)+' goal='+goalTxt(q,0));D.t0=performance.now();D.stuck++;if(D.stuck>2){D.done=1;}}
  if(P.q.st!=='go'){if(fac())closeFac();return;}
  const k=q.goal.g3.find(k=>!T.f3flag(k));if(!k)return;
