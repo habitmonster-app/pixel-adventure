@@ -6,7 +6,7 @@
    - 서버가 바쁘거나 인터넷이 없으면 다음에 다시 보내요. 게임은 기다리지 않아요. */
 (function(){
  const URL='https://bongin-arena.kimdeyer001.workers.dev/ev';
- const VER='1.1.11';               // 앱 버전 — 버전 올릴 때 tools/arena142 의 APPV 와 같이 바꿔요
+ const VER='1.1.12';               // 앱 버전 — 버전 올릴 때 tools/arena142 의 APPV 와 같이 바꿔요
  // 개인정보처리방침 시행일(2026-12-24 0시, 한국 시간) 전에는 아무것도 모으지 않아요
  const START=Date.UTC(2026,11,23,15,0,0);
  const QK='pxstat145q',SK='pxstat145',QMAX=600,SEND_MAX=150,EVERY=10*60000;

@@ -25,6 +25,10 @@ EXTRA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extra.json')
 if os.path.exists(EXTRA):
     for k, v in json.load(open(EXTRA, encoding='utf8')).items():
         if L in v: D[k] = v[L]
+# 나중에 더한 정규식 틀 (tools/i18n/extra_t.json: [[한국어 정규식, {언어: 번역}]]) — 기존 틀보다 먼저 봄
+EXTRA_T = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'extra_t.json')
+if os.path.exists(EXTRA_T):
+    T = [[rx, v[L]] for rx, v in json.load(open(EXTRA_T, encoding='utf8')) if L in v] + T
 # 조각 번역에 쓰는 단위 (장=챕터, 칸, 골드, 초, 분, 시간, 일)
 UNITS = {
  'ja': dict(ch='$1章', slots='$1枠', gold='$1ゴールド', s='$1秒', min='$1分', h='$1時間', days='$1日'),
