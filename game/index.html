@@ -10935,6 +10935,12 @@ for(const [k,src,n,s,st,cls] of S2G){const b=GEAR[src];if(!b||GEAR[k])continue;G
 RANGED.s2_bow='arrow';RANGED.s2_staff='magic';CW.warrior.push('s2_sword');CW.rogue.push('s2_dagger','s2_bow');CW.mage.push('s2_staff');
 SET104.push({id:'s2',n:'빙월 세트',g:[['s2_sword','s2_dagger','s2_bow','s2_staff'],['s2_helm'],['s2_armor'],['s2_legs'],['s2_boots'],['s2_glove']],
  b:[[2,{hp:6},'최대 체력 +6%'],[4,{def:7},'방어 +7%'],[6,{atk:9,crit:5},'공격 +9% · 치명타 +5%']]});
+// 빙월 장비 고침(2026-12-26): 빙월·빙철 장비(s2_)도 장 제작 세트로 쳐요. 전에는 세트 목록에 없어서 'Lv26 일반 장비' 식으로 다시 계산돼
+// 목록 글(빙철 장검 공격 86)보다 훨씬 약했고(실제 45), 랜덤 옵션도 21~30 구간으로 붙었어요. 아이템 레벨 55 = 시즌 2 마지막 장.
+// 이미 가진 빙월 장비는 게임을 켤 때 fix106이 레벨을 55로 맞추고, 옵션 값은 새 구간 안으로 올려요(줄 수·종류·품질·강화는 그대로).
+SETLV81.s2=55;
+{const _so=setOf81;setOf81=function(b){return /^s2_/.test(b||'')?'s2':_so.apply(this,arguments);};}
+for(const k in VIEW81)if(/^s2_/.test(k))delete VIEW81[k];
 // 두 번째 봉인구: 가방 재료가 아니라 이야기 물건 (만들면 P.f2.core15 만 기록)
 Object.assign(POT,{s2seal:{n:'두 번째 봉인구',spec:'s2seal',p:0,c:'#a0e0ff',craft:1,ico:'🔷'}});
 const R2SEAL={s2herb:3,s2ore:2,s2aur:2},R2SEALG=150;
