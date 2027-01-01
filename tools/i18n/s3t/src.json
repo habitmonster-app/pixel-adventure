@@ -1,0 +1,167 @@
+[
+{
+"id": "T301",
+"ko": "새 메인 퀘스트: (.+)",
+"en": "New main quest: $1"
+},
+{
+"id": "T302",
+"ko": "메인 퀘스트 완료! (.+?)에게 돌아가요",
+"en": "Main quest complete! Return to $1"
+},
+{
+"id": "T303",
+"ko": "(.+) \\(메인 퀘스트: (.+)\\)",
+"en": "$1 (Main quest: $2)"
+},
+{
+"id": "T304",
+"ko": "(.+)\\(으\\)로 걸어가요\\. 움직이면 멈춰요\\.",
+"en": "Walking to $1. Move to stop."
+},
+{
+"id": "T305",
+"ko": "자동 이동 중 · (.+)",
+"en": "Auto-moving · $1"
+},
+{
+"id": "T306",
+"ko": "(.+)에 도착했어요",
+"en": "Arrived at $1"
+},
+{
+"id": "T307",
+"ko": "기둥은 순서대로 켜야 해요\\. (.+) 기둥부터!",
+"en": "The pillars must be lit in order. $1 pillar first!"
+},
+{
+"id": "T308",
+"ko": "(.+) 둘레 마물 (\\d+)마리를 먼저 쓰러뜨려요",
+"en": "Defeat the $2 monsters around the $1 first"
+},
+{
+"id": "T309",
+"ko": "왕성 남동쪽 수로문 \\((.+) 쪽\\)",
+"en": "Castle southeast water gate (toward $1)"
+},
+{
+"id": "T310",
+"ko": "수문을 닫았어요 \\((\\d+)/3\\)",
+"en": "Sluice gate closed ($1/3)"
+},
+{
+"id": "T311",
+"ko": "배양관 전원을 내렸어요 \\((\\d+)/3\\)",
+"en": "Culture tank power cut ($1/3)"
+},
+{
+"id": "T312",
+"ko": "계약 석판을 살펴봤어요 \\((\\d+)/3\\)",
+"en": "Covenant tablet examined ($1/3)"
+},
+{
+"id": "T313",
+"ko": "봉인석을 다시 켰어요 \\((\\d+)/3\\)",
+"en": "Seal stone relit ($1/3)"
+},
+{
+"id": "T314",
+"ko": "연구 기록을 읽었어요 \\((\\d+)/4\\)",
+"en": "Research record read ($1/4)"
+},
+{
+"id": "T315",
+"ko": "정화 기둥이 깨어났어요 \\((\\d+)/3\\) · 수호자의 제단 문이 열렸어요",
+"en": "Purification pillar awakened ($1/3) · The Guardian's Altar door is open"
+},
+{
+"id": "T316",
+"ko": "정화 기둥이 깨어났어요 \\((\\d+)/3\\) · 둘레는 독안개가 닿지 않아요",
+"en": "Purification pillar awakened ($1/3) · The poison fog can't reach the area around it"
+},
+{
+"id": "T317",
+"ko": "정화 봉인석을 되살렸어요 \\((\\d+)/3\\) · 둘레는 안전지대",
+"en": "Purifying seal stone restored ($1/3) · The area around it is safe"
+},
+{
+"id": "T318",
+"ko": "파손 핵에서 흑수정 잔재 1개를 회수했어요 \\((\\d+)/2\\) · 융합실 문이 열렸어요",
+"en": "Recovered 1 Black Crystal Residue from a broken core ($1/2) · The Fusion Chamber door is open"
+},
+{
+"id": "T319",
+"ko": "파손 핵에서 흑수정 잔재 1개를 회수했어요 \\((\\d+)/2\\)",
+"en": "Recovered 1 Black Crystal Residue from a broken core ($1/2)"
+},
+{
+"id": "T320",
+"ko": "포자주머니를 터뜨렸어요 \\((\\d+)/6\\)",
+"en": "Spore sac burst ($1/6)"
+},
+{
+"id": "T321",
+"ko": "해독제를 샀어요 \\(가진 것 (\\d+)개\\)",
+"en": "Bought an antidote (you have $1)"
+},
+{
+"id": "T322",
+"ko": "흑수정 배양기를 부쉈어요 \\((\\d+)/4\\)",
+"en": "Black crystal incubator smashed ($1/4)"
+},
+{
+"id": "T323",
+"ko": "(.+)을\\(를\\) 구했어요 \\((\\d+)/3\\)",
+"en": "Rescued $1 ($2/3)"
+},
+{
+"id": "T324",
+"ko": "(.+)에 정화의 불이 붙었어요 \\((\\d+)/(\\d+)\\) · 둘레는 독안개가 닿지 않는 안전지대예요",
+"en": "$1 is lit ($2/$3) · The area around it is a safe zone the poison fog can't reach"
+},
+{
+"id": "T325",
+"ko": "(\\d+)장 · (.+)",
+"en": "Ch.$1 · $2"
+},
+{
+"id": "T326",
+"ko": "(\\d+)장 '(.+)'을 끝냈어요!",
+"en": "Finished Ch.$1 '$2'!"
+},
+{
+"id": "T327",
+"ko": "지금은 '(.+)'이다\\. 퀘스트 창의 '목적지로 가기'를 누르면 길을 알려 주지\\.",
+"en": "Right now it's '$1'. Press 'Go to destination' in the quest window and I'll show you the way."
+},
+{
+"id": "T328",
+"ko": "봉인 재료 (.+)",
+"en": "Seal materials $1"
+},
+{
+"id": "T331",
+"ko": "(.+) (\\d+)개를 채집했어요 \\(가진 것 (\\d+)\\)",
+"en": "Gathered $2 $1 (have $3)"
+},
+{
+"id": "T332",
+"ko": "⚡ 마지막 야영지로 돌아가기 · (.+) \\((\\d+)골드\\)",
+"en": "⚡ Return to last camp · $1 ($2 gold)"
+},
+{
+"id": "T333",
+"ko": "✨ (.+) 야영지로 순간이동 \\(-(\\d+) 골드\\)",
+"en": "✨ Teleported to the $1 camp (-$2 gold)"
+},
+{
+"id": "T334",
+"ko": "(.+) 사기 \\((\\d+)골드\\)",
+"en": "Buy $1 ($2 gold)"
+},
+{
+"id": "T335",
+"ko": "(.+)을\\(를\\) 샀어요 \\(가진 것 (\\d+)개\\)",
+"en": "Bought $1 (you have $2)"
+}
+]

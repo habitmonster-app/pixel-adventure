@@ -1,0 +1,1367 @@
+[
+{
+"id": "D30274",
+"ko": "왕실 인장문을 열 수 있어요",
+"en": "You can open the Royal Seal Door"
+},
+{
+"id": "D30275",
+"ko": "연구 기록 1",
+"en": "Research Record 1"
+},
+{
+"id": "D30276",
+"ko": "연구 기록 2",
+"en": "Research Record 2"
+},
+{
+"id": "D30277",
+"ko": "연구 기록 3",
+"en": "Research Record 3"
+},
+{
+"id": "D30278",
+"ko": "연구 기록 4",
+"en": "Research Record 4"
+},
+{
+"id": "D30279",
+"ko": "기록 1",
+"en": "Record 1"
+},
+{
+"id": "D30280",
+"ko": "기록 2",
+"en": "Record 2"
+},
+{
+"id": "D30281",
+"ko": "기록 3",
+"en": "Record 3"
+},
+{
+"id": "D30282",
+"ko": "기록 4",
+"en": "Record 4"
+},
+{
+"id": "D30283",
+"ko": "연구 기록 읽기",
+"en": "Read the research record"
+},
+{
+"id": "D30284",
+"ko": "전원 스위치 1",
+"en": "Power Switch 1"
+},
+{
+"id": "D30285",
+"ko": "전원 스위치 2",
+"en": "Power Switch 2"
+},
+{
+"id": "D30286",
+"ko": "전원 스위치 3",
+"en": "Power Switch 3"
+},
+{
+"id": "D30287",
+"ko": "스위치 1",
+"en": "Switch 1"
+},
+{
+"id": "D30288",
+"ko": "스위치 2",
+"en": "Switch 2"
+},
+{
+"id": "D30289",
+"ko": "스위치 3",
+"en": "Switch 3"
+},
+{
+"id": "D30290",
+"ko": "전원 스위치 내리기",
+"en": "Pull down the power switch"
+},
+{
+"id": "D30291",
+"ko": "배양관",
+"en": "Culture Tank"
+},
+{
+"id": "D30292",
+"ko": "배양관 1",
+"en": "Culture Tank 1"
+},
+{
+"id": "D30293",
+"ko": "배양관 2",
+"en": "Culture Tank 2"
+},
+{
+"id": "D30294",
+"ko": "배양관 3",
+"en": "Culture Tank 3"
+},
+{
+"id": "D30295",
+"ko": "피험자 구조하기",
+"en": "Rescue the test subject"
+},
+{
+"id": "D30296",
+"ko": "흑수정 배양기 1",
+"en": "Black Crystal Incubator 1"
+},
+{
+"id": "D30297",
+"ko": "흑수정 배양기 2",
+"en": "Black Crystal Incubator 2"
+},
+{
+"id": "D30298",
+"ko": "흑수정 배양기 3",
+"en": "Black Crystal Incubator 3"
+},
+{
+"id": "D30299",
+"ko": "흑수정 배양기 4",
+"en": "Black Crystal Incubator 4"
+},
+{
+"id": "D30300",
+"ko": "배양기 1",
+"en": "Incubator 1"
+},
+{
+"id": "D30301",
+"ko": "배양기 2",
+"en": "Incubator 2"
+},
+{
+"id": "D30302",
+"ko": "배양기 3",
+"en": "Incubator 3"
+},
+{
+"id": "D30303",
+"ko": "배양기 4",
+"en": "Incubator 4"
+},
+{
+"id": "D30304",
+"ko": "흑수정 배양기 부수기",
+"en": "Smash the Black Crystal Incubator"
+},
+{
+"id": "D30305",
+"ko": "파손 핵 1",
+"en": "Broken Core 1"
+},
+{
+"id": "D30306",
+"ko": "파손 핵 2",
+"en": "Broken Core 2"
+},
+{
+"id": "D30307",
+"ko": "파손 핵 조사 · 잔재 회수",
+"en": "Examine the broken core · recover residue"
+},
+{
+"id": "D30308",
+"ko": "정화 봉인석 1",
+"en": "Purifying Seal Stone 1"
+},
+{
+"id": "D30309",
+"ko": "정화 봉인석 2",
+"en": "Purifying Seal Stone 2"
+},
+{
+"id": "D30310",
+"ko": "정화 봉인석 3",
+"en": "Purifying Seal Stone 3"
+},
+{
+"id": "D30311",
+"ko": "정화 봉인석 되살리기",
+"en": "Restore the Purifying Seal Stone"
+},
+{
+"id": "D30312",
+"ko": "봉인석 다시 켜기",
+"en": "Relight the Seal Stone"
+},
+{
+"id": "D30313",
+"ko": "세 번째 봉인구 꽂기",
+"en": "Plant the Third Seal Orb"
+},
+{
+"id": "D30314",
+"ko": "가운데 제단에서 '세 번째 봉인구 꽂기'를 해요",
+"en": "Choose 'Plant the Third Seal Orb' at the Central Altar"
+},
+{
+"id": "D30315",
+"ko": "모르가의 말에 답하기",
+"en": "Answer Morga"
+},
+{
+"id": "D30316",
+"ko": "봉인의 기억 (모르가 회고전)",
+"en": "Memory of the Seal (Morga rematch)"
+},
+{
+"id": "D30317",
+"ko": "독안개 속",
+"en": "In the poison fog"
+},
+{
+"id": "D30318",
+"ko": "독안개 속 (정화잎 습지)",
+"en": "In the poison fog (Purifying Leaf Wetland)"
+},
+{
+"id": "D30319",
+"ko": "독에 걸려 보기",
+"en": "Get poisoned once"
+},
+{
+"id": "D30320",
+"ko": "해독제를 써 봐",
+"en": "Use an antidote"
+},
+{
+"id": "D30321",
+"ko": "해독제 마시기",
+"en": "Drink an antidote"
+},
+{
+"id": "D30322",
+"ko": "해독제 사기 (200골드)",
+"en": "Buy an antidote (200 gold)"
+},
+{
+"id": "D30323",
+"ko": "봉인 재료 보급 받기",
+"en": "Receive seal material supplies"
+},
+{
+"id": "D30324",
+"ko": "무슨 일인지 듣기",
+"en": "Hear what happened"
+},
+{
+"id": "D30325",
+"ko": "리아에게 이야기 듣기",
+"en": "Listen to Ria"
+},
+{
+"id": "D30326",
+"ko": "기록 이야기 듣기",
+"en": "Hear about the records"
+},
+{
+"id": "D30327",
+"ko": "(명령서)",
+"en": "(Order)"
+},
+{
+"id": "D30328",
+"ko": "(실험 일지 1)",
+"en": "(Experiment Log 1)"
+},
+{
+"id": "D30329",
+"ko": "(실험 일지 2)",
+"en": "(Experiment Log 2)"
+},
+{
+"id": "D30330",
+"ko": "(마지막 일지)",
+"en": "(Final Log)"
+},
+{
+"id": "D30331",
+"ko": "다음에",
+"en": "Later"
+},
+{
+"id": "D30332",
+"ko": "잠김 · 15장(두 번째 마계문)을 끝내면 열려요",
+"en": "Locked · opens after Ch.15 (The Second Demon Gate)"
+},
+{
+"id": "D30333",
+"ko": "장 보스를 쓰러뜨리면 열려요",
+"en": " boss must be defeated to open"
+},
+{
+"id": "D30334",
+"ko": "야영지 모닥불 곁에서 다시 일어났어요 · 켠 장치와 구한 사람들은 그대로예요",
+"en": "You got back up by the campfire · devices you lit and people you rescued stay that way"
+},
+{
+"id": "D30335",
+"ko": "새 퀘스트: ",
+"en": "New quest: "
+},
+{
+"id": "D30336",
+"ko": "시즌 3가 열려 최고 레벨이 60으로 늘었어요!",
+"en": "Season 3 is open: the max level is now 60!"
+},
+{
+"id": "D30337",
+"ko": " · 안전",
+"en": " · Safe"
+},
+{
+"id": "D30338",
+"ko": " · 독안개",
+"en": " · Poison fog"
+},
+{
+"id": "D30339",
+"ko": "해독제 3개를 만들었어요!",
+"en": "Made 3 Antidotes!"
+},
+{
+"id": "D30340",
+"ko": "해독제를 마셨어요!",
+"en": "You drank an antidote!"
+},
+{
+"id": "D30341",
+"ko": "독에 걸렸어요! 이제 해독제를 마셔 봐요",
+"en": "You're poisoned! Now try drinking an antidote"
+},
+{
+"id": "D30342",
+"ko": "(해독제 3개를 받았어요)",
+"en": "(Received 3 Antidotes)"
+},
+{
+"id": "D30343",
+"ko": "(해독제 5개를 받았어요)",
+"en": "(Received 5 Antidotes)"
+},
+{
+"id": "D30344",
+"ko": "세 번째 봉인구를 만들었어요!",
+"en": "You made the Third Seal Orb!"
+},
+{
+"id": "D30345",
+"ko": "세 번째 봉인구가 없어요. 야영지 조립대에서 만들어요",
+"en": "You don't have the Third Seal Orb. Make it at the camp's assembly bench"
+},
+{
+"id": "D30346",
+"ko": "모자란 봉인 재료를 받았어요",
+"en": "Received the missing seal materials"
+},
+{
+"id": "D30347",
+"ko": "먼저 남문 앞 리아를 만나요",
+"en": "First meet Ria at the South Gate"
+},
+{
+"id": "D30348",
+"ko": "먼저 야영지의 우르반과 이야기해요",
+"en": "First talk to Urban at the camp"
+},
+{
+"id": "D30349",
+"ko": "이 배양관 전원이 아직 켜져 있어요. 위쪽 전원 스위치를 먼저 내려요",
+"en": "This culture tank is still powered. Pull down the power switch above it first"
+},
+{
+"id": "D30350",
+"ko": "왕실 인장이 새겨진 문이 닫혀 있어요. 벨드락을 먼저 잠재워요",
+"en": "The door carved with the royal seal is shut. Put Beldrak to rest first"
+},
+{
+"id": "D30351",
+"ko": "왕실 인장문이 열렸어요! 공기 정화 필터가 다시 돌아가요 (필터 둘레는 안전지대)",
+"en": "The Royal Seal Door opened! The air filters are running again (the area around a filter is safe)"
+},
+{
+"id": "D30352",
+"ko": "독버섯 숲으로 가는 길은 맹독 늪지기 크라그가 막고 있어요",
+"en": "Krag the Venom Bogwarden blocks the way to the Toadstool Forest"
+},
+{
+"id": "D30353",
+"ko": "성소로 가는 길은 포자 덩굴에 막혀 있어요. 포자여왕 미셀라를 먼저 쓰러뜨려요",
+"en": "Spore vines block the way to the Sanctum. Defeat Mycella the Spore Queen first"
+},
+{
+"id": "D30354",
+"ko": "융합실 너머 통로는 바르곤이 막고 있어요",
+"en": "Vargon blocks the passage beyond the Fusion Chamber"
+},
+{
+"id": "D30355",
+"ko": "맹독 늪지기 크라그를 쓰러뜨렸어요! 흑수늪의 독안개가 걷혀요",
+"en": "You defeated Krag the Venom Bogwarden! The poison fog over Blackwater Marsh lifts"
+},
+{
+"id": "D30356",
+"ko": "포자여왕 미셀라가 시들었어요! 숲의 포자 흐름이 멈췄어요",
+"en": "Mycella the Spore Queen has withered! The forest's spore flow has stopped"
+},
+{
+"id": "D30357",
+"ko": "부패 수호상 벨드락이 잠들었어요! 정화수가 다시 흘러요",
+"en": "Beldrak the Rotted Guardian sleeps! Purified water flows again"
+},
+{
+"id": "D30358",
+"ko": "흑수정 융합체 바르곤을 쓰러뜨렸어요! 세 번째 문으로 가는 통로가 열렸어요",
+"en": "You defeated Vargon the Black Crystal Amalgam! The passage to the third gate is open"
+},
+{
+"id": "D30359",
+"ko": "독뿌리 포식자 자르칸을 쓰러뜨렸어요 (5분 뒤 다시 나타나요)",
+"en": "You defeated Zarkan the Root Devourer (returns in 5 minutes)"
+},
+{
+"id": "D30360",
+"ko": "늪 깊은 곳에서 무언가 움직여요… 늪지기의 웅덩이로!",
+"en": "Something moves deep in the marsh… to the Bogwarden's Pool!"
+},
+{
+"id": "D30361",
+"ko": "모르가의 기억이 나타났어요",
+"en": "A memory of Morga has appeared"
+},
+{
+"id": "D30362",
+"ko": "봉인의 기억: 모르가를 다시 이겼어요! 3500골드 · 정화수정 2",
+"en": "Memory of the Seal: you beat Morga again! 3500 gold · Purifying Crystal 2"
+},
+{
+"id": "D30363",
+"ko": "첫 봉인 보상: 모르가의 역병핵 1 · 정화수정 3 · 8000골드 · 정화 작업대에 역병핵 반지가 열렸어요",
+"en": "First seal reward: Morga's Plague Core 1 · Purifying Crystal 3 · 8000 gold · the Plague Core Ring is unlocked at the Purifying Workbench"
+},
+{
+"id": "D30364",
+"ko": "역병 제단에서 봉인의 기억(모르가 회고전)과 결말 다시 보기를 할 수 있어요. 독버섯 숲 북서쪽 균사굴에 무언가 깨어났대요",
+"en": "At the Plague Altar you can fight the Memory of the Seal (Morga rematch) and rewatch the ending. They say something has woken in the mycelium cave in the northwest of the Toadstool Forest"
+},
+{
+"id": "D30365",
+"ko": "제단에 남은 기억 속에서 모르가와 네 단계를 다시 겨뤄요. 마계문은 열리지 않아요. (이기면 3500골드 · 정화수정 2 · 가끔 역병핵 · 10분에 한 번)",
+"en": "Fight all four phases of Morga again inside the memory left on the altar. The Demon Gate won't open. (Win: 3500 gold · Purifying Crystal 2 · sometimes a Plague Core · once every 10 minutes)"
+},
+{
+"id": "D30366",
+"ko": "세 번째 마계문은 닫힌 그대로예요. 어떻게 할까요? (캐릭터·장비·진행은 그대로예요)",
+"en": "The Third Demon Gate stays closed. What would you like to do? (Your character, gear and progress stay as they are)"
+},
+{
+"id": "D30367",
+"ko": "세 번째 마계문은 닫혀 있어요. 정화 봉인석 셋이 조용히 빛나요.",
+"en": "The Third Demon Gate is closed. The three Purifying Seal Stones glow quietly."
+},
+{
+"id": "D30368",
+"ko": "시즌 4 「붉은 대장간의 네 번째 문」 · 동쪽 화산 산맥",
+"en": "Season 4 \"The Fourth Gate of the Red Forge\" · Eastern Volcanic Range"
+},
+{
+"id": "D30369",
+"ko": "📜 시즌 3 「독뿌리의 세 번째 문」 완료",
+"en": "📜 Season 3 \"The Third Gate of Poison Roots\" complete"
+},
+{
+"id": "D30370",
+"ko": "역병 제단에서 회고전과 결말 다시 보기 · 왕성으로 돌아가 제작과 탐험을 이어갈 수 있어요",
+"en": "Rematch and rewatch the ending at the Plague Altar · or return to the castle to keep crafting and exploring"
+},
+{
+"id": "D30371",
+"ko": "20장 '세 번째 마계문' 끝",
+"en": "End of Ch.20 'The Third Demon Gate'"
+},
+{
+"id": "D30372",
+"ko": "20장 · 세 번째 마계문",
+"en": "Ch.20 · The Third Demon Gate"
+},
+{
+"id": "D30373",
+"ko": "시즌 3 「독뿌리의 세 번째 문」 완료",
+"en": "Season 3 \"The Third Gate of Poison Roots\" complete"
+},
+{
+"id": "D30374",
+"ko": "시즌 3 「독뿌리의 세 번째 문」 완료 · 세 번째 마계문은 닫힌 그대로예요. 역병 제단에서 모르가 회고전과 결말 다시 보기를 할 수 있어요. 다음 시즌 예고: 「붉은 대장간의 네 번째 문」",
+"en": "Season 3 \"The Third Gate of Poison Roots\" complete · The Third Demon Gate stays closed. At the Plague Altar you can rematch Morga and rewatch the ending. Next season: \"The Fourth Gate of the Red Forge\""
+},
+{
+"id": "D30375",
+"ko": "세 번째 마계문은 닫힌 그대로예요. 역병 제단에서 모르가 회고전과 결말 다시 보기를 할 수 있어요. 독버섯 숲 북서쪽 균사굴에는 숨은 정예가 나타나요. 정화 작업대에 역병핵 반지가 열렸어요. 다음 시즌 예고: 시즌 4 「붉은 대장간의 네 번째 문」",
+"en": "The Third Demon Gate stays closed. At the Plague Altar you can rematch Morga and rewatch the ending. A hidden elite appears in the mycelium cave in the northwest of the Toadstool Forest. The Plague Core Ring is unlocked at the Purifying Workbench. Next season: Season 4 \"The Fourth Gate of the Red Forge\""
+},
+{
+"id": "D30376",
+"ko": "(1구역 기록실의 연구 기록 4개를 읽어요)",
+"en": "(Read the 4 research records in the Zone 1 Records Room)"
+},
+{
+"id": "D30377",
+"ko": "(1단계: 독구슬·독안개·독뿌리 · 2단계: 포자체 소환과 포자폭발, 봉인석 밖 독안개가 짙어요 · 3단계: 보호막이 생기면 꺼진 봉인석 셋을 다시 켜요 · 4단계: 큰 공격은 바닥 표시를 보고 가장자리로)",
+"en": "(Phase 1: poison orbs, poison fog, poison roots · Phase 2: summoned sporelings and spore bursts, the fog is thick away from the seal stones · Phase 3: when the shield appears, relight the three dark seal stones · Phase 4: watch the ground markers for big attacks and move to the edge)"
+},
+{
+"id": "D30378",
+"ko": "(3구역 피험자 감옥: 전원 스위치 3개를 내리고, 배양관 둘레 마물을 쓰러뜨린 뒤 피험자 3명을 구해요)",
+"en": "(Zone 3 Subject Cells: pull down the 3 power switches, defeat the monsters around the culture tanks, then rescue the 3 test subjects)"
+},
+{
+"id": "D30379",
+"ko": "(4구역 흑수정 정제실의 배양기 4개를 부숴요 · 부수면 배양 촉수가 기어 나와요)",
+"en": "(Smash the 4 incubators in the Zone 4 Black Crystal Refinery · Culture Tentacles crawl out when you do)"
+},
+{
+"id": "D30380",
+"ko": "(가방에 네 재료를 모아요 · 모자라면 야영지의 리아에게 '봉인 재료 보급'을 받을 수 있어요)",
+"en": "(Gather the four materials in your bag · if you're short, Ria at the camp can give you 'seal material supplies')"
+},
+{
+"id": "D30381",
+"ko": "(거대한 흰 버섯 여왕이 갓을 펼쳐요. 땅 밑 균사가 꿈틀거려요)",
+"en": "(The giant white mushroom queen spreads her cap. The mycelium writhes underground)"
+},
+{
+"id": "D30382",
+"ko": "(검은 늪악어가 등의 독주머니를 부풀려요. 늪물이 끓어올라요!)",
+"en": "(The black marsh crocodile swells the poison sacs on its back. The marsh water boils!)"
+},
+{
+"id": "D30383",
+"ko": "(검은 뿌리 심장에서 역병 포자체가 솟아요. 봉인석 곁을 벗어나면 독안개가 짙어요!)",
+"en": "(Plague Sporelings rise from the black root heart. The fog is thick away from the seal stones!)"
+},
+{
+"id": "D30384",
+"ko": "(검은 뿌리에 감긴 석상이 몸을 일으켜요)",
+"en": "(The statue wrapped in black roots rises)"
+},
+{
+"id": "D30385",
+"ko": "(검은 수정이 박힌 거대한 몸이 배양액을 뚝뚝 흘리며 다가와요)",
+"en": "(A huge body studded with black crystal approaches, dripping culture fluid)"
+},
+{
+"id": "D30386",
+"ko": "(꼬리를 들면 휘두르기, 몸을 낮추면 돌진이에요. 초록 표시는 맞으면 강한 독!)",
+"en": "(Tail raised means a sweep, body lowered means a charge. Green markers mean strong poison!)"
+},
+{
+"id": "D30387",
+"ko": "(남쪽 수로의 독수로 뱀 6마리를 쓰러뜨리고 수문 3개를 닫아요)",
+"en": "(Defeat 6 Venom Channel Snakes in the South Channel and close the 3 sluice gates)"
+},
+{
+"id": "D30388",
+"ko": "(늪에서 독에 한 번 걸린 뒤, 화면 위 독 표시나 해독제를 눌러 해독제를 한 번 마셔요 · 야영지·켜진 화로 둘레는 독이 바로 풀리는 안전지대예요)",
+"en": "(Get poisoned once in the marsh, then tap the poison icon or an antidote to drink one · the camp and lit braziers are safe zones that cure poison right away)"
+},
+{
+"id": "D30389",
+"ko": "(독버섯 숲 동쪽 끝으로 나가 침수 정화성소로 가요)",
+"en": "(Leave through the east end of the Toadstool Forest to the Sunken Purification Sanctum)"
+},
+{
+"id": "D30390",
+"ko": "(동쪽 수호자 제단에서 부패 수호상 벨드락을 쓰러뜨려요 · 방패를 들면 공격을 멈춰요)",
+"en": "(Defeat Beldrak the Rotted Guardian at the eastern Guardian's Altar · stop attacking when it raises its shield)"
+},
+{
+"id": "D30391",
+"ko": "(동쪽 융합실에서 흑수정 융합체 바르곤을 쓰러뜨려요)",
+"en": "(Defeat Vargon the Black Crystal Amalgam in the eastern Fusion Chamber)"
+},
+{
+"id": "D30392",
+"ko": "(마지막 줄이 정으로 깊게 쪼아 지워져 있어요)",
+"en": "(The last line has been chiseled away)"
+},
+{
+"id": "D30393",
+"ko": "(멀리 동쪽 산맥 너머 하늘이 붉게 물들어요)",
+"en": "(Far to the east, the sky beyond the mountains turns red)"
+},
+{
+"id": "D30394",
+"ko": "(모르가가 지팡이를 떨어뜨리고 무릎을 꿇었어요)",
+"en": "(Morga dropped her staff and fell to her knees)"
+},
+{
+"id": "D30395",
+"ko": "(모르가가 흑수정 보호막을 둘렀어요. 정화 봉인석 세 개가 꺼졌어요. 봉인석을 다시 켜면 보호막이 깨져요!)",
+"en": "(Morga wrapped herself in a black crystal shield. The three Purifying Seal Stones went dark. Relight them to break the shield!)"
+},
+{
+"id": "D30396",
+"ko": "(모르가는 검은 포자 안개와 함께 사라졌어요)",
+"en": "(Morga vanished into a black spore mist)"
+},
+{
+"id": "D30397",
+"ko": "(모르가에게 답했어요. 이제 싸움뿐이에요)",
+"en": "(You answered Morga. Now there is only the fight)"
+},
+{
+"id": "D30398",
+"ko": "(부서진 배양기에서 흑수정 잔재 2개를 챙겼어요)",
+"en": "(You took 2 Black Crystal Residue from the broken incubator)"
+},
+{
+"id": "D30399",
+"ko": "(북동 석판실의 계약 석판 3개를 살펴봐요)",
+"en": "(Examine the 3 Covenant Tablets in the Northeast Tablet Room)"
+},
+{
+"id": "D30400",
+"ko": "(북서 수정맥에서 정화수정 4개를 캐요)",
+"en": "(Mine 4 Purifying Crystals in the Northwest Crystal Vein)"
+},
+{
+"id": "D30401",
+"ko": "(석판 왼쪽은 왕국 글자, 오른쪽은 마족 글자예요)",
+"en": "(The left side of the tablet is in the kingdom's script, the right in demon script)"
+},
+{
+"id": "D30402",
+"ko": "(성소 동쪽 끝으로 나가 폐쇄 왕실 연구소 앞 야영지로 가요)",
+"en": "(Leave through the east end of the Sanctum to the camp outside the Sealed Royal Laboratory)"
+},
+{
+"id": "D30403",
+"ko": "(성소 입구 계단을 살펴보고, 중앙 대전의 부패 사제 잔영 5마리를 쓰러뜨려요)",
+"en": "(Examine the Sanctum entrance stairs and defeat 5 Rotted Priest Shades in the Central Hall)"
+},
+{
+"id": "D30404",
+"ko": "(세 번째 마계문이 천천히 닫히고, 검은 뿌리가 회색으로 말라 부서져요)",
+"en": "(The Third Demon Gate slowly closes, and the black roots dry to gray and crumble)"
+},
+{
+"id": "D30405",
+"ko": "(세 번째 봉인구를 역병 제단 가운데에 꽂았어요)",
+"en": "(You planted the Third Seal Orb in the center of the Plague Altar)"
+},
+{
+"id": "D30406",
+"ko": "(숲 곳곳의 균사 고치 3곳 · 다가가면 지키는 마물이 나타나요)",
+"en": "(3 mycelium cocoons around the forest · guardian monsters appear when you approach)"
+},
+{
+"id": "D30407",
+"ko": "(숲 남동쪽 포자여왕의 둥지에서 미셀라를 쓰러뜨려요)",
+"en": "(Defeat Mycella at the Spore Queen's Nest in the southeast of the forest)"
+},
+{
+"id": "D30408",
+"ko": "(숲 북동쪽 늪철 광맥에서 늪철 4개를 캐요)",
+"en": "(Mine 4 Bog Iron at the Bog Iron Vein in the northeast of the forest)"
+},
+{
+"id": "D30409",
+"ko": "(야영지 봉인구 조립대(정화 작업대)에서 세 번째 봉인구를 만들어요: 정화수정 2 · 흑수정 잔재 2 · 늪철 2 · 독버섯 포자 1 · 200골드)",
+"en": "(Make the Third Seal Orb at the camp's Seal Orb Assembly Bench (Purifying Workbench): Purifying Crystal 2 · Black Crystal Residue 2 · Bog Iron 2 · Toadstool Spore 1 · 200 gold)"
+},
+{
+"id": "D30410",
+"ko": "(야영지에 숨어 있던 옛 연구원 우르반과 이야기하고, 왕실 인장문을 열어요)",
+"en": "(Talk to former researcher Urban, who was hiding at the camp, and open the Royal Seal Door)"
+},
+{
+"id": "D30411",
+"ko": "(역병 제단 둘레 정화 봉인석 3개를 되살리고, 역병 사냥개 6마리를 쓰러뜨려요)",
+"en": "(Restore the 3 Purifying Seal Stones around the Plague Altar and defeat 6 Plague Hounds)"
+},
+{
+"id": "D30412",
+"ko": "(역병 제단 한가운데로 가요. 모르가가 나타나면 그 말을 듣고 답을 골라요)",
+"en": "(Go to the center of the Plague Altar. When Morga appears, hear her out and choose your answer)"
+},
+{
+"id": "D30413",
+"ko": "(역병사도 모르가를 제압하고, 가운데 제단에 세 번째 봉인구를 꽂아요)",
+"en": "(Subdue Morga the Plague Apostle and plant the Third Seal Orb on the Central Altar)"
+},
+{
+"id": "D30414",
+"ko": "(연구소 동쪽 끝으로 나가 독뿌리 심장부의 마지막 남부 야영지로 가요)",
+"en": "(Leave through the east end of the Laboratory to the Last Southern Camp in the Poison Root Heart)"
+},
+{
+"id": "D30415",
+"ko": "(오래된 수로길과 정화잎 습지에서 독진흙 슬라임 5마리와 검은늪 모기 5마리를 쓰러뜨려요)",
+"en": "(Defeat 5 Toxic Mud Slimes and 5 Blackmire Mosquitoes on the Old Waterway and in the Purifying Leaf Wetland)"
+},
+{
+"id": "D30416",
+"ko": "(왕성 중앙 광장 남동쪽 수로문 앞에서 리아가 남쪽에서 올라온 이상한 냄새 이야기를 들고 기다려요 — 시즌 3 「독뿌리의 세 번째 문」)",
+"en": "(Ria waits at the southeast water gate of the Castle Central Plaza with news of a strange smell from the south — Season 3 \"The Third Gate of Poison Roots\")"
+},
+{
+"id": "D30417",
+"ko": "(왕성 중앙 광장 남동쪽 수로문 앞에서 왕실 기록관 리아가 기다리고 있어요)",
+"en": "(Royal Archivist Ria is waiting at the southeast water gate of the Castle Central Plaza)"
+},
+{
+"id": "D30418",
+"ko": "(정제실 가운데 파손 핵 2곳을 조사해 흑수정 잔재를 하나씩 회수해요)",
+"en": "(Examine the 2 broken cores in the middle of the Refinery and recover one Black Crystal Residue from each)"
+},
+{
+"id": "D30419",
+"ko": "(정화 문양 둘레로 두 종족의 이름이 번갈아 새겨져 있어요)",
+"en": "(Names of both races are carved in turn around the purification glyph)"
+},
+{
+"id": "D30420",
+"ko": "(정화잎 습지에서 정화잎 4개를 채집해요 · 퀘스트 숫자로 따로 세요)",
+"en": "(Gather 4 Purifying Leaves in the Purifying Leaf Wetland · counted separately for the quest)"
+},
+{
+"id": "D30421",
+"ko": "(중앙 대전 → 서쪽 수로 → 동쪽 수로 순서로 정화 기둥 3개를 작동해요 · 기둥이 깨어나면 마물이 몰려와요)",
+"en": "(Activate the 3 purification pillars in order: Central Hall → West Channel → East Channel · monsters swarm in when a pillar wakes)"
+},
+{
+"id": "D30422",
+"ko": "(초록 표시는 독, 붉은 표시는 큰 공격이에요. 멀리 피해요!)",
+"en": "(Green markers are poison, red markers are big attacks. Get away!)"
+},
+{
+"id": "D30423",
+"ko": "(카이렌·리아·루미아·네리아와 이야기해요)",
+"en": "(Talk to Kairen, Ria, Lumia and Neria)"
+},
+{
+"id": "D30424",
+"ko": "(콜록) 독안개 속에서 길을 잃었어요… 화로가 꺼지니 아무것도 안 보였어요.",
+"en": "(Cough) I got lost in the poison fog… once the braziers went out I couldn't see a thing."
+},
+{
+"id": "D30425",
+"ko": "(포자안개 오솔길에서 정화잎 5개를 채집해요)",
+"en": "(Gather 5 Purifying Leaves on the Spore Mist Trail)"
+},
+{
+"id": "D30426",
+"ko": "(포자주머니 골짜기의 포자주머니 6개를 터뜨리고, 포자버섯 6마리를 쓰러뜨려요)",
+"en": "(Burst the 6 spore sacs in Spore Sac Valley and defeat 6 Sporecaps)"
+},
+{
+"id": "D30427",
+"ko": "(하린과 이야기하고 숲 곳곳의 정화 횃불 3개를 켜요)",
+"en": "(Talk to Harin and light the 3 purifying torches around the forest)"
+},
+{
+"id": "D30428",
+"ko": "(흑수늪 남쪽 정화 화로 3개에 불을 붙이면 늪지기의 웅덩이에서 맹독 늪지기 크라그가 나타나요)",
+"en": "(Light the 3 purifying braziers in southern Blackwater Marsh and Krag the Venom Bogwarden appears at the Bogwarden's Pool)"
+},
+{
+"id": "D30429",
+"ko": "(흑수늪 동쪽 끝으로 나가 독버섯 숲 입구 약초꾼 쉼터의 하린을 만나요)",
+"en": "(Leave through the east end of Blackwater Marsh and meet Harin at the Herbalists' Shelter at the Toadstool Forest entrance)"
+},
+{
+"id": "D30430",
+"ko": "(흑수늪 안쪽 독덩굴에 묶인 정찰병 3명을 찾아요 · 다가가면 지키는 마물이 나타나요. 모두 쓰러뜨린 뒤 다시 구조해요)",
+"en": "(Find the 3 scouts bound by poison vines deep in Blackwater Marsh · guardian monsters appear when you approach. Defeat them all, then rescue again)"
+},
+{
+"id": "D30431",
+"ko": "\"누가 시작했든 더 많은 희생은 막아야 한다.\"",
+"en": "\"Whoever started it, we must stop more lives being lost.\""
+},
+{
+"id": "D30432",
+"ko": "\"왕실의 죄도 밝히겠다. 하지만 문은 닫는다.\"",
+"en": "\"I will expose the crown's sins too. But the gate gets closed.\""
+},
+{
+"id": "D30433",
+"ko": "'…그리고 왕실은 샘 아래의 검은…' (뒷부분은 일부러 지워져 있어요)",
+"en": "'…and the crown, beneath the spring, the black…' (the rest has been deliberately erased)"
+},
+{
+"id": "D30434",
+"ko": "'검은 수정 생체 반응 실험… 남부 제2시험구역.'",
+"en": "'Black crystal bio-reaction experiment… Southern Test Zone 2.'"
+},
+{
+"id": "D30435",
+"ko": "'검은 수정을 늪 생물에 넣자 독이 열 배로 강해졌다. 생체 반응 양호.'",
+"en": "'Implanting black crystal in marsh creatures made their poison ten times stronger. Bio-reaction good.'"
+},
+{
+"id": "D30436",
+"ko": "'수정이 마계 쪽 뿌리와 이어졌다. 멈춰야 한다. 그러나 명령은… 계속하라는 것이다.'",
+"en": "'The crystal has linked to roots on the demon side. We must stop. But the order is… to continue.'"
+},
+{
+"id": "D30437",
+"ko": "'실험을 계속하라. 결과는 왕실 기록에 남기지 말 것.' (왕실 인장이 찍혀 있어요)",
+"en": "'Continue the experiment. Do not record the results in the royal archives.' (It bears the royal seal)"
+},
+{
+"id": "D30438",
+"ko": "'이 물은 두 세계가 함께 맑힌다. 남쪽의 문이 다시 숨 쉬지 않도록.'",
+"en": "'Two worlds purify this water together, so that the southern gate never breathes again.'"
+},
+{
+"id": "D30439",
+"ko": "'정화의 샘은 누구의 것도 아니다. 독을 심는 자는 두 세계의 적이다.'",
+"en": "'The spring of purification belongs to no one. Whoever plants poison is the enemy of both worlds.'"
+},
+{
+"id": "D30440",
+"ko": "'피험자 공급이 늦다. 남부 마을에서 더 데려올 것. — 책임 연구관 카르벤'",
+"en": "'Subject supply is behind. Bring more from the southern villages. — Chief Researcher Karben'"
+},
+{
+"id": "D30441",
+"ko": "…그래도 기록은 남겨야 하오. 인장문은 내가 여는 법을 알려 주지.",
+"en": "…Even so, the records must be kept. I'll show you how to open the seal door."
+},
+{
+"id": "D30442",
+"ko": "…문을 깨운다. 너희가 닫기 전에!",
+"en": "…I wake the gate. Before you can close it!"
+},
+{
+"id": "D30443",
+"ko": "…불이에요. 네 번째 마계문이 깨어나고 있어요.",
+"en": "…It's fire. The Fourth Demon Gate is waking."
+},
+{
+"id": "D30444",
+"ko": "…살았다. 독덩굴이 목까지 감겨 올라왔어요. 마렌 대장님께 전해 주세요.",
+"en": "…I'm alive. The poison vines were up to my neck. Please tell Captain Maren."
+},
+{
+"id": "D30445",
+"ko": "…성소를… 지킨다… 누구도… 들이지 않는다…",
+"en": "…Guard… the sanctum… let… no one… in…"
+},
+{
+"id": "D30446",
+"ko": "…숲은 나의 것… 뿌리도, 숨도…",
+"en": "…The forest is mine… its roots, its breath…"
+},
+{
+"id": "D30447",
+"ko": "…여기가 어디죠? 기억이… 누군가 '실험 번호'로 저를 불렀어요.",
+"en": "…Where am I? My memory… someone called me by an 'experiment number'."
+},
+{
+"id": "D30448",
+"ko": "…왔구나. 두 개의 문을 닫은 인간.",
+"en": "…So you've come. The human who closed two gates."
+},
+{
+"id": "D30449",
+"ko": "…크라그 목에 쇠 꼬리표가 박혀 있다.",
+"en": "…There's an iron tag embedded in Krag's neck."
+},
+{
+"id": "D30450",
+"ko": "강한 일격",
+"en": "Heavy Blow"
+},
+{
+"id": "D30451",
+"ko": "검은 뿌리를 끊어 주면 성소가 완전히 깨어날 거예요.",
+"en": "Cut the black roots and the sanctum will fully awaken."
+},
+{
+"id": "D30452",
+"ko": "검은 수정의 독기가 밀려나고 있어요. 조금만 더 버텨요!",
+"en": "The black crystal's miasma is being pushed back. Hold on a little longer!"
+},
+{
+"id": "D30453",
+"ko": "계단 돌에 정화 문양이 새겨져 있어요. 아직 희미하게 빛나요.",
+"en": "A purification glyph is carved into the stair stone. It still glows faintly."
+},
+{
+"id": "D30454",
+"ko": "고마워요. 늪 안쪽에 커다란 악어가 있어요. 등이 초록빛으로 부풀어 있었어요!",
+"en": "Thank you. There's a huge crocodile deep in the marsh. Its back was swollen and green!"
+},
+{
+"id": "D30455",
+"ko": "공기가 조금 맑아졌어요.",
+"en": "The air has cleared a little."
+},
+{
+"id": "D30456",
+"ko": "광장 남동쪽 수로문으로 나가 남부 검문소의 마렌을 만나 주세요.",
+"en": "Go out the southeast water gate of the plaza and meet Maren at the Southern Checkpoint."
+},
+{
+"id": "D30457",
+"ko": "균사가 발목을 붙잡고 놓지 않았어요. 하린 누나한테 가 볼게요!",
+"en": "The mycelium grabbed my ankle and wouldn't let go. I'll go find Harin!"
+},
+{
+"id": "D30458",
+"ko": "그 말은 수없이 들었다.",
+"en": "I've heard those words countless times."
+},
+{
+"id": "D30459",
+"ko": "그 문을… 결국 찾았군요.",
+"en": "So you… found that door after all."
+},
+{
+"id": "D30460",
+"ko": "그 약속이 거짓인지 내가 직접 확인해 주마.",
+"en": "I'll see for myself whether that promise is a lie."
+},
+{
+"id": "D30461",
+"ko": "그래도 나를 막겠느냐?",
+"en": "Will you still stand in my way?"
+},
+{
+"id": "D30462",
+"ko": "그리고 아래에서 왕실 인장이 새겨진 문이 열렸어요.",
+"en": "And below, a door carved with the royal seal opened."
+},
+{
+"id": "D30463",
+"ko": "기둥 셋을 순서대로 켜야 해요.",
+"en": "The three pillars must be lit in order."
+},
+{
+"id": "D30464",
+"ko": "기둥만 다시 켜면 아직 작동할 수 있어요.",
+"en": "If we relight the pillars, it can still work."
+},
+{
+"id": "D30465",
+"ko": "기둥만 다시 켜면 이 성소는 아직 살아날 수 있어요.",
+"en": "If we relight the pillars, this sanctum can still come back to life."
+},
+{
+"id": "D30466",
+"ko": "기둥은 순서대로 켜야 해요. ",
+"en": "The pillars must be lit in order. "
+},
+{
+"id": "D30467",
+"ko": "기둥의 중심핵이 비어 있어요.",
+"en": "The pillar's core is empty."
+},
+{
+"id": "D30468",
+"ko": "기록을 없애지 마시오. 누가 명령했는지 세상에 남겨야 하오.",
+"en": "Don't destroy the records. The world must know who gave the order."
+},
+{
+"id": "D30469",
+"ko": "기사님! 북쪽의 얼음은 녹았는데… 이번엔 남쪽에서 이상한 냄새가 올라와요.",
+"en": "Knight! The ice in the north has melted… but now a strange smell is rising from the south."
+},
+{
+"id": "D30470",
+"ko": "꼬리를 휘둘러요!",
+"en": "Tail sweep!"
+},
+{
+"id": "D30471",
+"ko": "끝났군요… 기록은 내가 왕성까지 지고 가겠소.",
+"en": "It's over… I'll carry the records to the castle myself."
+},
+{
+"id": "D30472",
+"ko": "끝났군요… 하지만 모르가는 이미 문 앞에서 기다리고 있을 겁니다.",
+"en": "It's over… but Morga is surely already waiting at the gate."
+},
+{
+"id": "D30473",
+"ko": "나는 이곳에서 일했던 연구원이오. 안으로 들어가면 좋은 것은 아무것도 없소.",
+"en": "I was a researcher here. Nothing good awaits inside."
+},
+{
+"id": "D30474",
+"ko": "남김없이 부수자.",
+"en": "Let's smash every last one."
+},
+{
+"id": "D30475",
+"ko": "남동쪽 수로문으로 나가면 남부 검문소예요. 마렌 대장이 기다려요.",
+"en": "The southeast water gate leads to the Southern Checkpoint. Captain Maren is waiting."
+},
+{
+"id": "D30476",
+"ko": "네 힘이 그 말만큼 단단한지 보여라.",
+"en": "Show me your strength is as firm as your words."
+},
+{
+"id": "D30477",
+"ko": "네리아도 이 독은 평범한 마계 독과 다르다고 했어요.",
+"en": "Neria also said this poison is different from ordinary demon poison."
+},
+{
+"id": "D30478",
+"ko": "놈들 몸 안에 검은 결정 조각이 박혀 있어.",
+"en": "There are black crystal shards lodged inside them."
+},
+{
+"id": "D30479",
+"ko": "놈을 쓰러뜨려야 세 번째 문으로 가는 통로가 열린다.",
+"en": "Only by bringing it down will the passage to the third gate open."
+},
+{
+"id": "D30480",
+"ko": "놈을 쓰러뜨리지 않으면 독버섯 숲으로 들어갈 수 없어.",
+"en": "Unless we bring it down, we can't enter the Toadstool Forest."
+},
+{
+"id": "D30481",
+"ko": "누가 이 실험을 계속했는지 증거가 필요하오.",
+"en": "We need proof of who kept this experiment going."
+},
+{
+"id": "D30482",
+"ko": "누군가 이 기록을 숨기려 했어요.",
+"en": "Someone tried to hide these records."
+},
+{
+"id": "D30483",
+"ko": "늪 냄새가 사라졌다. 정찰대도 다 돌아왔어. 고맙다.",
+"en": "The marsh stench is gone. The scouts are all back too. Thank you."
+},
+{
+"id": "D30484",
+"ko": "늪 마을에서 끌려왔어요. 왕실 문장을 단 사람들이었어요…",
+"en": "I was taken from a marsh village. They wore the royal crest…"
+},
+{
+"id": "D30485",
+"ko": "늪에서는 눈보다 냄새를 믿어. 독 냄새가 강해지면 바로 돌아와.",
+"en": "In the marsh, trust your nose over your eyes. If the poison smell gets strong, come straight back."
+},
+{
+"id": "D30486",
+"ko": "다들 살아 있어요. 정말 다행이에요.",
+"en": "Everyone's alive. What a relief."
+},
+{
+"id": "D30487",
+"ko": "독 폭발! 멀리 피해요",
+"en": "Poison burst! Get away"
+},
+{
+"id": "D30488",
+"ko": "독 흐름이 눈에 띄게 약해졌어.",
+"en": "The poison flow has clearly weakened."
+},
+{
+"id": "D30489",
+"ko": "독구슬!",
+"en": "Poison orb!"
+},
+{
+"id": "D30490",
+"ko": "독기가 걷혔어요. 피험자들도 왕성에서 치료받고 있어요.",
+"en": "The miasma has cleared. The test subjects are being treated at the castle."
+},
+{
+"id": "D30491",
+"ko": "독기가 사라져요… 세 번째 문도 끝났어요.",
+"en": "The miasma fades… the third gate is done too."
+},
+{
+"id": "D30492",
+"ko": "독수가 성소 안으로 계속 들어오고 있다.",
+"en": "Poisoned water keeps flowing into the sanctum."
+},
+{
+"id": "D30493",
+"ko": "독안개!",
+"en": "Poison fog!"
+},
+{
+"id": "D30494",
+"ko": "독안개가 걷혔다. 동쪽 숲길로 가자.",
+"en": "The poison fog has lifted. Let's take the eastern forest path."
+},
+{
+"id": "D30495",
+"ko": "독액을 뿜어요!",
+"en": "Venom spray!"
+},
+{
+"id": "D30496",
+"ko": "독에 걸리면 무리해서 버티지 마세요.",
+"en": "If you're poisoned, don't push yourself to endure it."
+},
+{
+"id": "D30497",
+"ko": "독웅덩이가 솟아요!",
+"en": "Poison pools rise!"
+},
+{
+"id": "D30498",
+"ko": "독은 몸만 상하게 하지 않아요. 오래 노출되면 마력도 흐려져요.",
+"en": "Poison doesn't only hurt the body. Long exposure clouds your magic too."
+},
+{
+"id": "D30499",
+"ko": "둘 다 감당하겠다고? 인간치고는 욕심이 크군.",
+"en": "You'll shoulder both? Greedy, for a human."
+},
+{
+"id": "D30500",
+"ko": "땅을 내리쳐요! 멀리!",
+"en": "Ground slam! Get away!"
+},
+{
+"id": "D30501",
+"ko": "또 만났네요. 문양은 제가 읽을게요.",
+"en": "We meet again. I'll read the glyphs."
+},
+{
+"id": "D30502",
+"ko": "마계 쪽 바람이 이 늪으로 몰려요.",
+"en": "The wind from the demon side blows into this marsh."
+},
+{
+"id": "D30503",
+"ko": "명령서와 실험일지를 찾아야 하오.",
+"en": "We must find the orders and the experiment logs."
+},
+{
+"id": "D30504",
+"ko": "모두 숨을 쉬고 있어요.",
+"en": "Everyone is breathing."
+},
+{
+"id": "D30505",
+"ko": "모르가: 답해라, 인간.",
+"en": "Morga: Answer me, human."
+},
+{
+"id": "D30506",
+"ko": "모르가가 쓰러졌어요! 지금이에요.",
+"en": "Morga has fallen! Now's the time."
+},
+{
+"id": "D30507",
+"ko": "모르가는 마계에서도 역병을 연구하던 자예요.",
+"en": "Morga is one who studied plague even in the demon realm."
+},
+{
+"id": "D30508",
+"ko": "몬스터들도 독에 변해 버렸어.",
+"en": "Even the monsters have been changed by the poison."
+},
+{
+"id": "D30509",
+"ko": "몸을 낮춰요! 옆으로 피해요",
+"en": "It's crouching! Dodge sideways"
+},
+{
+"id": "D30510",
+"ko": "문은 닫혔어요. 이제 인간 쪽 기록을 볼 차례예요.",
+"en": "The gate is closed. Now it's time to look at the human records."
+},
+{
+"id": "D30511",
+"ko": "문을 깨우는 주문! 가장자리로!",
+"en": "Gate-waking spell! To the edge!"
+},
+{
+"id": "D30512",
+"ko": "문이 닫히고 있어요!",
+"en": "The gate is closing!"
+},
+{
+"id": "D30513",
+"ko": "물색이 돌아오기 시작했어.",
+"en": "The water's color is starting to come back."
+},
+{
+"id": "D30514",
+"ko": "물에 잠긴 성소",
+"en": "The Flooded Sanctum"
+},
+{
+"id": "D30515",
+"ko": "미셀라가 숲 전체의 균사를 붙잡고 있어요.",
+"en": "Mycella holds the mycelium of the whole forest."
+},
+{
+"id": "D30516",
+"ko": "미셀라에게서 얻은 포자를 안정제로 사용해요.",
+"en": "We'll use the spore from Mycella as a stabilizer."
+},
+{
+"id": "D30517",
+"ko": "바르곤은 우리가 만든 최악의 실패작이오.",
+"en": "Vargon is the worst failure we ever made."
+},
+{
+"id": "D30518",
+"ko": "밝은 초록빛 잎만 골라 주세요.",
+"en": "Please pick only the bright green leaves."
+},
+{
+"id": "D30519",
+"ko": "배양 촉수가 기어 나와요!",
+"en": "Culture Tentacles crawl out!"
+},
+{
+"id": "D30520",
+"ko": "배양관 안에 아직 살아 있는 사람들이 있어요.",
+"en": "There are still people alive inside the culture tanks."
+},
+{
+"id": "D30521",
+"ko": "벨드락은 원래 성소를 지키던 수호상이었어요.",
+"en": "Beldrak was originally the statue that guarded the sanctum."
+},
+{
+"id": "D30522",
+"ko": "보라색 잎은 만지면 안 돼요. 초록빛 정화잎만 따세요.",
+"en": "Don't touch the purple leaves. Only pick the green purifying leaves."
+},
+{
+"id": "D30523",
+"ko": "보아라. 너희 왕실이 심은 검은 수정의 힘을.",
+"en": "Behold the power of the black crystal your crown planted."
+},
+{
+"id": "D30524",
+"ko": "보호막! 봉인석 3개를 다시 켜요",
+"en": "Shield! Relight the 3 seal stones"
+},
+{
+"id": "D30525",
+"ko": "봉인 장치에 쓸 수 있을지도 몰라요.",
+"en": "It might be usable for the seal device."
+},
+{
+"id": "D30526",
+"ko": "봉인 파괴! 크게 비켜요",
+"en": "Seal breaker! Get well clear"
+},
+{
+"id": "D30527",
+"ko": "봉인구를 만들려면 정제된 흑수정이 필요하오.",
+"en": "To make a seal orb you need refined black crystal."
+},
+{
+"id": "D30528",
+"ko": "봉인구를 역병 제단에 꽂아 문을 닫아요!",
+"en": "Plant the seal orb in the Plague Altar and close the gate!"
+},
+{
+"id": "D30529",
+"ko": "봉인문이 연결됐어요! 첫 번째, 두 번째 문과 같은 빛이에요!",
+"en": "The seal glyphs are connected! It's the same light as the first and second gates!"
+},
+{
+"id": "D30530",
+"ko": "봉인석 셋을 먼저 되살려야 해요.",
+"en": "We must restore the three seal stones first."
+},
+{
+"id": "D30531",
+"ko": "봉인석이 버티고 있어요! 지금 싸워야 해요!",
+"en": "The seal stones are holding! We have to fight now!"
+},
+{
+"id": "D30532",
+"ko": "북쪽의 얼음이 녹자마자 남쪽에서 썩은 냄새가 올라오고 있어요.",
+"en": "As soon as the northern ice melted, a rotten smell began rising from the south."
+},
+{
+"id": "D30533",
+"ko": "성소 안에 안전한 길이 생겼어요.",
+"en": "A safe path has opened inside the sanctum."
+},
+{
+"id": "D30534",
+"ko": "성소 안쪽 수정맥에서 정화수정을 구할 수 있어요.",
+"en": "You can get purifying crystals from the crystal vein inside the sanctum."
+},
+{
+"id": "D30535",
+"ko": "성소 입구를 살펴봤어요",
+"en": "You examined the sanctum entrance"
+},
+{
+"id": "D30536",
+"ko": "성소에 들어가려면 정화잎이 더 필요해요.",
+"en": "We need more purifying leaves to enter the sanctum."
+},
+{
+"id": "D30537",
+"ko": "세 개 모두 연결됐어요.",
+"en": "All three are connected."
+},
+{
+"id": "D30538",
+"ko": "세 개를 닫았다고 끝난 줄 아느냐… 네 번째 문은 이미 불타고 있다.",
+"en": "You think closing three ends it… The fourth gate is already burning."
+},
+{
+"id": "D30539",
+"ko": "세 번째 문도 닫혔어요. …그런데 동쪽 하늘이 붉어요.",
+"en": "The third gate is closed too. …But the eastern sky is red."
+},
+{
+"id": "D30540",
+"ko": "세 번째 문이 바로 앞이다.",
+"en": "The third gate is right ahead."
+},
+{
+"id": "D30541",
+"ko": "세 번째 봉인구에 필요한 재료를 확인할게요.",
+"en": "Let me check the materials for the third seal orb."
+},
+{
+"id": "D30542",
+"ko": "수문을 닫기 전에 주변 놈부터 정리하자.",
+"en": "Let's clear out the ones nearby before closing the sluice gates."
+},
+{
+"id": "D30543",
+"ko": "숲 북쪽 물가에 많이 자라요.",
+"en": "They grow thick by the water in the north of the forest."
+},
+{
+"id": "D30544",
+"ko": "숲이 숨을 쉬어요! 독버섯은 무섭지만 잘 쓰면 약이 되기도 해요.",
+"en": "The forest is breathing! Toadstools are scary, but used well they can become medicine."
+},
+{
+"id": "D30545",
+"ko": "앞이 안 보이죠? 포자구름 때문이에요.",
+"en": "Can't see ahead? It's the spore clouds."
+},
+{
+"id": "D30546",
+"ko": "엄마… 엄마한테 갈래요. (엘리아가 아이를 품에 안아요)",
+"en": "Mom… I want to go to Mom. (Elia holds the child close)"
+}
+]

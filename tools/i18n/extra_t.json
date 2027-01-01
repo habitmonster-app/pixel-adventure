@@ -1,5 +1,665 @@
 [
 [
+"새 메인 퀘스트: (.+)",
+{
+"ja": "新メインクエスト：$1",
+"zh-TW": "新主線任務：$1",
+"zh-HK": "新主線任務：$1",
+"es": "Nueva misión principal: $1",
+"pt": "Nova Missão Principal: $1",
+"de": "Neue Hauptquest: $1",
+"fr": "Nouvelle quête principale : $1",
+"it": "Nuova Missione Principale: $1",
+"ru": "Новое основное задание: $1",
+"tr": "Yeni Ana Görev: $1",
+"id": "Quest utama baru: $1",
+"th": "เควสต์หลักใหม่: $1",
+"vi": "Nhiệm vụ chính mới: $1",
+"pl": "Nowy quest główny: $1",
+"nl": "Nieuwe hoofdquest: $1"
+}
+],
+[
+"메인 퀘스트 완료! (.+?)에게 돌아가요",
+{
+"ja": "メインクエスト完了！ $1のもとへ戻りましょう",
+"zh-TW": "主線任務完成！回去找 $1",
+"zh-HK": "主線任務完成！回去找 $1",
+"es": "¡Misión principal completada! Vuelve con $1",
+"pt": "Missão principal concluída! Volte a $1",
+"de": "Hauptquest abgeschlossen! Zurück zu $1",
+"fr": "Quête principale terminée ! Retournez voir $1",
+"it": "Missione principale completata! Torna da $1",
+"ru": "Основное задание выполнено! Вернитесь: $1",
+"tr": "Ana görev tamamlandı! Dön: $1",
+"id": "Quest utama selesai! Kembali ke $1",
+"th": "เควสต์หลักสำเร็จ! กลับไปหา $1",
+"vi": "Hoàn thành nhiệm vụ chính! Quay lại gặp $1",
+"pl": "Quest główny ukończony! Wróć do: $1",
+"nl": "Hoofdquest voltooid! Keer terug naar $1"
+}
+],
+[
+"(.+) \\(메인 퀘스트: (.+)\\)",
+{
+"ja": "$1 (メインクエスト：$2)",
+"zh-TW": "$1（主線任務：$2）",
+"zh-HK": "$1（主線任務：$2）",
+"es": "$1 (Misión principal: $2)",
+"pt": "$1 (Missão principal: $2)",
+"de": "$1 (Hauptquest: $2)",
+"fr": "$1 (Quête principale : $2)",
+"it": "$1 (Missione principale: $2)",
+"ru": "$1 (Основное задание: $2)",
+"tr": "$1 (Ana görev: $2)",
+"id": "$1 (Quest utama: $2)",
+"th": "$1 (เควสต์หลัก: $2)",
+"vi": "$1 (Nhiệm vụ chính: $2)",
+"pl": "$1 (Quest główny: $2)",
+"nl": "$1 (Hoofdquest: $2)"
+}
+],
+[
+"(.+)\\(으\\)로 걸어가요\\. 움직이면 멈춰요\\.",
+{
+"ja": "$1へ歩いています。動くと止まります。",
+"zh-TW": "正在前往 $1。移動可中止。",
+"zh-HK": "正在前往 $1。移動可中止。",
+"es": "Yendo hacia $1. Muévete para parar.",
+"pt": "Indo até $1. Mova-se para parar.",
+"de": "Unterwegs zu $1. Bewege dich, um anzuhalten.",
+"fr": "En route vers : $1. Déplacez-vous pour arrêter.",
+"it": "In cammino verso: $1. Muoviti per fermarti.",
+"ru": "$1 — идём туда. Двигайтесь, чтобы остановиться.",
+"tr": "Yürünüyor: $1. Durmak için hareket et.",
+"id": "Berjalan ke $1. Gerak untuk berhenti.",
+"th": "กำลังเดินไป $1 เคลื่อนที่เพื่อหยุด",
+"vi": "Đang đi tới $1. Di chuyển để dừng.",
+"pl": "Idziesz do: $1. Ruch zatrzymuje.",
+"nl": "Onderweg naar $1. Beweeg om te stoppen."
+}
+],
+[
+"자동 이동 중 · (.+)",
+{
+"ja": "自動移動中 · $1",
+"zh-TW": "自動移動中 · $1",
+"zh-HK": "自動移動中 · $1",
+"es": "Auto-movimiento · $1",
+"pt": "Auto-andando · $1",
+"de": "Auto-Gehen · $1",
+"fr": "Déplacement auto · $1",
+"it": "Movimento auto · $1",
+"ru": "Авто-ход · $1",
+"tr": "Oto hareket · $1",
+"id": "Jalan otomatis · $1",
+"th": "เดินออโต้ · $1",
+"vi": "Tự di chuyển · $1",
+"pl": "Auto-ruch · $1",
+"nl": "Auto-lopen · $1"
+}
+],
+[
+"(.+)에 도착했어요",
+{
+"ja": "$1に到着しました",
+"zh-TW": "抵達 $1",
+"zh-HK": "抵達 $1",
+"es": "Llegaste a $1",
+"pt": "$1 — chegou",
+"de": "$1 erreicht",
+"fr": "Arrivée : $1",
+"it": "Sei arrivato: $1",
+"ru": "Прибыли: $1",
+"tr": "Varıldı: $1",
+"id": "Tiba di $1",
+"th": "ถึง $1 แล้ว",
+"vi": "Đã đến $1",
+"pl": "Dotarłeś do: $1",
+"nl": "Aangekomen bij $1"
+}
+],
+[
+"기둥은 순서대로 켜야 해요\\. (.+) 기둥부터!",
+{
+"ja": "柱は順番に灯さなければなりません。$1の柱から！",
+"zh-TW": "石柱必須依序點亮。先從$1石柱開始！",
+"zh-HK": "石柱必須依序點亮。先從 $1 石柱開始！",
+"es": "Los pilares deben encenderse en orden. ¡Primero el pilar ($1)!",
+"pt": "Os pilares devem ser acesos em ordem. $1 — este primeiro!",
+"de": "Die Säulen müssen der Reihe nach aktiviert werden. $1 zuerst!",
+"fr": "Les piliers s'allument dans l'ordre. D'abord le pilier : $1 !",
+"it": "I pilastri vanno accesi in ordine. Prima il pilastro: $1!",
+"ru": "Столбы нужно зажигать по порядку. Сначала столб: $1!",
+"tr": "Sütunlar sırayla yakılmalı. Önce: $1 sütunu!",
+"id": "Pilar harus dinyalakan berurutan. Mulai dari pilar $1!",
+"th": "ต้องจุดเสาตามลำดับ เริ่มจากเสา $1 ก่อน!",
+"vi": "Phải thắp các cột theo thứ tự. Cột $1 trước!",
+"pl": "Filary trzeba zapalać po kolei. Najpierw filar: $1!",
+"nl": "De pilaren moeten op volgorde worden geactiveerd. $1 eerst!"
+}
+],
+[
+"(.+) 둘레 마물 (\\d+)마리를 먼저 쓰러뜨려요",
+{
+"ja": "先に$1の周りのモンスター$2体を倒しましょう",
+"zh-TW": "請先擊敗 $1 周圍的 $2 隻魔物",
+"zh-HK": "請先擊敗 $1 周圍的 $2 隻魔物",
+"es": "Primero derrota a los $2 monstruos que hay junto a $1",
+"pt": "$1 — derrote primeiro os $2 monstros em volta",
+"de": "Besiege zuerst die $2 Monster rund um $1",
+"fr": "$1 : battez d'abord les $2 monstres autour",
+"it": "Prima sconfiggi i $2 mostri intorno a: $1",
+"ru": "$1: сначала победите монстров вокруг ($2)",
+"tr": "Önce çevresindeki $2 iblisi yen: $1",
+"id": "Kalahkan dulu $2 monster di sekitar $1",
+"th": "ปราบมอนสเตอร์ $2 ตัวรอบ $1 ก่อน",
+"vi": "Hạ $2 quái vật quanh $1 trước",
+"pl": "$1: najpierw pokonaj potwory wokół ($2)",
+"nl": "Versla eerst de $2 monsters rond $1"
+}
+],
+[
+"왕성 남동쪽 수로문 \\((.+) 쪽\\)",
+{
+"ja": "王城南東の水路門 ($1方面)",
+"zh-TW": "王城東南水道門（前往 $1）",
+"zh-HK": "王城東南水道門（前往 $1）",
+"es": "Puerta del canal sureste del castillo (hacia $1)",
+"pt": "Portão do canal a sudeste do Castelo (rumo: $1)",
+"de": "Südöstliches Kanaltor der Burg (Richtung $1)",
+"fr": "Porte du canal sud-est du château (vers $1)",
+"it": "Cancello del canale sudest del Castello (verso: $1)",
+"ru": "Юго-восточные водные ворота замка (направление: $1)",
+"tr": "Kale güneydoğu su kapısı ($1 yönünde)",
+"id": "Gerbang saluran tenggara kastil (arah $1)",
+"th": "ประตูช่องน้ำตะวันออกเฉียงใต้ของปราสาท (ไปทาง $1)",
+"vi": "Cổng kênh đông nam Lâu Đài (hướng $1)",
+"pl": "Południowo-wschodnia brama wodna zamku (w stronę: $1)",
+"nl": "Zuidoostelijke waterpoort van het kasteel (richting $1)"
+}
+],
+[
+"수문을 닫았어요 \\((\\d+)/3\\)",
+{
+"ja": "水門を閉じました ($1/3)",
+"zh-TW": "水閘已關閉（$1/3）",
+"zh-HK": "水閘已關閉（$1/3）",
+"es": "Compuerta cerrada ($1/3)",
+"pt": "Comporta fechada ($1/3)",
+"de": "Schleuse geschlossen ($1/3)",
+"fr": "Vanne fermée ($1/3)",
+"it": "Paratoia chiusa ($1/3)",
+"ru": "Шлюз закрыт ($1/3)",
+"tr": "Savak kapatıldı ($1/3)",
+"id": "Pintu air ditutup ($1/3)",
+"th": "ปิดประตูน้ำแล้ว ($1/3)",
+"vi": "Đã đóng cống ($1/3)",
+"pl": "Śluza zamknięta ($1/3)",
+"nl": "Sluisdeur gesloten ($1/3)"
+}
+],
+[
+"배양관 전원을 내렸어요 \\((\\d+)/3\\)",
+{
+"ja": "培養槽の電源を落としました ($1/3)",
+"zh-TW": "已切斷培養槽電源（$1/3）",
+"zh-HK": "培養槽電源已切斷（$1/3）",
+"es": "Energía del tanque de cultivo cortada ($1/3)",
+"pt": "Energia do tanque de cultura cortada ($1/3)",
+"de": "Zuchttank-Strom abgeschaltet ($1/3)",
+"fr": "Cuve de culture mise hors tension ($1/3)",
+"it": "Corrente della vasca di coltura tolta ($1/3)",
+"ru": "Питание колбы отключено ($1/3)",
+"tr": "Kültür tankının gücü kesildi ($1/3)",
+"id": "Daya tabung kultur dimatikan ($1/3)",
+"th": "ตัดไฟถังเพาะเลี้ยงแล้ว ($1/3)",
+"vi": "Đã ngắt nguồn bồn nuôi cấy ($1/3)",
+"pl": "Odcięto zasilanie zbiornika hodowlanego ($1/3)",
+"nl": "Stroom van kweektank uitgeschakeld ($1/3)"
+}
+],
+[
+"계약 석판을 살펴봤어요 \\((\\d+)/3\\)",
+{
+"ja": "約定の石板を調べました ($1/3)",
+"zh-TW": "查看了一塊盟約石板（$1/3）",
+"zh-HK": "查看了一塊盟約石板（$1/3）",
+"es": "Tablilla del pacto examinada ($1/3)",
+"pt": "Tábua do Pacto examinada ($1/3)",
+"de": "Pakttafel untersucht ($1/3)",
+"fr": "Tablette du pacte examinée ($1/3)",
+"it": "Tavola del patto esaminata ($1/3)",
+"ru": "Скрижаль договора осмотрена ($1/3)",
+"tr": "Antlaşma levhası incelendi ($1/3)",
+"id": "Prasasti perjanjian diperiksa ($1/3)",
+"th": "ตรวจดูแผ่นหินสัญญาแล้ว ($1/3)",
+"vi": "Đã xem xét phiến đá giao ước ($1/3)",
+"pl": "Zbadano tablicę paktu ($1/3)",
+"nl": "Pacttablet onderzocht ($1/3)"
+}
+],
+[
+"봉인석을 다시 켰어요 \\((\\d+)/3\\)",
+{
+"ja": "封印石を再び灯しました ($1/3)",
+"zh-TW": "封印石重新點亮（$1/3）",
+"zh-HK": "封印石重新點亮（$1/3）",
+"es": "Piedra de sello reencendida ($1/3)",
+"pt": "Pedra do selo reacesa ($1/3)",
+"de": "Siegelstein reaktiviert ($1/3)",
+"fr": "Pierre de sceau rallumée ($1/3)",
+"it": "Pietra del sigillo riaccesa ($1/3)",
+"ru": "Камень печати зажжён снова ($1/3)",
+"tr": "Mühür taşı yeniden yakıldı ($1/3)",
+"id": "Batu segel menyala lagi ($1/3)",
+"th": "จุดศิลาผนึกใหม่แล้ว ($1/3)",
+"vi": "Đã thắp lại đá phong ấn ($1/3)",
+"pl": "Kamień pieczęci znów płonie ($1/3)",
+"nl": "Zegelsteen weer aan ($1/3)"
+}
+],
+[
+"연구 기록을 읽었어요 \\((\\d+)/4\\)",
+{
+"ja": "研究記録を読みました ($1/4)",
+"zh-TW": "閱讀了一份研究紀錄（$1/4）",
+"zh-HK": "閱讀了一份研究紀錄（$1/4）",
+"es": "Registro de investigación leído ($1/4)",
+"pt": "Registro de pesquisa lido ($1/4)",
+"de": "Forschungsaufzeichnung gelesen ($1/4)",
+"fr": "Dossier de recherche lu ($1/4)",
+"it": "Registro di ricerca letto ($1/4)",
+"ru": "Запись исследований прочитана ($1/4)",
+"tr": "Araştırma kaydı okundu ($1/4)",
+"id": "Catatan riset dibaca ($1/4)",
+"th": "อ่านบันทึกวิจัยแล้ว ($1/4)",
+"vi": "Đã đọc ghi chép nghiên cứu ($1/4)",
+"pl": "Przeczytano zapis badań ($1/4)",
+"nl": "Onderzoeksverslag gelezen ($1/4)"
+}
+],
+[
+"정화 기둥이 깨어났어요 \\((\\d+)/3\\) · 수호자의 제단 문이 열렸어요",
+{
+"ja": "浄化の柱が目覚めました ($1/3) · 守護者の祭壇の扉が開きました",
+"zh-TW": "淨化石柱已甦醒（$1/3）· 守護者祭壇之門已開啟",
+"zh-HK": "淨化石柱已啟動（$1/3）· 守護者祭壇的門已開啟",
+"es": "Pilar de purificación despierto ($1/3) · La puerta del Altar del Guardián está abierta",
+"pt": "Pilar purificador despertou ($1/3) · A porta do Altar do Guardião se abriu",
+"de": "Reinigungssäule erweckt ($1/3) · Die Tür zum Altar des Wächters ist offen",
+"fr": "Pilier de purification éveillé ($1/3) · La porte de l'Autel du Gardien est ouverte",
+"it": "Pilastro purificante risvegliato ($1/3) · La porta dell'Altare del Guardiano è aperta",
+"ru": "Столб очищения пробуждён ($1/3) · Дверь к Алтарю Стража открыта",
+"tr": "Arınma sütunu uyandı ($1/3) · Koruyucu Sunağı'nın kapısı açık",
+"id": "Pilar pemurnian terbangun ($1/3) · Pintu Altar Penjaga terbuka",
+"th": "เสาชำระล้างตื่นแล้ว ($1/3) · ประตูแท่นบูชาผู้พิทักษ์เปิดแล้ว",
+"vi": "Cột thanh tẩy đã thức tỉnh ($1/3) · Cửa Bàn Thờ Hộ Vệ đã mở",
+"pl": "Filar oczyszczenia obudzony ($1/3) · Drzwi Ołtarza Obrońcy są otwarte",
+"nl": "Zuiveringspilaar ontwaakt ($1/3) · De deur naar het Altaar van de Beschermer is open"
+}
+],
+[
+"정화 기둥이 깨어났어요 \\((\\d+)/3\\) · 둘레는 독안개가 닿지 않아요",
+{
+"ja": "浄化の柱が目覚めました ($1/3) · 周りには毒霧が届きません",
+"zh-TW": "淨化石柱已甦醒（$1/3）· 周圍毒霧無法靠近",
+"zh-HK": "淨化石柱已啟動（$1/3）· 周圍毒霧無法靠近",
+"es": "Pilar de purificación despierto ($1/3) · La niebla venenosa no llega a su alrededor",
+"pt": "Pilar purificador despertou ($1/3) · A névoa venenosa não alcança a área em volta",
+"de": "Reinigungssäule erweckt ($1/3) · Ringsum kommt der Giftnebel nicht hin",
+"fr": "Pilier de purification éveillé ($1/3) · La brume toxique n'atteint pas ses abords",
+"it": "Pilastro purificante risvegliato ($1/3) · Lì intorno la nebbia velenosa non arriva",
+"ru": "Столб очищения пробуждён ($1/3) · Вокруг него ядовитый туман не достаёт",
+"tr": "Arınma sütunu uyandı ($1/3) · Zehir sisi çevresine ulaşamaz",
+"id": "Pilar pemurnian terbangun ($1/3) · Sekitarnya tidak terjangkau kabut racun",
+"th": "เสาชำระล้างตื่นแล้ว ($1/3) · หมอกพิษเข้าไม่ถึงบริเวณรอบเสา",
+"vi": "Cột thanh tẩy đã thức tỉnh ($1/3) · Sương độc không lan tới quanh cột",
+"pl": "Filar oczyszczenia obudzony ($1/3) · Trująca mgła nie sięga w jego pobliże",
+"nl": "Zuiveringspilaar ontwaakt ($1/3) · Eromheen komt de giftige mist niet"
+}
+],
+[
+"정화 봉인석을 되살렸어요 \\((\\d+)/3\\) · 둘레는 안전지대",
+{
+"ja": "浄化の封印石を復活させました ($1/3) · 周りは安全地帯",
+"zh-TW": "恢復了一塊淨化封印石（$1/3）· 周圍是安全區",
+"zh-HK": "淨化封印石已恢復（$1/3）· 周圍是安全區",
+"es": "Piedra de sello purificadora restaurada ($1/3) · Su alrededor es zona segura",
+"pt": "Pedra do selo purificadora restaurada ($1/3) · A área em volta é zona segura",
+"de": "Reinigungs-Siegelstein wiederhergestellt ($1/3) · Ringsum ist es sicher",
+"fr": "Pierre de sceau purifiante restaurée ($1/3) · Zone sûre autour",
+"it": "Pietra del sigillo purificante ripristinata ($1/3) · L'area intorno è sicura",
+"ru": "Очищающий камень печати восстановлен ($1/3) · Вокруг него безопасная зона",
+"tr": "Arındırıcı mühür taşı onarıldı ($1/3) · Çevresi güvenli bölge",
+"id": "Batu segel pemurni dipulihkan ($1/3) · Sekitarnya zona aman",
+"th": "ฟื้นศิลาผนึกชำระล้างแล้ว ($1/3) · บริเวณรอบๆ เป็นเขตปลอดภัย",
+"vi": "Đã khôi phục đá phong ấn thanh tẩy ($1/3) · Xung quanh là vùng an toàn",
+"pl": "Kamień pieczęci oczyszczenia przywrócony ($1/3) · Wokół niego jest bezpieczna strefa",
+"nl": "Zuiveringszegelsteen hersteld ($1/3) · Eromheen is het veilig"
+}
+],
+[
+"파손 핵에서 흑수정 잔재 1개를 회수했어요 \\((\\d+)/2\\) · 융합실 문이 열렸어요",
+{
+"ja": "破損核から黒水晶の残滓を1個回収しました ($1/2) · 融合室の扉が開きました",
+"zh-TW": "從破損核心回收了 1 個黑水晶殘渣（$1/2）· 融合室的門已開啟",
+"zh-HK": "從破損核心回收了 1 個黑水晶殘渣（$1/2）· 融合室的門已開啟",
+"es": "Recuperaste 1 Residuo de Cristal Negro de un núcleo roto ($1/2) · La puerta de la Cámara de Fusión está abierta",
+"pt": "Recuperou 1 Resíduo de Cristal Negro de um núcleo quebrado ($1/2) · A porta da Câmara de Fusão se abriu",
+"de": "1 Schwarzkristall-Rückstand aus einem zerbrochenen Kern geborgen ($1/2) · Die Tür zur Fusionskammer ist offen",
+"fr": "1 Résidu de cristal noir récupéré sur un noyau brisé ($1/2) · La porte de la Salle de fusion est ouverte",
+"it": "Recuperato 1 Residuo di Cristallo Nero da un nucleo rotto ($1/2) · La porta della Camera di Fusione è aperta",
+"ru": "Из разбитого ядра добыт 1 Остаток чёрного кристалла ($1/2) · Дверь в Зал слияния открыта",
+"tr": "Kırık çekirdekten 1 Kara Kristal Kalıntısı alındı ($1/2) · Füzyon Odası'nın kapısı açık",
+"id": "Mengambil 1 Sisa Kristal Hitam dari inti rusak ($1/2) · Pintu Ruang Fusi terbuka",
+"th": "เก็บกากคริสตัลดำ 1 ชิ้นจากแกนแตกแล้ว ($1/2) · ประตูห้องหลอมรวมเปิดแล้ว",
+"vi": "Đã thu hồi 1 Tàn Dư Pha Lê Đen từ lõi vỡ ($1/2) · Cửa Phòng Dung Hợp đã mở",
+"pl": "Odzyskano 1 Pozostałość Czarnego Kryształu z uszkodzonego rdzenia ($1/2) · Drzwi Komory Fuzji są otwarte",
+"nl": "1 Zwartkristalresidu geborgen uit een kapotte kern ($1/2) · De deur van de Fusiekamer is open"
+}
+],
+[
+"파손 핵에서 흑수정 잔재 1개를 회수했어요 \\((\\d+)/2\\)",
+{
+"ja": "破損核から黒水晶の残滓を1個回収しました ($1/2)",
+"zh-TW": "從破損核心回收了 1 個黑水晶殘渣（$1/2）",
+"zh-HK": "從破損核心回收了 1 個黑水晶殘渣（$1/2）",
+"es": "Recuperaste 1 Residuo de Cristal Negro de un núcleo roto ($1/2)",
+"pt": "Recuperou 1 Resíduo de Cristal Negro de um núcleo quebrado ($1/2)",
+"de": "1 Schwarzkristall-Rückstand aus einem zerbrochenen Kern geborgen ($1/2)",
+"fr": "1 Résidu de cristal noir récupéré sur un noyau brisé ($1/2)",
+"it": "Recuperato 1 Residuo di Cristallo Nero da un nucleo rotto ($1/2)",
+"ru": "Из разбитого ядра добыт 1 Остаток чёрного кристалла ($1/2)",
+"tr": "Kırık çekirdekten 1 Kara Kristal Kalıntısı alındı ($1/2)",
+"id": "Mengambil 1 Sisa Kristal Hitam dari inti rusak ($1/2)",
+"th": "เก็บกากคริสตัลดำ 1 ชิ้นจากแกนแตกแล้ว ($1/2)",
+"vi": "Đã thu hồi 1 Tàn Dư Pha Lê Đen từ lõi vỡ ($1/2)",
+"pl": "Odzyskano 1 Pozostałość Czarnego Kryształu z uszkodzonego rdzenia ($1/2)",
+"nl": "1 Zwartkristalresidu geborgen uit een kapotte kern ($1/2)"
+}
+],
+[
+"포자주머니를 터뜨렸어요 \\((\\d+)/6\\)",
+{
+"ja": "胞子袋を破裂させました ($1/6)",
+"zh-TW": "戳破了一個孢囊（$1/6）",
+"zh-HK": "弄破了一個孢子囊（$1/6）",
+"es": "Saco de esporas reventado ($1/6)",
+"pt": "Saco de esporos estourado ($1/6)",
+"de": "Sporensack geplatzt ($1/6)",
+"fr": "Sac à spores éclaté ($1/6)",
+"it": "Sacca di spore scoppiata ($1/6)",
+"ru": "Споровый мешок лопнул ($1/6)",
+"tr": "Spor kesesi patlatıldı ($1/6)",
+"id": "Kantong spora dipecahkan ($1/6)",
+"th": "ถุงสปอร์แตกแล้ว ($1/6)",
+"vi": "Đã làm nổ túi bào tử ($1/6)",
+"pl": "Worek zarodników przebity ($1/6)",
+"nl": "Sporenzak doorgeprikt ($1/6)"
+}
+],
+[
+"해독제를 샀어요 \\(가진 것 (\\d+)개\\)",
+{
+"ja": "解毒薬を購入しました (所持$1個)",
+"zh-TW": "購買了解毒劑（持有 $1）",
+"zh-HK": "購買了解毒劑（持有 $1 瓶）",
+"es": "Compraste un Antídoto (tienes $1)",
+"pt": "Comprou um antídoto (tem $1)",
+"de": "Gegengift gekauft (hast $1)",
+"fr": "Antidote acheté (vous avez : $1)",
+"it": "Hai comprato un antidoto (ne hai $1)",
+"ru": "Куплено Противоядие (есть $1)",
+"tr": "Panzehir satın alındı (var: $1)",
+"id": "Membeli penawar (punya $1)",
+"th": "ซื้อยาถอนพิษแล้ว (มี $1)",
+"vi": "Đã mua Thuốc Giải Độc (đang có $1)",
+"pl": "Kupiono odtrutkę (masz $1)",
+"nl": "Tegengift gekocht (heb $1)"
+}
+],
+[
+"흑수정 배양기를 부쉈어요 \\((\\d+)/4\\)",
+{
+"ja": "黒水晶培養器を壊しました ($1/4)",
+"zh-TW": "摧毀了一個黑水晶培養器（$1/4）",
+"zh-HK": "摧毀了一個黑水晶培養器（$1/4）",
+"es": "Incubadora de cristal negro destrozada ($1/4)",
+"pt": "Incubadora de cristal negro destruída ($1/4)",
+"de": "Schwarzkristall-Inkubator zerstört ($1/4)",
+"fr": "Incubateur de cristal noir détruit ($1/4)",
+"it": "Incubatore di cristallo nero distrutto ($1/4)",
+"ru": "Инкубатор чёрного кристалла разбит ($1/4)",
+"tr": "Kara kristal inkübatörü parçalandı ($1/4)",
+"id": "Inkubator kristal hitam dihancurkan ($1/4)",
+"th": "ทุบตู้เพาะคริสตัลดำแล้ว ($1/4)",
+"vi": "Đã đập lồng ấp pha lê đen ($1/4)",
+"pl": "Inkubator czarnego kryształu rozbity ($1/4)",
+"nl": "Zwartkristalincubator vernietigd ($1/4)"
+}
+],
+[
+"(.+)을\\(를\\) 구했어요 \\((\\d+)/3\\)",
+{
+"ja": "$1を救出 ($2/3)",
+"zh-TW": "救出了 $1（$2/3）",
+"zh-HK": "救出了 $1（$2/3）",
+"es": "Rescataste a $1 ($2/3)",
+"pt": "Resgatou: $1 ($2/3)",
+"de": "$1 gerettet ($2/3)",
+"fr": "Sauvetage : $1 ($2/3)",
+"it": "In salvo: $1 ($2/3)",
+"ru": "Спасение: $1 ($2/3)",
+"tr": "Kurtarıldı: $1 ($2/3)",
+"id": "Menyelamatkan $1 ($2/3)",
+"th": "ช่วย $1 แล้ว ($2/3)",
+"vi": "Đã cứu $1 ($2/3)",
+"pl": "Uratowano: $1 ($2/3)",
+"nl": "$1 gered ($2/3)"
+}
+],
+[
+"(.+)에 정화의 불이 붙었어요 \\((\\d+)/(\\d+)\\) · 둘레는 독안개가 닿지 않는 안전지대예요",
+{
+"ja": "$1に浄化の火がつきました ($2/$3) · 周りは毒霧の届かない安全地帯です",
+"zh-TW": "$1 已點燃淨化之火（$2/$3）· 周圍是毒霧無法靠近的安全區",
+"zh-HK": "$1 已點燃（$2/$3）· 周圍是毒霧無法靠近的安全區",
+"es": "$1 arde con fuego purificador ($2/$3) · Su alrededor es una zona segura adonde no llega la niebla venenosa",
+"pt": "$1: fogo purificador aceso ($2/$3) · A área em volta é zona segura, fora do alcance da névoa venenosa",
+"de": "$1 brennt ($2/$3) · Ringsum ist eine sichere Zone, die der Giftnebel nicht erreicht",
+"fr": "$1 : feu purifiant allumé ($2/$3) · Zone sûre autour, hors d'atteinte de la brume toxique",
+"it": "$1: fuoco purificante acceso ($2/$3) · Lì intorno è zona sicura, la nebbia velenosa non arriva",
+"ru": "Зажжено: $1 ($2/$3) · Вокруг — безопасная зона, куда не достаёт ядовитый туман",
+"tr": "$1 yandı ($2/$3) · Çevresi, zehir sisinin ulaşamadığı güvenli bölge",
+"id": "$1 menyala dengan api pemurni ($2/$3) · Sekitarnya zona aman yang tidak terjangkau kabut racun",
+"th": "จุด $1 แล้ว ($2/$3) · บริเวณรอบๆ เป็นเขตปลอดภัยที่หมอกพิษเข้าไม่ถึง",
+"vi": "$1 đã bừng lửa thanh tẩy ($2/$3) · Xung quanh là vùng an toàn, sương độc không lan tới",
+"pl": "$1: płonie ogień oczyszczenia ($2/$3) · Wokół jest bezpieczna strefa, do której nie sięga trująca mgła",
+"nl": "$1 brandt ($2/$3) · Eromheen is een veilige zone waar de giftige mist niet komt"
+}
+],
+[
+"(\\d+)장 · (.+)",
+{
+"ja": "第$1章 · $2",
+"zh-TW": "第$1章 · $2",
+"zh-HK": "第$1章 · $2",
+"es": "Cap. $1 · $2",
+"pt": "Cap. $1 · $2",
+"de": "Kap. $1 · $2",
+"fr": "Ch.$1 · $2",
+"it": "Cap. $1 · $2",
+"ru": "Гл. $1 · $2",
+"tr": "$1. Böl. · $2",
+"id": "Bab $1 · $2",
+"th": "ตอน $1 · $2",
+"vi": "Ch.$1 · $2",
+"pl": "Rozdz. $1 · $2",
+"nl": "Hfst. $1 · $2"
+}
+],
+[
+"(\\d+)장 '(.+)'을 끝냈어요!",
+{
+"ja": "第$1章「$2」を完了しました！",
+"zh-TW": "你完成了第$1章「$2」！",
+"zh-HK": "你完成了第$1章「$2」！",
+"es": "¡Has terminado el Cap. $1 «$2»!",
+"pt": "Você concluiu o Cap. $1 '$2'!",
+"de": "Du hast Kap. $1 „$2“ abgeschlossen!",
+"fr": "Vous avez terminé le Ch.$1 « $2 » !",
+"it": "Hai completato il Cap. $1 '$2'!",
+"ru": "Вы завершили гл. $1 «$2»!",
+"tr": "$1. Böl. '$2' tamamlandı!",
+"id": "Kamu menamatkan Bab $1 '$2'!",
+"th": "คุณจบตอน $1 '$2' แล้ว!",
+"vi": "Bạn đã hoàn thành Ch.$1 '$2'!",
+"pl": "Ukończyłeś rozdz. $1 „$2”!",
+"nl": "Hoofdstuk $1 '$2' voltooid!"
+}
+],
+[
+"지금은 '(.+)'이다\\. 퀘스트 창의 '목적지로 가기'를 누르면 길을 알려 주지\\.",
+{
+"ja": "今は「$1」だ。クエスト画面の「目的地へ行く」を押せば、道を教えよう。",
+"zh-TW": "目前是「$1」。點擊任務視窗中的「前往目的地」，我會為你指路。",
+"zh-HK": "目前是「$1」。點擊任務視窗中的「前往目的地」，我會為你指路。",
+"es": "Ahora toca «$1». Pulsa «Ir al destino» en la ventana de misiones y te mostraré el camino.",
+"pt": "Agora é '$1'. Toque em 'Ir ao destino' na janela de missões e eu mostro o caminho.",
+"de": "Gerade lautet sie „$1“. Tippe im Questfenster auf „Zum Ziel gehen“, dann zeige ich dir den Weg.",
+"fr": "Pour l'instant : « $1 ». Touchez « Aller à la destination » dans la fenêtre de quête et je vous montrerai le chemin.",
+"it": "Ora è '$1'. Tocca 'Vai alla meta' nella finestra delle missioni e ti mostrerò la strada.",
+"ru": "Сейчас: «$1». Нажми «Идти к цели» в окне заданий, и я покажу дорогу.",
+"tr": "Şu an '$1'. Görev penceresinde 'Hedefe git'e dokun, sana yolu gösteririm.",
+"id": "Sekarang tugasmu '$1'. Tekan 'Ke tujuan' di jendela quest dan akan kutunjukkan jalannya.",
+"th": "ตอนนี้คือ '$1' กด 'ไปจุดหมาย' ในหน้าต่างเควสต์ แล้วข้าจะบอกทางให้",
+"vi": "Hiện giờ là '$1'. Chạm 'Đến điểm đến' trong cửa sổ nhiệm vụ, ta sẽ chỉ đường cho.",
+"pl": "Teraz to „$1”. Dotknij „Idź do celu” w oknie questów, a wskażę ci drogę.",
+"nl": "Op dit moment is het '$1'. Tik op 'Ga naar bestemming' in het questvenster en ik wijs je de weg."
+}
+],
+[
+"봉인 재료 (.+)",
+{
+"ja": "封印素材 $1",
+"zh-TW": "封印材料 $1",
+"zh-HK": "封印材料 $1",
+"es": "Materiales del sello $1",
+"pt": "Materiais do selo $1",
+"de": "Siegelmaterial $1",
+"fr": "Matériaux du sceau : $1",
+"it": "Materiali del sigillo $1",
+"ru": "Материалы печати $1",
+"tr": "Mühür malzemeleri $1",
+"id": "Bahan segel $1",
+"th": "วัตถุดิบผนึก $1",
+"vi": "Nguyên liệu phong ấn $1",
+"pl": "Materiały pieczęci $1",
+"nl": "Zegelmaterialen $1"
+}
+],
+[
+"(.+) (\\d+)개를 채집했어요 \\(가진 것 (\\d+)\\)",
+{
+"ja": "$1を$2個採取しました (所持$3)",
+"zh-TW": "採集了 $2 個 $1（持有 $3）",
+"zh-HK": "採集了 $1 ×$2（持有 $3）",
+"es": "Recogiste $1 ×$2 (tienes $3)",
+"pt": "Coletou $2 × $1 (tem $3)",
+"de": "$2 $1 gesammelt (hast $3)",
+"fr": "$1 ×$2 récolté (possédé : $3)",
+"it": "Raccolto: $1 ×$2 (ne hai $3)",
+"ru": "$1: собрано $2 (есть $3)",
+"tr": "Toplandı: $2 $1 (var: $3)",
+"id": "Mengumpulkan $2 $1 (punya $3)",
+"th": "เก็บ $1 ได้ $2 (มี $3)",
+"vi": "Đã thu thập $2 $1 (đang có $3)",
+"pl": "Zebrano: $1 ×$2 (masz $3)",
+"nl": "$2 $1 verzameld (heb $3)"
+}
+],
+[
+"⚡ 마지막 야영지로 돌아가기 · (.+) \\((\\d+)골드\\)",
+{
+"ja": "⚡ 最後のキャンプへ戻る · $1 ($2ゴールド)",
+"zh-TW": "⚡ 返回上個營地 · $1（$2 金幣）",
+"zh-HK": "⚡ 返回最後的營地 · $1（$2 金幣）",
+"es": "⚡ Volver al último campamento · $1 ($2 de oro)",
+"pt": "⚡ Voltar ao último acampamento · $1 ($2 de ouro)",
+"de": "⚡ Zurück zum letzten Lager · $1 ($2 Gold)",
+"fr": "⚡ Retour au dernier camp · $1 ($2 or)",
+"it": "⚡ Torna all'ultimo campo · $1 ($2 oro)",
+"ru": "⚡ Вернуться в последний лагерь · $1 ($2 золота)",
+"tr": "⚡ Son kampa dön · $1 ($2 altın)",
+"id": "⚡ Kembali ke kamp terakhir · $1 ($2 emas)",
+"th": "⚡ กลับค่ายล่าสุด · $1 ($2 ทอง)",
+"vi": "⚡ Về trại vừa ghé · $1 ($2 vàng)",
+"pl": "⚡ Wróć do ostatniego obozu · $1 ($2 złota)",
+"nl": "⚡ Terug naar laatste kamp · $1 ($2 goud)"
+}
+],
+[
+"✨ (.+) 야영지로 순간이동 \\(-(\\d+) 골드\\)",
+{
+"ja": "✨ $1のキャンプへテレポートしました (-$2 ゴールド)",
+"zh-TW": "✨ 已傳送至 $1 營地（-$2 金幣）",
+"zh-HK": "✨ 已傳送到 $1 營地（-$2 金幣）",
+"es": "✨ Teletransporte al campamento · $1 (-$2 de oro)",
+"pt": "✨ Teletransporte ao acampamento: $1 (-$2 de ouro)",
+"de": "✨ Zum Lager teleportiert: $1 (-$2 Gold)",
+"fr": "✨ Téléportation au camp : $1 (-$2 or)",
+"it": "✨ Teletrasporto al campo: $1 (-$2 oro)",
+"ru": "✨ Телепорт в лагерь: $1 (-$2 золота)",
+"tr": "✨ Kampa ışınlandın: $1 (-$2 altın)",
+"id": "✨ Teleportasi ke kamp $1 (-$2 emas)",
+"th": "✨ เทเลพอร์ตไปค่าย $1 แล้ว (-$2 ทอง)",
+"vi": "✨ Đã dịch chuyển đến trại $1 (-$2 vàng)",
+"pl": "✨ Teleportowano do obozu: $1 (-$2 złota)",
+"nl": "✨ Geteleporteerd naar het kamp bij $1 (-$2 goud)"
+}
+],
+[
+"(.+) 사기 \\((\\d+)골드\\)",
+{
+"ja": "$1を買う ($2ゴールド)",
+"zh-TW": "購買 $1（$2 金幣）",
+"zh-HK": "購買 $1（$2 金幣）",
+"es": "Comprar $1 ($2 de oro)",
+"pt": "Comprar $1 ($2 de ouro)",
+"de": "$1 kaufen ($2 Gold)",
+"fr": "Acheter : $1 ($2 or)",
+"it": "Compra: $1 ($2 oro)",
+"ru": "Купить: $1 ($2 золота)",
+"tr": "Satın al: $1 ($2 altın)",
+"id": "Beli $1 ($2 emas)",
+"th": "ซื้อ $1 ($2 ทอง)",
+"vi": "Mua $1 ($2 vàng)",
+"pl": "Kup: $1 ($2 złota)",
+"nl": "Koop $1 ($2 goud)"
+}
+],
+[
+"(.+)을\\(를\\) 샀어요 \\(가진 것 (\\d+)개\\)",
+{
+"ja": "$1を購入しました (所持$2個)",
+"zh-TW": "已購買 $1（持有 $2）",
+"zh-HK": "已購買 $1（持有 $2）",
+"es": "Compraste $1 (tienes $2)",
+"pt": "Comprou $1 (tem $2)",
+"de": "$1 gekauft (hast $2)",
+"fr": "$1 acheté (vous avez : $2)",
+"it": "Comprato: $1 (ne hai $2)",
+"ru": "Куплено: $1 (есть $2)",
+"tr": "Satın alındı: $1 (var: $2)",
+"id": "Membeli $1 (punya $2)",
+"th": "ซื้อ $1 แล้ว (มี $2)",
+"vi": "Đã mua $1 (đang có $2)",
+"pl": "Kupiono: $1 (masz $2)",
+"nl": "$1 gekocht (heb $2)"
+}
+],
+[
 "앞의 적을 공격력의 (\\d+%)로 벱니다",
 {
 "en": "Strikes the enemy ahead for $1 of ATK",
