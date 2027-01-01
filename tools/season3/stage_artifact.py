@@ -24,5 +24,8 @@ b.onclick=function(){try{sessionStorage.setItem('ld15','1');}catch(e){}location.
 var t=setInterval(function(){try{if(window.P&&P.q&&P.q.i>=88){b.remove();clearInterval(t);}}catch(e){}},2000);
 document.body.appendChild(b);});</script>
 '''
+# 파일 수 한도(512)를 맞추려고 rall.js는 index.html 안에 넣고, 안 쓰는 sk.jpg는 뺌
+r=open(DST+'/m/rall.js',encoding='utf8').read().replace('</','<\\/');s=s.replace('<script src="m/rall.js"></script>','<script>'+r+'</script>',1);os.remove(DST+'/m/rall.js')
+if os.path.exists(DST+'/sk.jpg'):os.remove(DST+'/sk.jpg')
 open(p,'w',encoding='utf8').write(s)
 n=sum(len(fs) for _,_,fs in os.walk(DST));print('files',n,len(R))
