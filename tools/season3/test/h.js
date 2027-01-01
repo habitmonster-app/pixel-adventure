@@ -2,6 +2,8 @@
 const {chromium}=require('playwright');
 module.exports=async function(fn,opt={}){
  const b=await chromium.launch();const pg=await b.newPage({viewport:{width:opt.w||900,height:opt.h||420},locale:'ko-KR'});
+ // 시험 브라우저가 실제 통계·투기장 서버와 우편함에 닿지 않게 막음 (새 프로필마다 '새 기기'로 집계되던 문제, 2027-01-01)
+ await pg.route(/bongin-arena\.kimdeyer001\.workers\.dev|habitmonster-app\.github\.io/,r=>r.abort());
  const errs=[];pg.on('pageerror',e=>errs.push('PAGEERR '+e.message+'\n'+(e.stack||'').split('\n').slice(0,4).join('\n')));
  pg.on('console',m=>{if(m.type()==='error')errs.push('CONSOLE '+m.text().slice(0,300));});
  if(opt.save)await pg.addInitScript(s=>{localStorage.setItem('pxclassic2',s);},opt.save);

@@ -1,7 +1,7 @@
 // 공격 효과 영상: node tfv.js → /tmp/fxv/*.webm (효과 8가지를 차례로)
 const fs=require('fs');const {chromium}=require('playwright');
 (async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:900,height:420},locale:'ko-KR',recordVideo:{dir:'/tmp/fxv',size:{width:900,height:420}}});
- const pg=await ctx.newPage();await pg.addInitScript(s=>{localStorage.setItem('pxclassic2',s);},fs.readFileSync('save_s3done.json','utf8'));
+ const pg=await ctx.newPage();await pg.route(/bongin-arena\.kimdeyer001\.workers\.dev|habitmonster-app\.github\.io/,r=>r.abort());await pg.addInitScript(s=>{localStorage.setItem('pxclassic2',s);},fs.readFileSync('save_s3done.json','utf8'));
  await pg.goto('http://localhost:8765/index.html');await pg.waitForTimeout(2500);
  await pg.evaluate(()=>{SEL.slot=0;startGame();});await pg.waitForTimeout(800);await pg.evaluate(()=>{document.querySelector('#tut101 .off')?.click();});await pg.waitForTimeout(4000);
  const clean=()=>pg.evaluate(()=>{try{closeAll();}catch(e){}document.querySelectorAll('.pan.on,.panel.on').forEach(p=>p.classList.remove('on'));});
