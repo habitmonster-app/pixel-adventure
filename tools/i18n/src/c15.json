@@ -1,0 +1,1367 @@
+[
+{
+"id": "D30001",
+"ko": "제작 창 · 빙월 장비",
+"en": "Crafting · Icemoon Gear"
+},
+{
+"id": "D30002",
+"ko": "제작 창 · 정화 작업대",
+"en": "Crafting · Purifying Workbench"
+},
+{
+"id": "D30003",
+"ko": "독뿌리의 세 번째 문",
+"en": "The Third Gate of Poison Roots"
+},
+{
+"id": "D30004",
+"ko": "시즌 3 「독뿌리의 세 번째 문」",
+"en": "Season 3 \"The Third Gate of Poison Roots\""
+},
+{
+"id": "D30005",
+"ko": "흑수늪",
+"en": "Blackwater Marsh"
+},
+{
+"id": "D30006",
+"ko": "흑수늪 입구",
+"en": "Blackwater Marsh Entrance"
+},
+{
+"id": "D30007",
+"ko": "남부 검문소 · 원정대 야영지",
+"en": "Southern Checkpoint · Expedition Camp"
+},
+{
+"id": "D30008",
+"ko": "남부 검문소",
+"en": "Southern Checkpoint"
+},
+{
+"id": "D30009",
+"ko": "남부 검문소 · 마렌·엘리아·리아",
+"en": "Southern Checkpoint · Maren, Elia, Ria"
+},
+{
+"id": "D30010",
+"ko": "남부 야영지",
+"en": "Southern Camp"
+},
+{
+"id": "D30011",
+"ko": "오래된 수로길",
+"en": "Old Waterway"
+},
+{
+"id": "D30012",
+"ko": "오래된 수로길 · 독진흙 슬라임",
+"en": "Old Waterway · Toxic Mud Slime"
+},
+{
+"id": "D30013",
+"ko": "정화잎 습지",
+"en": "Purifying Leaf Wetland"
+},
+{
+"id": "D30014",
+"ko": "정화잎 습지 Lv56",
+"en": "Purifying Leaf Wetland Lv56"
+},
+{
+"id": "D30015",
+"ko": "정화잎 습지 · 검은늪 모기",
+"en": "Purifying Leaf Wetland · Blackmire Mosquito"
+},
+{
+"id": "D30016",
+"ko": "늪지기의 웅덩이",
+"en": "Bogwarden's Pool"
+},
+{
+"id": "D30017",
+"ko": "늪지기의 웅덩이 (보스)",
+"en": "Bogwarden's Pool (Boss)"
+},
+{
+"id": "D30018",
+"ko": "늪지기의 웅덩이 · 16장 마지막 퀘스트",
+"en": "Bogwarden's Pool · Ch.16 final quest"
+},
+{
+"id": "D30019",
+"ko": "독버섯 숲",
+"en": "Toadstool Forest"
+},
+{
+"id": "D30020",
+"ko": "독버섯 숲 도착",
+"en": "Arrived at the Toadstool Forest"
+},
+{
+"id": "D30021",
+"ko": "약초꾼 쉼터",
+"en": "Herbalists' Shelter"
+},
+{
+"id": "D30022",
+"ko": "약초꾼 쉼터 · 하린",
+"en": "Herbalists' Shelter · Harin"
+},
+{
+"id": "D30023",
+"ko": "포자안개 오솔길",
+"en": "Spore Mist Trail"
+},
+{
+"id": "D30024",
+"ko": "포자안개 오솔길 · 정화잎",
+"en": "Spore Mist Trail · Purifying Leaf"
+},
+{
+"id": "D30025",
+"ko": "포자주머니 골짜기",
+"en": "Spore Sac Valley"
+},
+{
+"id": "D30026",
+"ko": "포자주머니 골짜기 · 포자버섯",
+"en": "Spore Sac Valley · Sporecap"
+},
+{
+"id": "D30027",
+"ko": "거대 버섯 군락",
+"en": "Giant Mushroom Grove"
+},
+{
+"id": "D30028",
+"ko": "거대 버섯 군락 Lv57",
+"en": "Giant Mushroom Grove Lv57"
+},
+{
+"id": "D30029",
+"ko": "버섯 군락",
+"en": "Mushroom Grove"
+},
+{
+"id": "D30030",
+"ko": "늪철 광맥",
+"en": "Bog Iron Vein"
+},
+{
+"id": "D30031",
+"ko": "포자여왕의 둥지",
+"en": "Spore Queen's Nest"
+},
+{
+"id": "D30032",
+"ko": "포자여왕의 둥지 (보스)",
+"en": "Spore Queen's Nest (Boss)"
+},
+{
+"id": "D30033",
+"ko": "포자여왕의 둥지 · 17장 마지막 퀘스트",
+"en": "Spore Queen's Nest · Ch.17 final quest"
+},
+{
+"id": "D30034",
+"ko": "침수 정화성소",
+"en": "Sunken Purification Sanctum"
+},
+{
+"id": "D30035",
+"ko": "무너진 신전 계단",
+"en": "Collapsed Temple Stairs"
+},
+{
+"id": "D30036",
+"ko": "무너진 신전 계단 · 야영지",
+"en": "Collapsed Temple Stairs · Camp"
+},
+{
+"id": "D30037",
+"ko": "중앙 대전",
+"en": "Central Hall"
+},
+{
+"id": "D30038",
+"ko": "중앙 대전 Lv58",
+"en": "Central Hall Lv58"
+},
+{
+"id": "D30039",
+"ko": "중앙 대전 · 부패 사제 잔영",
+"en": "Central Hall · Rotted Priest Shade"
+},
+{
+"id": "D30040",
+"ko": "남쪽 수로",
+"en": "South Channel"
+},
+{
+"id": "D30041",
+"ko": "남쪽 수로 · 독수로 뱀",
+"en": "South Channel · Venom Channel Snake"
+},
+{
+"id": "D30042",
+"ko": "서쪽 수로",
+"en": "West Channel"
+},
+{
+"id": "D30043",
+"ko": "동쪽 수로",
+"en": "East Channel"
+},
+{
+"id": "D30044",
+"ko": "북서 수정맥",
+"en": "Northwest Crystal Vein"
+},
+{
+"id": "D30045",
+"ko": "수정맥",
+"en": "Crystal Vein"
+},
+{
+"id": "D30046",
+"ko": "북동 석판실",
+"en": "Northeast Tablet Room"
+},
+{
+"id": "D30047",
+"ko": "수호자 제단",
+"en": "Guardian's Altar"
+},
+{
+"id": "D30048",
+"ko": "수호자 제단 (보스)",
+"en": "Guardian's Altar (Boss)"
+},
+{
+"id": "D30049",
+"ko": "수호자 제단 · 18장 마지막 퀘스트",
+"en": "Guardian's Altar · Ch.18 final quest"
+},
+{
+"id": "D30050",
+"ko": "성소 야영지",
+"en": "Sanctum Camp"
+},
+{
+"id": "D30051",
+"ko": "정화성소 도착",
+"en": "Arrived at the Sanctum"
+},
+{
+"id": "D30052",
+"ko": "폐쇄 왕실 연구소",
+"en": "Sealed Royal Laboratory"
+},
+{
+"id": "D30053",
+"ko": "왕실 인장문 앞 · 야영지",
+"en": "Before the Royal Seal Door · Camp"
+},
+{
+"id": "D30054",
+"ko": "왕실 인장문 앞 야영지 · 우르반",
+"en": "Royal Seal Door Camp · Urban"
+},
+{
+"id": "D30055",
+"ko": "1구역 · 기록실",
+"en": "Zone 1 · Records Room"
+},
+{
+"id": "D30056",
+"ko": "2구역 · 배양실",
+"en": "Zone 2 · Culture Room"
+},
+{
+"id": "D30057",
+"ko": "3구역 · 피험자 감옥",
+"en": "Zone 3 · Subject Cells"
+},
+{
+"id": "D30058",
+"ko": "4구역 · 흑수정 정제실",
+"en": "Zone 4 · Black Crystal Refinery"
+},
+{
+"id": "D30059",
+"ko": "배양실",
+"en": "Culture Room"
+},
+{
+"id": "D30060",
+"ko": "배양실 Lv59",
+"en": "Culture Room Lv59"
+},
+{
+"id": "D30061",
+"ko": "정제실",
+"en": "Refinery"
+},
+{
+"id": "D30062",
+"ko": "흑수정 정제실",
+"en": "Black Crystal Refinery"
+},
+{
+"id": "D30063",
+"ko": "융합실",
+"en": "Fusion Chamber"
+},
+{
+"id": "D30064",
+"ko": "융합실 (보스)",
+"en": "Fusion Chamber (Boss)"
+},
+{
+"id": "D30065",
+"ko": "융합실 · 19장 마지막 퀘스트",
+"en": "Fusion Chamber · Ch.19 final quest"
+},
+{
+"id": "D30066",
+"ko": "연구소 도착",
+"en": "Arrived at the Laboratory"
+},
+{
+"id": "D30067",
+"ko": "연구소 야영지",
+"en": "Laboratory Camp"
+},
+{
+"id": "D30068",
+"ko": "독뿌리 심장부",
+"en": "Poison Root Heart"
+},
+{
+"id": "D30069",
+"ko": "독뿌리 심장부 · 세 번째 마계문",
+"en": "Poison Root Heart · The Third Demon Gate"
+},
+{
+"id": "D30070",
+"ko": "마지막 남부 야영지",
+"en": "Last Southern Camp"
+},
+{
+"id": "D30071",
+"ko": "역병 제단",
+"en": "Plague Altar"
+},
+{
+"id": "D30072",
+"ko": "역병 제단 · 세 번째 마계문",
+"en": "Plague Altar · The Third Demon Gate"
+},
+{
+"id": "D30073",
+"ko": "역병 제단 · 세 번째 마계문 Lv60",
+"en": "Plague Altar · The Third Demon Gate Lv60"
+},
+{
+"id": "D30074",
+"ko": "역병 제단 · 모르가",
+"en": "Plague Altar · Morga"
+},
+{
+"id": "D30075",
+"ko": "역병 제단 · 시즌 3 최종 보스",
+"en": "Plague Altar · Season 3 final boss"
+},
+{
+"id": "D30076",
+"ko": "역병 제단 · 역병 사냥개",
+"en": "Plague Altar · Plague Hound"
+},
+{
+"id": "D30077",
+"ko": "역병 제단 한가운데",
+"en": "Center of the Plague Altar"
+},
+{
+"id": "D30078",
+"ko": "세 번째 마계문",
+"en": "The Third Demon Gate"
+},
+{
+"id": "D30079",
+"ko": "세 번째 마계문 · 봉인 완료",
+"en": "The Third Demon Gate · Sealed"
+},
+{
+"id": "D30080",
+"ko": "왕성 중앙 광장 · 남동쪽 수로문",
+"en": "Castle Central Plaza · Southeast Water Gate"
+},
+{
+"id": "D30081",
+"ko": "왕성 남문 · 흑수늪",
+"en": "Castle South Gate · Blackwater Marsh"
+},
+{
+"id": "D30082",
+"ko": "왕성 남문 수로길 · 시즌 3 「독뿌리의 세 번째 문」 Lv.56~60",
+"en": "Castle South Waterway · Season 3 \"The Third Gate of Poison Roots\" Lv.56~60"
+},
+{
+"id": "D30083",
+"ko": "남문 수로길로 가기",
+"en": "Take the South Gate waterway"
+},
+{
+"id": "D30084",
+"ko": "남문 수로길은 두 번째 마계문을 봉인한 뒤에 열려요",
+"en": "The South Gate waterway opens after you seal the Second Demon Gate"
+},
+{
+"id": "D30085",
+"ko": "광장 남동쪽 끝 수로문으로 나갈 수 있어요",
+"en": "You can leave through the water gate at the southeast end of the plaza"
+},
+{
+"id": "D30086",
+"ko": "두 번째 마계문을 봉인하면 왕성 남동쪽 수로문으로 시즌 3가 시작돼요.",
+"en": "Once you seal the Second Demon Gate, Season 3 begins through the castle's southeast water gate."
+},
+{
+"id": "D30087",
+"ko": "왕성 남쪽, 검은 늪물 위로 독안개가 깔린 습지예요. 정찰 초소가 연락이 끊겼어요.",
+"en": "A wetland south of the castle where poison fog hangs over black marsh water. The scout post has gone silent."
+},
+{
+"id": "D30088",
+"ko": "거대한 보라 버섯과 포자구름이 길을 가리는 숲이에요. 약초꾼들이 균사에 붙잡혔어요.",
+"en": "A forest where giant purple mushrooms and spore clouds hide the paths. Herbalists are trapped in mycelium."
+},
+{
+"id": "D30089",
+"ko": "남부의 물을 정화하던 옛 성소가 독수에 잠겼어요. 정화 기둥이 꺼져 있어요.",
+"en": "The old sanctum that purified the south's water has sunk under poisoned water. Its purification pillars are dark."
+},
+{
+"id": "D30090",
+"ko": "왕실 인장이 찍힌 문 너머, 검은 수정과 배양관이 늘어선 비밀 연구소예요.",
+"en": "Beyond a door stamped with the royal seal lies a secret laboratory lined with black crystals and culture tanks."
+},
+{
+"id": "D30091",
+"ko": "검은 뿌리가 얽힌 협곡 끝, 역병 제단 너머로 세 번째 마계문이 숨 쉬어요.",
+"en": "At the end of a canyon tangled with black roots, the Third Demon Gate breathes beyond the Plague Altar."
+},
+{
+"id": "D30092",
+"ko": "늪에서 올라온 독안개",
+"en": "Poison Fog from the Marsh"
+},
+{
+"id": "D30093",
+"ko": "포자에 잠긴 숲",
+"en": "The Spore-Drowned Forest"
+},
+{
+"id": "D30094",
+"ko": "가라앉은 정화성소",
+"en": "The Sunken Sanctum"
+},
+{
+"id": "D30095",
+"ko": "왕실의 검은 실험소",
+"en": "The Crown's Black Laboratory"
+},
+{
+"id": "D30096",
+"ko": "— 16장 '늪에서 올라온 독안개' 끝 —",
+"en": "— End of Ch.16 'Poison Fog from the Marsh' —"
+},
+{
+"id": "D30097",
+"ko": "— 17장 '포자에 잠긴 숲' 끝 —",
+"en": "— End of Ch.17 'The Spore-Drowned Forest' —"
+},
+{
+"id": "D30098",
+"ko": "— 18장 '가라앉은 정화성소' 끝 —",
+"en": "— End of Ch.18 'The Sunken Sanctum' —"
+},
+{
+"id": "D30099",
+"ko": "— 19장 '왕실의 검은 실험소' 끝 —",
+"en": "— End of Ch.19 'The Crown's Black Laboratory' —"
+},
+{
+"id": "D30100",
+"ko": "— 20장 '세 번째 마계문' 끝 · 시즌 3 「독뿌리의 세 번째 문」 완료 —",
+"en": "— End of Ch.20 'The Third Demon Gate' · Season 3 \"The Third Gate of Poison Roots\" complete —"
+},
+{
+"id": "D30101",
+"ko": "남문에 번진 악취",
+"en": "A Stench at the South Gate"
+},
+{
+"id": "D30102",
+"ko": "독안개의 첫 발자국",
+"en": "First Steps in the Poison Fog"
+},
+{
+"id": "D30103",
+"ko": "늪을 지키는 송곳니",
+"en": "Fangs Guarding the Marsh"
+},
+{
+"id": "D30104",
+"ko": "막힌 수로",
+"en": "The Blocked Waterway"
+},
+{
+"id": "D30105",
+"ko": "포자에 가려진 길",
+"en": "The Spore-Veiled Path"
+},
+{
+"id": "D30106",
+"ko": "갇힌 약초꾼",
+"en": "Trapped Herbalists"
+},
+{
+"id": "D30107",
+"ko": "숲의 정화잎",
+"en": "Purifying Leaves of the Forest"
+},
+{
+"id": "D30108",
+"ko": "포자주머니 제거",
+"en": "Clearing the Spore Sacs"
+},
+{
+"id": "D30109",
+"ko": "늪철 채광",
+"en": "Mining Bog Iron"
+},
+{
+"id": "D30110",
+"ko": "포자여왕",
+"en": "The Spore Queen"
+},
+{
+"id": "D30111",
+"ko": "성소 입구 조사",
+"en": "Investigating the Sanctum Entrance"
+},
+{
+"id": "D30112",
+"ko": "세 개의 정화 기둥",
+"en": "The Three Purification Pillars"
+},
+{
+"id": "D30113",
+"ko": "정화수정을 찾아서",
+"en": "In Search of Purifying Crystals"
+},
+{
+"id": "D30114",
+"ko": "오래된 계약문",
+"en": "The Ancient Covenant"
+},
+{
+"id": "D30115",
+"ko": "부패한 수호자",
+"en": "The Rotted Guardian"
+},
+{
+"id": "D30116",
+"ko": "정화잎을 찾아서",
+"en": "In Search of Purifying Leaves"
+},
+{
+"id": "D30117",
+"ko": "왕실 인장이 있는 문",
+"en": "The Door with the Royal Seal"
+},
+{
+"id": "D30118",
+"ko": "지워지지 않은 기록",
+"en": "Records That Wouldn't Be Erased"
+},
+{
+"id": "D30119",
+"ko": "살아 있는 피험자",
+"en": "Living Test Subjects"
+},
+{
+"id": "D30120",
+"ko": "흑수정 배양기를 부숴라",
+"en": "Smash the Black Crystal Incubators"
+},
+{
+"id": "D30121",
+"ko": "마지막 재료",
+"en": "The Last Material"
+},
+{
+"id": "D30122",
+"ko": "융합체 바르곤",
+"en": "Vargon the Amalgam"
+},
+{
+"id": "D30123",
+"ko": "세 개의 정화 봉인석",
+"en": "The Three Purifying Seal Stones"
+},
+{
+"id": "D30124",
+"ko": "봉인 재료 모으기",
+"en": "Gathering Seal Materials"
+},
+{
+"id": "D30125",
+"ko": "세 번째 봉인구 만들기",
+"en": "Crafting the Third Seal Orb"
+},
+{
+"id": "D30126",
+"ko": "모르가의 진실",
+"en": "Morga's Truth"
+},
+{
+"id": "D30127",
+"ko": "모르가 제압",
+"en": "Subduing Morga"
+},
+{
+"id": "D30128",
+"ko": "남부 정찰대장 마렌",
+"en": "Southern Scout Captain Maren"
+},
+{
+"id": "D30129",
+"ko": "남부 정찰대장 마렌: ",
+"en": "Southern Scout Captain Maren: "
+},
+{
+"id": "D30130",
+"ko": "마렌",
+"en": "Maren"
+},
+{
+"id": "D30131",
+"ko": "마렌과 이야기",
+"en": "Talk to Maren"
+},
+{
+"id": "D30132",
+"ko": "왕성 정화사제 엘리아",
+"en": "Castle Purifier Elia"
+},
+{
+"id": "D30133",
+"ko": "왕성 정화사제 엘리아: ",
+"en": "Castle Purifier Elia: "
+},
+{
+"id": "D30134",
+"ko": "늪지 약초꾼 하린",
+"en": "Marsh Herbalist Harin"
+},
+{
+"id": "D30135",
+"ko": "늪지 약초꾼 하린: ",
+"en": "Marsh Herbalist Harin: "
+},
+{
+"id": "D30136",
+"ko": "하린",
+"en": "Harin"
+},
+{
+"id": "D30137",
+"ko": "하린과 이야기",
+"en": "Talk to Harin"
+},
+{
+"id": "D30138",
+"ko": "옛 연구원 우르반",
+"en": "Former Researcher Urban"
+},
+{
+"id": "D30139",
+"ko": "옛 연구원 우르반: ",
+"en": "Former Researcher Urban: "
+},
+{
+"id": "D30140",
+"ko": "우르반",
+"en": "Urban"
+},
+{
+"id": "D30141",
+"ko": "우르반과 이야기",
+"en": "Talk to Urban"
+},
+{
+"id": "D30142",
+"ko": "기사단장 카이렌: ",
+"en": "Knight Commander Kairen: "
+},
+{
+"id": "D30143",
+"ko": "왕실 기록관 리아: ",
+"en": "Royal Archivist Ria: "
+},
+{
+"id": "D30144",
+"ko": "리아 (봉인 재료)",
+"en": "Ria (seal materials)"
+},
+{
+"id": "D30145",
+"ko": "문양 해독자 네리아: ",
+"en": "Glyph Reader Neria: "
+},
+{
+"id": "D30146",
+"ko": "네리아와 이야기했어요",
+"en": "Talked to Neria"
+},
+{
+"id": "D30147",
+"ko": "정찰병 세라",
+"en": "Scout Sera"
+},
+{
+"id": "D30148",
+"ko": "정찰병 토빈",
+"en": "Scout Tobin"
+},
+{
+"id": "D30149",
+"ko": "정찰병 헥터",
+"en": "Scout Hector"
+},
+{
+"id": "D30150",
+"ko": "약초꾼 1",
+"en": "Herbalist 1"
+},
+{
+"id": "D30151",
+"ko": "약초꾼 2",
+"en": "Herbalist 2"
+},
+{
+"id": "D30152",
+"ko": "약초꾼 3",
+"en": "Herbalist 3"
+},
+{
+"id": "D30153",
+"ko": "약초꾼 로이",
+"en": "Herbalist Roy"
+},
+{
+"id": "D30154",
+"ko": "약초꾼 미나",
+"en": "Herbalist Mina"
+},
+{
+"id": "D30155",
+"ko": "약초꾼 바스",
+"en": "Herbalist Bas"
+},
+{
+"id": "D30156",
+"ko": "피험자",
+"en": "Test Subject"
+},
+{
+"id": "D30157",
+"ko": "피험자 (농부)",
+"en": "Test Subject (farmer)"
+},
+{
+"id": "D30158",
+"ko": "피험자 (병사)",
+"en": "Test Subject (soldier)"
+},
+{
+"id": "D30159",
+"ko": "피험자 (아이)",
+"en": "Test Subject (child)"
+},
+{
+"id": "D30160",
+"ko": "피험자 1",
+"en": "Subject 1"
+},
+{
+"id": "D30161",
+"ko": "피험자 2",
+"en": "Subject 2"
+},
+{
+"id": "D30162",
+"ko": "피험자 3",
+"en": "Subject 3"
+},
+{
+"id": "D30163",
+"ko": "맹독 늪지기 크라그",
+"en": "Krag the Venom Bogwarden"
+},
+{
+"id": "D30164",
+"ko": "늪지기",
+"en": "Bogwarden"
+},
+{
+"id": "D30165",
+"ko": "포자여왕 미셀라",
+"en": "Mycella the Spore Queen"
+},
+{
+"id": "D30166",
+"ko": "부패 수호상 벨드락",
+"en": "Beldrak the Rotted Guardian"
+},
+{
+"id": "D30167",
+"ko": "수호자",
+"en": "Guardian"
+},
+{
+"id": "D30168",
+"ko": "흑수정 융합체 바르곤",
+"en": "Vargon the Black Crystal Amalgam"
+},
+{
+"id": "D30169",
+"ko": "역병사도 모르가",
+"en": "Morga the Plague Apostle"
+},
+{
+"id": "D30170",
+"ko": "독뿌리 포식자 자르칸",
+"en": "Zarkan the Root Devourer"
+},
+{
+"id": "D30171",
+"ko": "독진흙 슬라임",
+"en": "Toxic Mud Slime"
+},
+{
+"id": "D30172",
+"ko": "검은늪 모기",
+"en": "Blackmire Mosquito"
+},
+{
+"id": "D30173",
+"ko": "독이빨 도마뱀",
+"en": "Venomfang Lizard"
+},
+{
+"id": "D30174",
+"ko": "부패 덩굴벌레",
+"en": "Rot Vineworm"
+},
+{
+"id": "D30175",
+"ko": "포자버섯",
+"en": "Sporecap"
+},
+{
+"id": "D30176",
+"ko": "독등껍질 거북",
+"en": "Toxshell Turtle"
+},
+{
+"id": "D30177",
+"ko": "포자나방",
+"en": "Spore Moth"
+},
+{
+"id": "D30178",
+"ko": "균사 늑대",
+"en": "Mycelium Wolf"
+},
+{
+"id": "D30179",
+"ko": "독수련 정령",
+"en": "Poison Lotus Spirit"
+},
+{
+"id": "D30180",
+"ko": "침수 갑각충",
+"en": "Sunken Shellbug"
+},
+{
+"id": "D30181",
+"ko": "부패 사제 잔영",
+"en": "Rotted Priest Shade"
+},
+{
+"id": "D30182",
+"ko": "독수로 뱀",
+"en": "Venom Channel Snake"
+},
+{
+"id": "D30183",
+"ko": "독성 실험체",
+"en": "Toxic Experiment"
+},
+{
+"id": "D30184",
+"ko": "흑수정 감염병사",
+"en": "Black Crystal Infected Soldier"
+},
+{
+"id": "D30185",
+"ko": "배양 촉수",
+"en": "Culture Tentacle"
+},
+{
+"id": "D30186",
+"ko": "실험소 감시구",
+"en": "Lab Sentry Eye"
+},
+{
+"id": "D30187",
+"ko": "역병 사냥개",
+"en": "Plague Hound"
+},
+{
+"id": "D30188",
+"ko": "독뿌리 기사",
+"en": "Poison Root Knight"
+},
+{
+"id": "D30189",
+"ko": "부패 주술사",
+"en": "Rot Shaman"
+},
+{
+"id": "D30190",
+"ko": "역병 포자체",
+"en": "Plague Sporeling"
+},
+{
+"id": "D30191",
+"ko": "정화잎",
+"en": "Purifying Leaf"
+},
+{
+"id": "D30192",
+"ko": "늪철",
+"en": "Bog Iron"
+},
+{
+"id": "D30193",
+"ko": "정화수정",
+"en": "Purifying Crystal"
+},
+{
+"id": "D30194",
+"ko": "흑수정 잔재",
+"en": "Black Crystal Residue"
+},
+{
+"id": "D30195",
+"ko": "독버섯 포자",
+"en": "Toadstool Spore"
+},
+{
+"id": "D30196",
+"ko": "모르가의 역병핵",
+"en": "Morga's Plague Core"
+},
+{
+"id": "D30197",
+"ko": "세 번째 봉인구",
+"en": "Third Seal Orb"
+},
+{
+"id": "D30198",
+"ko": "해독제 3개",
+"en": "3 Antidotes"
+},
+{
+"id": "D30199",
+"ko": "+해독제 3",
+"en": "+3 Antidotes"
+},
+{
+"id": "D30200",
+"ko": "초록빛 정화잎 · 흑수늪·독버섯 숲에서 채집 · 해독제와 정화 장비 재료",
+"en": "Green purifying leaf · gathered in Blackwater Marsh and the Toadstool Forest · used for antidotes and purifying gear"
+},
+{
+"id": "D30201",
+"ko": "녹슬지 않는 늪철 · 독버섯 숲 광맥·성소 수몰 광맥에서 채광",
+"en": "Bog iron that never rusts · mined in Toadstool Forest and sunken Sanctum veins"
+},
+{
+"id": "D30202",
+"ko": "맑은 정화수정 · 침수 정화성소 수정맥에서 채광 · 연구소·심장부에도 조금",
+"en": "Clear purifying crystal · mined in the Sunken Sanctum crystal vein · a little in the Laboratory and the Heart"
+},
+{
+"id": "D30203",
+"ko": "검은 수정 조각 · 크라그와 연구소 배양기·파손 핵에서 얻어요 · 연구소 몬스터가 가끔 떨어뜨려요",
+"en": "Black crystal shard · from Krag, Laboratory incubators and broken cores · Laboratory monsters sometimes drop it"
+},
+{
+"id": "D30204",
+"ko": "포자여왕 미셀라의 포자 · 미셀라·숲 몬스터·숨은 정예에게서 얻어요",
+"en": "Spore of Mycella the Spore Queen · from Mycella, forest monsters and the hidden elite"
+},
+{
+"id": "D30205",
+"ko": "모르가를 봉인한 뒤 남은 힘 (역병핵 반지 제작)",
+"en": "Power left after sealing Morga (crafts the Plague Core Ring)"
+},
+{
+"id": "D30206",
+"ko": "정화와 독을 함께 견디는 봉인구 · 역병 제단 가운데에 꽂아 세 번째 문을 닫아요 (이야기 물건 · 한 번만 만들어요)",
+"en": "A seal orb that withstands both purification and poison · plant it in the center of the Plague Altar to close the third gate (story item · crafted once)"
+},
+{
+"id": "D30207",
+"ko": "정화대검",
+"en": "Purifying Greatsword"
+},
+{
+"id": "D30208",
+"ko": "독월 단검",
+"en": "Venom Moon Dagger"
+},
+{
+"id": "D30209",
+"ko": "늪사냥 활",
+"en": "Marsh Hunter Bow"
+},
+{
+"id": "D30210",
+"ko": "정화수정 지팡이",
+"en": "Purifying Crystal Staff"
+},
+{
+"id": "D30211",
+"ko": "독뿌리 수호투구",
+"en": "Poison Root Guard Helm"
+},
+{
+"id": "D30212",
+"ko": "독뿌리 수호갑옷",
+"en": "Poison Root Guard Armor"
+},
+{
+"id": "D30213",
+"ko": "독뿌리 수호하의",
+"en": "Poison Root Guard Greaves"
+},
+{
+"id": "D30214",
+"ko": "독뿌리 수호장화",
+"en": "Poison Root Guard Boots"
+},
+{
+"id": "D30215",
+"ko": "독뿌리 수호장갑",
+"en": "Poison Root Guard Gloves"
+},
+{
+"id": "D30216",
+"ko": "포자 정화 목걸이",
+"en": "Spore Purifying Necklace"
+},
+{
+"id": "D30217",
+"ko": "역병핵 반지",
+"en": "Plague Core Ring"
+},
+{
+"id": "D30218",
+"ko": "독뿌리 정화 세트",
+"en": "Poison Root Purifying Set"
+},
+{
+"id": "D30219",
+"ko": "독 지속시간 -20%",
+"en": "Poison duration -20%"
+},
+{
+"id": "D30220",
+"ko": "최대 체력 +7% · 방어 +7%",
+"en": "Max HP +7% · DEF +7%"
+},
+{
+"id": "D30221",
+"ko": "해독 직후 6초 동안 공격 +12%",
+"en": "ATK +12% for 6s right after curing poison"
+},
+{
+"id": "D30222",
+"ko": "검은 핵의 조각",
+"en": "Black Core Fragment"
+},
+{
+"id": "D30223",
+"ko": "일반 약초 2 + 정화잎 1로 해독제 3개 · 독을 바로 풀고 4초 동안 다시 안 걸려요",
+"en": "2 Common Herbs + 1 Purifying Leaf makes 3 Antidotes · cures poison instantly and protects for 4s"
+},
+{
+"id": "D30224",
+"ko": "해독제 만들기 (정화 작업대)",
+"en": "Make antidotes (Purifying Workbench)"
+},
+{
+"id": "D30225",
+"ko": "정화 작업대에서 해독제를 만들 수 있어요 (일반 약초 2 + 정화잎 1 → 3개)",
+"en": "You can make antidotes at the Purifying Workbench (2 Common Herbs + 1 Purifying Leaf → 3)"
+},
+{
+"id": "D30226",
+"ko": "정화 작업대에 정화 무기(대검·단검·활)가 열렸어요",
+"en": "Purifying weapons (greatsword, dagger, bow) unlocked at the Purifying Workbench"
+},
+{
+"id": "D30227",
+"ko": "정화 작업대에 정화수정 지팡이·수호투구·수호갑옷이 열렸어요",
+"en": "Purifying Crystal Staff, Guard Helm and Guard Armor unlocked at the Purifying Workbench"
+},
+{
+"id": "D30228",
+"ko": "정화 작업대에 수호하의·장화·장갑·포자 정화 목걸이가 열렸어요",
+"en": "Guard Greaves, Boots, Gloves and Spore Purifying Necklace unlocked at the Purifying Workbench"
+},
+{
+"id": "D30229",
+"ko": "정화잎은 흑수늪·독버섯 숲에서, 늪철은 독버섯 숲 광맥과 성소 남쪽 수로에서, 정화수정은 성소 북서 수정맥에서 얻어요. 흑수정 잔재는 크라그·연구소 배양기·파손 핵과 연구소 몬스터에게서, 독버섯 포자는 미셀라와 숲 몬스터에게서 나와요. 퀘스트에 필요한 재료는 퀘스트 숫자로 따로 세니, 만들기에 써도 이야기가 막히지 않아요. 새 화폐나 새 주문서는 없어요.",
+"en": "Purifying Leaves come from Blackwater Marsh and the Toadstool Forest, Bog Iron from the forest vein and the Sanctum's south channel, and Purifying Crystals from the Sanctum's northwest vein. Black Crystal Residue comes from Krag, Laboratory incubators, broken cores and Laboratory monsters; Toadstool Spores from Mycella and forest monsters. Quest materials are counted separately by the quest, so crafting with them never blocks the story. There is no new currency or new scroll."
+},
+{
+"id": "D30230",
+"ko": "퀘스트 중에 얻은 개수",
+"en": "Collected during the quest"
+},
+{
+"id": "D30231",
+"ko": "정화 작업대",
+"en": "Purifying Workbench"
+},
+{
+"id": "D30232",
+"ko": "정화 작업대 열기",
+"en": "Open the Purifying Workbench"
+},
+{
+"id": "D30233",
+"ko": "봉인구 조립대 (정화 작업대)",
+"en": "Seal Orb Assembly Bench (Purifying Workbench)"
+},
+{
+"id": "D30234",
+"ko": "쉬기 (체력·마나 회복 · 독 풀기 · 저장)",
+"en": "Rest (restore HP & MP · cure poison · save)"
+},
+{
+"id": "D30235",
+"ko": "치료받기 (체력·마나 회복 · 독 풀기 · 저장)",
+"en": "Get treated (restore HP & MP · cure poison · save)"
+},
+{
+"id": "D30236",
+"ko": "정화 화로",
+"en": "Purifying Brazier"
+},
+{
+"id": "D30237",
+"ko": "정화 화로 1",
+"en": "Purifying Brazier 1"
+},
+{
+"id": "D30238",
+"ko": "정화 화로 2",
+"en": "Purifying Brazier 2"
+},
+{
+"id": "D30239",
+"ko": "정화 화로 3",
+"en": "Purifying Brazier 3"
+},
+{
+"id": "D30240",
+"ko": "정화 화로 켜기",
+"en": "Light the Purifying Brazier"
+},
+{
+"id": "D30241",
+"ko": "정화 횃불",
+"en": "Purifying Torch"
+},
+{
+"id": "D30242",
+"ko": "정화 횃불 1",
+"en": "Purifying Torch 1"
+},
+{
+"id": "D30243",
+"ko": "정화 횃불 2",
+"en": "Purifying Torch 2"
+},
+{
+"id": "D30244",
+"ko": "정화 횃불 3",
+"en": "Purifying Torch 3"
+},
+{
+"id": "D30245",
+"ko": "정화 횃불 켜기",
+"en": "Light the Purifying Torch"
+},
+{
+"id": "D30246",
+"ko": "독덩굴 끊고 구조하기",
+"en": "Cut the poison vines and rescue"
+},
+{
+"id": "D30247",
+"ko": "균사덩굴 끊고 구조하기",
+"en": "Cut the mycelium vines and rescue"
+},
+{
+"id": "D30248",
+"ko": "균사 고치 1",
+"en": "Mycelium Cocoon 1"
+},
+{
+"id": "D30249",
+"ko": "균사 고치 2",
+"en": "Mycelium Cocoon 2"
+},
+{
+"id": "D30250",
+"ko": "균사 고치 3",
+"en": "Mycelium Cocoon 3"
+},
+{
+"id": "D30251",
+"ko": "포자주머니",
+"en": "Spore Sac"
+},
+{
+"id": "D30252",
+"ko": "포자주머니 터뜨리기",
+"en": "Burst the Spore Sac"
+},
+{
+"id": "D30253",
+"ko": "무너진 신전 계단 살펴보기",
+"en": "Examine the collapsed temple stairs"
+},
+{
+"id": "D30254",
+"ko": "정화 기둥 작동",
+"en": "Activate the Purification Pillar"
+},
+{
+"id": "D30255",
+"ko": "중앙",
+"en": "Center"
+},
+{
+"id": "D30256",
+"ko": "중앙 기둥",
+"en": "Central Pillar"
+},
+{
+"id": "D30257",
+"ko": "중앙 정화 기둥",
+"en": "Central Purification Pillar"
+},
+{
+"id": "D30258",
+"ko": "서쪽 수로 기둥",
+"en": "West Channel Pillar"
+},
+{
+"id": "D30259",
+"ko": "동쪽 수로 기둥",
+"en": "East Channel Pillar"
+},
+{
+"id": "D30260",
+"ko": "수문 1",
+"en": "Sluice Gate 1"
+},
+{
+"id": "D30261",
+"ko": "수문 2",
+"en": "Sluice Gate 2"
+},
+{
+"id": "D30262",
+"ko": "수문 3",
+"en": "Sluice Gate 3"
+},
+{
+"id": "D30263",
+"ko": "수문 닫기",
+"en": "Close the sluice gate"
+},
+{
+"id": "D30264",
+"ko": "계약 석판 1",
+"en": "Covenant Tablet 1"
+},
+{
+"id": "D30265",
+"ko": "계약 석판 2",
+"en": "Covenant Tablet 2"
+},
+{
+"id": "D30266",
+"ko": "계약 석판 3",
+"en": "Covenant Tablet 3"
+},
+{
+"id": "D30267",
+"ko": "석판 1",
+"en": "Tablet 1"
+},
+{
+"id": "D30268",
+"ko": "석판 2",
+"en": "Tablet 2"
+},
+{
+"id": "D30269",
+"ko": "석판 3",
+"en": "Tablet 3"
+},
+{
+"id": "D30270",
+"ko": "계약 석판 살펴보기",
+"en": "Examine the Covenant Tablet"
+},
+{
+"id": "D30271",
+"ko": "(계약 석판)",
+"en": "(Covenant Tablet)"
+},
+{
+"id": "D30272",
+"ko": "왕실 인장문",
+"en": "Royal Seal Door"
+},
+{
+"id": "D30273",
+"ko": "왕실 인장문 열기",
+"en": "Open the Royal Seal Door"
+}
+]
