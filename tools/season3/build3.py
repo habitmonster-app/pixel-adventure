@@ -33,7 +33,7 @@ rep('<div class="note">${craftTab===\'frost\'?FROSTNOTE:','<div class="note">${c
 rep("(r.ch>=11&&!s2RegOpen(r.ch))","(r.ch>=11&&!(r.ch>=16?s3RegOpen(r.ch):s2RegOpen(r.ch)))")
 rep("const chs=WORLD.filter(r=>r.ch>=11).map(","const chs=WORLD.filter(r=>r.ch>=11&&r.ch<=15).map(")
 rep("q.ch+'장 · '+CHN2[q.ch]","q.ch+'장 · '+(CHN2[q.ch]||CHN3[q.ch])")
-CR3="<br>16~20장 시즌 3 「독뿌리의 세 번째 문」: 늪·독버섯 숲·물에 잠긴 성소·연구소·검은 뿌리 바닥과 지도 장식은 앞 장의 LPC 지형 타일·나무·소품(Lanea Zimmerman(Sharm) 외, CC-BY-SA 3.0)과 직접 그린 타일을 독빛으로 다시 칠해 조합(CC-BY-SA 3.0). 시즌 3 몬스터·보스·인물(마렌·엘리아·하린·우르반)은 모두 앞 장에서 이미 쓰는 그림(이 게임에서 직접 그린 그림, LPC·Universal LPC 부위 조합)을 다시 칠한 것으로, 원래 그림의 출처와 작가는 위 줄과 아래 '전체 목록' 주소를 따라요. 그림마다 어느 원본에서 왔는지는 CREDITS/CREDITS_season3.md 표에 있어요."
+CR3="<br>16~20장 시즌 3 「독뿌리의 세 번째 문」: 늪·독버섯 숲·물에 잠긴 성소·연구소·검은 뿌리 바닥과 지도 장식은 앞 장의 LPC 지형 타일·나무·소품(Lanea Zimmerman(Sharm) 외, CC-BY-SA 3.0)과 직접 그린 타일을 독빛으로 다시 칠해 조합(CC-BY-SA 3.0). 시즌 3 일반 몬스터 20종은 앞 장에서 이미 쓰는 그림(이 게임에서 직접 그린 그림, LPC·Universal LPC 부위 조합)을 다시 칠한 것이고, 인물(마렌·엘리아·하린·우르반)과 독뿌리 수호 방어구 겉모습은 Universal LPC 부위를 새로 조합해 다시 칠한 그림이에요. 원래 그림의 출처와 작가는 위 줄과 아래 '전체 목록' 주소를 따라요. 보스 다섯(크라그·미셀라·벨드락·바르곤·모르가)과 숨은 정예 자르칸, 보스 공격 효과 그림 8가지는 이 게임을 위해 AI 그림 도구(ChatGPT)로 새로 만든 그림이에요. 그림마다 어느 원본에서 왔는지는 CREDITS/CREDITS_season3.md 표에 있어요."
 rep('<br>11~15장 시즌 2 「얼어붙은 맹세」',CR3+'<br>11~15장 시즌 2 「얼어붙은 맹세」',1)
 # 세계 지도를 남쪽으로 넓힘 (200x120 -> 200x180): 가로 화면은 예전 크기 그대로 두고 위아래로 밀어 봄, 세로 화면은 전체가 보임
 rep("function makeWorldBg(){const W=200,H=120,","function makeWorldBg(){const W=200,H=180,")
