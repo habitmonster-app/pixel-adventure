@@ -144,11 +144,11 @@ const PH=[['아침','Morning'],['낮','Day'],['저녁','Evening'],['밤','Night'
 const phase=()=>{const d=F.하루||480,k=((Date.now()/1000)%d)/d;return k<.25?0:k<.55?1:k<.82?2:3;};
 const TP=(dx,dy)=>[(MAP.cx+dx)*TS+16,(MAP.cy+dy)*TS+16];
 const VDEF=[ // 그림(왕성 시민 그림을 빌려 써요), 집(문 앞), 아침·낮·저녁 자리
- {k:'n7cit0',home:TP(-11.5,-4.2),at:[TP(-2.6,1.6),TP(5.5,5.6),TP(-1.5,3.2)],ko:['물이 참 차갑네요.','오늘 국밥 재료 사러 왔어요.','오늘 하루도 무사했네요.'],en:['The water is so cold.','Shopping for stew today.','Another safe day.']},
- {k:'n7cit1',home:TP(-7.5,-4.2),at:[TP(1.6,1.8),TP(-11.5,5.8),TP(1.6,3.4)],ko:['아침엔 분수 물로 세수해요.','대장간 망치 소리가 좋아요.','별등 불빛이 따뜻하네.'],en:['I wash up at the fountain.','I love the forge sounds.','The star lamp feels warm.']},
- {k:'n7cit2',home:TP(11.5,-4.2),at:[TP(-1.2,2.6),TP(-11,8.6),TP(0,3.8)],ko:['오늘도 기도부터 해요.','허수아비가 또 쓰러졌네.','노래나 한 곡 할까요?'],en:['Prayers first, as always.','The dummy fell again.','Shall we sing a song?']},
- {k:'n7mer',home:TP(-7.5,5.2),at:[TP(2.6,1.2),TP(8.5,5.6),TP(-.6,3.6)],ko:['약초는 이슬 맺힐 때 캐요.','물약 병이 모자라요.','내일은 비가 올까요?'],en:['Herbs are best with dew.','We need more bottles.','Rain tomorrow, maybe?']},
- {k:'n7cit3',home:TP(11,5.2),at:[TP(-1.8,1.2),TP(-9.5,8.4),TP(.8,3)],ko:['나도 물 긷는 거 도와요!','훈련장 구경 왔어요!','벌써 저녁이야? 더 놀래!'],en:['I help carry water too!','Watching the training!','Evening already? More play!']}];
+ {k:'n7cit0',home:TP(-11.5,-4.2),at:[TP(-2.6,1.6),TP(5.5,5.6),TP(-1.5,3.2)]},
+ {k:'n7cit1',home:TP(-7.5,-4.2),at:[TP(1.6,1.8),TP(-11.5,5.8),TP(1.6,3.4)]},
+ {k:'n7cit2',home:TP(11.5,-4.2),at:[TP(-1.2,2.6),TP(-11,8.6),TP(0,3.8)]},
+ {k:'n7mer',home:TP(-7.5,5.2),at:[TP(2.6,1.2),TP(8.5,5.6),TP(-.6,3.6)]},
+ {k:'n7cit3',home:TP(11,5.2),at:[TP(-1.8,1.2),TP(-9.5,8.4),TP(.8,3)]}];
 const VIL=[];let vilPh=-1,vilMade=0;
 function vilMake(){if(vilMade)return;vilMade=1;for(const d of VDEF){if(!IMG[d.k]||!SMETA[d.k])continue;const K='v153_'+d.k;IMG[K]=IMG[d.k];SMETA[K]=SMETA[d.k];const e=ent({k:K,x:d.home[0],y:d.home[1],hx:d.home[0],hy:d.home[1],wt:1e9,d:2});e.vil153=d;e.path=null;e.home=0;e.sayT=rnd(4,12);VIL.push(e);}}
 function vilRoute(e,tx,ty){const p=findPath(e.x/TS|0,e.y/TS|0,tx/TS|0,ty/TS|0);e.path=p?p.map(([x,y])=>[x*TS+16,y*TS+16]):[[tx,ty]];e.pi=0;e.goal=[tx,ty];}
@@ -163,23 +163,52 @@ function vilTick(dt){const on=F.마을&&P&&RGN.cur==='R01';if(!on){for(const e o
   if(e.path){const w=e.path[e.pi];if(!w){e.path=null;e.st='idle';}else{const dx=w[0]-e.x,dy=w[1]-e.y;if(Math.hypot(dx,dy)<5){e.pi++;if(e.pi>=e.path.length){e.path=null;e.st='idle';if(ph===3)e.home=1;e.d=ph===2?0:2;}}else{const l=Math.hypot(dx,dy),s=34;e.x+=dx/l*s*dt;e.y+=dy/l*s*dt;e.d=Math.abs(dx)>Math.abs(dy)?(dx<0?1:3):(dy<0?0:2);e.st='walk';}}}
   else if(ph<3&&Math.random()<dt*.15)e.d=[0,1,2,3][Math.random()*4|0];
   // 혼잣말(일과) — 가끔
-  e.sayT-=dt;if(e.sayT<=0&&!e.path){e.sayT=rnd(9,16);if(Math.hypot(e.x-hero.x,e.y-hero.y)<VW*.6&&ph<3)bubble(e,(EN()?d.en:d.ko)[ph]);}}
+  e.sayT-=dt;if(e.sayT<=0&&!e.path){e.sayT=rnd(9,16);if(Math.hypot(e.x-hero.x,e.y-hero.y)<VW*.6&&ph<3)bubble(e,TL().v[VDEF.indexOf(d)][ph]);}}
  memTick(dt);}
 // 도와준 일 기억: 1장 메인 퀘스트를 준 마을 사람이, 끝낸 일을 말풍선으로 떠올려요(저장된 진행만 읽어요)
-const QMEM={0:['별등 불씨 찾아 준 일, 마을 사람 모두 아직도 얘기한다네.','People still talk about the star shard you found.'],1:['그때 캐 준 약초로 물약을 참 많이 만들었어.','Those herbs became so many potions.'],2:['네가 처음 만든 물약, 아직 하나 남겨 뒀어.','I still keep your first potion.'],3:['별이 흔들리던 밤, 네 덕에 길을 찾았지.','You found the way that trembling night.'],4:['깊은 숲 정찰 보고서, 아직도 벽에 붙여 놨다구.','Your forest report is still on my wall.'],5:['네가 모아 온 재료로 만든 칼, 잘 쓰고 있지?','Still using the gear from those materials?'],6:['네가 고른 장비, 참 잘 어울려.','That gear you chose suits you.'],7:['도마뱀 길목이 조용해졌어. 고마워.','The lizard pass is quiet now. Thanks.'],8:['준비하던 그 눈빛, 잊지 않았네.','I remember how ready you looked.'],9:['오크 군주를 쓰러뜨린 영웅이 왔구먼!','The hero who felled the Orc Lord!']};
-const RUMOR=[['오크 군주를 쓰러뜨린 분이죠? 덕분에 밤에 잠이 와요.','You beat the Orc Lord? I sleep well now.'],['얼어붙은 북쪽도 다녀오셨다면서요!','They say you went to the frozen north!'],['독뿌리 문까지 닫으셨다고요? 대단해요!','You sealed the Poison Root gate? Amazing!']];
-const MEMCD={};
-function memLine(n){if(!P||!P.q)return null;const done=P.q.i|0;let best=-1;for(let i=0;i<done&&i<QUESTS.length;i++)if(QUESTS[i].from===n.k&&QMEM[i])best=i;return best>=0?QMEM[best][EN()?1:0]:null;}
-function rumor(){let r=-1;try{if(P.ch1)r=0;if(P.f2&&P.f2.seal15)r=1;if(typeof g3==='function'&&g3().seal20)r=2;}catch(_){}return r>=0?RUMOR[r][EN()?1:0]:null;}
+/*T153*/
+const TL=()=>T153[window.LANG]||T153[window.LANG&&window.LANG!=='ko'?'en':'ko'];
+const MEMCD={};let RUMT=0; // 소문은 한 번에 한 사람만(여럿이 같은 말을 동시에 하지 않게)
+function memLine(n){if(!P||!P.q)return null;const done=P.q.i|0;let best=-1;for(let i=0;i<done&&i<QUESTS.length&&i<10;i++)if(QUESTS[i].from===n.k)best=i;return best>=0?TL().q[best]:null;}
+function rumor(){let r=-1;try{if(P.ch1)r=0;if(P.f2&&P.f2.seal15)r=1;if(P.g3&&P.g3.seal20)r=2;}catch(_){}return r>=0?TL().r[r]:null;}
 function memTick(dt){if(!P||talk)return;const t=nowS();
  for(const n of npcs){if(!n.n&&!n.vil153)continue;const d=Math.hypot(n.x-hero.x,n.y-hero.y);if(d>70)continue;const key=n.vil153?VIL.indexOf(n)+'v':n.k;if(MEMCD[key]&&t<MEMCD[key])continue;
-  const line=n.vil153?rumor():memLine(n);MEMCD[key]=t+(line?28:8);if(!line)continue;if(Math.random()<.6){bubble(n,line,1);}}}
-const BUB=[];function bubble(e,txt,mem){const o=BUB.find(b=>b.e===e);if(o){o.t=0;o.txt=txt;o.mem=mem;return;}BUB.push({e,txt,t:0,T:mem?4.2:3,mem});M153.vil++;}
-function bubDraw(dt){if(!BUB.length)return;const cx=cam.x,cy=cam.y;X.save();X.font='700 9px system-ui';X.textAlign='center';
- for(let i=BUB.length-1;i>=0;i--){const b=BUB[i];b.t+=dt;if(b.t>=b.T||(b.e.vil153&&!npcs.includes(b.e))){BUB.splice(i,1);continue;}const a=Math.min(1,b.t*5,(b.T-b.t)*3),sx=Math.round(b.e.x-cx),sy=Math.round(b.e.y-cy-(b.e.n?86:62));
-  const w=Math.min(200,X.measureText(b.txt).width+12);X.globalAlpha=a;X.fillStyle=b.mem?'rgba(255,248,225,.96)':'rgba(255,255,255,.93)';X.strokeStyle=b.mem?'#d8a040':'#555';X.lineWidth=1;
-  X.beginPath();X.roundRect?X.roundRect(sx-w/2,sy-12,w,16,5):X.rect(sx-w/2,sy-12,w,16);X.fill();X.stroke();X.beginPath();X.moveTo(sx-3,sy+4);X.lineTo(sx+3,sy+4);X.lineTo(sx,sy+8);X.closePath();X.fill();
-  X.fillStyle=b.mem?'#6a3a00':'#222';X.fillText(b.mem?'💭 '+b.txt:b.txt,sx,sy);}
+  const line=n.vil153?(t<RUMT?null:rumor()):memLine(n);MEMCD[key]=t+(line?28:8);if(!line)continue;if(Math.random()<.6){bubble(n,line,1);if(n.vil153)RUMT=t+20;}}}
+const BUB=[];function bubble(e,txt,mem){const o=BUB.find(b=>b.e===e);if(o){o.t=0;o.txt=txt;o.mem=mem;o.lines=null;return;}BUB.push({e,txt,t:0,T:mem?4.2+Math.min(2,txt.length/40):3,mem});M153.vil++;}
+// 말풍선: 글 길이에 맞춰 줄을 나누고(최대 3줄), 화면 밖으로 안 나가게, 서로 겹치면 위로 비켜요
+const BF='700 9px system-ui',BLH=11,BPAD=6;
+let SEG=null,SEGL='';
+function segs(t){const L=window.LANG||'ko';try{if(typeof Intl!=='undefined'&&Intl.Segmenter){if(!SEG||SEGL!==L){SEG=new Intl.Segmenter(L,{granularity:'word'});SEGL=L;}return Array.from(SEG.segment(t),x=>x.segment);}}catch(_){}
+ return t.split(/(\s+)/).filter(Boolean);}
+function graph(t){try{if(Intl.Segmenter)return Array.from(new Intl.Segmenter(window.LANG||'ko',{granularity:'grapheme'}).segment(t),x=>x.segment);}catch(_){}return Array.from(t);}
+function wrapT(t,maxW){const out=[];let cur='';const mw=s=>X.measureText(s).width;
+ const push=()=>{const c=cur.trim();if(c)out.push(c);cur='';};
+ for(let tok of segs(t)){if(!cur&&/^\s+$/.test(tok))continue;
+  if(mw(cur+tok)<=maxW){cur+=tok;continue;}
+  // 문장 부호는 앞줄에 붙여요(줄 맨 앞에 '!'·'、' 같은 게 오지 않게)
+  if(/^[\s.,!?。、，！？…:;)\]」』]+$/.test(tok)&&cur){cur+=tok;continue;}
+  push();if(/^\s+$/.test(tok))continue;
+  if(mw(tok)<=maxW){cur=tok;continue;}
+  for(const g of graph(tok)){if(mw(cur+g)>maxW&&cur)push();cur+=g;}}
+ push();return out.length?out:[t];}
+function bubLay(b,VWp){X.font=BF;const txt=b.mem?'💭 '+b.txt:b.txt,maxW=Math.max(60,Math.min(168,VWp-24));let ls=wrapT(txt,maxW);
+ if(ls.length>3){ls=wrapT(txt,Math.min(VWp-24,maxW*1.35));}
+ b.lines=ls;b.bw=Math.ceil(Math.max(...ls.map(l=>X.measureText(l).width)))+BPAD*2;b.bh=ls.length*BLH+6;b.lv=VWp;}
+function bubDraw(dt){if(!BUB.length)return;const cx=cam.x,cy=cam.y,W=VW,H=typeof VH!=='undefined'?VH:9999;X.save();X.font=BF;X.textAlign='center';X.textBaseline='middle';X.lineWidth=1;
+ const put=[];
+ for(let i=BUB.length-1;i>=0;i--){const b=BUB[i];b.t+=dt;if(b.t>=b.T||(b.e.vil153&&!npcs.includes(b.e))){BUB.splice(i,1);continue;}}
+ // 가까운(아래쪽) 것부터 놓고 겹치면 위로 올려요
+ const ord=BUB.slice().sort((p,q)=>q.e.y-p.e.y);
+ for(const b of ord){if(!b.lines||b.lv!==W)bubLay(b,W);
+  const a=Math.min(1,b.t*5,(b.T-b.t)*3),ex=Math.round(b.e.x-cx),tipY=Math.round(b.e.y-cy-(b.e.n?86:62))+8,w=b.bw,h=b.bh;
+  let bx=Math.max(4,Math.min(W-4-w,ex-w/2)),by=tipY-4-h;
+  for(let k=0;k<6;k++){const o=put.find(r=>bx<r.x+r.w&&bx+w>r.x&&by<r.y+r.h&&by+h>r.y);if(!o)break;by=o.y-h-3;}
+  if(by<2)by=2;put.push({x:bx,y:by,w,h});
+  const tx=Math.max(bx+7,Math.min(bx+w-7,ex)),tail=by+h<tipY-1;
+  X.globalAlpha=a;X.fillStyle=b.mem?'rgba(255,248,225,.96)':'rgba(255,255,255,.93)';X.strokeStyle=b.mem?'#d8a040':'#555';
+  X.beginPath();X.roundRect?X.roundRect(bx+.5,by+.5,w,h,5):X.rect(bx+.5,by+.5,w,h);X.fill();X.stroke();
+  if(tail){X.beginPath();X.moveTo(tx-3,by+h);X.lineTo(tx+3,by+h);X.lineTo(Math.max(tx-5,Math.min(tx+5,ex)),Math.min(tipY,by+h+5));X.closePath();X.fill();X.stroke();X.fillRect(tx-2.5,by+h-1,5,1.6);}
+  X.fillStyle=b.mem?'#6a3a00':'#222';const mid=bx+w/2;b.lines.forEach((l,j)=>X.fillText(l,mid,by+3+BLH/2+j*BLH+.5));}
  X.restore();X.globalAlpha=1;}
 // 마을 사람은 말을 걸 수 없어요(대화·퀘스트 표시·작은 지도 점에서 빼요)
 {const _n=nearNpc;nearNpc=function(){const v=VIL.filter(e=>npcs.includes(e));if(!v.length)return _n.apply(this,arguments);for(const e of v)npcs.splice(npcs.indexOf(e),1);try{return _n.apply(this,arguments);}finally{for(const e of v)npcs.push(e);}};}
@@ -192,5 +221,5 @@ setInterval(()=>{try{mufTick(.2);}catch(_){}},200);
 {const _n=drawNodes;drawNodes=function(){_n.apply(this,arguments);try{drawShadows();}catch(e){}};}
 {const _h=darkHook;darkHook=function(){const g=giOn(),id=RGN.cur,a=g?DARK5[id]:0;if(g)DARK5[id]=0;try{_h.apply(this,arguments);}finally{if(g)DARK5[id]=a;}try{if(g)giDraw(a);smkDraw();drawFallers();}catch(e){console.warn('mood153',e);}};}
 {const _s=drawSfx;drawSfx=function(){_s.apply(this,arguments);const t=performance.now(),dt=Math.min(.05,(t-lastT)/1000);lastT=t;try{drawImp(dt);bubDraw(dt);}catch(e){console.warn('mood153',e);}};}
-M153.phase=()=>PH[phase()][EN()?1:0];M153.VIL=VIL;M153.GI=GI;M153.land=land;
+M153.phase=()=>PH[phase()][window.LANG==="ko"?0:1];M153.bubble=bubble;M153.TL=TL;M153.VIL=VIL;M153.GI=GI;M153.land=land;
 })();

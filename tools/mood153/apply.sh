@@ -5,6 +5,7 @@ cd "$(dirname "$0")/../.." || exit 1
 python3 - <<'PY'
 p='game/index.html';h=open(p,encoding='utf8').read()
 js=open('tools/mood153/mood153.js',encoding='utf8').read()
+js=js.replace('/*T153*/',open('tools/mood153/t153.js',encoding='utf8').read())
 mark='<script>\n/* ===================== 분위기 시험판(mood153)'
 i=h.find(mark)
 if i>=0:

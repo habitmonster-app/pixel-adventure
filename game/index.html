@@ -15178,11 +15178,11 @@ const PH=[['아침','Morning'],['낮','Day'],['저녁','Evening'],['밤','Night'
 const phase=()=>{const d=F.하루||480,k=((Date.now()/1000)%d)/d;return k<.25?0:k<.55?1:k<.82?2:3;};
 const TP=(dx,dy)=>[(MAP.cx+dx)*TS+16,(MAP.cy+dy)*TS+16];
 const VDEF=[ // 그림(왕성 시민 그림을 빌려 써요), 집(문 앞), 아침·낮·저녁 자리
- {k:'n7cit0',home:TP(-11.5,-4.2),at:[TP(-2.6,1.6),TP(5.5,5.6),TP(-1.5,3.2)],ko:['물이 참 차갑네요.','오늘 국밥 재료 사러 왔어요.','오늘 하루도 무사했네요.'],en:['The water is so cold.','Shopping for stew today.','Another safe day.']},
- {k:'n7cit1',home:TP(-7.5,-4.2),at:[TP(1.6,1.8),TP(-11.5,5.8),TP(1.6,3.4)],ko:['아침엔 분수 물로 세수해요.','대장간 망치 소리가 좋아요.','별등 불빛이 따뜻하네.'],en:['I wash up at the fountain.','I love the forge sounds.','The star lamp feels warm.']},
- {k:'n7cit2',home:TP(11.5,-4.2),at:[TP(-1.2,2.6),TP(-11,8.6),TP(0,3.8)],ko:['오늘도 기도부터 해요.','허수아비가 또 쓰러졌네.','노래나 한 곡 할까요?'],en:['Prayers first, as always.','The dummy fell again.','Shall we sing a song?']},
- {k:'n7mer',home:TP(-7.5,5.2),at:[TP(2.6,1.2),TP(8.5,5.6),TP(-.6,3.6)],ko:['약초는 이슬 맺힐 때 캐요.','물약 병이 모자라요.','내일은 비가 올까요?'],en:['Herbs are best with dew.','We need more bottles.','Rain tomorrow, maybe?']},
- {k:'n7cit3',home:TP(11,5.2),at:[TP(-1.8,1.2),TP(-9.5,8.4),TP(.8,3)],ko:['나도 물 긷는 거 도와요!','훈련장 구경 왔어요!','벌써 저녁이야? 더 놀래!'],en:['I help carry water too!','Watching the training!','Evening already? More play!']}];
+ {k:'n7cit0',home:TP(-11.5,-4.2),at:[TP(-2.6,1.6),TP(5.5,5.6),TP(-1.5,3.2)]},
+ {k:'n7cit1',home:TP(-7.5,-4.2),at:[TP(1.6,1.8),TP(-11.5,5.8),TP(1.6,3.4)]},
+ {k:'n7cit2',home:TP(11.5,-4.2),at:[TP(-1.2,2.6),TP(-11,8.6),TP(0,3.8)]},
+ {k:'n7mer',home:TP(-7.5,5.2),at:[TP(2.6,1.2),TP(8.5,5.6),TP(-.6,3.6)]},
+ {k:'n7cit3',home:TP(11,5.2),at:[TP(-1.8,1.2),TP(-9.5,8.4),TP(.8,3)]}];
 const VIL=[];let vilPh=-1,vilMade=0;
 function vilMake(){if(vilMade)return;vilMade=1;for(const d of VDEF){if(!IMG[d.k]||!SMETA[d.k])continue;const K='v153_'+d.k;IMG[K]=IMG[d.k];SMETA[K]=SMETA[d.k];const e=ent({k:K,x:d.home[0],y:d.home[1],hx:d.home[0],hy:d.home[1],wt:1e9,d:2});e.vil153=d;e.path=null;e.home=0;e.sayT=rnd(4,12);VIL.push(e);}}
 function vilRoute(e,tx,ty){const p=findPath(e.x/TS|0,e.y/TS|0,tx/TS|0,ty/TS|0);e.path=p?p.map(([x,y])=>[x*TS+16,y*TS+16]):[[tx,ty]];e.pi=0;e.goal=[tx,ty];}
@@ -15197,23 +15197,106 @@ function vilTick(dt){const on=F.마을&&P&&RGN.cur==='R01';if(!on){for(const e o
   if(e.path){const w=e.path[e.pi];if(!w){e.path=null;e.st='idle';}else{const dx=w[0]-e.x,dy=w[1]-e.y;if(Math.hypot(dx,dy)<5){e.pi++;if(e.pi>=e.path.length){e.path=null;e.st='idle';if(ph===3)e.home=1;e.d=ph===2?0:2;}}else{const l=Math.hypot(dx,dy),s=34;e.x+=dx/l*s*dt;e.y+=dy/l*s*dt;e.d=Math.abs(dx)>Math.abs(dy)?(dx<0?1:3):(dy<0?0:2);e.st='walk';}}}
   else if(ph<3&&Math.random()<dt*.15)e.d=[0,1,2,3][Math.random()*4|0];
   // 혼잣말(일과) — 가끔
-  e.sayT-=dt;if(e.sayT<=0&&!e.path){e.sayT=rnd(9,16);if(Math.hypot(e.x-hero.x,e.y-hero.y)<VW*.6&&ph<3)bubble(e,(EN()?d.en:d.ko)[ph]);}}
+  e.sayT-=dt;if(e.sayT<=0&&!e.path){e.sayT=rnd(9,16);if(Math.hypot(e.x-hero.x,e.y-hero.y)<VW*.6&&ph<3)bubble(e,TL().v[VDEF.indexOf(d)][ph]);}}
  memTick(dt);}
 // 도와준 일 기억: 1장 메인 퀘스트를 준 마을 사람이, 끝낸 일을 말풍선으로 떠올려요(저장된 진행만 읽어요)
-const QMEM={0:['별등 불씨 찾아 준 일, 마을 사람 모두 아직도 얘기한다네.','People still talk about the star shard you found.'],1:['그때 캐 준 약초로 물약을 참 많이 만들었어.','Those herbs became so many potions.'],2:['네가 처음 만든 물약, 아직 하나 남겨 뒀어.','I still keep your first potion.'],3:['별이 흔들리던 밤, 네 덕에 길을 찾았지.','You found the way that trembling night.'],4:['깊은 숲 정찰 보고서, 아직도 벽에 붙여 놨다구.','Your forest report is still on my wall.'],5:['네가 모아 온 재료로 만든 칼, 잘 쓰고 있지?','Still using the gear from those materials?'],6:['네가 고른 장비, 참 잘 어울려.','That gear you chose suits you.'],7:['도마뱀 길목이 조용해졌어. 고마워.','The lizard pass is quiet now. Thanks.'],8:['준비하던 그 눈빛, 잊지 않았네.','I remember how ready you looked.'],9:['오크 군주를 쓰러뜨린 영웅이 왔구먼!','The hero who felled the Orc Lord!']};
-const RUMOR=[['오크 군주를 쓰러뜨린 분이죠? 덕분에 밤에 잠이 와요.','You beat the Orc Lord? I sleep well now.'],['얼어붙은 북쪽도 다녀오셨다면서요!','They say you went to the frozen north!'],['독뿌리 문까지 닫으셨다고요? 대단해요!','You sealed the Poison Root gate? Amazing!']];
-const MEMCD={};
-function memLine(n){if(!P||!P.q)return null;const done=P.q.i|0;let best=-1;for(let i=0;i<done&&i<QUESTS.length;i++)if(QUESTS[i].from===n.k&&QMEM[i])best=i;return best>=0?QMEM[best][EN()?1:0]:null;}
-function rumor(){let r=-1;try{if(P.ch1)r=0;if(P.f2&&P.f2.seal15)r=1;if(typeof g3==='function'&&g3().seal20)r=2;}catch(_){}return r>=0?RUMOR[r][EN()?1:0]:null;}
+// 마을 사람 말풍선 17개 언어 (v=마을 사람 혼잣말 [사람][아침·낮·저녁], q=1장 퀘스트 기억, r=소문)
+const T153={
+ko:{v:[['물이 참 차갑네요.','오늘 국밥 재료 사러 왔어요.','오늘 하루도 무사했네요.'],['아침엔 분수 물로 세수해요.','대장간 망치 소리가 좋아요.','별등 불빛이 따뜻하네.'],['오늘도 기도부터 해요.','허수아비가 또 쓰러졌네.','노래나 한 곡 할까요?'],['약초는 이슬 맺힐 때 캐요.','물약 병이 모자라요.','내일은 비가 올까요?'],['나도 물 긷는 거 도와요!','훈련장 구경 왔어요!','벌써 저녁이야? 더 놀래!']],
+ q:['별등 불씨 찾아 준 일, 마을 사람 모두 아직도 얘기한다네.','그때 캐 준 약초로 물약을 참 많이 만들었어.','네가 처음 만든 물약, 아직 하나 남겨 뒀어.','별이 흔들리던 밤, 네 덕에 길을 찾았지.','깊은 숲 정찰 보고서, 아직도 벽에 붙여 놨다구.','네가 모아 온 재료로 만든 칼, 잘 쓰고 있지?','네가 고른 장비, 참 잘 어울려.','도마뱀 길목이 조용해졌어. 고마워.','준비하던 그 눈빛, 잊지 않았네.','오크 군주를 쓰러뜨린 영웅이 왔구먼!'],
+ r:['오크 군주를 쓰러뜨린 분이죠? 덕분에 밤에 잠이 와요.','얼어붙은 북쪽도 다녀오셨다면서요!','독뿌리 문까지 닫으셨다고요? 대단해요!']},
+en:{v:[['The water is so cold.','Shopping for stew today.','Another safe day.'],['I wash up at the fountain.','I love the forge sounds.','The star lamp feels warm.'],['Prayers first, as always.','The dummy fell over again.','Shall we sing a song?'],['Herbs are best with dew.','We need more bottles.','Rain tomorrow, maybe?'],['I help carry water too!','Watching the training!','Evening already? More play!']],
+ q:['Everyone still talks about the star shard you found.','Those herbs became so many potions.','I still keep your first potion.','You found the way that trembling night.','Your forest report is still on my wall.','Still using the blade from those materials?','That gear you chose suits you.','The lizard pass is quiet now. Thanks.','I remember how ready you looked.','The hero who felled the Orc Lord!'],
+ r:['You beat the Orc Lord? I sleep well now.','They say you went to the frozen north!','You sealed the Poison Root gate? Amazing!']},
+ja:{v:[['水がとても冷たいね。','今日はスープの材料を買いに。','今日も無事に終わったね。'],['朝は噴水で顔を洗うの。','鍛冶屋の槌の音が好き。','星灯の明かりが暖かいな。'],['今日もまずはお祈りから。','かかしがまた倒れてる。','一曲歌いましょうか？'],['薬草は朝露の頃に摘むの。','薬の瓶が足りないわ。','明日は雨かしら？'],['ぼくも水くみ手伝う！','訓練場を見に来たよ！','もう夕方？もっと遊ぶ！']],
+ q:['星灯の火種を見つけてくれた話、今も村中の話題じゃ。','あの時の薬草で、ずいぶん薬を作れたよ。','君が初めて作った薬、まだ一つ取ってあるの。','星が揺れた夜、君のおかげで道が見えた。','深い森の偵察報告、まだ壁に貼ってあるぞ。','君が集めた材料で打った剣、役に立ってるか？','君が選んだ装備、よく似合ってるよ。','トカゲの道が静かになった。ありがとう。','あの覚悟の目、忘れておらんよ。','オーク君主を倒した英雄が来たぞ！'],
+ r:['オーク君主を倒した方ですよね？おかげで夜よく眠れます。','凍った北の地にも行ったんですって！','毒根の門まで閉じたんですか？すごい！']},
+'zh-TW':{v:[['水好冰喔。','今天來買燉湯的材料。','今天也平安度過了。'],['早上我在噴泉洗臉。','我喜歡鐵匠鋪的敲打聲。','星燈的光好溫暖。'],['今天也先從禱告開始。','稻草人又倒了。','要不要來唱首歌？'],['藥草要趁露水採。','藥瓶不夠用了。','明天會下雨嗎？'],['我也來幫忙提水！','我來看訓練！','已經傍晚了？還想玩！']],
+ q:['你找回星燈火種的事，村裡人到現在還在講。','那時你採的藥草，做了好多藥水。','你做的第一瓶藥水，我還留著一瓶。','星星搖晃的那晚，多虧你找到了路。','深林偵察報告，我還貼在牆上呢。','用你收集的材料打的劍，還好用吧？','你挑的裝備，真適合你。','蜥蜴隘口安靜下來了，謝謝你。','你當時準備出發的眼神，我還記得。','打倒獸人君主的英雄來啦！'],
+ r:['您就是打倒獸人君主的人吧？多虧您晚上睡得好。','聽說您還去過冰封的北方！','連毒根之門都封住了？太厲害了！']},
+'zh-HK':{v:[['啲水好凍呀。','今日嚟買燉湯材料。','今日又平安過咗。'],['朝早我喺噴水池洗面。','我鍾意鐵匠鋪嘅打鐵聲。','星燈嘅光好暖。'],['今日都係先祈禱。','稻草人又跌低咗。','不如唱首歌？'],['藥草要趁朝露採。','藥樽唔夠用喇。','聽日會唔會落雨？'],['我都嚟幫手擔水！','我嚟睇訓練！','已經夜晚？仲想玩！']],
+ q:['你搵返星燈火種嗰單嘢，村民到而家仲講緊。','嗰陣你採嘅藥草，整咗好多藥水。','你整嘅第一支藥水，我仲留低一支。','星星搖晃嗰晚，多得你搵到條路。','深林偵察報告，我仲貼喺牆上。','用你搵返嚟嘅材料打嘅劍，好用嗎？','你揀嘅裝備，好襯你。','蜥蜴隘口靜返晒，多謝你。','你準備出發嗰個眼神，我記得。','打低獸人君主嘅英雄嚟咗！'],
+ r:['你就係打低獸人君主嗰位？多得你夜晚瞓得好。','聽講你去過冰封嘅北方！','連毒根之門都封咗？好犀利！']},
+es:{v:[['¡Qué fría está el agua!','Vengo por ingredientes.','Otro día tranquilo.'],['Me lavo en la fuente.','Me encanta la forja.','La lámpara estelar abriga.'],['Primero, a rezar.','El muñeco se cayó otra vez.','¿Cantamos una canción?'],['Las hierbas, con rocío.','Faltan frascos.','¿Lloverá mañana?'],['¡Yo también cargo agua!','¡Vine a ver el entreno!','¿Ya es de noche? ¡Más juego!']],
+ q:['Todos aún hablan del fragmento estelar que hallaste.','Con esas hierbas hice muchísimas pociones.','Aún guardo tu primera poción.','Aquella noche temblorosa, tú hallaste el camino.','Tu informe del bosque sigue en mi pared.','¿Sigues usando la espada de esos materiales?','Ese equipo que elegiste te queda bien.','El paso de los lagartos está en calma. Gracias.','Recuerdo tu mirada decidida.','¡Llegó quien derrotó al Señor Orco!'],
+ r:['¿Venciste al Señor Orco? Ahora duermo tranquilo.','¡Dicen que fuiste al norte helado!','¿Sellaste la puerta de la Raíz Venenosa? ¡Increíble!']},
+pt:{v:[['A água está gelada!','Vim comprar ingredientes.','Mais um dia em paz.'],['Lavo o rosto na fonte.','Adoro o som da forja.','A lâmpada estelar aquece.'],['Primeiro, a oração.','O boneco caiu de novo.','Vamos cantar uma música?'],['Ervas se colhem no orvalho.','Faltam frascos.','Será que chove amanhã?'],['Eu também carrego água!','Vim ver o treino!','Já é noite? Quero brincar!']],
+ q:['Todos ainda falam do fragmento estelar que você achou.','Com aquelas ervas fiz muitas poções.','Ainda guardo sua primeira poção.','Naquela noite trêmula, você achou o caminho.','Seu relatório da floresta ainda está na parede.','Ainda usa a espada daqueles materiais?','O equipamento que escolheu combina com você.','A passagem dos lagartos está calma. Obrigado.','Lembro do seu olhar decidido.','Chegou quem derrotou o Senhor Orc!'],
+ r:['Você venceu o Senhor Orc? Agora durmo em paz.','Dizem que você foi ao norte gelado!','Selou o portão da Raiz Venenosa? Incrível!']},
+de:{v:[['Das Wasser ist eiskalt.','Ich kaufe Suppenzutaten.','Wieder ein ruhiger Tag.'],['Ich wasche mich am Brunnen.','Ich mag die Schmiede.','Die Sternlampe wärmt.'],['Zuerst das Gebet.','Die Puppe ist wieder umgefallen.','Singen wir ein Lied?'],['Kräuter pflückt man im Tau.','Uns fehlen Flaschen.','Regnet es morgen?'],['Ich trage auch Wasser!','Ich schaue beim Training zu!','Schon Abend? Weiterspielen!']],
+ q:['Alle reden noch vom Sternsplitter, den du gefunden hast.','Aus deinen Kräutern wurden viele Tränke.','Deinen ersten Trank habe ich noch.','In jener bebenden Nacht fandest du den Weg.','Dein Waldbericht hängt noch an meiner Wand.','Nutzt du die Klinge aus den Materialien noch?','Die Ausrüstung, die du gewählt hast, steht dir.','Der Echsenpass ist jetzt ruhig. Danke.','Ich erinnere mich an deinen entschlossenen Blick.','Der Held, der den Orkfürsten besiegt hat!'],
+ r:['Du hast den Orkfürsten besiegt? Ich schlafe wieder gut.','Du warst sogar im eisigen Norden!','Du hast das Giftwurzeltor versiegelt? Toll!']},
+fr:{v:[["L'eau est glacée.","Je viens pour la soupe.","Encore une journée calme."],["Je me lave à la fontaine.","J'aime le bruit de la forge.","La lampe étoilée réchauffe."],["D'abord, la prière.","Le mannequin est encore tombé.","On chante une chanson ?"],["Les herbes, à la rosée.","Il manque des fioles.","Pluie demain, peut-être ?"],["J'aide aussi à porter l'eau !","Je viens voir l'entraînement !","Déjà le soir ? Encore jouer !"]],
+ q:["Tout le monde parle encore de l'éclat d'étoile retrouvé.","Tes herbes ont donné tant de potions.","Je garde encore ta première potion.","Cette nuit tremblante, tu as trouvé la voie.","Ton rapport de forêt est toujours au mur.","Tu utilises encore la lame de ces matériaux ?","L'équipement que tu as choisi te va bien.","Le col des lézards est calme. Merci.","Je me souviens de ton regard décidé.","Le héros qui a vaincu le Seigneur orc !"],
+ r:["Vous avez vaincu le Seigneur orc ? Je dors bien.","On dit que vous êtes allé au nord gelé !","Vous avez scellé la porte des Racines ? Bravo !"]},
+it:{v:[["L'acqua è gelida.","Compro gli ingredienti.","Un'altra giornata tranquilla."],["Mi lavo alla fontana.","Adoro il suono della forgia.","La lampada stellare scalda."],["Prima di tutto, la preghiera.","Il manichino è caduto di nuovo.","Cantiamo una canzone?"],["Le erbe si colgono con la rugiada.","Mancano le fiale.","Pioverà domani?"],["Anch'io porto l'acqua!","Guardo l'allenamento!","Già sera? Voglio giocare!"]],
+ q:["Tutti parlano ancora del frammento stellare che hai trovato.","Con quelle erbe ho fatto tante pozioni.","Conservo ancora la tua prima pozione.","Quella notte tremante, hai trovato la via.","Il tuo rapporto sul bosco è ancora appeso.","Usi ancora la lama di quei materiali?","L'equipaggiamento che hai scelto ti sta bene.","Il passo delle lucertole è tranquillo. Grazie.","Ricordo il tuo sguardo deciso.","L'eroe che ha sconfitto il Signore degli Orchi!"],
+ r:["Hai sconfitto il Signore degli Orchi? Ora dormo bene.","Dicono che sei stato nel nord ghiacciato!","Hai sigillato la porta della Radice Velenosa? Wow!"]},
+ru:{v:[['Вода такая холодная.','Пришла за продуктами.','Ещё один спокойный день.'],['Умываюсь у фонтана.','Люблю звон кузницы.','Звёздный фонарь греет.'],['Сначала молитва.','Чучело опять упало.','Споём песню?'],['Травы собирают по росе.','Не хватает склянок.','Завтра будет дождь?'],['Я тоже ношу воду!','Смотрю на тренировку!','Уже вечер? Ещё играть!']],
+ q:['Все до сих пор говорят о найденном осколке звезды.','Из тех трав вышло много зелий.','Твоё первое зелье я храню.','В ту дрожащую ночь ты нашёл путь.','Твой отчёт о лесе всё ещё на стене.','Клинок из тех материалов ещё служит?','Выбранное снаряжение тебе идёт.','На Ящеричном перевале тихо. Спасибо.','Помню твой решительный взгляд.','Герой, победивший Владыку орков!'],
+ r:['Вы победили Владыку орков? Теперь сплю спокойно.','Говорят, вы были на ледяном севере!','Вы запечатали Врата Ядокорня? Потрясающе!']},
+tr:{v:[['Su buz gibi.','Çorba malzemesi almaya geldim.','Yine sakin bir gün.'],['Çeşmede yüzümü yıkarım.','Demirci sesini severim.','Yıldız lambası ısıtıyor.'],['Önce dua.','Kukla yine devrildi.','Bir şarkı söyleyelim mi?'],['Otlar çiyle toplanır.','Şişe yetmiyor.','Yarın yağmur yağar mı?'],['Ben de su taşırım!','Antrenmanı izliyorum!','Akşam mı oldu? Daha oyun!']],
+ q:['Herkes bulduğun yıldız parçasını hâlâ konuşuyor.','O otlardan çok iksir yaptım.','İlk iksirini hâlâ saklıyorum.','O titrek gecede yolu sen buldun.','Orman raporun hâlâ duvarımda.','O malzemelerden kılıcı hâlâ kullanıyor musun?','Seçtiğin teçhizat sana yakışıyor.','Kertenkele geçidi artık sakin. Sağ ol.','O kararlı bakışını unutmadım.','Ork Lordu’nu deviren kahraman geldi!'],
+ r:['Ork Lordu’nu siz mi yendiniz? Artık rahat uyuyorum.','Donmuş kuzeye bile gitmişsiniz!','Zehirkök Kapısı’nı mühürlediniz mi? Harika!']},
+id:{v:[['Airnya dingin sekali.','Belanja bahan sup.','Hari yang aman lagi.'],['Aku cuci muka di air mancur.','Aku suka suara pandai besi.','Lampu bintang terasa hangat.'],['Berdoa dulu seperti biasa.','Orang-orangan jatuh lagi.','Kita bernyanyi?'],['Herba dipetik saat berembun.','Botol ramuan kurang.','Besok hujan, ya?'],['Aku juga bantu angkat air!','Mau lihat latihan!','Sudah malam? Masih mau main!']],
+ q:['Semua masih membicarakan pecahan bintang yang kau temukan.','Herba itu jadi banyak sekali ramuan.','Ramuan pertamamu masih kusimpan.','Malam yang bergetar itu, kau menemukan jalan.','Laporan hutanmu masih di dindingku.','Pedang dari bahan itu masih kau pakai?','Perlengkapan pilihanmu cocok sekali.','Jalur kadal sekarang tenang. Terima kasih.','Aku ingat tatapan tekadmu.','Pahlawan penakluk Raja Orc datang!'],
+ r:['Kau yang mengalahkan Raja Orc? Kini aku tidur nyenyak.','Katanya kau sampai ke utara yang beku!','Kau menyegel Gerbang Akar Racun? Hebat!']},
+th:{v:[['น้ำเย็นจังเลย','มาซื้อของทำซุป','วันนี้ก็ปลอดภัยดี'],['เช้า ๆ ล้างหน้าที่น้ำพุ','ชอบเสียงค้อนโรงตีเหล็ก','แสงโคมดาวอุ่นจัง'],['เริ่มวันด้วยการสวดมนต์','หุ่นฟางล้มอีกแล้ว','ร้องเพลงกันไหม?'],['สมุนไพรต้องเก็บตอนมีน้ำค้าง','ขวดยาไม่พอแล้ว','พรุ่งนี้ฝนจะตกไหมนะ?'],['หนูช่วยตักน้ำด้วย!','มาดูการฝึก!','ค่ำแล้วเหรอ? ยังอยากเล่น!']],
+ q:['เรื่องที่เจ้าหาเศษดาวเจอ ชาวบ้านยังพูดถึงอยู่เลย','สมุนไพรพวกนั้นทำยาได้เยอะมาก','ยาขวดแรกของเจ้า ข้ายังเก็บไว้','คืนที่ดวงดาวสั่นไหว เจ้าช่วยหาทางให้','รายงานสำรวจป่าลึก ยังติดผนังอยู่เลย','ดาบจากวัตถุดิบพวกนั้นยังใช้ดีไหม?','อุปกรณ์ที่เจ้าเลือก เข้ากับเจ้ามาก','ช่องเขากิ้งก่าเงียบแล้ว ขอบใจนะ','ข้ายังจำแววตามุ่งมั่นนั้นได้','วีรบุรุษผู้โค่นจอมทัพออร์กมาแล้ว!'],
+ r:['ท่านคือผู้โค่นจอมทัพออร์กใช่ไหม? ตอนนี้หลับสบายเลย','ได้ยินว่าท่านไปถึงดินแดนเหนือเยือกแข็ง!','ปิดประตูรากพิษได้ด้วยเหรอ? สุดยอด!']},
+vi:{v:[['Nước lạnh quá.','Đi mua đồ nấu canh.','Lại một ngày bình yên.'],['Sáng rửa mặt ở đài phun.','Thích tiếng búa lò rèn.','Đèn sao thật ấm.'],['Trước hết là cầu nguyện.','Bù nhìn lại đổ rồi.','Hát một bài nhé?'],['Thảo dược hái lúc còn sương.','Thiếu lọ thuốc rồi.','Mai trời mưa nhỉ?'],['Cháu cũng xách nước!','Đến xem luyện tập!','Tối rồi à? Chơi nữa!']],
+ q:['Cả làng vẫn kể chuyện cậu tìm được mảnh sao.','Số thảo dược ấy làm được bao nhiêu thuốc.','Lọ thuốc đầu tiên của cậu, ta vẫn giữ.','Đêm sao rung ấy, nhờ cậu mà tìm được lối.','Báo cáo trinh sát rừng vẫn dán trên tường.','Thanh kiếm từ nguyên liệu ấy còn dùng tốt chứ?','Trang bị cậu chọn rất hợp.','Đèo thằn lằn đã yên. Cảm ơn nhé.','Ta nhớ ánh mắt quyết tâm ấy.','Anh hùng hạ Chúa tể Orc đến rồi!'],
+ r:['Người hạ Chúa tể Orc đây sao? Giờ tôi ngủ ngon.','Nghe nói cậu đã lên tận phương bắc băng giá!','Cậu phong ấn cả Cổng Rễ Độc à? Giỏi quá!']},
+pl:{v:[['Woda jest lodowata.','Kupuję składniki na zupę.','Kolejny spokojny dzień.'],['Myję się przy fontannie.','Lubię dźwięk kuźni.','Gwiezdna lampa grzeje.'],['Najpierw modlitwa.','Kukła znów się przewróciła.','Zaśpiewamy coś?'],['Zioła zbiera się o rosie.','Brakuje fiolek.','Jutro deszcz?'],['Ja też noszę wodę!','Oglądam trening!','Już wieczór? Jeszcze zabawa!']],
+ q:['Wszyscy wciąż mówią o odłamku gwiazdy, który znalazłeś.','Z tych ziół było mnóstwo mikstur.','Wciąż mam twoją pierwszą miksturę.','Tej drżącej nocy znalazłeś drogę.','Twój raport z lasu wciąż wisi na ścianie.','Wciąż używasz ostrza z tych materiałów?','Wybrany sprzęt świetnie ci pasuje.','Na przełęczy jaszczurów cicho. Dzięki.','Pamiętam twoje zdecydowane spojrzenie.','Bohater, który pokonał Władcę Orków!'],
+ r:['To ty pokonałeś Władcę Orków? Teraz śpię spokojnie.','Podobno byłeś na mroźnej północy!','Zapieczętowałeś Bramę Trującego Korzenia? Super!']},
+nl:{v:[['Het water is ijskoud.','Ik haal soepspullen.','Weer een rustige dag.'],['Ik was me bij de fontein.','Ik hou van het smidsgeluid.','De sterlamp is warm.'],['Eerst het gebed.','De pop is weer omgevallen.','Zullen we zingen?'],['Kruiden pluk je met dauw.','We hebben te weinig flesjes.','Regent het morgen?'],['Ik draag ook water!','Ik kijk naar de training!','Al avond? Nog spelen!']],
+ q:['Iedereen praat nog over de sterscherf die je vond.','Die kruiden werden heel veel drankjes.','Ik bewaar je eerste drankje nog.','Die trillende nacht vond jij de weg.','Je bosrapport hangt nog aan mijn muur.','Gebruik je het zwaard van die materialen nog?','De uitrusting die je koos staat je goed.','De hagedissenpas is nu rustig. Dank je.','Ik weet je vastberaden blik nog.','De held die de Orkheer versloeg!'],
+ r:['Jij versloeg de Orkheer? Nu slaap ik goed.','Je bent zelfs in het ijzige noorden geweest!','Je verzegelde de Gifwortelpoort? Geweldig!']}
+};
+
+const TL=()=>T153[window.LANG]||T153[window.LANG&&window.LANG!=='ko'?'en':'ko'];
+const MEMCD={};let RUMT=0; // 소문은 한 번에 한 사람만(여럿이 같은 말을 동시에 하지 않게)
+function memLine(n){if(!P||!P.q)return null;const done=P.q.i|0;let best=-1;for(let i=0;i<done&&i<QUESTS.length&&i<10;i++)if(QUESTS[i].from===n.k)best=i;return best>=0?TL().q[best]:null;}
+function rumor(){let r=-1;try{if(P.ch1)r=0;if(P.f2&&P.f2.seal15)r=1;if(P.g3&&P.g3.seal20)r=2;}catch(_){}return r>=0?TL().r[r]:null;}
 function memTick(dt){if(!P||talk)return;const t=nowS();
  for(const n of npcs){if(!n.n&&!n.vil153)continue;const d=Math.hypot(n.x-hero.x,n.y-hero.y);if(d>70)continue;const key=n.vil153?VIL.indexOf(n)+'v':n.k;if(MEMCD[key]&&t<MEMCD[key])continue;
-  const line=n.vil153?rumor():memLine(n);MEMCD[key]=t+(line?28:8);if(!line)continue;if(Math.random()<.6){bubble(n,line,1);}}}
-const BUB=[];function bubble(e,txt,mem){const o=BUB.find(b=>b.e===e);if(o){o.t=0;o.txt=txt;o.mem=mem;return;}BUB.push({e,txt,t:0,T:mem?4.2:3,mem});M153.vil++;}
-function bubDraw(dt){if(!BUB.length)return;const cx=cam.x,cy=cam.y;X.save();X.font='700 9px system-ui';X.textAlign='center';
- for(let i=BUB.length-1;i>=0;i--){const b=BUB[i];b.t+=dt;if(b.t>=b.T||(b.e.vil153&&!npcs.includes(b.e))){BUB.splice(i,1);continue;}const a=Math.min(1,b.t*5,(b.T-b.t)*3),sx=Math.round(b.e.x-cx),sy=Math.round(b.e.y-cy-(b.e.n?86:62));
-  const w=Math.min(200,X.measureText(b.txt).width+12);X.globalAlpha=a;X.fillStyle=b.mem?'rgba(255,248,225,.96)':'rgba(255,255,255,.93)';X.strokeStyle=b.mem?'#d8a040':'#555';X.lineWidth=1;
-  X.beginPath();X.roundRect?X.roundRect(sx-w/2,sy-12,w,16,5):X.rect(sx-w/2,sy-12,w,16);X.fill();X.stroke();X.beginPath();X.moveTo(sx-3,sy+4);X.lineTo(sx+3,sy+4);X.lineTo(sx,sy+8);X.closePath();X.fill();
-  X.fillStyle=b.mem?'#6a3a00':'#222';X.fillText(b.mem?'💭 '+b.txt:b.txt,sx,sy);}
+  const line=n.vil153?(t<RUMT?null:rumor()):memLine(n);MEMCD[key]=t+(line?28:8);if(!line)continue;if(Math.random()<.6){bubble(n,line,1);if(n.vil153)RUMT=t+20;}}}
+const BUB=[];function bubble(e,txt,mem){const o=BUB.find(b=>b.e===e);if(o){o.t=0;o.txt=txt;o.mem=mem;o.lines=null;return;}BUB.push({e,txt,t:0,T:mem?4.2+Math.min(2,txt.length/40):3,mem});M153.vil++;}
+// 말풍선: 글 길이에 맞춰 줄을 나누고(최대 3줄), 화면 밖으로 안 나가게, 서로 겹치면 위로 비켜요
+const BF='700 9px system-ui',BLH=11,BPAD=6;
+let SEG=null,SEGL='';
+function segs(t){const L=window.LANG||'ko';try{if(typeof Intl!=='undefined'&&Intl.Segmenter){if(!SEG||SEGL!==L){SEG=new Intl.Segmenter(L,{granularity:'word'});SEGL=L;}return Array.from(SEG.segment(t),x=>x.segment);}}catch(_){}
+ return t.split(/(\s+)/).filter(Boolean);}
+function graph(t){try{if(Intl.Segmenter)return Array.from(new Intl.Segmenter(window.LANG||'ko',{granularity:'grapheme'}).segment(t),x=>x.segment);}catch(_){}return Array.from(t);}
+function wrapT(t,maxW){const out=[];let cur='';const mw=s=>X.measureText(s).width;
+ const push=()=>{const c=cur.trim();if(c)out.push(c);cur='';};
+ for(let tok of segs(t)){if(!cur&&/^\s+$/.test(tok))continue;
+  if(mw(cur+tok)<=maxW){cur+=tok;continue;}
+  // 문장 부호는 앞줄에 붙여요(줄 맨 앞에 '!'·'、' 같은 게 오지 않게)
+  if(/^[\s.,!?。、，！？…:;)\]」』]+$/.test(tok)&&cur){cur+=tok;continue;}
+  push();if(/^\s+$/.test(tok))continue;
+  if(mw(tok)<=maxW){cur=tok;continue;}
+  for(const g of graph(tok)){if(mw(cur+g)>maxW&&cur)push();cur+=g;}}
+ push();return out.length?out:[t];}
+function bubLay(b,VWp){X.font=BF;const txt=b.mem?'💭 '+b.txt:b.txt,maxW=Math.max(60,Math.min(168,VWp-24));let ls=wrapT(txt,maxW);
+ if(ls.length>3){ls=wrapT(txt,Math.min(VWp-24,maxW*1.35));}
+ b.lines=ls;b.bw=Math.ceil(Math.max(...ls.map(l=>X.measureText(l).width)))+BPAD*2;b.bh=ls.length*BLH+6;b.lv=VWp;}
+function bubDraw(dt){if(!BUB.length)return;const cx=cam.x,cy=cam.y,W=VW,H=typeof VH!=='undefined'?VH:9999;X.save();X.font=BF;X.textAlign='center';X.textBaseline='middle';X.lineWidth=1;
+ const put=[];
+ for(let i=BUB.length-1;i>=0;i--){const b=BUB[i];b.t+=dt;if(b.t>=b.T||(b.e.vil153&&!npcs.includes(b.e))){BUB.splice(i,1);continue;}}
+ // 가까운(아래쪽) 것부터 놓고 겹치면 위로 올려요
+ const ord=BUB.slice().sort((p,q)=>q.e.y-p.e.y);
+ for(const b of ord){if(!b.lines||b.lv!==W)bubLay(b,W);
+  const a=Math.min(1,b.t*5,(b.T-b.t)*3),ex=Math.round(b.e.x-cx),tipY=Math.round(b.e.y-cy-(b.e.n?86:62))+8,w=b.bw,h=b.bh;
+  let bx=Math.max(4,Math.min(W-4-w,ex-w/2)),by=tipY-4-h;
+  for(let k=0;k<6;k++){const o=put.find(r=>bx<r.x+r.w&&bx+w>r.x&&by<r.y+r.h&&by+h>r.y);if(!o)break;by=o.y-h-3;}
+  if(by<2)by=2;put.push({x:bx,y:by,w,h});
+  const tx=Math.max(bx+7,Math.min(bx+w-7,ex)),tail=by+h<tipY-1;
+  X.globalAlpha=a;X.fillStyle=b.mem?'rgba(255,248,225,.96)':'rgba(255,255,255,.93)';X.strokeStyle=b.mem?'#d8a040':'#555';
+  X.beginPath();X.roundRect?X.roundRect(bx+.5,by+.5,w,h,5):X.rect(bx+.5,by+.5,w,h);X.fill();X.stroke();
+  if(tail){X.beginPath();X.moveTo(tx-3,by+h);X.lineTo(tx+3,by+h);X.lineTo(Math.max(tx-5,Math.min(tx+5,ex)),Math.min(tipY,by+h+5));X.closePath();X.fill();X.stroke();X.fillRect(tx-2.5,by+h-1,5,1.6);}
+  X.fillStyle=b.mem?'#6a3a00':'#222';const mid=bx+w/2;b.lines.forEach((l,j)=>X.fillText(l,mid,by+3+BLH/2+j*BLH+.5));}
  X.restore();X.globalAlpha=1;}
 // 마을 사람은 말을 걸 수 없어요(대화·퀘스트 표시·작은 지도 점에서 빼요)
 {const _n=nearNpc;nearNpc=function(){const v=VIL.filter(e=>npcs.includes(e));if(!v.length)return _n.apply(this,arguments);for(const e of v)npcs.splice(npcs.indexOf(e),1);try{return _n.apply(this,arguments);}finally{for(const e of v)npcs.push(e);}};}
@@ -15226,6 +15309,6 @@ setInterval(()=>{try{mufTick(.2);}catch(_){}},200);
 {const _n=drawNodes;drawNodes=function(){_n.apply(this,arguments);try{drawShadows();}catch(e){}};}
 {const _h=darkHook;darkHook=function(){const g=giOn(),id=RGN.cur,a=g?DARK5[id]:0;if(g)DARK5[id]=0;try{_h.apply(this,arguments);}finally{if(g)DARK5[id]=a;}try{if(g)giDraw(a);smkDraw();drawFallers();}catch(e){console.warn('mood153',e);}};}
 {const _s=drawSfx;drawSfx=function(){_s.apply(this,arguments);const t=performance.now(),dt=Math.min(.05,(t-lastT)/1000);lastT=t;try{drawImp(dt);bubDraw(dt);}catch(e){console.warn('mood153',e);}};}
-M153.phase=()=>PH[phase()][EN()?1:0];M153.VIL=VIL;M153.GI=GI;M153.land=land;
+M153.phase=()=>PH[phase()][window.LANG==="ko"?0:1];M153.bubble=bubble;M153.TL=TL;M153.VIL=VIL;M153.GI=GI;M153.land=land;
 })();
 </script>
