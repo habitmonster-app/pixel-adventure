@@ -1,0 +1,6 @@
+require('./h.js')(async(pg)=>{
+ await pg.evaluate(()=>{hero.x=24*TS;hero.y=20.4*TS;try{setZoom(3);}catch(e){}});await pg.waitForTimeout(3500);await pg.evaluate(()=>{try{closeAll();}catch(e){}document.querySelectorAll('.m143').forEach(m=>m.remove());});
+ for(const off of ['','마을','']){
+  const r=await pg.evaluate(off=>new Promise(res=>{for(const k of ['연기','마을','그림자','임팩트','빛'])분위기153[k]=1;for(const k of off.split(',').filter(Boolean))분위기153[k]=0;const js=[];const _d=draw;draw=function(){const t=performance.now();_d.apply(this,arguments);js.push(performance.now()-t);};setTimeout(()=>{draw=_d;js.sort((a,b)=>a-b);res(off+' '+js[js.length>>1].toFixed(2)+' npcs '+npcs.length);},2500);}),off);console.log(r);}
+ const r2=await pg.evaluate(()=>new Promise(res=>{const js=[];const _d=drawEnt;let acc=0;drawEnt=function(e){const t=performance.now();_d.apply(this,arguments);acc+=performance.now()-t;};const _w=draw;draw=function(){acc=0;_w.apply(this,arguments);js.push(acc);};setTimeout(()=>{draw=_w;drawEnt=_d;js.sort((a,b)=>a-b);res('drawEnt total '+js[js.length>>1].toFixed(2));},2000);}));console.log(r2);
+},{save:'/home/user/pixel-adventure/tools/season3/test/save_s3done.json',w:900,h:420,port:process.env.PORT||8765});
